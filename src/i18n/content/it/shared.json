@@ -206,6 +206,42 @@
           "label": "Stati serviti"
         }
       ]
+    },
+    "italian-genealogist": {
+      "category": "Genealogia",
+      "summary": "Sito web bilingue per un genealogista professionista che ricerca la storia delle famiglie italiane.",
+      "results": [
+        {
+          "metric": "EN/IT",
+          "label": "Bilingue"
+        },
+        {
+          "metric": "Servizi",
+          "label": "Pagine dedicate"
+        },
+        {
+          "metric": "Procedura",
+          "label": "Passo dopo passo"
+        }
+      ]
+    },
+    "effective-qigong": {
+      "category": "Benessere",
+      "summary": "Sito web per un insegnante di Qigong e Paida Lajin, con corsi, ritiri e pratica online, in cinque lingue.",
+      "results": [
+        {
+          "metric": "5",
+          "label": "Lingue"
+        },
+        {
+          "metric": "Eventi",
+          "label": "Calendario"
+        },
+        {
+          "metric": "Blog",
+          "label": "e risorse"
+        }
+      ]
     }
   }
 }

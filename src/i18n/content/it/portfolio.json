@@ -159,6 +159,22 @@
       "solution": "Un sito su misura con catalogo prodotti, lista dei preferiti, galleria di progetti, guide ai materiali, pagine per ogni tipo di cliente e richiesta di preventivo.",
       "outcome": "161 lastre online in nove tipi di materiale, con guide che ne spiegano le differenze.",
       "businessImpact": "Gli acquirenti arrivano al primo incontro sapendo già quali pietre vogliono vedere."
+    },
+    "italian-genealogist": {
+      "overview": "Un genealogista professionista con sede in Italia, che ricerca la storia delle famiglie italiane nei registri civili ed ecclesiastici originali. Il sito web presenta ogni servizio di ricerca in una pagina dedicata, spiega come si svolge un progetto ed è pubblicato in inglese e in italiano.",
+      "challenge": "Chi ricerca antenati italiani scrive di solito dall'estero e deve potersi fidare di un ricercatore mai incontrato, prima di condividere i dati della propria famiglia.",
+      "strategy": "Mettere in primo piano la formazione e il metodo del genealogista, dare a ogni servizio la sua pagina e spiegare la procedura di ricerca passo dopo passo prima di chiedere un contatto.",
+      "solution": "Un sito bilingue con codice su misura, con pagine per ogni servizio di ricerca, una pagina sulla procedura, prezzi, testimonianze, domande frequenti e risorse, con dati strutturati.",
+      "outcome": "Un percorso chiaro dalla prima domanda alla richiesta di ricerca, in inglese o in italiano.",
+      "businessImpact": "I potenziali clienti possono capire che cosa viene ricercato, come funziona e quanto costa prima di mettersi in contatto."
+    },
+    "effective-qigong": {
+      "overview": "Un insegnante di Qigong e Paida Lajin con sede nelle Marche, che propone corsi, seminari, ritiri, gruppi settimanali e pratica online. Il sito web presenta le pratiche, elenca attività ed eventi ed è pubblicato in cinque lingue.",
+      "challenge": "Chi si avvicina per la prima volta spesso non sa che cos'è il Qigong né da dove cominciare, e gli allievi partecipano da diversi Paesi.",
+      "strategy": "Accompagnare chi arriva per la prima volta dalla scoperta della pratica alla prima prova, e rendere ogni attività facile da trovare nella propria lingua.",
+      "solution": "Un sito con codice su misura, con pagine che spiegano Qigong e Paida Lajin, un calendario degli eventi, pagine per pratica online, settimanale, seminari e ritiri, un blog e risorse, in inglese, italiano, tedesco, francese e croato.",
+      "outcome": "Un percorso passo dopo passo dalla prima curiosità alla partecipazione a una sessione, in cinque lingue.",
+      "businessImpact": "I visitatori possono capire in che cosa consiste la pratica, provare una breve sessione e trovare il prossimo evento senza dover prima chiedere."
     }
   }
 }

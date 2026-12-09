@@ -655,6 +655,60 @@ export const projects: Project[] = [
     image: "portfolio/signaturestone.webp",
     liveUrl: "https://signaturestoneanddesign.com",
   },
+  {
+    slug: "italian-genealogist",
+    name: "Italian Genealogist",
+    category: "Genealogy",
+    summary: "Bilingual website for a professional genealogist researching Italian family history.",
+    overview:
+      "A professional genealogist based in Italy who researches Italian family history in original civil and church records. The website presents each research service on its own page, explains how a project unfolds and is published in English and Italian.",
+    stack: ["Bilingual EN/IT", "Service Pages", "Structured Data"],
+    results: [
+      { metric: "EN/IT", label: "Bilingual" },
+      { metric: "Services", label: "Dedicated Pages" },
+      { metric: "Procedure", label: "Step by Step" },
+    ],
+    challenge:
+      "People researching Italian ancestors usually write from abroad, and need to trust a researcher they have never met before sharing family details.",
+    strategy:
+      "Lead with the genealogist's background and method, give each service its own page, and explain the research procedure step by step before asking for an inquiry.",
+    solution:
+      "A custom-coded bilingual site with pages for each research service, a procedure page, prices, testimonials, an FAQ and resources, with structured data.",
+    outcome:
+      "A clear route from a first question to a research request, in English or Italian.",
+    businessImpact:
+      "Prospective clients can understand what is researched, how it works and what it costs before they make contact.",
+    accent: "#9A3412",
+    image: "portfolio/italiangenealogist.webp",
+    liveUrl: "https://italiangenealogist.com",
+  },
+  {
+    slug: "effective-qigong",
+    name: "EffectiveQigong.life",
+    category: "Wellness",
+    summary: "Website for a Qigong and Paida Lajin teacher, with courses, retreats and online practice, in five languages.",
+    overview:
+      "A Qigong and Paida Lajin teacher based in the Marche, Italy, offering courses, seminars, retreats, weekly groups and online practice. The website introduces the practices, lists activities and events, and is published in five languages.",
+    stack: ["5 Languages", "Events Calendar", "Blog"],
+    results: [
+      { metric: "5", label: "Languages" },
+      { metric: "Events", label: "Calendar" },
+      { metric: "Blog", label: "& Resources" },
+    ],
+    challenge:
+      "Newcomers often do not know what Qigong is or where to begin, and students join from several countries.",
+    strategy:
+      "Guide a first-time visitor from discovering the practice to trying it, and make every activity easy to find in the visitor's own language.",
+    solution:
+      "A custom-coded site with pages explaining Qigong and Paida Lajin, an events calendar, pages for online, weekly, seminar and retreat practice, a blog and resources, in English, Italian, German, French and Croatian.",
+    outcome:
+      "A step-by-step path from first curiosity to joining a session, in five languages.",
+    businessImpact:
+      "Visitors can learn what the practice involves, try a short session and find the next event without having to ask first.",
+    accent: "#2F5D50",
+    image: "portfolio/effectiveqigong.webp",
+    liveUrl: "https://effectiveqigong.life/en/",
+  },
 ];
 
 

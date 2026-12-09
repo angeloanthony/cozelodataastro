@@ -159,6 +159,22 @@
       "solution": "A custom site with a product catalog, a shortlist feature, a project gallery, material guides, pages for each type of customer and an estimate request.",
       "outcome": "161 slabs online across nine material types, with guides that explain the differences.",
       "businessImpact": "Buyers arrive at the first conversation already knowing which stones they want to see."
+    },
+    "italian-genealogist": {
+      "overview": "A professional genealogist based in Italy who researches Italian family history in original civil and church records. The website presents each research service on its own page, explains how a project unfolds and is published in English and Italian.",
+      "challenge": "People researching Italian ancestors usually write from abroad, and need to trust a researcher they have never met before sharing family details.",
+      "strategy": "Lead with the genealogist's background and method, give each service its own page, and explain the research procedure step by step before asking for an inquiry.",
+      "solution": "A custom-coded bilingual site with pages for each research service, a procedure page, prices, testimonials, an FAQ and resources, with structured data.",
+      "outcome": "A clear route from a first question to a research request, in English or Italian.",
+      "businessImpact": "Prospective clients can understand what is researched, how it works and what it costs before they make contact."
+    },
+    "effective-qigong": {
+      "overview": "A Qigong and Paida Lajin teacher based in the Marche, Italy, offering courses, seminars, retreats, weekly groups and online practice. The website introduces the practices, lists activities and events, and is published in five languages.",
+      "challenge": "Newcomers often do not know what Qigong is or where to begin, and students join from several countries.",
+      "strategy": "Guide a first-time visitor from discovering the practice to trying it, and make every activity easy to find in the visitor's own language.",
+      "solution": "A custom-coded site with pages explaining Qigong and Paida Lajin, an events calendar, pages for online, weekly, seminar and retreat practice, a blog and resources, in English, Italian, German, French and Croatian.",
+      "outcome": "A step-by-step path from first curiosity to joining a session, in five languages.",
+      "businessImpact": "Visitors can learn what the practice involves, try a short session and find the next event without having to ask first."
     }
   }
 }
