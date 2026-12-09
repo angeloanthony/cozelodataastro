@@ -8,15 +8,15 @@
     "eyebrow": "Our Story",
     "title": "Enterprise expertise, built for the businesses that matter.",
     "lead": "Cozelos Data brings two decades of NASA- and Department of Defense-grade engineering to the businesses that power our communities — making them stronger, and making life better.",
-    "summary": "Cozelos Data is a Woman-Owned Small Business in Vernal, Utah, founded by Ellen Cozelos — a software engineer, cybersecurity specialist, and AI expert with 20+ years across NASA, Department of Defense, aerospace, and commercial programs, and a Master's degree in Computer Science from Columbia University. The company's mission is simple: making businesses stronger and life better."
+    "summary": "Cozelos Data is a Woman-Owned Small Business in Vernal, Utah, founded by Ellen Cozelos — a software engineer, cybersecurity specialist, and AI expert with 20+ years across NASA, Department of Defense, aerospace, and commercial programs, and a Master's degree in Computer Science from Columbia University and a degree in Economics from the University of Alabama in Huntsville. The company's mission is simple: making businesses stronger and life better."
   },
   "founder": {
     "eyebrow": "The Founder",
     "title": "Meet Ellen Cozelos.",
     "paragraphsHtml": [
       "Cozelos Data was founded by <strong class=\"text-[var(--text)]\">Ellen Cozelos</strong> — an accomplished software engineer, cybersecurity specialist, digital marketing professional, and AI expert with more than 20 years delivering innovative technology across government, aerospace, and commercial sectors.",
-      "For years, Ellen supported mission-critical software for NASA and Department of Defense programs — the kind of secure, reliable, scalable systems where precision and performance aren't features, but requirements. Her expertise spans software engineering, cybersecurity, artificial intelligence, and digital marketing: a rare combination that lets her solve complex problems and turn them into practical engines for growth.",
-      "Holding a Master's degree in Computer Science from Columbia University and carrying her craft from Huntsville, Alabama to Eastern Utah, Ellen pairs enterprise-grade technical depth with a personal, client-centered approach. She founded Cozelos Data on a single conviction: the businesses that hold up our communities deserve the same caliber of technology as the Fortune 500 and the federal government — without the big-city overhead or the cold, transactional treatment."
+      "For years, Ellen supported mission-critical software for NASA and Department of Defense programs — the kind of secure, reliable, scalable systems where precision and performance aren't features, but requirements. Her expertise spans software engineering, cybersecurity, artificial intelligence, and digital marketing: a rare combination that lets her solve complex problems and turn them into practical engines for growth. She worked at NASA and at Redstone Arsenal in Huntsville, Alabama.",
+      "Holding a Master's degree in Computer Science from Columbia University and a degree in Economics from the University of Alabama in Huntsville, and carrying her craft from Huntsville, Alabama to Eastern Utah, Ellen pairs enterprise-grade technical depth with a personal, client-centered approach. She founded Cozelos Data on a single conviction: the businesses that hold up our communities deserve the same caliber of technology as the Fortune 500 and the federal government — without the big-city overhead or the cold, transactional treatment."
     ],
     "pullQuote": "She leads by one guiding principle: if it's important to our clients, it's important to us.",
     "bioCta": "Read Ellen's full biography",
@@ -27,7 +27,7 @@
       "creds": [
         {
           "icon": "bolt",
-          "label": "NASA & DoD programs"
+          "label": "NASA & Redstone Arsenal"
         },
         {
           "icon": "shield",
@@ -36,6 +36,10 @@
         {
           "icon": "award",
           "label": "M.S. Computer Science, Columbia University"
+        },
+        {
+          "icon": "award",
+          "label": "Economics, University of Alabama in Huntsville"
         },
         {
           "icon": "clock",

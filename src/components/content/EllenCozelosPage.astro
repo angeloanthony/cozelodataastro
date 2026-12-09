@@ -52,14 +52,27 @@ const personSchema = {
     "Founder of Cozelos Data — software engineer, cybersecurity specialist, AI specialist, and digital marketing professional with 20+ years across NASA, Department of Defense, aerospace, and commercial programs.",
   url: `${site.url}/ellen-cozelos/`,
   worksFor: { "@id": `${site.url}/#organization` },
-  alumniOf: { "@type": "CollegeOrUniversity", name: "Columbia University" },
-  hasCredential: {
-    "@type": "EducationalOccupationalCredential",
-    credentialCategory: "degree",
-    educationalLevel: "Master's",
-    name: "Master of Science in Computer Science",
-    recognizedBy: { "@type": "CollegeOrUniversity", name: "Columbia University" },
-  },
+  alumniOf: [
+    { "@type": "CollegeOrUniversity", name: "Columbia University" },
+    { "@type": "CollegeOrUniversity", name: "University of Alabama in Huntsville" },
+  ],
+  hasCredential: [
+    {
+      "@type": "EducationalOccupationalCredential",
+      credentialCategory: "degree",
+      educationalLevel: "Master's",
+      name: "Master of Science in Computer Science",
+      recognizedBy: { "@type": "CollegeOrUniversity", name: "Columbia University" },
+    },
+    {
+      // Level deliberately not asserted: the owner confirmed the degree and
+      // field (2026-12-09), not whether it is a bachelor's or a master's.
+      "@type": "EducationalOccupationalCredential",
+      credentialCategory: "degree",
+      name: "Degree in Economics",
+      recognizedBy: { "@type": "CollegeOrUniversity", name: "University of Alabama in Huntsville" },
+    },
+  ],
   knowsAbout: [
     "Software Engineering",
     "Cyber Security",
