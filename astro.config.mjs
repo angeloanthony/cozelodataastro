@@ -40,7 +40,7 @@ export default defineConfig({
       serialize(item) {
         const url = item.url;
         if (url === `${SITE}/`) item.priority = 1.0;
-        else if (/\/(services|pricing|why-cozelos-data|website-development|search-ai-visibility|website-monetization)\/$/.test(url)) item.priority = 0.9;
+        else if (/\/(services|pricing|why-cozelos-data|website-development|search-ai-visibility|website-monetization|cozelos-seo-subscription)\/$/.test(url)) item.priority = 0.9;
         else if (/\/(portfolio|our-approach|company)\/$/.test(url)) item.priority = 0.8;
         else if (/\/(faq|contact)\/$/.test(url)) item.priority = 0.7;
         return item;

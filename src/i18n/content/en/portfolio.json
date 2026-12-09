@@ -14,16 +14,16 @@
   "compareSection": {
     "eyebrow": "Drag to Compare",
     "title": "Same business. Modern presence.",
-    "lead": "Drag the slider to see what a Cozelos build replaces."
+    "lead": "Drag the slider for an illustrative comparison of what a Cozelos build replaces."
   },
   "compareAfter": {
     "badge": "Cozelos Build",
-    "headline": "Sub-second · #1 ranked",
+    "headline": "Custom-built",
     "sub": "Conversion engine"
   },
   "compareBefore": {
     "badge": "Before",
-    "headline": "8.2s · Page 7",
+    "headline": "Generic template",
     "sub": "Static brochure"
   },
   "rosterSection": {
@@ -77,7 +77,7 @@
       "challenge": "A guided UTV tour operator relied on phone calls and walk-ins, with a thin website that didn't rank for the high-intent searches travelers were making.",
       "strategy": "Own local search for UTV and off-road tours around Vernal by building deep, trail-by-trail content and a frictionless path to booking.",
       "solution": "A 30+ page pillar-architecture site organized around the fleet, pricing, and trail experiences, with an online booking flow and full local SEO.",
-      "outcome": "30+ pages targeting local search, an integrated booking system, and a build aimed squarely at the #1 local ranking.",
+      "outcome": "30+ pages targeting local search, an integrated booking system, and a build focused on local visibility.",
       "businessImpact": "More tours booked online instead of over the phone, and a discoverable brand that captures travelers the moment they search — before they find a competitor."
     },
     "best-western-vernal-inn": {
@@ -109,8 +109,8 @@
       "challenge": "A local pest-control company was invisible in search across its service area and had no way for customers to book without calling during business hours.",
       "strategy": "Dominate local SEO across the Uintah Basin with dedicated service-area pages, and remove every barrier between an anxious customer and a booking.",
       "solution": "A complete digital build with service-area mapping, online booking, and strong local SEO optimization across the region.",
-      "outcome": "#1 local rankings as the goal, an online booking system, and load times under two seconds.",
-      "businessImpact": "Customers find Wernex first and book on the spot — converting urgent, high-intent searches into scheduled jobs around the clock."
+      "outcome": "A local-search focus across the service area, an online booking system, and load times under two seconds.",
+      "businessImpact": "Customers can find Wernex in local search and book on the spot — turning urgent, high-intent searches into scheduled jobs around the clock."
     },
     "alta-medicare": {
       "overview": "A licensed Medicare insurance practice built on a clean, CMS-compliant architecture with SEO-focused plan and location pages, structured data, and an enrollment-aligned content calendar.",

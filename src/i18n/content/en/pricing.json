@@ -18,7 +18,7 @@
       { "icon": "code", "href": "/website-development/", "title": "Custom website development", "price": "Quoted for your project", "body": "Priced according to the pages, design and functionality you need. The project tiers further down this page show our published starting points." },
       { "icon": "server", "href": "/website-development/#ownership", "title": "Website hosting", "price": "Your provider or ours", "body": "Host the website with your own hosting provider, or have Cozelos Data host it as part of a monthly plan further down this page. Hosting is not included in the Cozelos.com subscription." },
       { "icon": "shield", "href": "/services/#ongoing-support", "title": "Website maintenance and support", "price": "Monthly plans from {maintenancePrice}", "body": "Updates, changes and ongoing help, with hosting included when we host the website. See the monthly plans further down this page." },
-      { "icon": "search", "href": "/search-ai-visibility/#cozelos-platform", "title": "Cozelos.com SEO subscription", "price": "{platformPrice} a month", "body": "Our separate SEO and website optimization platform. Subscribe to optimize and update your website each month. It can be used with a website hosted elsewhere, provided the website meets the platform's integration requirements." },
+      { "icon": "search", "href": "/cozelos-seo-subscription/", "title": "Cozelos.com SEO subscription", "price": "{platformPrice} a month", "body": "Our separate SEO and website optimization platform. Subscribe to optimize and update your website each month. It can be used with a website hosted elsewhere, provided the website meets the platform's integration requirements." },
       { "icon": "tag", "href": "/website-monetization/", "title": "Affiliate marketing integration", "price": "Quoted for your requirements", "body": "Recommendation pages, comparison layouts, link structures and disclosures, scoped to what your website needs." },
       { "icon": "bolt", "href": "/website-development/#features", "title": "Advanced custom functionality", "price": "Quoted separately", "body": "Booking, portals, calculators, integrations and other features are priced by project scope." }
     ],
@@ -187,7 +187,7 @@
     "buysTitle": "What your investment buys",
     "buys": [
       "An asset you own outright — domain, code, and content",
-      "Sub-second speed that lifts rankings and lowers ad costs",
+      "Speed that keeps visitors on the page and supports your search visibility",
       "SEO and AI-search visibility that compounds over time",
       "A secure, low-maintenance build that ages well",
       "Fixed, transparent pricing with no surprise invoices",

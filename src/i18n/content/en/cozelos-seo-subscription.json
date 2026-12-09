@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "title": "Cozelos.com SEO Subscription — {platformPrice} a Month",
+    "description": "Cozelos.com is our separate SEO platform: a {platformPrice}/month subscription for ongoing website optimization. Not hosting; works with compatible sites hosted anywhere."
+  },
+  "breadcrumb": "Cozelos.com SEO Subscription",
+  "service": {
+    "name": "Cozelos.com SEO Subscription",
+    "summary": "A monthly subscription to Cozelos.com, a separate SEO and website optimization platform from the team behind Cozelos Data."
+  },
+  "hero": {
+    "eyebrow": "The SEO machine · Cozelos.com",
+    "title": "Ongoing SEO for your website, for {platformPrice} a month.",
+    "lead": "Cozelos.com is our separate SEO and website optimization platform. You subscribe, and your website keeps being optimized and updated month after month, instead of being launched and left alone.",
+    "summary": "Cozelos.com is a separate product from Cozelos Data. It is a {platformPrice} monthly subscription for ongoing website optimization, aimed at better visibility in search engines, AI discovery tools and voice search. It does not include website hosting or website development, and it can be used with a website built or hosted elsewhere when that website meets the platform's integration requirements. No rankings, traffic or AI recommendations are guaranteed.",
+    "artAlt": "Illustration of a search results page with one result highlighted."
+  },
+  "sections": [
+    {
+      "eyebrow": "Why ongoing optimization",
+      "title": "A website is not finished on launch day.",
+      "lead": "Search engines keep changing, competitors keep publishing, and the facts on your own pages go out of date. A website that is never revisited slowly becomes harder to find.",
+      "items": [
+        {
+          "icon": "clock",
+          "title": "Content goes stale",
+          "body": "Prices, services, hours and photos change. Pages that no longer match the business lose the trust of visitors and of search systems."
+        },
+        {
+          "icon": "search",
+          "title": "Search keeps moving",
+          "body": "How people search, and how results are presented, changes every year. AI answers and voice assistants are now part of how businesses are found."
+        },
+        {
+          "icon": "chart",
+          "title": "Small fixes add up",
+          "body": "Clearer titles, better answers, working links and accurate details are modest changes. Made regularly, they keep a website useful."
+        }
+      ],
+      "note": "This is the work Cozelos.com is for: optimizing and updating a website on a monthly basis."
+    },
+    {
+      "eyebrow": "What it is, and what it is not",
+      "title": "Three separate things. One of them is {platformPrice} a month.",
+      "lead": "Cozelos Data builds websites. Cozelos.com optimizes them. Hosting is a third decision. You can choose any one without the others.",
+      "items": [
+        {
+          "icon": "code",
+          "title": "Website development",
+          "body": "Custom websites built by Cozelos Data, quoted for each project. Not part of the subscription."
+        },
+        {
+          "icon": "server",
+          "title": "Website hosting",
+          "body": "With your own hosting provider, or through a Cozelos Data monthly plan. Not part of the subscription."
+        },
+        {
+          "icon": "sparkle",
+          "title": "Cozelos.com subscription",
+          "body": "{platformPrice} a month for ongoing SEO and website optimization. This is the subscription."
+        }
+      ],
+      "note": "The subscription does not include custom development, hosting, unlimited changes or consulting. Those are scoped and priced separately."
+    },
+    {
+      "eyebrow": "Who it is for",
+      "title": "Your website does not have to be built or hosted by us.",
+      "lead": "Cozelos.com is open to websites that Cozelos Data did not build. What matters is whether your website can work with the platform.",
+      "points": [
+        "A website built by Cozelos Data",
+        "A website built by another developer",
+        "A website on your own hosting provider",
+        "A business that wants steady improvement, not a one-time project"
+      ],
+      "note": "Compatibility depends on the platform's integration requirements. Tell us where your website is hosted and how it was built, and we will confirm whether it can be connected before you subscribe."
+    },
+    {
+      "eyebrow": "Getting started",
+      "title": "How to subscribe.",
+      "lead": "For now, sign-up starts with a short conversation.",
+      "items": [
+        {
+          "icon": "chat",
+          "title": "Tell us about your website",
+          "body": "Send the address, where it is hosted and what you want to improve."
+        },
+        {
+          "icon": "shield",
+          "title": "We check compatibility",
+          "body": "We confirm whether your website meets the integration requirements and what the platform currently supports."
+        },
+        {
+          "icon": "rocket",
+          "title": "You subscribe",
+          "body": "If it is a fit, you subscribe for {platformPrice} a month."
+        }
+      ]
+    }
+  ],
+  "callout": {
+    "eyebrow": "The SEO machine",
+    "title": "Your Website Should Never Stop Improving.",
+    "body": "Launching a website is only the beginning. Cozelos.com is our separate SEO and website optimization platform. Businesses subscribe to optimize and update their websites month after month, working toward better visibility in search engines, AI discovery tools and voice search.",
+    "note": "Cozelos.com is a separate product from Cozelos Data, with its own terms. Results depend on your market, your content and time; rankings, traffic and AI recommendations are not guaranteed.",
+    "priceLabel": "Cozelos.com subscription",
+    "price": "{platformPrice}",
+    "perMonth": "month",
+    "priceNote": "SEO subscription only. Hosting and development are separate.",
+    "cta": "Ask About the Cozelos.com Subscription",
+    "ctaLive": "Visit Cozelos.com"
+  },
+  "qa": {
+    "eyebrow": "Common questions",
+    "title": "Straight answers about the subscription.",
+    "items": [
+      {
+        "q": "Is the {platformPrice} a month for hosting?",
+        "a": "No. The subscription is for Cozelos.com, our SEO and website optimization platform. Hosting is separate: use your own provider or a Cozelos Data monthly plan."
+      },
+      {
+        "q": "Do I need a website built by Cozelos Data?",
+        "a": "No. Websites built or hosted elsewhere can subscribe, provided they meet the platform's integration requirements. Contact us to confirm compatibility."
+      },
+      {
+        "q": "What exactly does the platform do for my website?",
+        "a": "It is used to optimize and update a website month after month, with the aim of better visibility in search engines, AI discovery tools and voice search. Ask us for the current list of supported features before you subscribe; we would rather show you than overstate it."
+      },
+      {
+        "q": "Will my rankings improve?",
+        "a": "No one can promise that, because search engines and AI systems decide what they show. The subscription pays for continued optimization work, not for a guaranteed result."
+      }
+    ]
+  },
+  "related": {
+    "title": "Related services",
+    "links": [
+      {
+        "href": "/website-development/",
+        "title": "Custom website development",
+        "body": "A fast, well-structured website designed around your business."
+      },
+      {
+        "href": "/search-ai-visibility/",
+        "title": "Search & AI visibility",
+        "body": "How we prepare a website for search engines, AI assistants and voice search."
+      },
+      {
+        "href": "/pricing/",
+        "title": "How pricing works",
+        "body": "Development, hosting and the Cozelos.com subscription: three separate prices."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Ask us whether Cozelos.com fits your website.",
+    "body": "Send your website address and where it is hosted. We will tell you whether it can be connected and what the platform currently supports.",
+    "primaryLabel": "Ask About the Subscription",
+    "secondaryLabel": "See the Work"
+  }
+}

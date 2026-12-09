@@ -27,6 +27,7 @@
     "webDev": "Custom Website Development",
     "searchAi": "Search & AI Visibility",
     "monetization": "Website Monetization",
+    "cozelos": "Cozelos.com SEO Subscription",
     "payment": "Pay Invoice",
     "privacy": "Privacy",
     "terms": "Terms",
@@ -66,7 +67,7 @@
       "results": [
         { "metric": "30+", "label": "Pages" },
         { "metric": "Booking", "label": "System" },
-        { "metric": "Local #1", "label": "Search Goal" }
+        { "metric": "Local", "label": "Search Focus" }
       ]
     },
     "best-western-vernal-inn": {
@@ -102,7 +103,7 @@
       "category": "Pest Control",
       "summary": "Professional pest control services with online booking and local SEO.",
       "results": [
-        { "metric": "Local", "label": "#1 Rankings" },
+        { "metric": "Local", "label": "SEO Focus" },
         { "metric": "Booking", "label": "System" },
         { "metric": "<2s", "label": "Load Time" }
       ]

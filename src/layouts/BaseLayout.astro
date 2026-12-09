@@ -15,7 +15,13 @@ import { getLangFromUrl, isRtl, LOCALES, t } from "../data/i18n";
 import { hreflangAlternates } from "../i18n/content";
 
 interface Crumb { name: string; href: string; }
-interface ServiceRef { name: string; description?: string; path?: string; }
+interface ServiceRef {
+  name: string;
+  description?: string;
+  path?: string;
+  offer?: { price: number; currency: string };
+  global?: boolean;
+}
 
 interface Props {
   title: string;
@@ -55,6 +61,20 @@ const isMultilingual = alternates.length > 2;
       gtag('js', new Date());
 
       gtag('config', 'G-QJQ93FD0MZ');
+
+      // Contact-intent clicks (call, email, text, WhatsApp). Only the method and
+      // the page path are sent; the number or address itself never is.
+      if (!window.__czContactClicks) {
+        window.__czContactClicks = true;
+        document.addEventListener('click', function (e) {
+          var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
+          if (!a) return;
+          var h = a.getAttribute('href') || '';
+          var method = h.indexOf('tel:') === 0 ? 'phone' : h.indexOf('mailto:') === 0 ? 'email'
+            : h.indexOf('sms:') === 0 ? 'sms' : h.indexOf('wa.me') > -1 ? 'whatsapp' : null;
+          if (method) gtag('event', 'contact_click', { method: method, page_path: location.pathname });
+        });
+      }
     </script>
 
     <meta charset="utf-8" />

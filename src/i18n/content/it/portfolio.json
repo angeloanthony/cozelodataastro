@@ -14,16 +14,16 @@
   "compareSection": {
     "eyebrow": "Trascina per confrontare",
     "title": "Stessa azienda. Presenza moderna.",
-    "lead": "Trascina il cursore per vedere cosa sostituisce una realizzazione Cozelos."
+    "lead": "Trascina il cursore per un confronto illustrativo di ciò che un progetto Cozelos sostituisce."
   },
   "compareAfter": {
     "badge": "Realizzazione Cozelos",
-    "headline": "Meno di un secondo · #1 in classifica",
+    "headline": "Su misura",
     "sub": "Motore di conversione"
   },
   "compareBefore": {
     "badge": "Prima",
-    "headline": "8,2s · Pagina 7",
+    "headline": "Template generico",
     "sub": "Brochure statica"
   },
   "rosterSection": {
@@ -77,7 +77,7 @@
       "challenge": "Un operatore di tour guidati in UTV dipendeva da telefonate e clienti senza prenotazione, con un sito web scarno che non si posizionava per le ricerche ad alta intenzione fatte dai viaggiatori.",
       "strategy": "Dominare la ricerca locale per i tour in UTV e fuoristrada attorno a Vernal costruendo contenuti approfonditi, sentiero per sentiero, e un percorso di prenotazione senza attriti.",
       "solution": "Un sito con architettura pillar di oltre 30 pagine organizzato attorno alla flotta, ai prezzi e alle esperienze sui sentieri, con un flusso di prenotazione online e SEO locale completa.",
-      "outcome": "Oltre 30 pagine mirate alla ricerca locale, un sistema di prenotazione integrato e una realizzazione puntata dritta al primo posto nel posizionamento locale.",
+      "outcome": "Oltre 30 pagine orientate alla ricerca locale, un sistema di prenotazione integrato e un progetto incentrato sulla visibilità locale.",
       "businessImpact": "Più tour prenotati online invece che per telefono, e un brand facile da trovare che intercetta i viaggiatori nel momento stesso in cui cercano — prima che trovino un concorrente."
     },
     "best-western-vernal-inn": {
@@ -109,8 +109,8 @@
       "challenge": "Un'azienda locale di disinfestazione era invisibile nelle ricerche in tutta la sua area di servizio e non offriva ai clienti alcun modo di prenotare senza chiamare durante l'orario di apertura.",
       "strategy": "Dominare la SEO locale in tutto lo Uintah Basin con pagine dedicate alle aree di servizio, ed eliminare ogni ostacolo tra un cliente in difficoltà e la prenotazione.",
       "solution": "Una realizzazione digitale completa con mappatura delle aree di servizio, prenotazione online e una forte ottimizzazione SEO locale in tutta la regione.",
-      "outcome": "Il primo posto nel posizionamento locale come obiettivo, un sistema di prenotazione online e tempi di caricamento sotto i due secondi.",
-      "businessImpact": "I clienti trovano Wernex per primo e prenotano sul momento — trasformando ricerche urgenti e ad alta intenzione in interventi programmati a qualsiasi ora."
+      "outcome": "Un’impostazione orientata alla ricerca locale in tutta l’area servita, un sistema di prenotazione online e tempi di caricamento inferiori a due secondi.",
+      "businessImpact": "I clienti possono trovare Wernex nella ricerca locale e prenotare subito — trasformando ricerche urgenti e ad alta intenzione in interventi programmati, a qualsiasi ora."
     },
     "alta-medicare": {
       "overview": "Uno studio assicurativo Medicare autorizzato costruito su un'architettura pulita e conforme CMS, con pagine su piani e sedi ottimizzate per la SEO, dati strutturati e un calendario editoriale allineato ai periodi di iscrizione.",

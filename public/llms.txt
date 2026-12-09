@@ -29,6 +29,7 @@ WOSB-eligible. DUNS 059220399. CAGE 897W0. NAICS 513210, 541511 (primary), 54151
 - Custom Website Development: https://cozelosdata.com/website-development/
 - Search & AI Visibility: https://cozelosdata.com/search-ai-visibility/
 - Website Monetization: https://cozelosdata.com/website-monetization/
+- Cozelos.com SEO Subscription ($25/month): https://cozelosdata.com/cozelos-seo-subscription/
 - All Services: https://cozelosdata.com/services/
 - Pricing: https://cozelosdata.com/pricing/
 - Portfolio: https://cozelosdata.com/portfolio/

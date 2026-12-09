@@ -14,7 +14,15 @@ interface Crumb { name: string; href: string; }
  * A service the page actually describes. `path` should point at the section
  * that documents it, so the Service node has a real address on the site.
  */
-interface ServiceRef { name: string; description?: string; path?: string; }
+interface ServiceRef {
+  name: string;
+  description?: string;
+  path?: string;
+  /** A real, published, fixed price shown on the page. Omit for quoted work. */
+  offer?: { price: number; currency: string };
+  /** Not tied to the Utah service area (the Cozelos.com subscription). */
+  global?: boolean;
+}
 
 interface Props {
   title: string;
@@ -121,6 +129,20 @@ const graph: Record<string, unknown>[] = [
   },
 ];
 
+// Master Guide v3.0 ("schema matched to page type"): the full business node
+// (address, hours, geo, identifiers) is emitted on the pages that are about the
+// business itself. Every other page keeps a compact node with the same @id, so
+// Service.provider and WebSite.publisher still resolve inside the page.
+const entityPath = Astro.url.pathname.replace(/^\/(it|es)(?=\/)/, "");
+if (!["/", "/company/", "/contact/"].includes(entityPath)) {
+  graph[0] = {
+    "@type": "Organization",
+    "@id": `${site.url}/#organization`,
+    name: site.name,
+    url: site.url,
+  };
+}
+
 // Service nodes for the services a page actually documents. Each one references
 // the single organization entity as its provider rather than declaring a new
 // business, so the graph keeps exactly one LocalBusiness/Organization.
@@ -133,7 +155,21 @@ for (const s of services ?? []) {
     serviceType: s.name,
     ...(s.description && { description: s.description }),
     provider: { "@id": `${site.url}/#organization` },
-    areaServed: { "@type": "State", name: "Utah" },
+    ...(!s.global && { areaServed: { "@type": "State", name: "Utah" } }),
+    ...(s.offer && {
+      offers: {
+        "@type": "Offer",
+        price: s.offer.price,
+        priceCurrency: s.offer.currency,
+        ...(serviceUrl && { url: serviceUrl }),
+        priceSpecification: {
+          "@type": "UnitPriceSpecification",
+          price: s.offer.price,
+          priceCurrency: s.offer.currency,
+          unitCode: "MON",
+        },
+      },
+    }),
   });
 }
 

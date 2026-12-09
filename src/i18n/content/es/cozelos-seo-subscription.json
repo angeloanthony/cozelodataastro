@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "title": "Suscripción SEO de Cozelos.com — {platformPrice} al mes",
+    "description": "Cozelos.com es nuestra plataforma de SEO independiente: una suscripción de {platformPrice}/mes para optimizar su sitio web de forma continua. No es hospedaje."
+  },
+  "breadcrumb": "Suscripción SEO de Cozelos.com",
+  "service": {
+    "name": "Suscripción SEO de Cozelos.com",
+    "summary": "Una suscripción mensual a Cozelos.com, una plataforma independiente de SEO y optimización de sitios web, del mismo equipo de Cozelos Data."
+  },
+  "hero": {
+    "eyebrow": "La máquina de SEO · Cozelos.com",
+    "title": "SEO continuo para su sitio web, por {platformPrice} al mes.",
+    "lead": "Cozelos.com es nuestra plataforma independiente de SEO y optimización de sitios web. Usted se suscribe, y su sitio web sigue optimizándose y actualizándose mes a mes, en lugar de lanzarse y quedar abandonado.",
+    "summary": "Cozelos.com es un producto independiente de Cozelos Data. Es una suscripción de {platformPrice} al mes para la optimización continua del sitio web, con el objetivo de una mejor visibilidad en buscadores, herramientas de descubrimiento con IA y búsquedas por voz. No incluye el hospedaje ni el desarrollo del sitio web, y puede usarse con un sitio creado u hospedado en otro lugar cuando cumple los requisitos de integración de la plataforma. No se garantizan posiciones, tráfico ni recomendaciones de IA.",
+    "artAlt": "Ilustración de una página de resultados de búsqueda con un resultado destacado."
+  },
+  "sections": [
+    {
+      "eyebrow": "Por qué optimizar de forma continua",
+      "title": "Un sitio web no está terminado el día del lanzamiento.",
+      "lead": "Los buscadores cambian, los competidores siguen publicando y la información de sus propias páginas se desactualiza. Un sitio web que nadie revisa se vuelve, poco a poco, más difícil de encontrar.",
+      "items": [
+        {
+          "icon": "clock",
+          "title": "El contenido envejece",
+          "body": "Los precios, servicios, horarios y fotos cambian. Las páginas que ya no coinciden con el negocio pierden la confianza de los visitantes y de los sistemas de búsqueda."
+        },
+        {
+          "icon": "search",
+          "title": "La búsqueda sigue cambiando",
+          "body": "La forma en que las personas buscan, y en que se presentan los resultados, cambia cada año. Las respuestas de IA y los asistentes de voz ya son parte de cómo se encuentran los negocios."
+        },
+        {
+          "icon": "chart",
+          "title": "Las pequeñas mejoras suman",
+          "body": "Títulos más claros, mejores respuestas, enlaces que funcionan y datos correctos son cambios modestos. Hechos con regularidad, mantienen útil un sitio web."
+        }
+      ],
+      "note": "Para ese trabajo existe Cozelos.com: optimizar y actualizar un sitio web cada mes."
+    },
+    {
+      "eyebrow": "Qué es y qué no es",
+      "title": "Tres cosas distintas. Una de ellas cuesta {platformPrice} al mes.",
+      "lead": "Cozelos Data crea sitios web. Cozelos.com los optimiza. El hospedaje es una tercera decisión. Usted puede elegir cualquiera sin las otras.",
+      "items": [
+        {
+          "icon": "code",
+          "title": "Desarrollo del sitio web",
+          "body": "Sitios web personalizados creados por Cozelos Data, cotizados para cada proyecto. No forma parte de la suscripción."
+        },
+        {
+          "icon": "server",
+          "title": "Hospedaje del sitio web",
+          "body": "Con su propio proveedor, o con un plan mensual de Cozelos Data. No forma parte de la suscripción."
+        },
+        {
+          "icon": "sparkle",
+          "title": "Suscripción a Cozelos.com",
+          "body": "{platformPrice} al mes por SEO y optimización continua del sitio web. Esta es la suscripción."
+        }
+      ],
+      "note": "La suscripción no incluye desarrollo a medida, hospedaje, cambios ilimitados ni consultoría. Esos servicios se definen y se cotizan por separado."
+    },
+    {
+      "eyebrow": "Para quién es",
+      "title": "Su sitio web no tiene que estar creado ni hospedado por nosotros.",
+      "lead": "Cozelos.com está abierto a sitios web que Cozelos Data no creó. Lo que importa es que su sitio web pueda funcionar con la plataforma.",
+      "points": [
+        "Un sitio web creado por Cozelos Data",
+        "Un sitio web creado por otro desarrollador",
+        "Un sitio web en su propio proveedor de hospedaje",
+        "Un negocio que busca una mejora constante, no un proyecto de una sola vez"
+      ],
+      "note": "La compatibilidad depende de los requisitos de integración de la plataforma. Díganos dónde está hospedado su sitio web y cómo fue creado, y le confirmaremos si puede conectarse antes de que se suscriba."
+    },
+    {
+      "eyebrow": "Cómo empezar",
+      "title": "Cómo suscribirse.",
+      "lead": "Por ahora, la suscripción comienza con una breve conversación.",
+      "items": [
+        {
+          "icon": "chat",
+          "title": "Cuéntenos sobre su sitio web",
+          "body": "Envíenos la dirección, dónde está hospedado y qué quiere mejorar."
+        },
+        {
+          "icon": "shield",
+          "title": "Revisamos la compatibilidad",
+          "body": "Confirmamos si su sitio web cumple los requisitos de integración y qué admite actualmente la plataforma."
+        },
+        {
+          "icon": "rocket",
+          "title": "Usted se suscribe",
+          "body": "Si es adecuado, usted se suscribe por {platformPrice} al mes."
+        }
+      ]
+    }
+  ],
+  "callout": {
+    "eyebrow": "La máquina de SEO",
+    "title": "Su sitio web nunca debería dejar de mejorar.",
+    "body": "Lanzar un sitio web es solo el comienzo. Cozelos.com es nuestra plataforma independiente de SEO y optimización de sitios web. Los negocios se suscriben para optimizar y actualizar su sitio web mes a mes, buscando una mejor visibilidad en buscadores, herramientas de descubrimiento con IA y búsquedas por voz.",
+    "note": "Cozelos.com es un producto independiente de Cozelos Data, con sus propios términos. Los resultados dependen de su mercado, su contenido y el tiempo; no se garantizan posiciones, tráfico ni recomendaciones de IA.",
+    "priceLabel": "Suscripción a Cozelos.com",
+    "price": "{platformPrice}",
+    "perMonth": "mes",
+    "priceNote": "Solo suscripción SEO. El hospedaje y el desarrollo van aparte.",
+    "cta": "Pregunte por la suscripción a Cozelos.com",
+    "ctaLive": "Visite Cozelos.com"
+  },
+  "qa": {
+    "eyebrow": "Preguntas frecuentes",
+    "title": "Respuestas directas sobre la suscripción.",
+    "items": [
+      {
+        "q": "¿Los {platformPrice} al mes son por el hospedaje?",
+        "a": "No. La suscripción es para Cozelos.com, nuestra plataforma de SEO y optimización de sitios web. El hospedaje es aparte: use su propio proveedor o un plan mensual de Cozelos Data."
+      },
+      {
+        "q": "¿Necesito un sitio web creado por Cozelos Data?",
+        "a": "No. Los sitios web creados u hospedados en otro lugar pueden suscribirse, siempre que cumplan los requisitos de integración de la plataforma. Contáctenos para confirmar la compatibilidad."
+      },
+      {
+        "q": "¿Qué hace exactamente la plataforma por mi sitio web?",
+        "a": "Se usa para optimizar y actualizar un sitio web mes a mes, con el objetivo de una mejor visibilidad en buscadores, herramientas de descubrimiento con IA y búsquedas por voz. Antes de suscribirse, pídanos la lista actual de funciones disponibles: preferimos mostrársela a prometer de más."
+      },
+      {
+        "q": "¿Mejorarán mis posiciones?",
+        "a": "Nadie puede prometerlo, porque los buscadores y los sistemas de IA deciden qué mostrar. La suscripción paga un trabajo continuo de optimización, no un resultado garantizado."
+      }
+    ]
+  },
+  "related": {
+    "title": "Servicios relacionados",
+    "links": [
+      {
+        "href": "/website-development/",
+        "title": "Desarrollo de sitios web personalizados",
+        "body": "Un sitio web rápido y bien estructurado, diseñado en torno a su negocio."
+      },
+      {
+        "href": "/search-ai-visibility/",
+        "title": "Visibilidad en búsquedas e IA",
+        "body": "Cómo preparamos un sitio web para buscadores, asistentes de IA y búsquedas por voz."
+      },
+      {
+        "href": "/pricing/",
+        "title": "Cómo funcionan los precios",
+        "body": "Desarrollo, hospedaje y suscripción a Cozelos.com: tres precios distintos."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Pregúntenos si Cozelos.com es adecuado para su sitio web.",
+    "body": "Envíenos la dirección de su sitio web y dónde está hospedado. Le diremos si puede conectarse y qué admite actualmente la plataforma.",
+    "primaryLabel": "Pregunte por la suscripción",
+    "secondaryLabel": "Vea el trabajo"
+  }
+}

@@ -47,7 +47,7 @@
     },
     "custom-vs-template-cost": {
       "q": "¿Por qué un sitio web personalizado cuesta más que una plantilla?",
-      "a": "Un sitio web personalizado cuesta más porque está diseñado, no ensamblado. En lugar de un tema genérico cargado de plugins, usted obtiene código hecho a mano que carga en menos de un segundo, posiciona mejor, conlleva mucho menos riesgo de seguridad y necesita menos mantenimiento — así que retorna más de lo que cuesta con el tiempo."
+      "a": "Un sitio web personalizado cuesta más porque está diseñado con ingeniería, no ensamblado. En lugar de un tema genérico cargado de plugins, usted recibe código hecho a mano, ligero y rápido, que ofrece a los buscadores páginas limpias y legibles, conlleva mucho menos riesgo de seguridad y necesita menos mantenimiento — así, con el tiempo, puede rendir más de lo que costó."
     },
     "project-start-lead-time": {
       "q": "¿Qué tan rápido pueden comenzar mi proyecto?",
@@ -83,7 +83,7 @@
     },
     "maintenance-inclusions": {
       "q": "¿Qué incluye el mantenimiento continuo del sitio web?",
-      "a": "El mantenimiento incluye hospedaje, SSL, monitoreo de seguridad, copias de seguridad diarias, monitoreo de tiempo de actividad, optimización de rendimiento, ediciones menores de contenido y soporte prioritario. Los niveles superiores agregan SEO, contenido y marketing. El objetivo es simple: su sitio se vuelve más rápido y posiciona más alto cada trimestre, nunca más lento."
+      "a": "El mantenimiento incluye hospedaje, SSL, monitoreo de seguridad, copias de seguridad diarias, monitoreo de disponibilidad, optimización del rendimiento, pequeñas ediciones de contenido y soporte prioritario. Los niveles superiores añaden SEO, contenido y marketing. El objetivo es simple: que su sitio se mantenga rápido, seguro y actualizado, en lugar de deteriorarse poco a poco."
     },
     "ai-integration": {
       "q": "¿Pueden agregar IA a mi sitio web o negocio?",

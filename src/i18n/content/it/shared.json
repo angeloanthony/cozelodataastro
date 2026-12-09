@@ -27,6 +27,7 @@
     "webDev": "Sviluppo di siti web su misura",
     "searchAi": "Visibilità nella ricerca e nell’AI",
     "monetization": "Monetizzazione del sito web",
+    "cozelos": "Abbonamento SEO Cozelos.com",
     "payment": "Paga la fattura",
     "privacy": "Privacy",
     "terms": "Termini",
@@ -66,7 +67,7 @@
       "results": [
         { "metric": "30+", "label": "Pagine" },
         { "metric": "Booking", "label": "Sistema" },
-        { "metric": "Local #1", "label": "Obiettivo di ricerca" }
+        { "metric": "Locale", "label": "Focus sulla ricerca" }
       ]
     },
     "best-western-vernal-inn": {
@@ -102,7 +103,7 @@
       "category": "Disinfestazione",
       "summary": "Servizi professionali di disinfestazione con prenotazione online e SEO locale.",
       "results": [
-        { "metric": "Local", "label": "Posizionamento #1" },
+        { "metric": "Local", "label": "Focus SEO" },
         { "metric": "Booking", "label": "Sistema" },
         { "metric": "<2s", "label": "Tempo di caricamento" }
       ]

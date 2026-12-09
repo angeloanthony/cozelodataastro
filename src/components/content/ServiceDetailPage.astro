@@ -6,6 +6,7 @@
  *   /website-development/     custom development, why Astro, ownership & hosting
  *   /search-ai-visibility/    SEO, AI search visibility, voice search, Cozelos.com
  *   /website-monetization/    affiliate marketing integration
+ *   /cozelos-seo-subscription/  Cozelos.com, the separate $25/month SEO subscription
  *
  * Each page is a thin wrapper that passes its content key; this component
  * reads src/i18n/content/<locale>/<key>.json and renders whatever blocks that
@@ -40,7 +41,7 @@ import { getPageContent, localizeHref, interp } from "../../i18n/content";
 
 interface Props {
   /** Content key = URL slug (see src/i18n/content-pages.ts). */
-  page: "website-development" | "search-ai-visibility" | "website-monetization";
+  page: "website-development" | "search-ai-visibility" | "website-monetization" | "cozelos-seo-subscription";
 }
 const { page } = Astro.props;
 
@@ -55,7 +56,19 @@ const breadcrumbs = [
   { name: tNav("nav.services", lang), href: L("/services/") },
   { name: c.breadcrumb, href: path },
 ];
-const serviceSchema = [{ name: c.service.name, description: c.service.summary, path }];
+// The subscription page is the one service with a real, published, fixed price,
+// so it alone carries an Offer. The figure comes from commercialFacts and is
+// shown on the page (Master Guide v3.0: markup must match visible content).
+const isSubscription = page === "cozelos-seo-subscription";
+const serviceSchema = [{
+  name: c.service.name,
+  description: c.service.summary,
+  path,
+  ...(isSubscription && {
+    global: true,
+    offer: { price: Number(commercialFacts.platformPrice.replace(/[^0-9.]/g, "")), currency: "USD" },
+  }),
+}];
 
 // Section anchors, by position in each page's `sections` array. These are
 // URL fragments other pages link to (/website-development/#ownership,
@@ -64,6 +77,7 @@ const SECTION_IDS: Record<string, string[]> = {
   "website-development": ["approach", "features", "astro", "ownership"],
   "search-ai-visibility": ["seo", "ai", "voice"],
   "website-monetization": ["how-it-works", "opportunities", "what-we-do"],
+  "cozelos-seo-subscription": ["why", "separate", "who-it-is-for", "getting-started"],
 };
 const sections = (c.sections as any[]).map((s, i) => ({ ...s, id: SECTION_IDS[page][i] ?? `section-${i + 1}` }));
 
@@ -74,20 +88,21 @@ const platformLive = site.platform.live;
 const channelFor: Record<string, "search" | "ai" | "voice"> = { seo: "search", ai: "ai", voice: "voice" };
 ---
 <BaseLayout
-  title={c.meta.title}
+  title={t(c.meta.title)}
   description={t(c.meta.description)}
   breadcrumbs={breadcrumbs}
   services={serviceSchema}
 >
   <PageHero
     eyebrow={c.hero.eyebrow}
-    title={c.hero.title}
-    lead={c.hero.lead}
+    title={t(c.hero.title)}
+    lead={t(c.hero.lead)}
     summary={t(c.hero.summary)}
     breadcrumbs={breadcrumbs}
   >
     {page === "website-development" && <DevWorkspaceArt alt={c.hero.artAlt} />}
     {page === "search-ai-visibility" && <SeoDashboardArt alt={c.hero.artAlt} labels={c.hero.artLabels} />}
+    {isSubscription && <ChannelArt variant="search" class="h-56" />}
     {page === "website-monetization" && (
       <AffiliateArt
         alt={c.hero.artAlt}
@@ -105,7 +120,7 @@ const channelFor: Record<string, "search" | "ai" | "voice"> = { seo: "search", a
         <div class:list={["grid gap-10", channelFor[s.id] && page === "search-ai-visibility" && "lg:grid-cols-12 lg:items-end"]}>
           <div class:list={["max-w-3xl", channelFor[s.id] && page === "search-ai-visibility" && "lg:col-span-8"]}>
             <div class="reveal"><SectionLabel>{s.eyebrow}</SectionLabel></div>
-            <h2 class="reveal mt-4 font-display text-3xl font-extrabold tracking-tight sm:text-4xl" data-delay="60">{s.title}</h2>
+            <h2 class="reveal mt-4 font-display text-3xl font-extrabold tracking-tight sm:text-4xl" data-delay="60">{t(s.title)}</h2>
             {s.lead && <p class="reveal mt-4 text-lg leading-relaxed text-[var(--text-muted)]" data-delay="120">{s.lead}</p>}
           </div>
           {channelFor[s.id] && page === "search-ai-visibility" && (
@@ -120,7 +135,7 @@ const channelFor: Record<string, "search" | "ai" | "voice"> = { seo: "search", a
                 <span class={`grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[var(--color-brand)]/10 ${accent}`}><Icon name={it.icon} size={21} /></span>
                 <div>
                   <h3 class="font-display text-lg font-bold tracking-tight">{it.title}</h3>
-                  <p class="mt-1 text-sm leading-relaxed text-[var(--text-muted)]">{it.body}</p>
+                  <p class="mt-1 text-sm leading-relaxed text-[var(--text-muted)]">{t(it.body)}</p>
                 </div>
               </li>
             ))}
@@ -182,7 +197,7 @@ const channelFor: Record<string, "search" | "ai" | "voice"> = { seo: "search", a
           <div class="mt-8">
             {platformLive
               ? <Button href={site.platform.url} size="lg" icon="external" external>{c.callout.ctaLive}</Button>
-              : <Button href={L("/contact/")} size="lg" icon="arrow">{c.callout.cta}</Button>}
+              : <Button href={isSubscription ? L("/contact/#contact-form") : L("/cozelos-seo-subscription/")} size="lg" icon="arrow">{c.callout.cta}</Button>}
           </div>
         </div>
       </div>
@@ -220,7 +235,7 @@ const channelFor: Record<string, "search" | "ai" | "voice"> = { seo: "search", a
       <dl class="mt-10 grid gap-x-12 gap-y-8 md:grid-cols-2">
         {c.qa.items.map((x: any, i: number) => (
           <div class="reveal" data-delay={(i % 2) * 80}>
-            <dt class="font-display text-lg font-bold tracking-tight">{x.q}</dt>
+            <dt class="font-display text-lg font-bold tracking-tight">{t(x.q)}</dt>
             <dd class="mt-2 leading-relaxed text-[var(--text-muted)]">{t(x.a)}</dd>
           </div>
         ))}

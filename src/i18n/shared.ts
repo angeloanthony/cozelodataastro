@@ -93,6 +93,7 @@ export interface SharedContent {
     webDev: string;
     searchAi: string;
     monetization: string;
+    cozelos: string;
     payment: string;
     privacy: string;
     terms: string;

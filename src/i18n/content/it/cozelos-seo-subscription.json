@@ -1,0 +1,160 @@
+{
+  "meta": {
+    "title": "Abbonamento SEO Cozelos.com — {platformPrice} al mese",
+    "description": "Cozelos.com è la nostra piattaforma SEO separata: un abbonamento da {platformPrice}/mese per ottimizzare il sito web nel tempo. Non è hosting; funziona con siti compatibili."
+  },
+  "breadcrumb": "Abbonamento SEO Cozelos.com",
+  "service": {
+    "name": "Abbonamento SEO Cozelos.com",
+    "summary": "Un abbonamento mensile a Cozelos.com, una piattaforma separata di SEO e ottimizzazione dei siti web, dallo stesso team di Cozelos Data."
+  },
+  "hero": {
+    "eyebrow": "La macchina SEO · Cozelos.com",
+    "title": "SEO continuativa per il tuo sito web, a {platformPrice} al mese.",
+    "lead": "Cozelos.com è la nostra piattaforma separata di SEO e ottimizzazione dei siti web. Ti abboni, e il tuo sito web continua a essere ottimizzato e aggiornato mese dopo mese, invece di essere lanciato e poi lasciato a sé stesso.",
+    "summary": "Cozelos.com è un prodotto separato da Cozelos Data. È un abbonamento da {platformPrice} al mese per l’ottimizzazione continua del sito web, con l’obiettivo di una migliore visibilità sui motori di ricerca, negli strumenti di ricerca AI e nella ricerca vocale. Non include l’hosting né lo sviluppo del sito web, e si può usare con un sito realizzato o ospitato altrove quando soddisfa i requisiti di integrazione della piattaforma. Posizionamenti, traffico e raccomandazioni AI non sono garantiti.",
+    "artAlt": "Illustrazione di una pagina di risultati di ricerca con un risultato evidenziato."
+  },
+  "sections": [
+    {
+      "eyebrow": "Perché serve un’ottimizzazione continua",
+      "title": "Un sito web non è finito il giorno del lancio.",
+      "lead": "I motori di ricerca cambiano, i concorrenti continuano a pubblicare e le informazioni sulle tue pagine invecchiano. Un sito web che nessuno rivede diventa poco a poco più difficile da trovare.",
+      "items": [
+        {
+          "icon": "clock",
+          "title": "I contenuti invecchiano",
+          "body": "Prezzi, servizi, orari e foto cambiano. Le pagine che non corrispondono più all’attività perdono la fiducia dei visitatori e dei sistemi di ricerca."
+        },
+        {
+          "icon": "search",
+          "title": "La ricerca si evolve",
+          "body": "Il modo in cui le persone cercano, e in cui vengono presentati i risultati, cambia ogni anno. Le risposte AI e gli assistenti vocali fanno ormai parte del modo in cui le attività vengono trovate."
+        },
+        {
+          "icon": "chart",
+          "title": "I piccoli interventi si sommano",
+          "body": "Titoli più chiari, risposte migliori, link funzionanti e dati corretti sono modifiche contenute. Fatte con regolarità, mantengono utile un sito web."
+        }
+      ],
+      "note": "È il lavoro per cui esiste Cozelos.com: ottimizzare e aggiornare un sito web ogni mese."
+    },
+    {
+      "eyebrow": "Che cos’è e che cosa non è",
+      "title": "Tre cose distinte. Una di queste costa {platformPrice} al mese.",
+      "lead": "Cozelos Data realizza siti web. Cozelos.com li ottimizza. L’hosting è una terza decisione. Puoi scegliere una qualsiasi senza le altre.",
+      "items": [
+        {
+          "icon": "code",
+          "title": "Sviluppo del sito web",
+          "body": "Siti web su misura realizzati da Cozelos Data, quotati per ogni progetto. Non fa parte dell’abbonamento."
+        },
+        {
+          "icon": "server",
+          "title": "Hosting del sito web",
+          "body": "Presso il tuo provider di hosting, oppure con un piano mensile di Cozelos Data. Non fa parte dell’abbonamento."
+        },
+        {
+          "icon": "sparkle",
+          "title": "Abbonamento Cozelos.com",
+          "body": "{platformPrice} al mese per SEO e ottimizzazione continuativa del sito web. Questo è l’abbonamento."
+        }
+      ],
+      "note": "L’abbonamento non include sviluppo su misura, hosting, modifiche illimitate o consulenza. Questi servizi vengono definiti e quotati a parte."
+    },
+    {
+      "eyebrow": "A chi è rivolto",
+      "title": "Il tuo sito web non deve essere realizzato né ospitato da noi.",
+      "lead": "Cozelos.com è aperto anche ai siti web che Cozelos Data non ha realizzato. Ciò che conta è che il tuo sito possa funzionare con la piattaforma.",
+      "points": [
+        "Un sito web realizzato da Cozelos Data",
+        "Un sito web realizzato da un altro sviluppatore",
+        "Un sito web sul tuo provider di hosting",
+        "Un’attività che vuole un miglioramento costante, non un progetto una tantum"
+      ],
+      "note": "La compatibilità dipende dai requisiti di integrazione della piattaforma. Dicci dove è ospitato il tuo sito web e come è stato realizzato: ti confermeremo se può essere collegato prima che tu ti abboni."
+    },
+    {
+      "eyebrow": "Come iniziare",
+      "title": "Come abbonarsi.",
+      "lead": "Per ora l’iscrizione inizia con una breve conversazione.",
+      "items": [
+        {
+          "icon": "chat",
+          "title": "Parlaci del tuo sito web",
+          "body": "Inviaci l’indirizzo, dove è ospitato e che cosa vuoi migliorare."
+        },
+        {
+          "icon": "shield",
+          "title": "Verifichiamo la compatibilità",
+          "body": "Confermiamo se il tuo sito web soddisfa i requisiti di integrazione e che cosa supporta oggi la piattaforma."
+        },
+        {
+          "icon": "rocket",
+          "title": "Ti abboni",
+          "body": "Se è adatto, ti abboni a {platformPrice} al mese."
+        }
+      ]
+    }
+  ],
+  "callout": {
+    "eyebrow": "La macchina SEO",
+    "title": "Il tuo sito web non dovrebbe mai smettere di migliorare.",
+    "body": "Il lancio di un sito web è solo l’inizio. Cozelos.com è la nostra piattaforma separata di SEO e ottimizzazione dei siti web. Le aziende si abbonano per ottimizzare e aggiornare il proprio sito web mese dopo mese, puntando a una migliore visibilità sui motori di ricerca, negli strumenti di ricerca AI e nella ricerca vocale.",
+    "note": "Cozelos.com è un prodotto separato da Cozelos Data, con condizioni proprie. I risultati dipendono dal tuo mercato, dai tuoi contenuti e dal tempo; posizionamenti, traffico e raccomandazioni AI non sono garantiti.",
+    "priceLabel": "Abbonamento Cozelos.com",
+    "price": "{platformPrice}",
+    "perMonth": "mese",
+    "priceNote": "Solo abbonamento SEO. Hosting e sviluppo sono a parte.",
+    "cta": "Chiedi dell’abbonamento a Cozelos.com",
+    "ctaLive": "Visita Cozelos.com"
+  },
+  "qa": {
+    "eyebrow": "Domande frequenti",
+    "title": "Risposte dirette sull’abbonamento.",
+    "items": [
+      {
+        "q": "I {platformPrice} al mese sono per l’hosting?",
+        "a": "No. L’abbonamento riguarda Cozelos.com, la nostra piattaforma di SEO e ottimizzazione dei siti web. L’hosting è a parte: puoi usare il tuo provider o un piano mensile di Cozelos Data."
+      },
+      {
+        "q": "Mi serve un sito web realizzato da Cozelos Data?",
+        "a": "No. Anche i siti web realizzati o ospitati altrove possono abbonarsi, purché soddisfino i requisiti di integrazione della piattaforma. Contattaci per verificare la compatibilità."
+      },
+      {
+        "q": "Che cosa fa esattamente la piattaforma per il mio sito web?",
+        "a": "Serve a ottimizzare e aggiornare un sito web mese dopo mese, con l’obiettivo di una migliore visibilità sui motori di ricerca, negli strumenti di ricerca AI e nella ricerca vocale. Prima di abbonarti, chiedici l’elenco aggiornato delle funzionalità supportate: preferiamo mostrartelo piuttosto che promettere troppo."
+      },
+      {
+        "q": "I miei posizionamenti miglioreranno?",
+        "a": "Nessuno può prometterlo, perché sono i motori di ricerca e i sistemi AI a decidere che cosa mostrare. L’abbonamento paga un lavoro di ottimizzazione continuativo, non un risultato garantito."
+      }
+    ]
+  },
+  "related": {
+    "title": "Servizi collegati",
+    "links": [
+      {
+        "href": "/website-development/",
+        "title": "Sviluppo di siti web su misura",
+        "body": "Un sito web veloce e ben strutturato, progettato intorno alla tua attività."
+      },
+      {
+        "href": "/search-ai-visibility/",
+        "title": "Visibilità nella ricerca e nell’AI",
+        "body": "Come prepariamo un sito web per motori di ricerca, assistenti AI e ricerca vocale."
+      },
+      {
+        "href": "/pricing/",
+        "title": "Come funzionano i prezzi",
+        "body": "Sviluppo, hosting e abbonamento a Cozelos.com: tre prezzi distinti."
+      }
+    ]
+  },
+  "cta": {
+    "title": "Chiedici se Cozelos.com è adatto al tuo sito web.",
+    "body": "Inviaci l’indirizzo del tuo sito web e dove è ospitato. Ti diremo se può essere collegato e che cosa supporta oggi la piattaforma.",
+    "primaryLabel": "Chiedi dell’abbonamento",
+    "secondaryLabel": "Guarda i lavori"
+  }
+}

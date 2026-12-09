@@ -31,6 +31,8 @@ export const CONTENT_PAGES: ContentPage[] = [
   { key: "website-development", slug: "website-development" },
   { key: "search-ai-visibility", slug: "search-ai-visibility" },
   { key: "website-monetization", slug: "website-monetization" },
+  // Cozelos.com — the separate SEO subscription product (2026-12, guide v3.0).
+  { key: "cozelos-seo-subscription", slug: "cozelos-seo-subscription" },
   { key: "payment", slug: "payment" },
   { key: "privacy", slug: "privacy" },
   { key: "terms", slug: "terms" },

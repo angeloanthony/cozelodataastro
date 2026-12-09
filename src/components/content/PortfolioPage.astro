@@ -27,7 +27,6 @@ import BaseLayout from "../../layouts/BaseLayout.astro";
 import PageHero from "../PageHero.astro";
 import Section from "../Section.astro";
 import PortfolioGrid from "../PortfolioGrid.astro";
-import AnimatedCounter from "../AnimatedCounter.astro";
 import CTASection from "../CTASection.astro";
 import Icon from "../Icon.astro";
 import { Image } from "astro:assets";
@@ -239,15 +238,10 @@ const t = (s: string) => interp(s, commercialFacts);
     </div>
   </Section>
 
-  <!-- Aggregate stats -->
-  <Section class="!py-16">
-    <div class="reveal grid grid-cols-2 gap-8 rounded-[var(--radius-xl2)] border border-[var(--border)] bg-[var(--surface-2)] p-10 lg:grid-cols-4">
-      <AnimatedCounter value={40} suffix="+" label={c.statsLabels.sitesLaunched} />
-      <AnimatedCounter value={1} suffix="M+" label={c.statsLabels.viewsDelivered} />
-      <AnimatedCounter value={200} suffix="+" label={c.statsLabels.leadsCreated} />
-      <AnimatedCounter value={100} suffix="%" label={c.statsLabels.clientRetention} />
-    </div>
-  </Section>
+  <!-- The aggregate counters (sites launched, views, leads, retention) were
+       removed 2026-12-09: none of the four figures could be traced to a record
+       (Master Guide v3.0, "every number you publish must come from real records").
+       Restore the block only with sourced numbers. -->
 
   <CTASection
     title={c.cta.title}

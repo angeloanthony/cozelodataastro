@@ -364,7 +364,7 @@ export const projects: Project[] = [
     results: [
       { metric: "30+", label: "Pages" },
       { metric: "Booking", label: "System" },
-      { metric: "Local #1", label: "Search Goal" },
+      { metric: "Local", label: "Search Focus" },
     ],
     challenge:
       "A guided UTV tour operator relied on phone calls and walk-ins, with a thin website that didn't rank for the high-intent searches travelers were making.",
@@ -373,7 +373,7 @@ export const projects: Project[] = [
     solution:
       "A 30+ page pillar-architecture site organized around the fleet, pricing, and trail experiences, with an online booking flow and full local SEO.",
     outcome:
-      "30+ pages targeting local search, an integrated booking system, and a build aimed squarely at the #1 local ranking.",
+      "30+ pages targeting local search, an integrated booking system, and a build focused on local visibility.",
     businessImpact:
       "More tours booked online instead of over the phone, and a discoverable brand that captures travelers the moment they search — before they find a competitor.",
     accent: "#B45309",
@@ -474,7 +474,7 @@ export const projects: Project[] = [
       "A complete digital transformation for a local pest control company featuring service area mapping, online booking, and strong local SEO optimization across the Uintah Basin.",
     stack: ["Local SEO", "Service Area Pages", "Online Booking"],
     results: [
-      { metric: "Local", label: "#1 Rankings" },
+      { metric: "Local", label: "SEO Focus" },
       { metric: "Booking", label: "System" },
       { metric: "<2s", label: "Load Time" },
     ],
@@ -485,9 +485,9 @@ export const projects: Project[] = [
     solution:
       "A complete digital build with service-area mapping, online booking, and strong local SEO optimization across the region.",
     outcome:
-      "#1 local rankings as the goal, an online booking system, and load times under two seconds.",
+      "A local-search focus across the service area, an online booking system, and load times under two seconds.",
     businessImpact:
-      "Customers find Wernex first and book on the spot — converting urgent, high-intent searches into scheduled jobs around the clock.",
+      "Customers can find Wernex in local search and book on the spot — turning urgent, high-intent searches into scheduled jobs around the clock.",
     accent: "#15803D",
     image: "portfolio/wernexpestcontrol.webp",
     liveUrl: "https://wernexpestcontrol.com",

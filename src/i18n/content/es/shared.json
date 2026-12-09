@@ -27,6 +27,7 @@
     "webDev": "Desarrollo Web Personalizado",
     "searchAi": "Visibilidad en Búsquedas e IA",
     "monetization": "Monetización de Sitios Web",
+    "cozelos": "Suscripción SEO de Cozelos.com",
     "payment": "Pagar Factura",
     "privacy": "Privacidad",
     "terms": "Términos",
@@ -66,7 +67,7 @@
       "results": [
         { "metric": "30+", "label": "Páginas" },
         { "metric": "Sistema de", "label": "Reservas" },
-        { "metric": "Local #1", "label": "Meta de Búsqueda" }
+        { "metric": "Local", "label": "Enfoque de búsqueda" }
       ]
     },
     "best-western-vernal-inn": {
@@ -102,7 +103,7 @@
       "category": "Control de Plagas",
       "summary": "Servicios profesionales de control de plagas con reservas en línea y SEO local.",
       "results": [
-        { "metric": "Local", "label": "Rankings #1" },
+        { "metric": "Local", "label": "Enfoque SEO" },
         { "metric": "Sistema de", "label": "Reservas" },
         { "metric": "<2s", "label": "Tiempo de Carga" }
       ]
