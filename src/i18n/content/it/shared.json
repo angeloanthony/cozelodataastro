@@ -116,6 +116,96 @@
         { "metric": "Local", "label": "SEO" },
         { "metric": "<1s", "label": "Tempo di caricamento" }
       ]
+    },
+    "ek3-customs": {
+      "category": "Riparazioni e lavorazioni",
+      "summary": "Sito web per un'officina di riparazione di piccoli motori, saldatura e lavorazioni su misura, con richiesta di preventivo.",
+      "results": [
+        {
+          "metric": "Servizi",
+          "label": "Pagine dedicate"
+        },
+        {
+          "metric": "Galleria",
+          "label": "Lavori recenti"
+        },
+        {
+          "metric": "Preventivo",
+          "label": "Modulo di richiesta"
+        }
+      ]
+    },
+    "parcheggio-a-fiumicino": {
+      "category": "Parcheggio aeroportuale",
+      "summary": "Sito web di un parcheggio aeroportuale con preventivo immediato e prenotazione online, in 11 lingue.",
+      "results": [
+        {
+          "metric": "11",
+          "label": "Lingue"
+        },
+        {
+          "metric": "Immediato",
+          "label": "Preventivo online"
+        },
+        {
+          "metric": "Online",
+          "label": "Prenotazione"
+        }
+      ]
+    },
+    "fort-knox-self-storage": {
+      "category": "Self storage",
+      "summary": "Sito web per un deposito self storage di Vernal, Utah, con pagine su dimensioni delle unità, costi e parcheggio.",
+      "results": [
+        {
+          "metric": "Locale",
+          "label": "Pagine per la ricerca"
+        },
+        {
+          "metric": "FAQ",
+          "label": "Dati strutturati"
+        },
+        {
+          "metric": "Video",
+          "label": "Presentazione"
+        }
+      ]
+    },
+    "gamemender": {
+      "category": "Consulenza",
+      "summary": "Sito web per un consulente di game balance che lavora con sviluppatori indie e piccoli studi.",
+      "results": [
+        {
+          "metric": "Guide",
+          "label": "e risposte rapide"
+        },
+        {
+          "metric": "Strumenti",
+          "label": "e calcolatori"
+        },
+        {
+          "metric": "Prenotazione",
+          "label": "Consulenza"
+        }
+      ]
+    },
+    "signature-stone-and-design": {
+      "category": "Pietra e superfici",
+      "summary": "Sito web di superfici in pietra con un catalogo fotografico delle lastre, guide alla scelta e richiesta di preventivo.",
+      "results": [
+        {
+          "metric": "161",
+          "label": "Lastre a catalogo"
+        },
+        {
+          "metric": "9",
+          "label": "Tipi di materiale"
+        },
+        {
+          "metric": "3",
+          "label": "Stati serviti"
+        }
+      ]
     }
   }
 }

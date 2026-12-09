@@ -520,6 +520,141 @@ export const projects: Project[] = [
     image: "portfolio/altamedicare.webp",
     liveUrl: "https://altamedicare.com",
   },
+  {
+    slug: "ek3-customs",
+    name: "EK3 Customs",
+    category: "Repair & Fabrication",
+    summary: "Website for a small engine repair, welding and custom fabrication shop, with a quote request.",
+    overview:
+      "A repair and fabrication shop offering small engine repair, welding, custom fabrication, mechanical repair and custom builds. The website gives each service its own page, shows recent work in a gallery and routes visitors to a quote request.",
+    stack: ["Service Pages", "Project Gallery", "Quote Request"],
+    results: [
+      { metric: "Service", label: "Pages" },
+      { metric: "Gallery", label: "Recent Work" },
+      { metric: "Quote", label: "Request Form" },
+    ],
+    challenge:
+      "One shop does several different jobs — small engine repair, welding, fabrication, mechanical repair and custom builds — and each one is searched for separately.",
+    strategy:
+      "Give every service its own page, with dedicated pages for the most common small engine repairs, and let photos of real work do the convincing.",
+    solution:
+      "A custom-coded site with service and sub-service pages, a gallery of recent work, service-area and pricing information, and a request-a-quote page with a text-message option.",
+    outcome:
+      "A clear path from any service page to a quote request, by form or by text.",
+    businessImpact:
+      "Customers can see what the shop does, look at finished work and ask for a quote without calling first.",
+    accent: "#9F1239",
+    image: "portfolio/ek3customs.webp",
+    liveUrl: "https://ek3customs.com",
+  },
+  {
+    slug: "parcheggio-a-fiumicino",
+    name: "Parcheggio a Fiumicino",
+    category: "Airport Parking",
+    summary: "Airport parking website with instant online quotes and booking, in 11 languages.",
+    overview:
+      "A low-cost car park five minutes from Rome Fiumicino Airport, with a shuttle included. The website calculates a quote from the travel dates, takes bookings online and is published in 11 languages.",
+    stack: ["Quote Calculator", "Online Booking", "11 Languages", "Structured Data"],
+    results: [
+      { metric: "11", label: "Languages" },
+      { metric: "Instant", label: "Online Quote" },
+      { metric: "Online", label: "Booking" },
+    ],
+    challenge:
+      "Travelers choosing airport parking want a price before anything else, and many of them do not read Italian.",
+    strategy:
+      "Put the quote calculator at the top of the homepage and publish the whole site in the languages travelers actually use.",
+    solution:
+      "A custom-coded site with an instant quote and booking form, pages for car valet, long-stay and VIP services, a live flight board, an FAQ and structured data, in 11 languages.",
+    outcome:
+      "A quote in seconds without registration, and the same booking path in every language.",
+    businessImpact:
+      "Visitors can price and book their parking online at any hour, in their own language.",
+    accent: "#1E3A8A",
+    image: "portfolio/parcheggioafiumicino.webp",
+    liveUrl: "https://parcheggioafiumicino.it",
+  },
+  {
+    slug: "fort-knox-self-storage",
+    name: "Fort Knox Self Storage",
+    category: "Self Storage",
+    summary: "Self-storage website for a Vernal, Utah facility, with pages for unit sizes, costs and parking.",
+    overview:
+      "A family-owned self-storage facility in Vernal, Utah offering 20ft and 40ft steel container units and auto, RV and boat parking. The website covers units, sizes, costs, parking and container sales on their own pages.",
+    stack: ["Local SEO Pages", "FAQ Schema", "Video Introduction"],
+    results: [
+      { metric: "Local", label: "Search Pages" },
+      { metric: "FAQ", label: "Structured Data" },
+      { metric: "Video", label: "Introduction" },
+    ],
+    challenge:
+      "People looking for storage search by very specific needs: unit size, monthly cost, 24-hour access, RV parking or business storage.",
+    strategy:
+      "Answer each of those searches with its own page, and state prices and terms plainly on the homepage.",
+    solution:
+      "A custom site with a distinctive Western look, a video introduction from the owner, pages for unit sizes, costs, parking, business and oilfield storage, and an FAQ with structured data.",
+    outcome:
+      "Each common storage question has its own page, with a phone number beside it.",
+    businessImpact:
+      "Renters can compare sizes and prices and call the owner directly, without hunting for the details.",
+    accent: "#92400E",
+    image: "portfolio/fortknoxselfstorage.webp",
+    liveUrl: "https://www.vernalfortknoxselfstorage.com",
+  },
+  {
+    slug: "gamemender",
+    name: "GameMender",
+    category: "Consulting",
+    summary: "Website for a game balance consultant serving indie developers and small studios.",
+    overview:
+      "A game balance and progression design consultancy for indie developers and small studios. The website explains the service and backs it with guides, quick answers, comparisons, a glossary and balance analysis of well-known games.",
+    stack: ["Content Hub", "FAQ Schema", "Booking Page"],
+    results: [
+      { metric: "Guides", label: "& Quick Answers" },
+      { metric: "Tools", label: "& Calculators" },
+      { metric: "Booking", label: "Consultation" },
+    ],
+    challenge:
+      "Game balance consulting is a niche service that many developers only look for once they notice something feels wrong.",
+    strategy:
+      "Build a library that answers the questions developers actually ask, and connect every answer to a free consultation.",
+    solution:
+      "A custom site with service pages, guides, quick-answer and comparison pages, a glossary, calculators and a booking page, with structured data for its frequently asked questions.",
+    outcome:
+      "A site that explains the service to newcomers and gives experienced developers something to use.",
+    businessImpact:
+      "Developers can find GameMender through the questions they search and book a consultation from any page.",
+    accent: "#059669",
+    image: "portfolio/gamemender.webp",
+    liveUrl: "https://gamemender.com",
+  },
+  {
+    slug: "signature-stone-and-design",
+    name: "Signature Stone & Design",
+    category: "Stone & Surfaces",
+    summary: "Stone surfaces website with a photographed slab catalog, buying guides and an estimate request.",
+    overview:
+      "A natural stone and premium surfaces supplier in Vernal, Utah, serving Utah, Colorado and Wyoming. The website presents 161 photographed slabs across nine material types, with guides that help buyers choose.",
+    stack: ["Product Catalog", "Shortlist Tool", "Buying Guides"],
+    results: [
+      { metric: "161", label: "Slabs Cataloged" },
+      { metric: "9", label: "Material Types" },
+      { metric: "3", label: "States Served" },
+    ],
+    challenge:
+      "Choosing a slab is a visual, high-consideration decision, and buyers range from homeowners to builders and designers.",
+    strategy:
+      "Show every slab, explain the differences between materials in plain language, and let visitors collect favorites before asking for an estimate.",
+    solution:
+      "A custom site with a product catalog, a shortlist feature, a project gallery, material guides, pages for each type of customer and an estimate request.",
+    outcome:
+      "161 slabs online across nine material types, with guides that explain the differences.",
+    businessImpact:
+      "Buyers arrive at the first conversation already knowing which stones they want to see.",
+    accent: "#A16207",
+    image: "portfolio/signaturestone.webp",
+    liveUrl: "https://signaturestoneanddesign.com",
+  },
 ];
 
 

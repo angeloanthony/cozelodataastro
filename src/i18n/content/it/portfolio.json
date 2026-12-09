@@ -119,6 +119,46 @@
       "solution": "Un sito pulito e veloce con la conformità CMS integrata in ogni pagina, dati strutturati ovunque e una copertura di piani e sedi guidata dalla SEO.",
       "outcome": "Copertura SEO conforme su piani e sedi, tempi di caricamento inferiori al secondo e una presenza costruita per intercettare la domanda del periodo di iscrizione annuale.",
       "businessImpact": "Lo studio ora raggiunge i clienti idonei a Medicare su più ricerche e stagioni — in sicurezza, in conformità e senza il rischio di una violazione costosa."
+    },
+    "ek3-customs": {
+      "overview": "Un'officina che si occupa di riparazione di piccoli motori, saldatura, lavorazioni su misura, riparazioni meccaniche e progetti personalizzati. Il sito web dedica una pagina a ogni servizio, mostra i lavori recenti in una galleria e accompagna i visitatori alla richiesta di preventivo.",
+      "challenge": "Un'unica officina svolge lavori molto diversi — riparazione di piccoli motori, saldatura, lavorazioni su misura, riparazioni meccaniche e progetti personalizzati — e ognuno viene cercato separatamente.",
+      "strategy": "Dare a ogni servizio la sua pagina, con pagine dedicate alle riparazioni di piccoli motori più richieste, e lasciare che siano le foto dei lavori reali a convincere.",
+      "solution": "Un sito con codice su misura, con pagine per servizi e sotto-servizi, una galleria dei lavori recenti, informazioni su zone servite e prezzi e una pagina per richiedere un preventivo, anche via SMS.",
+      "outcome": "Un percorso chiaro da ogni pagina di servizio alla richiesta di preventivo, tramite modulo o SMS.",
+      "businessImpact": "I clienti possono vedere che cosa fa l'officina, guardare i lavori finiti e chiedere un preventivo senza dover prima telefonare."
+    },
+    "parcheggio-a-fiumicino": {
+      "overview": "Un parcheggio low cost a cinque minuti dall'aeroporto di Roma Fiumicino, con navetta inclusa. Il sito web calcola il preventivo in base alle date di viaggio, accetta prenotazioni online ed è pubblicato in 11 lingue.",
+      "challenge": "Chi sceglie un parcheggio aeroportuale vuole prima di tutto un prezzo, e molti viaggiatori non leggono l'italiano.",
+      "strategy": "Mettere il calcolo del preventivo in cima alla home page e pubblicare l'intero sito nelle lingue che i viaggiatori usano davvero.",
+      "solution": "Un sito con codice su misura, con preventivo immediato e modulo di prenotazione, pagine per car valet, lunga sosta e servizio VIP, voli in tempo reale, domande frequenti e dati strutturati, in 11 lingue.",
+      "outcome": "Un preventivo in pochi secondi senza registrazione, e lo stesso percorso di prenotazione in ogni lingua.",
+      "businessImpact": "I visitatori possono calcolare il prezzo e prenotare il parcheggio online a qualsiasi ora, nella propria lingua."
+    },
+    "fort-knox-self-storage": {
+      "overview": "Un deposito self storage a conduzione familiare a Vernal, Utah, che offre unità in container d'acciaio da 20 e 40 piedi e parcheggio per auto, camper e barche. Il sito web dedica pagine distinte a unità, dimensioni, costi, parcheggio e vendita di container.",
+      "challenge": "Chi cerca un deposito parte da esigenze molto precise: dimensioni dell'unità, costo mensile, accesso 24 ore su 24, parcheggio per camper o spazio per l'attività.",
+      "strategy": "Rispondere a ciascuna di queste ricerche con una pagina dedicata e indicare con chiarezza prezzi e condizioni già in home page.",
+      "solution": "Un sito su misura dal carattere western, con un video di presentazione del titolare, pagine su dimensioni, costi, parcheggio, deposito per aziende e per il settore petrolifero, e domande frequenti con dati strutturati.",
+      "outcome": "Ogni domanda frequente sul deposito ha una pagina dedicata, con un numero di telefono accanto.",
+      "businessImpact": "Chi deve affittare può confrontare dimensioni e prezzi e chiamare direttamente il titolare, senza dover cercare i dettagli."
+    },
+    "gamemender": {
+      "overview": "Una consulenza di game balance e design della progressione per sviluppatori indie e piccoli studi. Il sito web spiega il servizio e lo sostiene con guide, risposte rapide, confronti, un glossario e analisi del bilanciamento di giochi molto noti.",
+      "challenge": "La consulenza sul bilanciamento dei giochi è un servizio di nicchia, che molti sviluppatori cercano solo quando capiscono che qualcosa non funziona.",
+      "strategy": "Costruire una raccolta di contenuti che risponde alle domande che gli sviluppatori si pongono davvero, e collegare ogni risposta a una consulenza gratuita.",
+      "solution": "Un sito su misura con pagine di servizio, guide, risposte rapide e confronti, un glossario, calcolatori e una pagina di prenotazione, con dati strutturati per le domande frequenti.",
+      "outcome": "Un sito che spiega il servizio a chi lo scopre per la prima volta e offre strumenti utili a chi ha già esperienza.",
+      "businessImpact": "Gli sviluppatori possono trovare GameMender attraverso le domande che cercano e prenotare una consulenza da qualsiasi pagina."
+    },
+    "signature-stone-and-design": {
+      "overview": "Un fornitore di pietra naturale e superfici di pregio a Vernal, Utah, che serve Utah, Colorado e Wyoming. Il sito web presenta 161 lastre fotografate in nove tipi di materiale, con guide che aiutano a scegliere.",
+      "challenge": "Scegliere una lastra è una decisione visiva e ponderata, e gli acquirenti vanno dai proprietari di casa ai costruttori e ai designer.",
+      "strategy": "Mostrare ogni lastra, spiegare con parole semplici le differenze tra i materiali e permettere ai visitatori di raccogliere le preferite prima di chiedere un preventivo.",
+      "solution": "Un sito su misura con catalogo prodotti, lista dei preferiti, galleria di progetti, guide ai materiali, pagine per ogni tipo di cliente e richiesta di preventivo.",
+      "outcome": "161 lastre online in nove tipi di materiale, con guide che ne spiegano le differenze.",
+      "businessImpact": "Gli acquirenti arrivano al primo incontro sapendo già quali pietre vogliono vedere."
     }
   }
 }

@@ -33,6 +33,7 @@
  * AnimatedCounter) are no longer rendered here. They were left in place, not
  * deleted, so nothing else is disturbed.
  */
+import { Image } from "astro:assets";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Section from "../Section.astro";
 import SectionLabel from "../SectionLabel.astro";
@@ -49,6 +50,7 @@ import ChannelArt from "../art/ChannelArt.astro";
 import AffiliateArt from "../art/AffiliateArt.astro";
 import SpeedArt from "../art/SpeedArt.astro";
 import { site, commercialFacts } from "../../data/site";
+import { getImage } from "../../lib/images";
 import { getLangFromUrl } from "../../data/i18n";
 import { getPageContent, localizeHref, interp } from "../../i18n/content";
 
@@ -59,6 +61,9 @@ const L = (href: string) => localizeHref(href, lang);
 const t = (s: string) => interp(s, commercialFacts);
 
 const contactHref = L("/contact/");
+// The original hero backdrop (hand reaching for the connected globe). Fixed to
+// the viewport behind the page, exactly as the previous Hero rendered it.
+const heroImage = getImage("hero/digital-ecosystem.webp");
 // The platform CTA: outbound only once the product is actually reachable.
 const platformHref = site.platform.live ? site.platform.url : L("/search-ai-visibility/");
 
@@ -74,6 +79,24 @@ const card =
 const accent = "text-[var(--color-brand)] dark:text-[var(--color-brand-400)]";
 ---
 <BaseLayout title={c.meta.title} description={t(c.meta.description)}>
+  {heroImage && (
+    <div class="pointer-events-none fixed inset-0 -z-50 overflow-hidden" aria-hidden="true">
+      <div class="hero-pan absolute -inset-10">
+        <Image
+          src={heroImage}
+          alt=""
+          widths={[900, 1400, 1920]}
+          sizes="100vw"
+          loading="eager"
+          fetchpriority="high"
+          format="webp"
+          class="h-full w-full object-cover opacity-85"
+        />
+      </div>
+      <div class="absolute inset-0 bg-gradient-to-r from-[var(--surface)] via-[var(--surface)]/70 to-transparent"></div>
+    </div>
+  )}
+
   <!-- 1 · HERO ------------------------------------------------------------- -->
   <section class="relative overflow-hidden pt-32 pb-14 sm:pt-40 sm:pb-20">
     <div class="bg-grid pointer-events-none absolute inset-0 -z-10 opacity-50" aria-hidden="true"></div>

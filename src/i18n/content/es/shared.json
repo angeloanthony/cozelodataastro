@@ -116,6 +116,96 @@
         { "metric": "Local", "label": "SEO" },
         { "metric": "<1s", "label": "Tiempo de Carga" }
       ]
+    },
+    "ek3-customs": {
+      "category": "Reparación y fabricación",
+      "summary": "Sitio web para un taller de reparación de motores pequeños, soldadura y fabricación a medida, con solicitud de cotización.",
+      "results": [
+        {
+          "metric": "Servicios",
+          "label": "Páginas propias"
+        },
+        {
+          "metric": "Galería",
+          "label": "Trabajos recientes"
+        },
+        {
+          "metric": "Cotización",
+          "label": "Formulario"
+        }
+      ]
+    },
+    "parcheggio-a-fiumicino": {
+      "category": "Estacionamiento de aeropuerto",
+      "summary": "Sitio web de un estacionamiento de aeropuerto con cotización inmediata y reserva en línea, en 11 idiomas.",
+      "results": [
+        {
+          "metric": "11",
+          "label": "Idiomas"
+        },
+        {
+          "metric": "Inmediata",
+          "label": "Cotización en línea"
+        },
+        {
+          "metric": "En línea",
+          "label": "Reservas"
+        }
+      ]
+    },
+    "fort-knox-self-storage": {
+      "category": "Autoalmacenamiento",
+      "summary": "Sitio web para un autoalmacenamiento en Vernal, Utah, con páginas de tamaños de unidades, costos y estacionamiento.",
+      "results": [
+        {
+          "metric": "Local",
+          "label": "Páginas de búsqueda"
+        },
+        {
+          "metric": "FAQ",
+          "label": "Datos estructurados"
+        },
+        {
+          "metric": "Video",
+          "label": "Presentación"
+        }
+      ]
+    },
+    "gamemender": {
+      "category": "Consultoría",
+      "summary": "Sitio web para un consultor de balance de videojuegos que trabaja con desarrolladores independientes y estudios pequeños.",
+      "results": [
+        {
+          "metric": "Guías",
+          "label": "y respuestas rápidas"
+        },
+        {
+          "metric": "Herramientas",
+          "label": "y calculadoras"
+        },
+        {
+          "metric": "Reserva",
+          "label": "Consulta"
+        }
+      ]
+    },
+    "signature-stone-and-design": {
+      "category": "Piedra y superficies",
+      "summary": "Sitio web de superficies de piedra con un catálogo fotográfico de losas, guías de compra y solicitud de cotización.",
+      "results": [
+        {
+          "metric": "161",
+          "label": "Losas en catálogo"
+        },
+        {
+          "metric": "9",
+          "label": "Tipos de material"
+        },
+        {
+          "metric": "3",
+          "label": "Estados atendidos"
+        }
+      ]
     }
   }
 }

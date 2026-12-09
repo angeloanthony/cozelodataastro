@@ -116,6 +116,96 @@
         { "metric": "Local", "label": "SEO" },
         { "metric": "<1s", "label": "Load Time" }
       ]
+    },
+    "ek3-customs": {
+      "category": "Repair & Fabrication",
+      "summary": "Website for a small engine repair, welding and custom fabrication shop, with a quote request.",
+      "results": [
+        {
+          "metric": "Service",
+          "label": "Pages"
+        },
+        {
+          "metric": "Gallery",
+          "label": "Recent Work"
+        },
+        {
+          "metric": "Quote",
+          "label": "Request Form"
+        }
+      ]
+    },
+    "parcheggio-a-fiumicino": {
+      "category": "Airport Parking",
+      "summary": "Airport parking website with instant online quotes and booking, in 11 languages.",
+      "results": [
+        {
+          "metric": "11",
+          "label": "Languages"
+        },
+        {
+          "metric": "Instant",
+          "label": "Online Quote"
+        },
+        {
+          "metric": "Online",
+          "label": "Booking"
+        }
+      ]
+    },
+    "fort-knox-self-storage": {
+      "category": "Self Storage",
+      "summary": "Self-storage website for a Vernal, Utah facility, with pages for unit sizes, costs and parking.",
+      "results": [
+        {
+          "metric": "Local",
+          "label": "Search Pages"
+        },
+        {
+          "metric": "FAQ",
+          "label": "Structured Data"
+        },
+        {
+          "metric": "Video",
+          "label": "Introduction"
+        }
+      ]
+    },
+    "gamemender": {
+      "category": "Consulting",
+      "summary": "Website for a game balance consultant serving indie developers and small studios.",
+      "results": [
+        {
+          "metric": "Guides",
+          "label": "& Quick Answers"
+        },
+        {
+          "metric": "Tools",
+          "label": "& Calculators"
+        },
+        {
+          "metric": "Booking",
+          "label": "Consultation"
+        }
+      ]
+    },
+    "signature-stone-and-design": {
+      "category": "Stone & Surfaces",
+      "summary": "Stone surfaces website with a photographed slab catalog, buying guides and an estimate request.",
+      "results": [
+        {
+          "metric": "161",
+          "label": "Slabs Cataloged"
+        },
+        {
+          "metric": "9",
+          "label": "Material Types"
+        },
+        {
+          "metric": "3",
+          "label": "States Served"
+        }
+      ]
     }
   }
 }

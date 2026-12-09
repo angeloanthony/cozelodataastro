@@ -119,6 +119,46 @@
       "solution": "Un sitio limpio y rápido con cumplimiento CMS integrado en cada página, datos estructurados en todo el sitio, y cobertura de planes y ubicaciones impulsada por SEO.",
       "outcome": "Cobertura SEO en cumplimiento a través de planes y ubicaciones, tiempos de carga de menos de un segundo, y una presencia construida para capturar la demanda del Período de Inscripción Anual.",
       "businessImpact": "La práctica ahora llega a clientes elegibles para Medicare en más búsquedas y temporadas — de manera segura, en cumplimiento, y sin el riesgo de una infracción costosa."
+    },
+    "ek3-customs": {
+      "overview": "Un taller que ofrece reparación de motores pequeños, soldadura, fabricación a medida, reparación mecánica y proyectos personalizados. El sitio web dedica una página a cada servicio, muestra trabajos recientes en una galería y lleva al visitante a solicitar una cotización.",
+      "challenge": "Un solo taller hace trabajos muy distintos — reparación de motores pequeños, soldadura, fabricación, reparación mecánica y proyectos personalizados — y cada uno se busca por separado.",
+      "strategy": "Dar a cada servicio su propia página, con páginas dedicadas a las reparaciones de motores pequeños más comunes, y dejar que las fotos de trabajos reales convenzan.",
+      "solution": "Un sitio programado a medida con páginas de servicios y subservicios, una galería de trabajos recientes, información de zonas de servicio y precios, y una página para solicitar una cotización, también por mensaje de texto.",
+      "outcome": "Un camino claro desde cualquier página de servicio hasta la solicitud de cotización, por formulario o por mensaje de texto.",
+      "businessImpact": "Los clientes pueden ver qué hace el taller, mirar trabajos terminados y pedir una cotización sin tener que llamar primero."
+    },
+    "parcheggio-a-fiumicino": {
+      "overview": "Un estacionamiento económico a cinco minutos del aeropuerto de Roma Fiumicino, con traslado incluido. El sitio web calcula la cotización según las fechas del viaje, acepta reservas en línea y está publicado en 11 idiomas.",
+      "challenge": "Quien elige un estacionamiento de aeropuerto quiere ver un precio antes que nada, y muchos viajeros no leen italiano.",
+      "strategy": "Poner la calculadora de cotización al inicio de la página principal y publicar todo el sitio en los idiomas que los viajeros realmente usan.",
+      "solution": "Un sitio programado a medida con cotización inmediata y formulario de reserva, páginas para car valet, estadías largas y servicio VIP, vuelos en tiempo real, preguntas frecuentes y datos estructurados, en 11 idiomas.",
+      "outcome": "Una cotización en segundos sin registrarse, y el mismo proceso de reserva en todos los idiomas.",
+      "businessImpact": "Los visitantes pueden calcular el precio y reservar su estacionamiento en línea a cualquier hora, en su propio idioma."
+    },
+    "fort-knox-self-storage": {
+      "overview": "Un autoalmacenamiento familiar en Vernal, Utah, que ofrece unidades en contenedores de acero de 20 y 40 pies y estacionamiento para autos, casas rodantes y botes. El sitio web dedica páginas separadas a unidades, tamaños, costos, estacionamiento y venta de contenedores.",
+      "challenge": "Quien busca almacenamiento parte de necesidades muy concretas: tamaño de la unidad, costo mensual, acceso las 24 horas, estacionamiento para casas rodantes o espacio para su negocio.",
+      "strategy": "Responder a cada una de esas búsquedas con su propia página y mostrar precios y condiciones con claridad desde la página principal.",
+      "solution": "Un sitio a medida con estilo del Oeste, un video de presentación del dueño, páginas de tamaños, costos, estacionamiento, almacenamiento para negocios y para el sector petrolero, y preguntas frecuentes con datos estructurados.",
+      "outcome": "Cada pregunta habitual sobre almacenamiento tiene su propia página, con un número de teléfono al lado.",
+      "businessImpact": "Quien va a rentar puede comparar tamaños y precios y llamar directamente al dueño, sin tener que buscar los detalles."
+    },
+    "gamemender": {
+      "overview": "Una consultoría de balance y diseño de progresión de videojuegos para desarrolladores independientes y estudios pequeños. El sitio web explica el servicio y lo respalda con guías, respuestas rápidas, comparaciones, un glosario y análisis de balance de juegos muy conocidos.",
+      "challenge": "La consultoría de balance de videojuegos es un servicio de nicho, que muchos desarrolladores solo buscan cuando notan que algo no funciona.",
+      "strategy": "Crear una biblioteca que responde las preguntas que los desarrolladores realmente se hacen, y conectar cada respuesta con una consulta gratuita.",
+      "solution": "Un sitio a medida con páginas de servicio, guías, respuestas rápidas y comparaciones, un glosario, calculadoras y una página de reserva, con datos estructurados para las preguntas frecuentes.",
+      "outcome": "Un sitio que explica el servicio a quien lo descubre por primera vez y ofrece herramientas útiles a quien ya tiene experiencia.",
+      "businessImpact": "Los desarrolladores pueden encontrar GameMender a través de las preguntas que buscan y reservar una consulta desde cualquier página."
+    },
+    "signature-stone-and-design": {
+      "overview": "Un proveedor de piedra natural y superficies de alta gama en Vernal, Utah, que atiende a Utah, Colorado y Wyoming. El sitio web presenta 161 losas fotografiadas en nueve tipos de material, con guías que ayudan a elegir.",
+      "challenge": "Elegir una losa es una decisión visual y muy meditada, y los compradores van desde propietarios de vivienda hasta constructores y diseñadores.",
+      "strategy": "Mostrar cada losa, explicar en lenguaje sencillo las diferencias entre materiales y permitir que los visitantes reúnan sus favoritas antes de pedir una cotización.",
+      "solution": "Un sitio a medida con catálogo de productos, lista de favoritos, galería de proyectos, guías de materiales, páginas para cada tipo de cliente y solicitud de cotización.",
+      "outcome": "161 losas en línea en nueve tipos de material, con guías que explican sus diferencias.",
+      "businessImpact": "Los compradores llegan a la primera conversación sabiendo ya qué piedras quieren ver."
     }
   }
 }

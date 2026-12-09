@@ -119,6 +119,46 @@
       "solution": "A clean, fast site with CMS compliance baked into every page, structured data throughout, and SEO-driven plan and location coverage.",
       "outcome": "Compliant SEO coverage across plans and locations, sub-second load times, and a presence built to capture Annual Enrollment Period demand.",
       "businessImpact": "The practice now reaches Medicare-eligible clients across more searches and seasons — safely, compliantly, and without the risk of a costly violation."
+    },
+    "ek3-customs": {
+      "overview": "A repair and fabrication shop offering small engine repair, welding, custom fabrication, mechanical repair and custom builds. The website gives each service its own page, shows recent work in a gallery and routes visitors to a quote request.",
+      "challenge": "One shop does several different jobs — small engine repair, welding, fabrication, mechanical repair and custom builds — and each one is searched for separately.",
+      "strategy": "Give every service its own page, with dedicated pages for the most common small engine repairs, and let photos of real work do the convincing.",
+      "solution": "A custom-coded site with service and sub-service pages, a gallery of recent work, service-area and pricing information, and a request-a-quote page with a text-message option.",
+      "outcome": "A clear path from any service page to a quote request, by form or by text.",
+      "businessImpact": "Customers can see what the shop does, look at finished work and ask for a quote without calling first."
+    },
+    "parcheggio-a-fiumicino": {
+      "overview": "A low-cost car park five minutes from Rome Fiumicino Airport, with a shuttle included. The website calculates a quote from the travel dates, takes bookings online and is published in 11 languages.",
+      "challenge": "Travelers choosing airport parking want a price before anything else, and many of them do not read Italian.",
+      "strategy": "Put the quote calculator at the top of the homepage and publish the whole site in the languages travelers actually use.",
+      "solution": "A custom-coded site with an instant quote and booking form, pages for car valet, long-stay and VIP services, a live flight board, an FAQ and structured data, in 11 languages.",
+      "outcome": "A quote in seconds without registration, and the same booking path in every language.",
+      "businessImpact": "Visitors can price and book their parking online at any hour, in their own language."
+    },
+    "fort-knox-self-storage": {
+      "overview": "A family-owned self-storage facility in Vernal, Utah offering 20ft and 40ft steel container units and auto, RV and boat parking. The website covers units, sizes, costs, parking and container sales on their own pages.",
+      "challenge": "People looking for storage search by very specific needs: unit size, monthly cost, 24-hour access, RV parking or business storage.",
+      "strategy": "Answer each of those searches with its own page, and state prices and terms plainly on the homepage.",
+      "solution": "A custom site with a distinctive Western look, a video introduction from the owner, pages for unit sizes, costs, parking, business and oilfield storage, and an FAQ with structured data.",
+      "outcome": "Each common storage question has its own page, with a phone number beside it.",
+      "businessImpact": "Renters can compare sizes and prices and call the owner directly, without hunting for the details."
+    },
+    "gamemender": {
+      "overview": "A game balance and progression design consultancy for indie developers and small studios. The website explains the service and backs it with guides, quick answers, comparisons, a glossary and balance analysis of well-known games.",
+      "challenge": "Game balance consulting is a niche service that many developers only look for once they notice something feels wrong.",
+      "strategy": "Build a library that answers the questions developers actually ask, and connect every answer to a free consultation.",
+      "solution": "A custom site with service pages, guides, quick-answer and comparison pages, a glossary, calculators and a booking page, with structured data for its frequently asked questions.",
+      "outcome": "A site that explains the service to newcomers and gives experienced developers something to use.",
+      "businessImpact": "Developers can find GameMender through the questions they search and book a consultation from any page."
+    },
+    "signature-stone-and-design": {
+      "overview": "A natural stone and premium surfaces supplier in Vernal, Utah, serving Utah, Colorado and Wyoming. The website presents 161 photographed slabs across nine material types, with guides that help buyers choose.",
+      "challenge": "Choosing a slab is a visual, high-consideration decision, and buyers range from homeowners to builders and designers.",
+      "strategy": "Show every slab, explain the differences between materials in plain language, and let visitors collect favorites before asking for an estimate.",
+      "solution": "A custom site with a product catalog, a shortlist feature, a project gallery, material guides, pages for each type of customer and an estimate request.",
+      "outcome": "161 slabs online across nine material types, with guides that explain the differences.",
+      "businessImpact": "Buyers arrive at the first conversation already knowing which stones they want to see."
     }
   }
 }
