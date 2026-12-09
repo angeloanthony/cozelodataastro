@@ -8,7 +8,7 @@
     "eyebrow": "Nuestra Historia",
     "title": "Experiencia empresarial, construida para los negocios que importan.",
     "lead": "Cozelos Data lleva dos décadas de ingeniería de nivel NASA y Departamento de Defensa a los negocios que impulsan nuestras comunidades — fortaleciéndolos, y mejorando vidas.",
-    "summary": "Cozelos Data es una Woman-Owned Small Business en Vernal, Utah, fundada por Ellen Cozelos — una ingeniera de software, especialista en ciberseguridad y experta en IA con más de 20 años de experiencia en la NASA, el Departamento de Defensa, programas aeroespaciales y comerciales, y una Maestría en Ciencias de la Computación de Columbia University y un título en Economía de la University of Alabama in Huntsville. La misión de la empresa es simple: fortalecer negocios y mejorar vidas."
+    "summary": "Cozelos Data es una Woman-Owned Small Business en Vernal, Utah, fundada por Ellen Cozelos — una ingeniera de software, especialista en ciberseguridad y experta en IA con más de 20 años de experiencia en la NASA, el Departamento de Defensa, programas aeroespaciales y comerciales, y una Maestría en Ciencias de la Computación de Columbia University y una Licenciatura en Economía (Bachelor of Science) de la University of Alabama in Huntsville. La misión de la empresa es simple: fortalecer negocios y mejorar vidas."
   },
   "founder": {
     "eyebrow": "La Fundadora",
@@ -16,7 +16,7 @@
     "paragraphsHtml": [
       "Cozelos Data fue fundada por <strong class=\"text-[var(--text)]\">Ellen Cozelos</strong> — una consumada ingeniera de software, especialista en ciberseguridad, profesional de marketing digital y experta en IA con más de 20 años entregando tecnología innovadora en los sectores gubernamental, aeroespacial y comercial.",
       "Durante años, Ellen apoyó software de misión crítica para programas de la NASA y el Departamento de Defensa — el tipo de sistemas seguros, confiables y escalables donde la precisión y el rendimiento no son características, sino requisitos. Su experiencia abarca ingeniería de software, ciberseguridad, inteligencia artificial y marketing digital: una combinación poco común que le permite resolver problemas complejos y convertirlos en motores prácticos de crecimiento. Trabajó en la NASA y en Redstone Arsenal, en Huntsville, Alabama.",
-      "Con una Maestría en Ciencias de la Computación de Columbia University y un título en Economía de la University of Alabama in Huntsville, y llevando su oficio desde Huntsville, Alabama hasta el este de Utah, Ellen combina profundidad técnica de nivel empresarial con un enfoque personal centrado en el cliente. Fundó Cozelos Data sobre una sola convicción: los negocios que sostienen a nuestras comunidades merecen la misma calidad de tecnología que las empresas Fortune 500 y el gobierno federal — sin los gastos generales de una gran ciudad ni el trato frío y transaccional."
+      "Con una Maestría en Ciencias de la Computación de Columbia University y una Licenciatura en Economía (Bachelor of Science) de la University of Alabama in Huntsville, y llevando su oficio desde Huntsville, Alabama hasta el este de Utah, Ellen combina profundidad técnica de nivel empresarial con un enfoque personal centrado en el cliente. Fundó Cozelos Data sobre una sola convicción: los negocios que sostienen a nuestras comunidades merecen la misma calidad de tecnología que las empresas Fortune 500 y el gobierno federal — sin los gastos generales de una gran ciudad ni el trato frío y transaccional."
     ],
     "pullQuote": "Ella lidera con un principio guía: si es importante para nuestros clientes, es importante para nosotros.",
     "bioCta": "Lea la biografía completa de Ellen",
@@ -39,7 +39,7 @@
         },
         {
           "icon": "award",
-          "label": "Economía, University of Alabama in Huntsville"
+          "label": "B.S. en Economía, University of Alabama in Huntsville"
         },
         {
           "icon": "clock",
