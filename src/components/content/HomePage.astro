@@ -53,6 +53,7 @@ import { site, commercialFacts } from "../../data/site";
 import { getImage } from "../../lib/images";
 import { getLangFromUrl } from "../../data/i18n";
 import { getPageContent, localizeHref, interp } from "../../i18n/content";
+import { getShared } from "../../i18n/shared";
 
 const lang = getLangFromUrl(Astro.url);
 const c = getPageContent<any>("home", lang);
@@ -61,6 +62,9 @@ const L = (href: string) => localizeHref(href, lang);
 const t = (s: string) => interp(s, commercialFacts);
 
 const contactHref = L("/contact/");
+// The company motto, shown directly under the H1 as the previous hero did. It is
+// the same site-wide string the footer and the Organization schema use.
+const motto = getShared(lang).slogan;
 // The original hero backdrop (hand reaching for the connected globe). Fixed to
 // the viewport behind the page, exactly as the previous Hero rendered it.
 const heroImage = getImage("hero/digital-ecosystem.webp");
@@ -108,7 +112,8 @@ const accent = "text-[var(--color-brand)] dark:text-[var(--color-brand-400)]";
             <span class:list={["block", i === c.hero.h1Words.length - 1 && "text-gradient"]}>{w}</span>
           ))}
         </h1>
-        <p class="reveal mt-6 font-display text-xl font-bold tracking-tight sm:text-2xl" data-delay="120">{c.hero.kicker}</p>
+        <p class="reveal mt-5 font-display text-xl font-bold tracking-tight text-[var(--color-brand)] sm:text-2xl dark:text-[var(--color-brand-400)]" data-delay="100">{motto}</p>
+        <p class="reveal mt-5 font-display text-xl font-bold tracking-tight sm:text-2xl" data-delay="120">{c.hero.kicker}</p>
         <p class="reveal mt-3 max-w-xl text-lg leading-relaxed text-[var(--text-muted)]" data-delay="160">{c.hero.lead}</p>
 
         <div class="reveal mt-8 flex flex-wrap items-center gap-3" data-delay="200">
