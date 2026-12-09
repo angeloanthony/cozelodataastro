@@ -16,7 +16,7 @@
  *               is ALSO rendered by the footer on every page, and naicsTable
  *               holds official US classification titles. Both stay in site.ts
  *               as data and are interpolated by the component.
- *   tagline     "Making Businesses Stronger. Making Life Better." already lives
+ *   tagline     "Making Businesses Stronger and Life Better" already lives
  *               in shared.json as footer.tagline and renders in the footer of
  *               every page. It is read from there, never copied into
  *               company.json, so the two can never drift.
@@ -52,9 +52,10 @@ const breadcrumbs = [
 
 const officeImg = getImage("CozeloOffice.webp");
 
-// The brand tagline is one shared string; the philosophy panel has always set
-// it on two lines. Split on the sentence boundary rather than storing a second,
-// pre-broken copy of a string the footer also renders.
+// The brand tagline is one shared string. If it ever has more than one
+// sentence, the philosophy panel sets each on its own line (split on the
+// sentence boundary rather than storing a second, pre-broken copy of a string
+// the footer also renders); the current single-phrase motto is one line.
 const taglineLines = shared.footer.tagline.split(/(?<=\.)\s+/);
 ---
 <BaseLayout

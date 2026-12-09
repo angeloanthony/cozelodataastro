@@ -8,7 +8,7 @@
     "eyebrow": "Preguntas y Respuestas",
     "title": "Todo lo que realmente quiere preguntar.",
     "lead": "Respuestas directas sobre precios, plazos, propiedad, SEO, hospedaje, mantenimiento, IA, video y marketing — antes de llegar a una llamada.",
-    "summary": "Preguntas comunes sobre trabajar con Cozelos Data: los proyectos de sitios web personalizados comienzan en {websiteStartingPrice} con una Discovery Session de {discoverySessionPrice} acreditada hacia el proyecto; la mayoría de los sitios se lanzan en {websiteTimelineWeeks} semanas; los clientes son dueños de su dominio, código y contenido por completo; el SEO típicamente mejora el posicionamiento dentro de {seoTimeframeDays} días; y los planes mensuales de crecimiento van desde {maintenancePrice}/mes."
+    "summary": "Preguntas comunes sobre trabajar con Cozelos Data: los proyectos de sitios web personalizados comienzan en {websiteStartingPrice} con una Discovery Session de {discoverySessionPrice} acreditada hacia el proyecto; la mayoría de los sitios se lanzan en {websiteTimelineWeeks} semanas; los clientes son dueños de su dominio, código y contenido por completo; el SEO está integrado en cada sitio, sin garantías de posicionamiento; y los planes mensuales de crecimiento van desde {maintenancePrice}/mes. Cozelos.com, nuestra plataforma independiente de SEO y optimización de sitios web, es una suscripción de {platformPrice} al mes y no incluye el hospedaje ni el desarrollo."
   },
   "categoriesNavLabel": "Categorías de preguntas frecuentes",
   "categories": {
@@ -39,11 +39,11 @@
     },
     "google-ranking": {
       "q": "¿Mi nuevo sitio web realmente posicionará en Google?",
-      "a": "Cada sitio web que construimos tiene el SEO integrado desde el primer día — datos estructurados, arquitectura limpia, tiempos de carga rápidos, sitemaps y optimización local. La mayoría de los clientes ven una mejora significativa en el posicionamiento dentro de {seoTimeframeDays} días, y las ganancias se multiplican a medida que crecen el contenido y la autoridad."
+      "a": "Nadie puede garantizar un posicionamiento, porque eso lo decide el buscador. Lo que sí controlamos es la base: cada sitio web que construimos tiene el SEO integrado desde el primer día — datos estructurados, arquitectura limpia, tiempos de carga rápidos, sitemaps y optimización local. La rapidez de los resultados depende de su mercado, su competencia y su contenido."
     },
     "hidden-fees": {
       "q": "¿Hay tarifas ocultas o facturas sorpresa?",
-      "a": "No. La cotización de su proyecto es fija y se aprueba por escrito antes de comenzar cualquier trabajo, así que el precio nunca cambia a mitad del proyecto. El único costo continuo es un plan mensual opcional, y esa tarifa también está fijada — sin notas de \"desde\" y sin sorpresas."
+      "a": "No. La cotización de su proyecto es fija y se aprueba por escrito antes de comenzar cualquier trabajo, así que el precio no cambia a mitad del proyecto. Los únicos costos recurrentes son opcionales: un plan mensual, cuya tarifa también queda fija, y la suscripción SEO independiente de Cozelos.com por {platformPrice} al mes. Sin notas de «desde» y sin sorpresas."
     },
     "custom-vs-template-cost": {
       "q": "¿Por qué un sitio web personalizado cuesta más que una plantilla?",
@@ -59,15 +59,19 @@
     },
     "seo-timeframe": {
       "q": "¿Cuánto tiempo toma que funcione el SEO?",
-      "a": "El SEO típicamente muestra movimiento significativo dentro de {seoTimeframeDays} días, con resultados más fuertes acumulándose durante 6 a 12 meses. Las correcciones técnicas y la optimización local pueden elevar el posicionamiento en semanas, mientras que las palabras clave competitivas toman más tiempo. A diferencia de los anuncios pagados, la visibilidad que gana sigue funcionando sin costo continuo por clic."
+      "a": "Depende, y no prometemos una fecha. Las correcciones técnicas y la optimización local suelen ser lo primero que los buscadores reconocen, mientras que las palabras clave competitivas toman más tiempo y dependen de su mercado y su contenido. El SEO es un trabajo continuo y, a diferencia de los anuncios pagados, la visibilidad que usted gana no tiene un costo por clic."
     },
     "local-seo": {
       "q": "¿Qué es el SEO local y lo necesito?",
       "a": "El SEO local ayuda a que su negocio aparezca cuando los clientes cercanos buscan lo que usted ofrece — en Google Maps, el paquete local y los resultados de \"cerca de mí\". Si atiende a un área específica, lo necesita. Optimizamos su Google Business Profile, citaciones locales y páginas de ubicación para capturar esa demanda."
     },
+    "cozelos-platform": {
+      "q": "¿Qué es Cozelos.com? ¿Es lo mismo que Cozelos Data?",
+      "a": "No. Cozelos Data crea sitios web personalizados, cotizados por proyecto. Cozelos.com es nuestra plataforma independiente de SEO y optimización de sitios web: una suscripción de {platformPrice} al mes para optimizar y actualizar un sitio web mes a mes. No incluye el hospedaje ni el desarrollo, y puede usarse con un sitio web creado u hospedado en otro lugar, siempre que cumpla los requisitos de integración de la plataforma."
+    },
     "hosting-provided": {
       "q": "¿Proveen hospedaje de sitios web?",
-      "a": "Sí. Hospedamos en infraestructura rápida, segura y de nivel empresarial con SSL, copias de seguridad diarias y monitoreo de tiempo de actividad incluidos en nuestros planes mensuales. Como nuestros sitios se construyen como páginas estáticas ligeras, cargan casi instantáneamente y permanecen en línea de manera confiable — y usted siempre es dueño de la cuenta de hospedaje."
+      "a": "Sí, si usted lo desea. Puede hospedar su sitio web con su propio proveedor, o dejar que Cozelos Data lo hospede: el hospedaje, el SSL, las copias de seguridad diarias y el monitoreo de disponibilidad están incluidos en nuestros planes mensuales. El hospedaje no forma parte de la suscripción a Cozelos.com de {platformPrice} al mes, que es nuestra plataforma de SEO independiente."
     },
     "website-security": {
       "q": "¿Mi sitio web está seguro contra hackers?",

@@ -1,259 +1,365 @@
 ---
 /**
- * HomePage — THE template for `/` (playbook §6.5, extended for Step 27).
+ * HomePage — THE template for `/` (and `/it/`, `/es/` via the localized route).
  *
- * One shared component implements the page; the master route (`/`) and the
- * dynamic localized route (`/it/`) both render it. All page-specific copy
- * comes from src/i18n/content/<locale>/home.json. Content that is shared
- * across pages (service titles, project summaries, CTA defaults) is read via
- * i18n/shared.ts instead of being duplicated here, exactly like every other
- * content page.
+ * Rebuilt 2026-12 for the repositioning brief: Cozelos Data as a custom
+ * website development and digital growth company. The page now follows one
+ * customer journey:
  *
- * Ownership decisions made during the Step 27 audit, recorded here because
- * they are the non-obvious part (mirrors CompanyPage.astro's own note):
- *   ServicesGrid / FeaturedProjects+ProjectCard / CTASection
- *               already resolve their own locale from Astro.url (Steps 24/25
- *               and the pre-existing CTASection). They render here unchanged
- *               — home.json owns only the Section eyebrow/title/lead/CTA text
- *               that wraps them, never the service/project data itself.
- *   FAQ         Step 21 left the homepage FAQ teaser hardcoded to English
- *               because the homepage had no localized route. FAQ.astro now
- *               resolves its own locale the same way; the five FAQ ids/order
- *               (`homepageFaqIds`) are untouched, and no second Italian FAQ
- *               source was created — it/faq.json is the only source.
- *   stats       site.ts's `stats` keeps owning the numbers (identity/data);
- *               home.json's `stats.labels` supplies the localized label,
- *               joined by the new stable `Stat.id`, never by array position.
- *   tagline     the on-page "Making businesses stronger..." line is its own
- *               home.json field, not a read of shared.json's footer.tagline —
- *               the two strings differ only in capitalization, and reusing
- *               the shared one would have silently changed this page's
- *               English casing. See MissionStatement.astro's doc comment.
- *   brand slogan "Making Businesses Stronger. Making Life Better." was
- *               glossary-pinned (untranslated) through Step 31; Rocco
- *               reversed that call afterward and asked for a real Italian/
- *               Spanish rendering everywhere the slogan appears. It is now
- *               `home.json`'s `hero.tagline` (own field, mirrors Hero's
- *               title-case English rather than mission's sentence case),
- *               passed into Hero.astro as a prop instead of a literal, plus
- *               `shared.json`'s `slogan` field feeding Seo.astro's JSON-LD.
+ *   hero → the connected path → why custom → built around your business →
+ *   hosting & ownership → search / AI / voice visibility (+ Cozelos.com) →
+ *   website monetization → how it works → technology → real portfolio → CTA
+ *
+ * All copy comes from src/i18n/content/<locale>/home.json. Shared content
+ * (project cards, CTA defaults) is still read by the components that own it.
+ *
+ * Integrity rules this template enforces by construction:
+ *   - No performance scores, rankings, traffic or revenue figures anywhere.
+ *     The previous hero cards ("99 Lighthouse", "#1 Local search", "0.9s") and
+ *     the anonymized testimonials were removed because neither could be
+ *     substantiated.
+ *   - The only price on the page is `commercialFacts.platformPrice`: the
+ *     Cozelos.com subscription. It is never a hosting or development price,
+ *     and the hosting section says so explicitly.
+ *   - Illustrations are coded (src/components/art/) and show no numbers or
+ *     third-party logos. The eight layout sketches are labelled as concepts.
+ *   - Cozelos.com is linked externally only when `site.platform.live` is true
+ *     (the domain did not resolve when this was built). Until then its CTA
+ *     goes to the internal /search-ai-visibility/ page.
+ *
+ * The components this page used before (Hero, Marquee, ProblemNarrative,
+ * WhyDifferent, MissionStatement, Philosophy, WhyChooseUs, FounderTeaser,
+ * WhoWeWorkWith, ProcessSteps, Results, Testimonials, OurPromise, FAQ teaser,
+ * AnimatedCounter) are no longer rendered here. They were left in place, not
+ * deleted, so nothing else is disturbed.
  */
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import Hero from "../Hero.astro";
-import Marquee from "../Marquee.astro";
 import Section from "../Section.astro";
-import ProblemNarrative from "../ProblemNarrative.astro";
-import WhyDifferent from "../WhyDifferent.astro";
-import MissionStatement from "../MissionStatement.astro";
-import Philosophy from "../Philosophy.astro";
-import WhyChooseUs from "../WhyChooseUs.astro";
-import FounderTeaser from "../FounderTeaser.astro";
-import ServicesGrid from "../ServicesGrid.astro";
-import WhoWeWorkWith from "../WhoWeWorkWith.astro";
-import ProcessSteps from "../ProcessSteps.astro";
-import Results from "../Results.astro";
-import FeaturedProjects from "../FeaturedProjects.astro";
-import AnimatedCounter from "../AnimatedCounter.astro";
-import Testimonials from "../Testimonials.astro";
-import OurPromise from "../OurPromise.astro";
-import FAQ from "../FAQ.astro";
-import CTASection from "../CTASection.astro";
+import SectionLabel from "../SectionLabel.astro";
+import AiSummary from "../AiSummary.astro";
 import Button from "../Button.astro";
+import Icon from "../Icon.astro";
+import FeaturedProjects from "../FeaturedProjects.astro";
 import GoogleReviewButton from "../GoogleReviewButton.astro";
-import { stats, commercialFacts } from "../../data/site";
+import CTASection from "../CTASection.astro";
+import EcosystemArt from "../art/EcosystemArt.astro";
+import TemplateVsCustomArt from "../art/TemplateVsCustomArt.astro";
+import SiteSketch from "../art/SiteSketch.astro";
+import ChannelArt from "../art/ChannelArt.astro";
+import AffiliateArt from "../art/AffiliateArt.astro";
+import SpeedArt from "../art/SpeedArt.astro";
+import { site, commercialFacts } from "../../data/site";
 import { getLangFromUrl } from "../../data/i18n";
 import { getPageContent, localizeHref, interp } from "../../i18n/content";
 
 const lang = getLangFromUrl(Astro.url);
 const c = getPageContent<any>("home", lang);
+const L = (href: string) => localizeHref(href, lang);
+/** Resolve {token} commercial facts — the one price lives in site.ts. */
+const t = (s: string) => interp(s, commercialFacts);
+
+const contactHref = L("/contact/");
+// The platform CTA: outbound only once the product is actually reachable.
+const platformHref = site.platform.live ? site.platform.url : L("/search-ai-visibility/");
+
+const channelVariants = ["search", "ai", "voice"] as const;
+// Layout concept per business type, by position in home.json `build.types`.
+// Kept here, not in the JSON, so it is identity a translator can never touch.
+const sketchVariants = [
+  "professional", "contractor", "restaurant", "hotel",
+  "retail", "local", "publisher", "specialized",
+] as const;
+const card =
+  "rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] transition-[border-color,transform] duration-300 hover:border-[var(--color-brand)]/40";
+const accent = "text-[var(--color-brand)] dark:text-[var(--color-brand-400)]";
 ---
-<BaseLayout title={c.meta.title} description={c.meta.description}>
-  <Hero
-    badge={c.hero.badge}
-    h1Prefix={c.hero.h1Prefix}
-    h1GradientLead={c.hero.h1GradientLead}
-    rotatingWords={c.hero.rotatingWords}
-    tagline={c.hero.tagline}
-    kicker={c.hero.kicker}
-    lead={c.hero.lead}
-    summaryHtml={c.hero.summaryHtml}
-    trust={c.hero.trust}
-    cards={c.hero.cards}
-  />
+<BaseLayout title={c.meta.title} description={t(c.meta.description)}>
+  <!-- 1 · HERO ------------------------------------------------------------- -->
+  <section class="relative overflow-hidden pt-32 pb-14 sm:pt-40 sm:pb-20">
+    <div class="bg-grid pointer-events-none absolute inset-0 -z-10 opacity-50" aria-hidden="true"></div>
+    <div class="container-x grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
+      <div class="lg:col-span-6">
+        <div class="reveal"><SectionLabel>{c.hero.badge}</SectionLabel></div>
+        <h1 class="reveal mt-6 font-display text-[clamp(2.75rem,9vw,5.25rem)] font-extrabold leading-[0.98] tracking-tight" data-delay="60">
+          {c.hero.h1Words.map((w: string, i: number) => (
+            <span class:list={["block", i === c.hero.h1Words.length - 1 && "text-gradient"]}>{w}</span>
+          ))}
+        </h1>
+        <p class="reveal mt-6 font-display text-xl font-bold tracking-tight sm:text-2xl" data-delay="120">{c.hero.kicker}</p>
+        <p class="reveal mt-3 max-w-xl text-lg leading-relaxed text-[var(--text-muted)]" data-delay="160">{c.hero.lead}</p>
 
-  <!-- Infinite scrolling band of industries we serve -->
-  <Marquee items={c.marquee.items} srLabel={c.marquee.srLabel} />
+        <div class="reveal mt-8 flex flex-wrap items-center gap-3" data-delay="200">
+          <Button href={contactHref} size="lg" magnetic icon="arrow">{c.hero.primaryCta}</Button>
+          <Button href="#growth" size="lg" variant="secondary">{c.hero.secondaryCta}</Button>
+        </div>
 
-  <!-- PROBLEM — the emotional opening -->
-  <ProblemNarrative line1={c.problem.line1} line2={c.problem.line2} bodyHtml={c.problem.bodyHtml} />
+        <ul class="reveal mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-[var(--text-muted)]" data-delay="240">
+          {c.hero.trust.map((item: string) => (
+            <li class="flex items-center gap-2">
+              <Icon name="check" size={16} class={accent} />{t(item)}
+            </li>
+          ))}
+        </ul>
+      </div>
 
-  <!-- WHY BUSINESSES STRUGGLE — typical agency vs. Cozelos -->
-  <WhyDifferent
-    eyebrow={c.whyDifferent.eyebrow}
-    title={c.whyDifferent.title}
-    columnTypical={c.whyDifferent.columnTypical}
-    columnUs={c.whyDifferent.columnUs}
-    rows={c.whyDifferent.rows}
-  />
-
-  <!-- OUR PHILOSOPHY — mission + the core belief -->
-  <MissionStatement label={c.mission.label} headlineHtml={c.mission.headlineHtml} tagline={c.mission.tagline} body={c.mission.body} />
-
-  <Section class="!pt-4 !pb-16">
-    <figure class="reveal mx-auto max-w-3xl text-center">
-      <blockquote class="font-display text-3xl font-extrabold leading-[1.15] tracking-tight sm:text-4xl">
-        {c.quoteBlock.quotePlain}<span class="text-gradient">{c.quoteBlock.quoteGradient}</span>
-      </blockquote>
-      <figcaption class="mt-5 text-lg text-[var(--text-muted)]">
-        {c.quoteBlock.caption}
-      </figcaption>
-    </figure>
-  </Section>
-
-  <!-- OUR APPROACH — the four-layer philosophy + why us -->
-  <Philosophy
-    eyebrow={c.philosophy.eyebrow}
-    title={c.philosophy.title}
-    lead={c.philosophy.lead}
-    pillars={c.philosophy.pillars}
-    cta={c.philosophy.cta}
-  />
-  <WhyChooseUs
-    eyebrow={c.whyChooseUs.eyebrow}
-    title={c.whyChooseUs.title}
-    lead={c.whyChooseUs.lead}
-    reasons={c.whyChooseUs.reasons}
-    cta={c.whyChooseUs.cta}
-  />
-
-  <!-- PROOF — numbers + the leader behind the work -->
-  <Section class="!py-16">
-    <div class="reveal grid grid-cols-2 gap-8 rounded-[var(--radius-xl2)] border border-[var(--border)] bg-[var(--surface-2)] p-10 sm:gap-12 lg:grid-cols-4">
-      {stats.map((s) => (
-        <AnimatedCounter value={s.value} suffix={s.suffix} label={c.stats.labels[s.id] ?? s.label} class="reveal" />
-      ))}
-    </div>
-  </Section>
-
-  <FounderTeaser
-    eyebrow={c.founder.eyebrow}
-    title={c.founder.title}
-    titles={c.founder.titles}
-    bodyHtml={c.founder.bodyHtml}
-    cta={c.founder.cta}
-    card={c.founder.card}
-  />
-
-  <!-- SERVICES -->
-  <Section
-    eyebrow={c.services.eyebrow}
-    title={c.services.title}
-    lead={c.services.lead}
-  >
-    <ServicesGrid />
-    <div class="mt-10 flex justify-center">
-      <Button href={localizeHref("/services/", lang)} variant="secondary" size="lg" icon="arrow">{c.services.cta}</Button>
-    </div>
-  </Section>
-
-  <!-- WHO WE WORK WITH -->
-  <WhoWeWorkWith
-    eyebrow={c.whoWeWorkWith.eyebrow}
-    title={c.whoWeWorkWith.title}
-    lead={c.whoWeWorkWith.lead}
-    industries={c.whoWeWorkWith.industries}
-  />
-
-  <!-- PROCESS -->
-  <ProcessSteps
-    eyebrow={c.process.eyebrow}
-    title={c.process.title}
-    lead={c.process.lead}
-    steps={c.process.steps}
-  />
-
-  <!-- RESULTS -->
-  <Results
-    eyebrow={c.results.eyebrow}
-    title={c.results.title}
-    lead={c.results.lead}
-    items={c.results.items}
-  />
-
-  <!-- PROOF — featured work -->
-  <Section
-    eyebrow={c.portfolio.eyebrow}
-    title={c.portfolio.title}
-    lead={c.portfolio.lead}
-  >
-    <FeaturedProjects />
-    <div class="mt-10 flex justify-center">
-      <Button href={localizeHref("/portfolio/", lang)} variant="ghost" icon="arrow">{c.portfolio.cta}</Button>
-    </div>
-  </Section>
-
-  <!-- TESTIMONIALS -->
-  <Section
-    eyebrow={c.testimonials.eyebrow}
-    title={c.testimonials.title}
-    center
-  >
-    <Testimonials items={c.testimonials.items} />
-    <div class="reveal mt-10 flex flex-col items-center gap-3">
-      <p class="text-sm text-[var(--text-muted)]">{c.testimonials.reviewPrompt}</p>
-      <GoogleReviewButton label={c.testimonials.reviewCta} ariaLabel={c.testimonials.reviewAria} />
-    </div>
-  </Section>
-
-  <!-- TRUST — our promise -->
-  <OurPromise eyebrow={c.promise.eyebrow} title={c.promise.title} items={c.promise.items} closing={c.promise.closing} />
-
-  <!-- INVESTMENT -->
-  <Section class="!py-16">
-    <div class="reveal mx-auto max-w-3xl rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-8 text-center sm:p-12">
-      <span class="text-xs font-bold uppercase tracking-[0.18em] text-[var(--color-brand)]">{c.investment.eyebrow}</span>
-      <h2 class="mt-4 font-display text-2xl font-extrabold tracking-tight sm:text-3xl">{c.investment.title}</h2>
-      <p class="mx-auto mt-3 max-w-xl text-lg leading-relaxed text-[var(--text-muted)]">
-        {interp(c.investment.body, commercialFacts)}
-      </p>
-      <div class="mt-7 flex justify-center">
-        <Button href={localizeHref("/pricing/", lang)} size="lg" variant="secondary" icon="arrow">{c.investment.cta}</Button>
+      <div class="reveal lg:col-span-6" data-delay="180">
+        <EcosystemArt alt={c.hero.art.alt} labels={c.hero.art.labels} />
       </div>
     </div>
+
+    <div class="container-x">
+      <AiSummary class="mt-12"><Fragment set:html={t(c.hero.summaryHtml)} /></AiSummary>
+    </div>
+  </section>
+
+  <!-- The connected path (growth ecosystem at a glance) --------------------- -->
+  <section id="growth" class="scroll-mt-28 border-y border-[var(--border)] bg-[var(--surface-2)]">
+    <div class="container-x py-14">
+      <div class="reveal max-w-2xl">
+        <SectionLabel>{c.flow.eyebrow}</SectionLabel>
+        <h2 class="mt-4 font-display text-2xl font-extrabold tracking-tight sm:text-3xl">{c.flow.title}</h2>
+      </div>
+      <ol class="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-8">
+        {c.flow.steps.map((s: any, i: number) => (
+          <li class="reveal relative flex flex-col items-start gap-3 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4" data-delay={i * 50}>
+            <span class:list={["grid h-10 w-10 place-items-center rounded-xl", i === c.flow.steps.length - 1 ? "bg-[var(--color-brand)] text-white" : `bg-[var(--color-brand)]/10 ${accent}`]}>
+              <Icon name={s.icon} size={20} />
+            </span>
+            <span class="font-display text-sm font-bold leading-tight tracking-tight">{s.label}</span>
+            {i < c.flow.steps.length - 1 && (
+              <Icon name="arrow" size={14} class="absolute right-2 top-2 text-[var(--text-subtle)]" />
+            )}
+          </li>
+        ))}
+      </ol>
+      <p class="reveal mt-6 max-w-3xl text-sm leading-relaxed text-[var(--text-subtle)]">{c.flow.caption}</p>
+    </div>
+  </section>
+
+  <!-- 2 · WHAT MAKES US DIFFERENT ----------------------------------------- -->
+  <Section class="!pb-10">
+    <div class="grid items-center gap-12 lg:grid-cols-2">
+      <div>
+        <div class="reveal"><SectionLabel>{c.different.eyebrow}</SectionLabel></div>
+        <h2 class="reveal mt-4 font-display text-3xl font-extrabold tracking-tight sm:text-5xl" data-delay="60">{c.different.title}</h2>
+        <p class="reveal mt-5 text-lg leading-relaxed text-[var(--text-muted)]" data-delay="120">{c.different.lead}</p>
+        <blockquote class="reveal mt-7 border-l-4 border-[var(--color-brand)] pl-5 font-display text-xl font-bold leading-snug tracking-tight" data-delay="160">
+          {c.different.quote}
+        </blockquote>
+      </div>
+      <TemplateVsCustomArt class="reveal" templateLabel={c.different.templateLabel} customLabel={c.different.customLabel} />
+    </div>
+    <ul class="mt-14 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
+      {c.different.points.map((p: any, i: number) => (
+        <li class="reveal flex gap-4" data-delay={i * 50}>
+          <span class={`grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[var(--color-brand)]/10 ${accent}`}><Icon name={p.icon} size={21} /></span>
+          <div>
+            <h3 class="font-display text-lg font-bold tracking-tight">{p.title}</h3>
+            <p class="mt-1 text-sm leading-relaxed text-[var(--text-muted)]">{p.body}</p>
+          </div>
+        </li>
+      ))}
+    </ul>
   </Section>
 
-  <!-- FAQ -->
-  <Section
-    eyebrow={c.faqTeaser.eyebrow}
-    title={c.faqTeaser.title}
-    lead={c.faqTeaser.lead}
-    center
-  >
-    <FAQ />
-    <div class="mt-8 text-center">
-      <Button href={localizeHref("/faq/", lang)} variant="ghost" icon="arrow">{c.faqTeaser.cta}</Button>
+  <!-- 3 · CUSTOM WEBSITE DEVELOPMENT -------------------------------------- -->
+  <Section eyebrow={c.build.eyebrow} title={c.build.title} lead={c.build.lead}>
+    <ul class="grid grid-cols-2 gap-x-5 gap-y-8 lg:grid-cols-4">
+      {c.build.types.map((ty: any, i: number) => (
+        <li class="reveal" data-delay={(i % 4) * 60}>
+          <SiteSketch variant={sketchVariants[i] ?? "professional"} />
+          <h3 class="mt-4 font-display text-base font-bold tracking-tight sm:text-lg">{ty.label}</h3>
+          <p class="mt-1 text-sm leading-relaxed text-[var(--text-muted)]">{ty.body}</p>
+        </li>
+      ))}
+    </ul>
+    <p class="reveal mt-8 text-sm text-[var(--text-subtle)]">{c.build.conceptNote}</p>
+    <div class="reveal mt-8">
+      <Button href={L("/website-development/")} variant="secondary" size="lg" icon="arrow">{c.build.cta}</Button>
     </div>
   </Section>
 
-  <!-- FINAL CTA -->
+  <!-- 4 · HOSTING & OWNERSHIP (no price) ---------------------------------- -->
+  <section class="bg-[var(--surface-2)]">
+    <div class="container-x py-20">
+      <div class="grid gap-12 lg:grid-cols-12">
+        <div class="lg:col-span-5">
+          <div class="reveal"><SectionLabel>{c.hosting.eyebrow}</SectionLabel></div>
+          <h2 class="reveal mt-4 font-display text-3xl font-extrabold tracking-tight sm:text-4xl" data-delay="60">{c.hosting.title}</h2>
+          <p class="reveal mt-4 text-lg leading-relaxed text-[var(--text-muted)]" data-delay="120">{c.hosting.lead}</p>
+
+          <div class="reveal mt-8 rounded-3xl border border-[var(--color-brand)]/30 bg-[var(--surface)] p-7" data-delay="160">
+            <p class="text-sm font-semibold uppercase tracking-[0.14em] text-[var(--text-subtle)]">{c.hosting.separateTitle}</p>
+            <dl class="mt-4 divide-y divide-[var(--border)]">
+              {c.hosting.separate.map((s: any) => (
+                <div class="py-3">
+                  <dt class="font-display text-base font-bold tracking-tight">{s.title}</dt>
+                  <dd class="mt-0.5 text-sm leading-relaxed text-[var(--text-muted)]">{t(s.body)}</dd>
+                </div>
+              ))}
+            </dl>
+            <p class="mt-3 text-sm font-semibold leading-relaxed">{c.hosting.separateNote}</p>
+            <div class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
+              <Button href={contactHref} size="lg" icon="arrow">{c.hosting.cta}</Button>
+              <a href={L("/pricing/")} class={`link-underline text-sm font-semibold ${accent}`}>{c.hosting.pricingLink}</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="grid gap-5 sm:grid-cols-2 lg:col-span-7 lg:self-center">
+          {c.hosting.options.map((o: any, i: number) => (
+            <article class="reveal flex flex-col rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-7" data-delay={i * 90}>
+              <span class={`grid h-12 w-12 place-items-center rounded-2xl bg-[var(--color-brand)]/10 ${accent}`}><Icon name={o.icon} size={24} /></span>
+              <h3 class="mt-5 font-display text-xl font-bold tracking-tight">{o.title}</h3>
+              <p class="mt-2 flex-1 text-sm leading-relaxed text-[var(--text-muted)]">{o.body}</p>
+              <ul class="mt-5 space-y-2.5 border-t border-[var(--border)] pt-5 text-sm">
+                {o.points.map((pt: string) => (
+                  <li class="flex gap-2.5"><Icon name="check" size={16} class={`mt-0.5 shrink-0 ${accent}`} /><span>{t(pt)}</span></li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5 · SEARCH AND AI VISIBILITY ---------------------------------------- -->
+  <Section eyebrow={c.discover.eyebrow} title={c.discover.title} lead={c.discover.lead}>
+    <div class="grid gap-6 md:grid-cols-3">
+      {c.discover.channels.map((ch: any, i: number) => (
+        <article class={`reveal p-5 ${card}`} data-delay={i * 80}>
+          <ChannelArt variant={channelVariants[i] ?? "search"} />
+          <h3 class="mt-5 flex items-center gap-2.5 font-display text-xl font-bold tracking-tight">
+            <Icon name={ch.icon} size={20} class={accent} />{ch.title}
+          </h3>
+          <p class="mt-2 text-sm leading-relaxed text-[var(--text-muted)]">{ch.body}</p>
+        </article>
+      ))}
+    </div>
+
+    <!-- Cozelos.com — a related product, introduced as such -->
+    <div class="reveal relative mt-8 overflow-hidden rounded-[var(--radius-xl2)] bg-[var(--color-ink)] p-8 sm:p-12">
+      <div class="pointer-events-none absolute inset-0 opacity-70" aria-hidden="true"
+        style="background: radial-gradient(50% 90% at 0% 0%, color-mix(in srgb, var(--color-brand) 45%, transparent), transparent 60%);"></div>
+      <div class="relative grid items-center gap-8 lg:grid-cols-12">
+        <div class="lg:col-span-8">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-white/60">{c.discover.platform.eyebrow} · {site.platform.name}</p>
+          <h3 class="mt-3 font-display text-2xl font-extrabold tracking-tight text-white sm:text-4xl">{c.discover.platform.title}</h3>
+          <p class="mt-4 max-w-2xl text-base leading-relaxed text-white/75">{c.discover.platform.body}</p>
+          <p class="mt-4 max-w-2xl text-sm leading-relaxed text-white/50">{c.discover.platform.note}</p>
+        </div>
+        <div class="lg:col-span-4 lg:justify-self-end">
+          <p class="text-xs font-bold uppercase tracking-[0.16em] text-white/60">{c.discover.platform.priceLabel}</p>
+          <p class="mt-1 flex items-baseline gap-1 font-display font-extrabold tracking-tight text-white">
+            <span class="text-6xl">{t(c.discover.platform.price)}</span>
+            <span class="text-xl text-white/70">/{c.discover.platform.perMonth}</span>
+          </p>
+          <p class="mb-6 mt-2 max-w-xs text-sm leading-relaxed text-white/60">{c.discover.platform.priceNote}</p>
+          <Button href={platformHref} size="lg" icon="arrow" external={site.platform.live}>{c.discover.cta}</Button>
+        </div>
+      </div>
+    </div>
+    <p class="reveal mt-6 max-w-3xl text-sm leading-relaxed text-[var(--text-subtle)]">{c.discover.disclaimer}</p>
+  </Section>
+
+  <!-- 6 · AFFILIATE MONETIZATION ------------------------------------------ -->
+  <section class="bg-[var(--surface-2)]">
+    <div class="container-x grid items-center gap-12 py-20 lg:grid-cols-2">
+      <AffiliateArt
+        class="reveal order-last lg:order-first"
+        alt={c.monetize.art.alt}
+        pick={c.monetize.art.pick}
+        compare={c.monetize.art.compare}
+        view={c.monetize.art.view}
+        disclosure={c.monetize.disclosure}
+      />
+      <div>
+        <div class="reveal"><SectionLabel>{c.monetize.eyebrow}</SectionLabel></div>
+        <h2 class="reveal mt-4 font-display text-3xl font-extrabold tracking-tight sm:text-4xl" data-delay="60">{c.monetize.title}</h2>
+        <p class="reveal mt-4 text-lg leading-relaxed text-[var(--text-muted)]" data-delay="120">{c.monetize.lead}</p>
+        <ul class="reveal mt-6 space-y-3" data-delay="160">
+          {c.monetize.points.map((pt: string) => (
+            <li class="flex gap-3"><Icon name="check" size={18} class={`mt-0.5 shrink-0 ${accent}`} /><span>{pt}</span></li>
+          ))}
+        </ul>
+        <p class="reveal mt-6 text-sm leading-relaxed text-[var(--text-muted)]" data-delay="200">{c.monetize.examplesNote}</p>
+        <p class="reveal mt-3 text-sm leading-relaxed text-[var(--text-subtle)]" data-delay="220">{c.monetize.caution}</p>
+        <div class="reveal mt-8" data-delay="260">
+          <Button href={L("/website-monetization/")} size="lg" variant="secondary" icon="arrow">{c.monetize.cta}</Button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7 · HOW IT WORKS ----------------------------------------------------- -->
+  <Section eyebrow={c.process.eyebrow} title={c.process.title}>
+    <ol class="grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-6">
+      {c.process.steps.map((s: any, i: number) => (
+        <li class="reveal relative" data-delay={i * 70}>
+          {i < c.process.steps.length - 1 && (
+            <span class="absolute left-14 right-0 top-6 hidden h-px bg-[var(--border-strong)] lg:block" aria-hidden="true"></span>
+          )}
+          <span class="relative grid h-12 w-12 place-items-center rounded-2xl bg-[var(--color-brand)] text-white shadow-lg shadow-[var(--color-brand)]/25"><Icon name={s.icon} size={22} /></span>
+          <p class="mt-4 font-mono text-xs font-medium text-[var(--text-subtle)]">{s.n}</p>
+          <h3 class="font-display text-xl font-bold tracking-tight">{s.title}</h3>
+          <p class="mt-1.5 text-sm leading-relaxed text-[var(--text-muted)]">{s.body}</p>
+        </li>
+      ))}
+    </ol>
+  </Section>
+
+  <!-- 8 · OUR TECHNOLOGY --------------------------------------------------- -->
+  <section class="bg-[var(--surface-2)]">
+    <div class="container-x grid items-center gap-12 py-20 lg:grid-cols-12">
+      <div class="lg:col-span-5">
+        <div class="reveal"><SectionLabel>{c.tech.eyebrow}</SectionLabel></div>
+        <h2 class="reveal mt-4 font-display text-3xl font-extrabold tracking-tight sm:text-4xl" data-delay="60">{c.tech.title}</h2>
+        <p class="reveal mt-4 text-lg leading-relaxed text-[var(--text-muted)]" data-delay="120">{c.tech.lead}</p>
+        <SpeedArt class="reveal mt-8" alt={c.tech.art.alt} />
+      </div>
+      <div class="lg:col-span-7">
+        <dl class="divide-y divide-[var(--border)] rounded-3xl border border-[var(--border)] bg-[var(--surface)]">
+          {c.tech.items.map((it: any, i: number) => (
+            <div class="reveal grid gap-1 p-5 sm:grid-cols-4 sm:gap-6 sm:p-6" data-delay={i * 60}>
+              <dt class="font-mono text-sm font-semibold tracking-tight">{it.name}</dt>
+              <dd class="text-sm leading-relaxed text-[var(--text-muted)] sm:col-span-3">{it.body}</dd>
+            </div>
+          ))}
+        </dl>
+        <p class="reveal mt-5 text-sm leading-relaxed text-[var(--text-muted)]">{c.tech.note}</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 9 · PORTFOLIO (real projects only) ---------------------------------- -->
+  <Section eyebrow={c.portfolio.eyebrow} title={c.portfolio.title} lead={c.portfolio.lead}>
+    <FeaturedProjects />
+    <div class="mt-10 flex justify-center">
+      <Button href={L("/portfolio/")} variant="ghost" icon="arrow">{c.portfolio.cta}</Button>
+    </div>
+
+    <!-- Who is behind the work — keeps the founder and company pages linked -->
+    <div class="reveal mt-12 flex flex-col items-start gap-5 rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7 sm:flex-row sm:items-center sm:justify-between">
+      <p class="max-w-2xl text-base leading-relaxed text-[var(--text-muted)]">{c.credibility.body}</p>
+      <div class="flex shrink-0 flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
+        <a href={L("/ellen-cozelos/")} class={`link-underline ${accent}`}>{c.credibility.founderCta}</a>
+        <a href={L("/company/")} class={`link-underline ${accent}`}>{c.credibility.companyCta}</a>
+      </div>
+    </div>
+
+    <div class="reveal mt-10 flex flex-col items-center gap-3">
+      <p class="text-sm text-[var(--text-muted)]">{c.portfolio.reviewPrompt}</p>
+      <GoogleReviewButton label={c.portfolio.reviewCta} ariaLabel={c.portfolio.reviewAria} />
+    </div>
+  </Section>
+
+  <!-- 10 · FINAL CALL TO ACTION ------------------------------------------- -->
   <CTASection
     title={c.finalCta.title}
     body={c.finalCta.body}
     primaryLabel={c.finalCta.primaryLabel}
     secondaryLabel={c.finalCta.secondaryLabel}
+    secondaryHref="/contact/#contact-form"
   />
 </BaseLayout>
-
-<!--
-  Home-page-only background tint. This <style> ships only on the home page, so
-  overriding --surface here darkens the page background without touching other
-  routes. Both themes are nudged a step darker than the global defaults.
--->
-<style is:global>
-  :root {
-    --surface: #f1f5f9;
-  }
-  .dark {
-    --surface: #06070b;
-  }
-</style>

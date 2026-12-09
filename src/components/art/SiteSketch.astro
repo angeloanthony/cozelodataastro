@@ -1,0 +1,189 @@
+---
+/**
+ * SiteSketch — eight visibly different website layouts, drawn in HTML/CSS.
+ *
+ * These are SAMPLE CONCEPTS that show how a layout changes with the kind of
+ * business. They carry no business name, no logo and no copy, and the section
+ * that uses them labels them as concepts — they must never be presented as
+ * client work (real projects live in FeaturedProjects / the Portfolio page).
+ */
+import Frame from "./Frame.astro";
+
+interface Props {
+  variant:
+    | "professional" | "contractor" | "restaurant" | "hotel"
+    | "retail" | "local" | "publisher" | "specialized";
+  class?: string;
+}
+const { variant, class: className = "" } = Astro.props;
+
+// One accent per concept so the eight read as eight different sites.
+const accents: Record<string, string> = {
+  professional: "#1d4ed8",
+  contractor: "#b45309",
+  restaurant: "#b91c1c",
+  hotel: "#0f766e",
+  retail: "#6d28d9",
+  local: "#15803d",
+  publisher: "#0e7490",
+  specialized: "#4338ca",
+};
+const a = accents[variant];
+const bar = "block rounded-full bg-[var(--border-strong)]";
+const soft = "bg-[color-mix(in_srgb,var(--sk)_14%,transparent)]";
+---
+<Frame class={className}>
+  <div class="aspect-[4/3] p-3" style={`--sk:${a}`} aria-hidden="true">
+    <!-- shared mini nav -->
+    <div class="mb-2.5 flex items-center justify-between">
+      <span class="h-2.5 w-2.5 rounded-sm bg-[var(--sk)]"></span>
+      <span class="flex gap-1.5">
+        <span class={`${bar} h-1 w-4`}></span><span class={`${bar} h-1 w-4`}></span><span class={`${bar} h-1 w-4`}></span>
+      </span>
+    </div>
+
+    {variant === "professional" && (
+      <div class="grid h-[78%] grid-cols-5 gap-2.5">
+        <div class="col-span-3 flex flex-col justify-center gap-1.5">
+          <span class={`${bar} h-2 w-11/12 !bg-[var(--text)]/70`}></span>
+          <span class={`${bar} h-2 w-8/12 !bg-[var(--text)]/70`}></span>
+          <span class={`${bar} mt-1 h-1 w-full`}></span>
+          <span class={`${bar} h-1 w-10/12`}></span>
+          <span class="mt-1.5 h-4 w-14 rounded-full bg-[var(--sk)]"></span>
+        </div>
+        <div class={`col-span-2 rounded-lg ${soft} relative overflow-hidden`}>
+          <span class="absolute bottom-0 left-1/2 h-3/5 w-3/5 -translate-x-1/2 rounded-t-full bg-[var(--sk)]/50"></span>
+          <span class="absolute left-1/2 top-[18%] h-1/4 w-1/4 -translate-x-1/2 rounded-full bg-[var(--sk)]/50"></span>
+        </div>
+      </div>
+    )}
+
+    {variant === "contractor" && (
+      <div class="grid h-[78%] grid-cols-2 gap-2.5">
+        <div class={`rounded-lg ${soft} relative overflow-hidden`}>
+          <span class="absolute inset-x-2 bottom-2 h-1/2 rounded-sm border-2 border-[var(--sk)]/60"></span>
+          <span class="absolute left-1/2 top-[22%] h-0 w-0 -translate-x-1/2 border-x-[22px] border-b-[16px] border-x-transparent border-b-[var(--sk)]/60"></span>
+        </div>
+        <div class="flex flex-col gap-1.5 rounded-lg border border-[var(--border)] p-2">
+          <span class={`${bar} h-1.5 w-9/12 !bg-[var(--text)]/60`}></span>
+          <span class="h-3 rounded border border-[var(--border-strong)]"></span>
+          <span class="h-3 rounded border border-[var(--border-strong)]"></span>
+          <span class="h-3 rounded border border-[var(--border-strong)]"></span>
+          <span class="mt-auto h-3.5 rounded bg-[var(--sk)]"></span>
+        </div>
+      </div>
+    )}
+
+    {variant === "restaurant" && (
+      <div class="flex h-[78%] flex-col gap-2">
+        <div class={`h-2/5 rounded-lg ${soft} grid place-items-center`}>
+          <span class="h-6 w-6 rounded-full border-2 border-[var(--sk)]/60"></span>
+        </div>
+        <div class="grid flex-1 grid-cols-2 gap-x-3 gap-y-1.5">
+          {[0, 1, 2, 3, 4, 5].map(() => (
+            <span class="flex items-center gap-1">
+              <span class={`${bar} h-1 flex-1`}></span>
+              <span class="w-3 border-t border-dotted border-[var(--border-strong)]"></span>
+              <span class="h-1 w-2.5 rounded-full bg-[var(--sk)]/70"></span>
+            </span>
+          ))}
+        </div>
+      </div>
+    )}
+
+    {variant === "hotel" && (
+      <div class="relative h-[78%]">
+        <div class={`h-3/5 rounded-lg ${soft} relative overflow-hidden`}>
+          <span class="absolute -bottom-3 left-[8%] h-10 w-16 rounded-full bg-[var(--sk)]/35"></span>
+          <span class="absolute -bottom-4 right-[6%] h-12 w-20 rounded-full bg-[var(--sk)]/25"></span>
+          <span class="absolute right-[18%] top-[18%] h-3 w-3 rounded-full bg-[var(--sk)]/55"></span>
+        </div>
+        <div class="absolute inset-x-2 top-[48%] flex items-center gap-1.5 rounded-lg border border-[var(--border-strong)] bg-[var(--surface)] p-1.5 shadow-md">
+          <span class="h-3 flex-1 rounded border border-[var(--border-strong)]"></span>
+          <span class="h-3 flex-1 rounded border border-[var(--border-strong)]"></span>
+          <span class="h-3 w-8 rounded bg-[var(--sk)]"></span>
+        </div>
+        <div class="absolute inset-x-0 bottom-0 flex gap-1.5">
+          <span class={`h-4 flex-1 rounded ${soft}`}></span><span class={`h-4 flex-1 rounded ${soft}`}></span><span class={`h-4 flex-1 rounded ${soft}`}></span>
+        </div>
+      </div>
+    )}
+
+    {variant === "retail" && (
+      <div class="grid h-[78%] grid-cols-3 gap-2">
+        {[0, 1, 2, 3, 4, 5].map((i) => (
+          <div class="flex flex-col gap-1">
+            <span class={`flex-1 rounded-md ${soft} relative`}>
+              {i === 0 && <span class="absolute right-1 top-1 h-1.5 w-3 rounded-full bg-[var(--sk)]"></span>}
+            </span>
+            <span class={`${bar} h-1 w-10/12`}></span>
+            <span class="h-1 w-5 rounded-full bg-[var(--sk)]/70"></span>
+          </div>
+        ))}
+      </div>
+    )}
+
+    {variant === "local" && (
+      <div class="grid h-[78%] grid-cols-5 gap-2.5">
+        <div class={`col-span-3 rounded-lg ${soft} relative overflow-hidden`}>
+          <span class="absolute left-0 top-1/3 h-px w-full bg-[var(--sk)]/30"></span>
+          <span class="absolute left-1/3 top-0 h-full w-px bg-[var(--sk)]/30"></span>
+          <span class="absolute left-[62%] top-0 h-full w-px rotate-12 bg-[var(--sk)]/30"></span>
+          <span class="absolute left-[44%] top-[34%] h-4 w-4 -rotate-45 rounded-full rounded-bl-none bg-[var(--sk)]"></span>
+        </div>
+        <div class="col-span-2 flex flex-col justify-center gap-1.5">
+          <span class={`${bar} h-1.5 w-full !bg-[var(--text)]/60`}></span>
+          <span class={`${bar} h-1 w-10/12`}></span>
+          <span class={`${bar} h-1 w-8/12`}></span>
+          <span class="mt-1 h-3.5 rounded bg-[var(--sk)]"></span>
+          <span class="h-3.5 rounded border border-[var(--sk)]/60"></span>
+        </div>
+      </div>
+    )}
+
+    {variant === "publisher" && (
+      <div class="grid h-[78%] grid-cols-3 gap-2.5">
+        <div class="col-span-2 flex flex-col gap-1.5">
+          <span class={`h-2/5 rounded-lg ${soft}`}></span>
+          <span class={`${bar} h-2 w-11/12 !bg-[var(--text)]/70`}></span>
+          <span class={`${bar} h-1 w-full`}></span>
+          <span class={`${bar} h-1 w-full`}></span>
+          <span class={`${bar} h-1 w-7/12`}></span>
+        </div>
+        <div class="flex flex-col gap-2 border-l border-[var(--border)] pl-2">
+          {[0, 1, 2].map(() => (
+            <span class="flex flex-col gap-1">
+              <span class="h-1 w-4 rounded-full bg-[var(--sk)]/70"></span>
+              <span class={`${bar} h-1 w-full`}></span>
+              <span class={`${bar} h-1 w-9/12`}></span>
+            </span>
+          ))}
+        </div>
+      </div>
+    )}
+
+    {variant === "specialized" && (
+      <div class="grid h-[78%] grid-cols-2 gap-2.5">
+        <div class="flex flex-col gap-2 rounded-lg border border-[var(--border)] p-2">
+          <span class={`${bar} h-1.5 w-8/12 !bg-[var(--text)]/60`}></span>
+          {[70, 40, 85].map((w) => (
+            <span class="relative h-1 rounded-full bg-[var(--border-strong)]">
+              <span class="absolute inset-y-0 left-0 rounded-full bg-[var(--sk)]/70" style={`width:${w}%`}></span>
+              <span class="absolute top-1/2 h-2.5 w-2.5 -translate-x-1/2 -translate-y-1/2 rounded-full border-2 border-[var(--sk)] bg-[var(--surface)]" style={`left:${w}%`}></span>
+            </span>
+          ))}
+        </div>
+        <div class={`rounded-lg ${soft} flex flex-col items-center justify-center gap-1.5`}>
+          <span class="h-3 w-12 rounded bg-[var(--sk)]/70"></span>
+          <span class={`${bar} h-1 w-10`}></span>
+          <span class="mt-1 flex items-end gap-1">
+            <span class="h-3 w-1.5 rounded-sm bg-[var(--sk)]/40"></span>
+            <span class="h-5 w-1.5 rounded-sm bg-[var(--sk)]/55"></span>
+            <span class="h-4 w-1.5 rounded-sm bg-[var(--sk)]/40"></span>
+            <span class="h-6 w-1.5 rounded-sm bg-[var(--sk)]/70"></span>
+          </span>
+        </div>
+      </div>
+    )}
+  </div>
+</Frame>

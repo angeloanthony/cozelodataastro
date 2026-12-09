@@ -27,6 +27,10 @@ export const CONTENT_PAGES: ContentPage[] = [
   { key: "faq", slug: "faq" },
   { key: "services", slug: "services" },
   { key: "portfolio", slug: "portfolio" },
+  // Growth-service pages (2026-12 repositioning). Key = slug.
+  { key: "website-development", slug: "website-development" },
+  { key: "search-ai-visibility", slug: "search-ai-visibility" },
+  { key: "website-monetization", slug: "website-monetization" },
   { key: "payment", slug: "payment" },
   { key: "privacy", slug: "privacy" },
   { key: "terms", slug: "terms" },

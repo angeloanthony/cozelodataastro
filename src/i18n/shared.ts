@@ -89,6 +89,10 @@ export interface SharedContent {
     approach: string;
     faq: string;
     government: string;
+    /** Labels for the three growth-service pages (2026-12), linked from the Services column. */
+    webDev: string;
+    searchAi: string;
+    monetization: string;
     payment: string;
     privacy: string;
     terms: string;

@@ -8,7 +8,7 @@
     "eyebrow": "Domande e Risposte",
     "title": "Tutto quello che vuoi davvero chiedere.",
     "lead": "Risposte dirette su prezzi, tempistiche, proprietà, SEO, hosting, manutenzione, AI, video e marketing — prima ancora di parlarci al telefono.",
-    "summary": "Le domande più comuni su come lavorare con Cozelos Data: i progetti di sito web su misura partono da {websiteStartingPrice} con una Discovery Session da {discoverySessionPrice} accreditata sulla realizzazione; la maggior parte dei siti viene lanciata in {websiteTimelineWeeks} settimane; i clienti possiedono dominio, codice e contenuti al 100%; la SEO migliora tipicamente i posizionamenti entro {seoTimeframeDays} giorni; e i piani di crescita mensili partono da {maintenancePrice}/mese."
+    "summary": "Le domande più comuni su come lavorare con Cozelos Data: i progetti di sito web su misura partono da {websiteStartingPrice} con una Discovery Session da {discoverySessionPrice} accreditata sulla realizzazione; la maggior parte dei siti viene lanciata in {websiteTimelineWeeks} settimane; i clienti possiedono dominio, codice e contenuti al 100%; la SEO è integrata in ogni sito, senza garanzie di posizionamento; e i piani di crescita mensili partono da {maintenancePrice}/mese. Cozelos.com, la nostra piattaforma separata di SEO e ottimizzazione dei siti web, è un abbonamento da {platformPrice} al mese e non include né l’hosting né lo sviluppo."
   },
   "categoriesNavLabel": "Categorie delle FAQ",
   "categories": {
@@ -39,11 +39,11 @@
     },
     "google-ranking": {
       "q": "Il mio nuovo sito web si posizionerà davvero su Google?",
-      "a": "Ogni sito web che realizziamo ha la SEO integrata fin dal primo giorno — dati strutturati, architettura pulita, tempi di caricamento rapidi, sitemap e ottimizzazione locale. La maggior parte dei clienti vede un miglioramento significativo dei posizionamenti entro {seoTimeframeDays} giorni, e i risultati si accumulano man mano che contenuti e autorevolezza crescono."
+      "a": "Nessuno può garantire un posizionamento, perché a decidere è il motore di ricerca. Ciò che controlliamo sono le fondamenta: ogni sito web che realizziamo ha la SEO integrata fin dal primo giorno — dati strutturati, architettura pulita, tempi di caricamento rapidi, sitemap e ottimizzazione locale. I tempi dei risultati dipendono dal tuo mercato, dalla concorrenza e dai tuoi contenuti."
     },
     "hidden-fees": {
       "q": "Ci sono costi nascosti o fatture a sorpresa?",
-      "a": "No. Il preventivo del tuo progetto è fisso e approvato per iscritto prima dell'inizio dei lavori, quindi il prezzo non cambia mai a lavori in corso. L'unico costo continuativo è un piano mensile facoltativo, e anche quella tariffa è bloccata — nessuna nota in calce con 'a partire da' e nessuna sorpresa."
+      "a": "No. Il preventivo del tuo progetto è fisso e approvato per iscritto prima dell’inizio dei lavori, quindi il prezzo non cambia a metà progetto. Gli unici costi ricorrenti sono facoltativi: un piano mensile, anch’esso a tariffa bloccata, e l’abbonamento SEO separato a Cozelos.com da {platformPrice} al mese. Niente note «a partire da» e niente sorprese."
     },
     "custom-vs-template-cost": {
       "q": "Perché un sito web su misura costa più di un template?",
@@ -59,15 +59,19 @@
     },
     "seo-timeframe": {
       "q": "Quanto tempo serve perché la SEO funzioni?",
-      "a": "La SEO mostra tipicamente un movimento significativo entro {seoTimeframeDays} giorni, con risultati più solidi che si costruiscono in 6–12 mesi. Le correzioni tecniche e l'ottimizzazione locale possono migliorare i posizionamenti nel giro di settimane, mentre le keyword più competitive richiedono più tempo. A differenza degli annunci a pagamento, la visibilità che guadagni continua a lavorare senza un costo per clic continuativo."
+      "a": "Dipende, e non promettiamo una data. Le correzioni tecniche e l'ottimizzazione locale sono di solito le prime cose che i motori di ricerca recepiscono, mentre le keyword più competitive richiedono più tempo e dipendono dal tuo mercato e dai tuoi contenuti. La SEO è un lavoro continuativo e, a differenza degli annunci a pagamento, la visibilità che guadagni non comporta un costo per clic."
     },
     "local-seo": {
       "q": "Cos'è la SEO locale e mi serve?",
       "a": "La SEO locale aiuta la tua attività a comparire quando i clienti nelle vicinanze cercano ciò che offri — su Google Maps, nel local pack e nei risultati 'vicino a me'. Se servi un'area specifica, ti serve. Ottimizziamo il tuo Google Business Profile, le citazioni locali e le pagine di località per intercettare quella domanda."
     },
+    "cozelos-platform": {
+      "q": "Che cos’è Cozelos.com? È la stessa cosa di Cozelos Data?",
+      "a": "No. Cozelos Data realizza siti web su misura, quotati per progetto. Cozelos.com è la nostra piattaforma separata di SEO e ottimizzazione dei siti web: un abbonamento da {platformPrice} al mese per ottimizzare e aggiornare un sito web mese dopo mese. Non include l’hosting né lo sviluppo, e si può usare anche con un sito web realizzato o ospitato altrove, purché soddisfi i requisiti di integrazione della piattaforma."
+    },
     "hosting-provided": {
       "q": "Fornite l'hosting del sito web?",
-      "a": "Sì. Ospitiamo su un'infrastruttura veloce, sicura e di livello enterprise, con SSL, backup quotidiani e monitoraggio dell'uptime inclusi nei nostri piani mensili. Poiché i nostri siti sono costruiti come pagine statiche leggere, si caricano quasi istantaneamente e restano online in modo affidabile — e l'account di hosting resta sempre tuo."
+      "a": "Sì, se lo desideri. Puoi ospitare il tuo sito web presso il tuo provider di hosting, oppure affidarne l’hosting a Cozelos Data: hosting, SSL, backup giornalieri e monitoraggio dell’uptime sono inclusi nei nostri piani mensili. L’hosting non fa parte dell’abbonamento a Cozelos.com da {platformPrice} al mese, che è la nostra piattaforma SEO separata."
     },
     "website-security": {
       "q": "Il mio sito web è al sicuro dagli hacker?",

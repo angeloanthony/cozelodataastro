@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "SEO, AI Visibility & Voice Search Optimization",
+    "description": "Help search engines, AI assistants and voice search find and understand your business: technical SEO, structured data and answer-ready content from Cozelos Data."
+  },
+  "breadcrumb": "Search & AI Visibility",
+  "service": {
+    "name": "SEO, AI Search Visibility and Voice Search Optimization",
+    "summary": "Technical SEO, structured data and answer-ready content that help search engines, AI-powered discovery systems and voice assistants find and understand a business."
+  },
+  "hero": {
+    "eyebrow": "Search & AI visibility",
+    "title": "Help search engines, AI assistants and voice search understand your business.",
+    "lead": "People find businesses in more ways than they used to. They search, they ask an AI assistant, and they speak to a phone or a speaker. We prepare your website for all three.",
+    "summary": "Cozelos Data provides search engine optimization, AI search visibility and voice search optimization. We improve how clearly search and AI systems can find, read and interpret a business's website. We do not guarantee rankings, citations or recommendations. Ongoing optimization is available through Cozelos.com, our separate SEO platform, for {platformPrice} a month.",
+    "artAlt": "Illustrative search visibility dashboard with panels for search impressions, organic traffic, keyword visibility, technical health and content. It contains no real data.",
+    "artLabels": {
+      "impressions": "Search impressions",
+      "traffic": "Organic traffic",
+      "keywords": "Keyword visibility",
+      "health": "Technical health",
+      "content": "Content optimization",
+      "sample": "Illustrative layout only. Not client data."
+    }
+  },
+  "sections": [
+    {
+      "eyebrow": "Search engine optimization",
+      "title": "The foundation: being found on Google and Bing.",
+      "lead": "Traditional search still sends most businesses their most valuable visitors. Good SEO is a set of specific, checkable pieces of work.",
+      "items": [
+        { "icon": "search", "title": "Keyword research and search intent", "body": "Understanding the words your customers use and what they are trying to do when they search." },
+        { "icon": "layers", "title": "Site architecture and internal linking", "body": "Organizing pages so people and search engines can follow how your services relate." },
+        { "icon": "code", "title": "Technical SEO", "body": "Crawlability, indexing, sitemap management and page performance." },
+        { "icon": "doc", "title": "Metadata and structured data", "body": "Accurate titles, descriptions and Schema.org markup that describe each page." },
+        { "icon": "pen", "title": "Content optimization", "body": "Useful, well-written pages that answer the question a visitor arrived with." },
+        { "icon": "pin", "title": "Local SEO", "body": "Consistent business details for customers searching in your area." }
+      ]
+    },
+    {
+      "eyebrow": "AI search visibility",
+      "title": "When customers ask an AI instead of typing a search.",
+      "lead": "More people now ask questions in ChatGPT, Google Gemini, Microsoft Copilot, Grok, Perplexity and similar tools. Those systems rely on information they can find and interpret. We make yours clear.",
+      "points": [
+        "Clear and structured information",
+        "A consistent business identity across your website",
+        "Relevant, authoritative content",
+        "Schema.org structured data",
+        "Well-organized pages with descriptive headings",
+        "Answer-oriented content",
+        "Crawlable pages and resources",
+        "Accurate business information",
+        "Clear relationships between products, services and locations"
+      ],
+      "note": "No one can make an AI system recommend or cite a particular business, and we do not promise that. Our work improves the quality and accessibility of the information those systems can discover."
+    },
+    {
+      "eyebrow": "Voice search optimization",
+      "title": "Ready for the questions people ask out loud.",
+      "lead": "Voice searches through Apple Siri, Amazon Alexa, Google Assistant and other voice-enabled tools are usually full questions in everyday language. Your website should answer them plainly.",
+      "items": [
+        { "icon": "chat", "title": "Conversational keyword research", "body": "Finding the natural questions customers ask about businesses like yours." },
+        { "icon": "doc", "title": "Question-based content", "body": "Short, direct answers written the way people speak." },
+        { "icon": "pin", "title": "Local business information", "body": "Hours, location and service area that are accurate and easy to read." },
+        { "icon": "code", "title": "Structured data", "body": "Markup that labels your business details for machines." },
+        { "icon": "browser", "title": "Mobile-friendly performance", "body": "Pages that load and work well on the phones most voice searches come from." },
+        { "icon": "phone", "title": "Accurate contact information", "body": "One correct phone number, address and email everywhere." }
+      ],
+      "note": "Placement in voice assistant answers cannot be guaranteed."
+    }
+  ],
+  "callout": {
+    "eyebrow": "The SEO machine",
+    "title": "Your Website Should Never Stop Improving.",
+    "body": "Launching a website is only the beginning. Cozelos.com is our separate SEO and website optimization platform. Businesses subscribe to optimize and update their websites month after month, working toward better visibility in search engines, AI discovery tools and voice search. What it can do for a particular website depends on the platform's actual capabilities.",
+    "note": "Cozelos Data builds websites. Cozelos.com is a separate subscription product with its own terms. It does not include website hosting or development, and you do not need a Cozelos Data website to use it: a website built or hosted elsewhere can subscribe, provided it meets the platform's integration requirements. Ask us what the platform currently supports.",
+    "priceLabel": "Cozelos.com subscription",
+    "price": "{platformPrice}",
+    "perMonth": "month",
+    "priceNote": "SEO subscription only. Hosting and development are separate.",
+    "cta": "Ask About the Cozelos.com Subscription",
+    "ctaLive": "Visit Cozelos.com"
+  },
+  "qa": {
+    "eyebrow": "Common questions",
+    "title": "What to expect from search and AI visibility work.",
+    "items": [
+      { "q": "Can you guarantee a first-page ranking on Google?", "a": "No, and no honest provider can. Rankings are decided by the search engine. We do the work that supports them: technical health, clear structure, accurate metadata and useful content." },
+      { "q": "What is AI search visibility?", "a": "It is how easily AI-powered tools such as ChatGPT, Gemini, Copilot, Grok and Perplexity can find and correctly understand your business. It depends on clear, structured, consistent and crawlable information on your website." },
+      { "q": "How is voice search different from regular search?", "a": "Voice searches are usually spoken as complete questions, often from a phone and often about something nearby. Websites that answer those questions directly and keep their business details accurate are easier for voice systems to use." },
+      { "q": "What is the difference between Cozelos Data and Cozelos.com?", "a": "Cozelos Data designs and develops websites, priced per project. Cozelos.com is our separate SEO and website optimization platform, offered as a {platformPrice} monthly subscription. Neither one includes the other, and hosting is not part of the subscription." },
+      { "q": "Can I use Cozelos.com if my website is hosted or was built somewhere else?", "a": "Yes, provided your website is compatible with the platform's integration requirements. You do not need to host with us or have a website built by Cozelos Data. Contact us to confirm compatibility for your website." }
+    ]
+  },
+  "related": {
+    "title": "Related services",
+    "links": [
+      { "href": "/website-development/", "title": "Custom website development", "body": "A fast, well-structured website is the starting point for everything on this page." },
+      { "href": "/website-monetization/", "title": "Website monetization", "body": "Turn relevant traffic into another potential source of revenue." },
+      { "href": "/services/#seo", "title": "SEO as an ongoing service", "body": "See how our SEO service works month to month." }
+    ]
+  },
+  "cta": {
+    "title": "Find out how discoverable your business is today.",
+    "body": "Send us your website address. We will look at how search engines and AI systems are likely to read it and tell you what we would improve first.",
+    "primaryLabel": "Request a Visibility Review",
+    "secondaryLabel": "See the Work"
+  }
+}

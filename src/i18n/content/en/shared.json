@@ -1,6 +1,6 @@
 {
-  "schemaDescription": "Premium digital agency in Vernal, Utah. Custom websites, SEO, video production, advertising, branding, and business automation built to grow local and government businesses.",
-  "slogan": "Making Businesses Stronger. Making Life Better.",
+  "schemaDescription": "Custom website development and digital growth company in Vernal, Utah. Custom-coded websites, website hosting, SEO, AI search visibility, voice search optimization and affiliate marketing integration.",
+  "slogan": "Making Businesses Stronger and Life Better",
   "services": {
     "website-design": { "title": "Website Design & Development", "short": "Custom, cinematic websites engineered to convert." },
     "video-production": { "title": "Video Production", "short": "Cinematic video that elevates your brand on every platform." },
@@ -13,10 +13,10 @@
     "hours": "Mon–Fri · {opens} – {closes} {timezone}"
   },
   "footer": {
-    "brandHeadline": "We Build Digital Assets That Grow Businesses.",
-    "tagline": "Making Businesses Stronger. Making Life Better.",
+    "brandHeadline": "Build. Discover. Grow.",
+    "tagline": "Making Businesses Stronger and Life Better",
     "locality": "Vernal, Utah • Serving clients nationwide.",
-    "description": "We build digital assets that grow businesses — design, SEO, marketing, video, and automation, engineered to make businesses stronger and life better. Premium digital agency in Vernal, Utah.",
+    "description": "Custom website development, website hosting, search and AI visibility, and website monetization — built to make businesses stronger and life better. Based in Vernal, Utah.",
     "review": "Leave a Review",
     "about": "About",
     "ellen": "Ellen Cozelos",
@@ -24,6 +24,9 @@
     "approach": "Our Approach",
     "faq": "FAQ",
     "government": "Government",
+    "webDev": "Custom Website Development",
+    "searchAi": "Search & AI Visibility",
+    "monetization": "Website Monetization",
     "payment": "Pay Invoice",
     "privacy": "Privacy",
     "terms": "Terms",

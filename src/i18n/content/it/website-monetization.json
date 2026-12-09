@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "title": "Monetizzazione del sito web e marketing di affiliazione",
+    "description": "Consigli di affiliazione pertinenti sul tuo sito: pagine prodotto, confronti, guide all'acquisto e informative chiare, da Cozelos Data. Nessun guadagno è garantito."
+  },
+  "breadcrumb": "Monetizzazione del sito web",
+  "service": {
+    "name": "Integrazione del marketing di affiliazione e monetizzazione del sito web",
+    "summary": "Progettazione e sviluppo di contenuti di affiliazione per siti web aziendali: pagine di consigli sui prodotti, layout di confronto, guide all'acquisto, strutture di link e informative."
+  },
+  "hero": {
+    "eyebrow": "Monetizzazione del sito web",
+    "title": "Dai al tuo sito web un altro modo per generare entrate.",
+    "lead": "Se il tuo pubblico si fida dei tuoi consigli, partnership di affiliazione pertinenti possono diventare un'ulteriore opportunità di ricavo. Realizziamo le pagine, i link e le informative che servono a farlo funzionare come si deve.",
+    "summary": "Cozelos Data aiuta le aziende a integrare il marketing di affiliazione nei propri siti web: pagine di consigli sui prodotti, layout di confronto, guide all'acquisto e pratiche di informativa. La partecipazione dipende dall'approvazione e dai termini di ciascun programma di affiliazione, e le commissioni non sono mai garantite.",
+    "artAlt": "Illustrazione di una pagina di consigli sui prodotti con una scelta in evidenza, una tabella di confronto e un'informativa di affiliazione ben visibile.",
+    "artLabels": {
+      "pick": "La nostra scelta",
+      "compare": "Confronta",
+      "view": "Vedi il prodotto"
+    }
+  },
+  "sections": [
+    {
+      "eyebrow": "Il marketing di affiliazione, in breve",
+      "title": "Come funziona il marketing di affiliazione.",
+      "lead": "L'idea è semplice, ed è la stessa per una piccola attività locale e per un grande editore.",
+      "items": [
+        { "icon": "star", "title": "Tu consigli", "body": "Il tuo sito web consiglia un prodotto o un servizio di un'altra azienda, pertinente per il tuo pubblico." },
+        { "icon": "link", "title": "Un visitatore segue il tuo link", "body": "Il link identifica il tuo sito web presso il programma di affiliazione." },
+        { "icon": "tag", "title": "Potresti ricevere una commissione", "body": "Se il visitatore completa un acquisto o un'azione idonei, il programma può riconoscere una commissione secondo i propri termini." }
+      ]
+    },
+    {
+      "eyebrow": "Dove sono le opportunità",
+      "title": "Esempi di programmi e contenuti di affiliazione.",
+      "lead": "I partner giusti dipendono dalla tua attività e dal tuo pubblico. Questi sono punti di partenza comuni.",
+      "items": [
+        { "icon": "card", "title": "Amazon Associates", "body": "Prodotti pertinenti, consigli sui prodotti, pagine di confronto, pagine di risorse, guide all'acquisto e articoli dedicati ai prodotti." },
+        { "icon": "tag", "title": "Opportunità di affiliazione con Temu", "body": "Prodotti pertinenti, consigli promozionali, pagine per scoprire i prodotti e link di referral idonei." },
+        { "icon": "globe", "title": "Altri partner", "body": "Aziende di software, servizi per le imprese, società di hosting, servizi di viaggio, negozi, fornitori specifici di settore e marketplace online." }
+      ],
+      "note": "Non tutte le aziende offrono un programma di affiliazione in ogni paese o per ogni attività. La partecipazione dipende dai requisiti di idoneità, dall'approvazione, dai termini e dalla disponibilità geografica di ciascun programma. Cozelos Data non è affiliata a queste aziende e non può approvare una candidatura per loro conto."
+    },
+    {
+      "eyebrow": "Cosa offriamo",
+      "title": "Contenuti di affiliazione che hanno senso sul tuo sito web.",
+      "lead": "I contenuti di affiliazione dovrebbero essere una parte utile del tuo sito web, mai un muro di pubblicità. Li progettiamo perché si adattino al tuo brand e al tuo pubblico.",
+      "points": [
+        "Individuazione di opportunità di affiliazione pertinenti",
+        "Struttura delle pagine di consigli sui prodotti",
+        "Integrazione dei link di affiliazione",
+        "Creazione di layout di confronto tra prodotti",
+        "Realizzazione di guide all'acquisto",
+        "Sviluppo di contenuti su prodotti e servizi",
+        "Progettazione di schede prodotto pulite",
+        "Inserimento di inviti all'azione appropriati",
+        "Organizzazione dei contenuti di affiliazione",
+        "Strutture di link adatte al tracciamento",
+        "Creazione di landing page di affiliazione dedicate"
+      ]
+    }
+  ],
+  "disclosure": {
+    "eyebrow": "Trasparenza",
+    "title": "L'informativa viene prima di tutto.",
+    "body": "I siti web che usano link di affiliazione devono dirlo ai visitatori. Collochiamo un'informativa chiara dove le persone possono ragionevolmente vederla, in linea con i requisiti che si applicano a te e a ciascun programma.",
+    "label": "Esempio di informativa",
+    "text": "Alcuni link presenti su questo sito web potrebbero essere link di affiliazione. Se effettui un acquisto tramite questi link, potremmo ricevere una commissione senza alcun costo aggiuntivo per te.",
+    "cautions": [
+      "Le commissioni non sono garantite.",
+      "Aggiungere link di affiliazione non produce automaticamente un guadagno.",
+      "I risultati dipendono dalla pertinenza per il pubblico, dal traffico, dalle conversioni, dalla scelta dei prodotti, dalle strutture delle commissioni e dai termini dei programmi."
+    ]
+  },
+  "qa": {
+    "eyebrow": "Domande frequenti",
+    "title": "Prima di aggiungere link di affiliazione.",
+    "items": [
+      { "q": "Che cos'è il marketing di affiliazione?", "a": "Si parla di marketing di affiliazione quando un sito web consiglia un prodotto o un servizio di un'altra azienda e può ricevere una commissione se un visitatore segue il suo link e completa un acquisto o un'azione idonei. È il programma di affiliazione a stabilire regole e percentuali." },
+      { "q": "I link di affiliazione faranno guadagnare la mia attività?", "a": "Possono, ma nulla è garantito. I guadagni dipendono da quanto i prodotti sono pertinenti per il tuo pubblico, da quanto traffico hai, da quanti visitatori acquistano e dai termini di ciascun programma." },
+      { "q": "Qualsiasi attività può aderire ad Amazon Associates o al programma di affiliazione di Temu?", "a": "Ogni programma ha le proprie regole di idoneità, la propria procedura di approvazione e la propria disponibilità per paese. Noi possiamo preparare il tuo sito web e i tuoi contenuti, ma è il programma a decidere se accettarti." },
+      { "q": "Devo dichiarare i link di affiliazione?", "a": "Sì. I visitatori devono essere informati chiaramente che potresti ricevere una commissione. Inseriamo l'informativa nella pagina in modo che sia facile da vedere." }
+    ]
+  },
+  "related": {
+    "title": "Servizi correlati",
+    "links": [
+      { "href": "/search-ai-visibility/", "title": "Visibilità nella ricerca e nell'AI", "body": "I contenuti di affiliazione rendono solo quando le persone giuste riescono a trovarli." },
+      { "href": "/website-development/", "title": "Sviluppo di siti web su misura", "body": "Le pagine di consigli funzionano meglio come parte di un sito web costruito per la tua attività." },
+      { "href": "/pricing/", "title": "Come funzionano i prezzi", "body": "L'integrazione dell'affiliazione viene quotata in base alle tue esigenze." }
+    ]
+  },
+  "cta": {
+    "title": "I contenuti di affiliazione potrebbero fare al caso del tuo sito web?",
+    "body": "Raccontaci della tua attività e del tuo pubblico. Ti daremo un parere onesto sull'opportunità del marketing di affiliazione nel tuo caso e su cosa comporterebbe realizzarlo.",
+    "primaryLabel": "Parliamo di monetizzazione del sito web",
+    "secondaryLabel": "Guarda i lavori"
+  }
+}

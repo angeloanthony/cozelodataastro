@@ -13,6 +13,30 @@
     "videoCaption": "Guarda una panoramica di 90 secondi su come lavoriamo e cosa aspettarti."
   },
   "orientationHtml": "Ogni servizio qui sotto si basa sugli stessi quattro livelli — design, prestazioni, ricerca e strategia — descritti nel <a href=\"/our-approach/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">nostro approccio alla costruzione di asset digitali</a>. Puoi vedere quanto costa ciascuno nella pagina <a href=\"/pricing/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">investimento e piani di crescita mensili</a>, oppure vederli lavorare insieme nelle <a href=\"/portfolio/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">vere realizzazioni per clienti in Utah</a>. Ognuno viene erogato dallo stesso piccolo team, guidato dalla <a href=\"/ellen-cozelos/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">fondatrice Ellen Cozelos</a>.",
+  "growth": {
+    "eyebrow": "Costruisci. Fatti trovare. Cresci.",
+    "title": "Tre modi in cui aiutiamo il tuo sito web a rendere di più.",
+    "items": [
+      {
+        "icon": "code",
+        "href": "/website-development/",
+        "title": "Sviluppo di siti web su misura",
+        "body": "Siti web con codice su misura per la tua attività, ospitati presso il tuo provider o tramite noi."
+      },
+      {
+        "icon": "sparkle",
+        "href": "/search-ai-visibility/",
+        "title": "Visibilità nella ricerca e nell'AI",
+        "body": "SEO, visibilità nella ricerca AI e ottimizzazione per la ricerca vocale, più Cozelos.com, la nostra piattaforma SEO separata, in abbonamento a {platformPrice} al mese."
+      },
+      {
+        "icon": "tag",
+        "href": "/website-monetization/",
+        "title": "Monetizzazione del sito web",
+        "body": "Integrazione del marketing di affiliazione per le aziende che vogliono un'ulteriore potenziale fonte di ricavi."
+      }
+    ]
+  },
   "sectionLabels": {
     "problem": "Il problema",
     "solution": "La soluzione",
@@ -110,7 +134,7 @@
     "seo": {
       "problem": "Un sito web bellissimo è invisibile se non si posiziona. La maggior parte dei siti non viene mai indicizzata correttamente, non è mai strutturata per la ricerca AI e non compare mai quando i clienti locali nello Uintah Basin cercano ciò che vendi.",
       "why": "Ingegnerizziamo l'ottimizzazione per i motori di ricerca dalle fondamenta — architettura dei contenuti pillar-and-spoke, schema JSON-LD, SEO locale, ottimizzazione del Google Business Profile e llms.txt, così che Google, ChatGPT e Claude capiscano esattamente cosa offri.",
-      "results": "Un miglioramento significativo dei posizionamenti entro {seoTimeframeDays} giorni, più traffico organico qualificato e un flusso costante di clienti che ti stavano già cercando — senza alcun costo per clic.",
+      "results": "Un sito web tecnicamente solido, che i motori di ricerca possono trovare e comprendere, pensato per ottenere traffico organico qualificato da clienti che ti stavano già cercando — senza alcun costo per clic. Posizionamenti e tempi non possono essere garantiti.",
       "value": "A differenza degli annunci a pagamento, la SEO si accumula nel tempo. Ogni pagina e citazione che guadagni continua a lavorare per anni, costruendo un vantaggio duraturo di visibilità organica che i concorrenti non possono semplicemente superare a suon di budget.",
       "benefits": [
         "Architettura dei contenuti pillar-and-spoke",

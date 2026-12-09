@@ -13,6 +13,15 @@
     "videoCaption": "Watch a 90-second overview of how we work and what you can expect."
   },
   "orientationHtml": "Every service below is built on the same four layers — design, performance, search, and strategy — described in <a href=\"/our-approach/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">our approach to building digital assets</a>. You can see what each one costs on the <a href=\"/pricing/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">investment and monthly growth plans</a> page, or see them working together in <a href=\"/portfolio/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">real Utah client builds</a>. Every one is delivered by the same small team, led by <a href=\"/ellen-cozelos/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">founder Ellen Cozelos</a>.",
+  "growth": {
+    "eyebrow": "Build. Discover. Grow.",
+    "title": "Three ways we help your website work harder.",
+    "items": [
+      { "icon": "code", "href": "/website-development/", "title": "Custom website development", "body": "Custom-coded websites built around your business, hosted with your own provider or through us." },
+      { "icon": "sparkle", "href": "/search-ai-visibility/", "title": "Search & AI visibility", "body": "SEO, AI search visibility and voice search optimization, plus Cozelos.com, our separate SEO platform, as a {platformPrice} monthly subscription." },
+      { "icon": "tag", "href": "/website-monetization/", "title": "Website monetization", "body": "Affiliate marketing integration for businesses that want another potential revenue stream." }
+    ]
+  },
   "sectionLabels": {
     "problem": "The problem",
     "solution": "The solution",
@@ -110,7 +119,7 @@
     "seo": {
       "problem": "A beautiful website is invisible if it doesn't rank. Most sites are never indexed properly, never structured for AI search, and never appear when local customers in the Uintah Basin search for what you sell.",
       "why": "We engineer search engine optimization from the ground up — pillar-and-spoke content architecture, JSON-LD schema, local SEO, Google Business Profile tuning, and llms.txt so Google, ChatGPT, and Claude all understand exactly what you offer.",
-      "results": "Meaningful ranking improvement within {seoTimeframeDays} days, more qualified organic traffic, and a steady stream of customers who were already searching for you — at no cost per click.",
+      "results": "A technically sound website that search engines can find and understand, built to earn qualified organic traffic from customers who were already searching for you — at no cost per click. Rankings and timelines cannot be guaranteed.",
       "value": "Unlike paid ads, SEO compounds. Every page and citation you earn keeps working for years, building a durable moat of organic visibility that competitors can't simply outspend.",
       "benefits": [
         "Pillar & spoke content architecture",

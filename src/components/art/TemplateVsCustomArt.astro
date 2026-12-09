@@ -1,0 +1,67 @@
+---
+/**
+ * TemplateVsCustomArt — two wireframes side by side: a generic stack of
+ * identical prebuilt blocks, and a layout composed for one business. Shows the
+ * difference in approach; it does not name or criticize any platform.
+ * Pure HTML/CSS. Labels are real localized text.
+ */
+import Frame from "./Frame.astro";
+
+interface Props { templateLabel: string; customLabel: string; class?: string }
+const { templateLabel, customLabel, class: className = "" } = Astro.props;
+const grey = "rounded-md bg-[var(--border-strong)]/60";
+---
+<div class:list={["grid grid-cols-2 items-end gap-4 sm:gap-6", className]}>
+  <figure>
+    <Frame class="opacity-80 !shadow-md">
+      <div class="aspect-[4/5] space-y-2 p-3" aria-hidden="true">
+        <div class={`${grey} h-[22%]`}></div>
+        <div class="grid h-[20%] grid-cols-3 gap-2">
+          <div class={grey}></div><div class={grey}></div><div class={grey}></div>
+        </div>
+        <div class="grid h-[20%] grid-cols-3 gap-2">
+          <div class={grey}></div><div class={grey}></div><div class={grey}></div>
+        </div>
+        <div class={`${grey} h-[14%]`}></div>
+        <div class="grid h-[10%] grid-cols-3 gap-2">
+          <div class={grey}></div><div class={grey}></div><div class={grey}></div>
+        </div>
+      </div>
+    </Frame>
+    <figcaption class="mt-3 text-center text-xs font-semibold uppercase tracking-[0.14em] text-[var(--text-subtle)]">{templateLabel}</figcaption>
+  </figure>
+
+  <figure class="sm:-translate-y-4">
+    <Frame class="ring-2 ring-[var(--color-brand)]/40">
+      <div class="aspect-[4/5] p-3" aria-hidden="true">
+        <div class="relative h-[34%] overflow-hidden rounded-md" style="background: linear-gradient(135deg, color-mix(in srgb, var(--color-brand-500) 60%, transparent), rgba(249,115,22,.4));">
+          <span class="absolute left-2.5 top-2.5 h-2 w-3/5 rounded-full bg-white/90"></span>
+          <span class="absolute left-2.5 top-6 h-2 w-2/5 rounded-full bg-white/90"></span>
+          <span class="absolute bottom-2.5 left-2.5 h-3.5 w-12 rounded-full bg-white"></span>
+        </div>
+        <div class="mt-2 grid h-[26%] grid-cols-5 gap-2">
+          <div class="col-span-3 flex flex-col justify-center gap-1.5 rounded-md border border-[var(--border)] p-2">
+            <span class="h-1.5 w-10/12 rounded-full bg-[var(--text)]/60"></span>
+            <span class="h-1 w-full rounded-full bg-[var(--border-strong)]"></span>
+            <span class="h-1 w-8/12 rounded-full bg-[var(--border-strong)]"></span>
+          </div>
+          <div class="col-span-2 flex items-end justify-center gap-1 rounded-md bg-[var(--color-brand)]/10 p-2">
+            <span class="h-2/5 w-2 rounded-sm bg-[var(--color-brand)]/50"></span>
+            <span class="h-3/5 w-2 rounded-sm bg-[var(--color-brand)]/65"></span>
+            <span class="h-4/5 w-2 rounded-sm bg-[var(--color-brand)]/80"></span>
+          </div>
+        </div>
+        <div class="mt-2 flex h-[18%] items-center gap-2 rounded-md border border-dashed border-[var(--color-brand)]/50 px-2">
+          <span class="h-3 flex-1 rounded border border-[var(--border-strong)]"></span>
+          <span class="h-3 flex-1 rounded border border-[var(--border-strong)]"></span>
+          <span class="h-3 w-9 rounded bg-[var(--color-brand)]"></span>
+        </div>
+        <div class="mt-2 grid h-[12%] grid-cols-2 gap-2">
+          <div class="rounded-md bg-[var(--surface-3)]"></div>
+          <div class="rounded-md bg-[var(--surface-3)]"></div>
+        </div>
+      </div>
+    </Frame>
+    <figcaption class="mt-3 text-center text-xs font-semibold uppercase tracking-[0.14em] text-[var(--color-brand)] dark:text-[var(--color-brand-400)]">{customLabel}</figcaption>
+  </figure>
+</div>

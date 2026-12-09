@@ -40,7 +40,11 @@ function resolvePricingContent(content: any) {
   return {
     ...content,
     meta: { ...content.meta, description: interp(content.meta.description, commercialFacts) },
-    hero: { ...content.hero, summary: interp(content.hero.summary, commercialFacts) },
+    hero: {
+      ...content.hero,
+      lead: interp(content.hero.lead, commercialFacts),
+      summary: interp(content.hero.summary, commercialFacts),
+    },
     discovery: { ...content.discovery, price: interp(content.discovery.price, commercialFacts) },
     tiers: content.tiers.map((t: any) => ({ ...t, price: interp(t.price, commercialFacts) })),
     plans: content.plans.map((p: any) => ({ ...p, price: interp(p.price, commercialFacts) })),
@@ -137,6 +141,25 @@ const offerSchema = {
   />
 
   <!-- Pricing philosophy -->
+  <!-- How pricing works: the six offerings, each priced on its own (2026-12).
+       The only figure here is commercialFacts.platformPrice, the Cozelos.com
+       subscription. Hosting carries no price. -->
+  <Section eyebrow={c.overview.eyebrow} title={c.overview.title} lead={interp(c.overview.lead, commercialFacts)} class="!pb-6">
+    <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-3">
+      {c.overview.items.map((o: any, i: number) => (
+        <li class="reveal" data-delay={(i % 3) * 60}>
+          <a href={o.href} class="group flex h-full flex-col rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7 transition-[border-color,transform] duration-300 hover:-translate-y-1 hover:border-[var(--color-brand)]/40">
+            <span class="grid h-11 w-11 place-items-center rounded-xl bg-[var(--color-brand)]/10 text-[var(--color-brand)] dark:text-[var(--color-brand-400)]"><Icon name={o.icon} size={21} /></span>
+            <h3 class="mt-5 font-display text-lg font-bold tracking-tight">{o.title}</h3>
+            <p class="mt-1 text-sm font-semibold text-[var(--color-brand)] dark:text-[var(--color-brand-400)]">{interp(o.price, commercialFacts)}</p>
+            <p class="mt-3 text-sm leading-relaxed text-[var(--text-muted)]">{interp(o.body, commercialFacts)}</p>
+          </a>
+        </li>
+      ))}
+    </ul>
+    <p class="reveal mt-6 max-w-3xl text-sm leading-relaxed text-[var(--text-subtle)]">{interp(c.overview.note, commercialFacts)}</p>
+  </Section>
+
   <Section class="!pb-8">
     <div class="reveal mx-auto max-w-3xl text-center">
       <p class="font-display text-xl font-semibold leading-relaxed tracking-tight text-[var(--text)] sm:text-2xl">{c.philosophy.headline}</p>

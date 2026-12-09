@@ -8,7 +8,7 @@
     "eyebrow": "Questions & Answers",
     "title": "Everything you actually want to ask.",
     "lead": "Straight answers on pricing, timelines, ownership, SEO, hosting, maintenance, AI, video, and marketing — before you ever get on a call.",
-    "summary": "Common questions about working with Cozelos Data: custom website projects start at {websiteStartingPrice} with a {discoverySessionPrice} Discovery Session credited toward the build; most sites launch in {websiteTimelineWeeks} weeks; clients own their domain, code, and content outright; SEO typically improves rankings within {seoTimeframeDays} days; and monthly growth plans run from {maintenancePrice}/month."
+    "summary": "Common questions about working with Cozelos Data: custom website projects start at {websiteStartingPrice} with a {discoverySessionPrice} Discovery Session credited toward the build; most sites launch in {websiteTimelineWeeks} weeks; clients own their domain, code, and content outright; SEO is built into every site, with no ranking guarantees; and monthly growth plans run from {maintenancePrice}/month. Cozelos.com, our separate SEO and website optimization platform, is a {platformPrice} monthly subscription and does not include hosting or development."
   },
   "categoriesNavLabel": "FAQ categories",
   "categories": {
@@ -39,11 +39,11 @@
     },
     "google-ranking": {
       "q": "Will my new website actually rank on Google?",
-      "a": "Every website we build has SEO engineered in from day one — structured data, clean architecture, fast load times, sitemaps, and local optimization. Most clients see meaningful ranking improvement within {seoTimeframeDays} days, and the gains compound as content and authority grow."
+      "a": "No one can guarantee a ranking, because the search engine decides. What we control is the foundation: every website we build has SEO engineered in from day one — structured data, clean architecture, fast load times, sitemaps, and local optimization. How quickly results appear depends on your market, your competition and your content."
     },
     "hidden-fees": {
       "q": "Are there any hidden fees or surprise invoices?",
-      "a": "No. Your project quote is fixed and approved in writing before any work begins, so the price never changes mid-build. The only ongoing cost is an optional monthly plan, and that rate is locked too — no 'starting from' footnotes and no surprises."
+      "a": "No. Your project quote is fixed and approved in writing before any work begins, so the price never changes mid-build. The only ongoing costs are optional: a monthly plan, whose rate is locked too, and the separate Cozelos.com SEO subscription at {platformPrice} a month. No 'starting from' footnotes and no surprises."
     },
     "custom-vs-template-cost": {
       "q": "Why does a custom website cost more than a template?",
@@ -59,15 +59,19 @@
     },
     "seo-timeframe": {
       "q": "How long does SEO take to work?",
-      "a": "SEO typically shows meaningful movement within {seoTimeframeDays} days, with stronger results building over 6–12 months. Technical fixes and local optimization can lift rankings within weeks, while competitive keywords take longer. Unlike paid ads, the visibility you earn keeps working without ongoing cost-per-click."
+      "a": "It varies, and we do not promise a date. Technical fixes and local optimization are usually the first things search engines pick up, while competitive keywords take longer and depend on your market and content. SEO is ongoing work and, unlike paid ads, the visibility you earn does not carry a cost per click."
     },
     "local-seo": {
       "q": "What is local SEO and do I need it?",
       "a": "Local SEO helps your business appear when nearby customers search for what you offer — in Google Maps, the local pack, and 'near me' results. If you serve a specific area, you need it. We optimize your Google Business Profile, local citations, and location pages to capture that demand."
     },
+    "cozelos-platform": {
+      "q": "What is Cozelos.com? Is it the same as Cozelos Data?",
+      "a": "No. Cozelos Data builds custom websites, quoted per project. Cozelos.com is our separate SEO and website optimization platform: a {platformPrice}/month subscription for optimizing and updating a website month after month. It does not include hosting or development, and it can be used with a website built or hosted elsewhere, provided the website meets the platform's integration requirements."
+    },
     "hosting-provided": {
       "q": "Do you provide website hosting?",
-      "a": "Yes. We host on fast, secure, enterprise-grade infrastructure with SSL, daily backups, and uptime monitoring included in our monthly plans. Because our sites are built as lightweight static pages, they load almost instantly and stay online reliably — and you always own the hosting account."
+      "a": "Yes, if you want us to. You can host your website with your own hosting provider, or have Cozelos Data host it: hosting, SSL, daily backups, and uptime monitoring are included in our monthly plans. Hosting is not part of the {platformPrice}/month Cozelos.com subscription, which is our separate SEO platform."
     },
     "website-security": {
       "q": "Is my website secure from hackers?",

@@ -41,6 +41,16 @@ const { lang, copy } = Astro.props;
 // Localized service labels, keyed by the stable slug that is actually submitted.
 const projectTypes = getServices(lang).map((s) => ({ value: s.slug, label: s.title }));
 
+// Optional "interested in" checkboxes (2026-12). The value POSTed is the
+// stable slug; public/_worker.js holds the matching allowlist (INTERESTS).
+const interests = [
+  { value: "new-website", label: copy.interestNewWebsite },
+  { value: "redesign", label: copy.interestRedesign },
+  { value: "managed-hosting", label: copy.interestHosting },
+  { value: "seo-ai-visibility", label: copy.interestSeo },
+  { value: "affiliate-monetization", label: copy.interestAffiliate },
+];
+
 const field =
   "w-full rounded-2xl border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-3 text-base text-[var(--text)] placeholder:text-[var(--text-subtle)] transition-colors hover:border-[var(--color-brand)]/50";
 const label = "block text-sm font-semibold tracking-tight text-[var(--text)]";
@@ -140,6 +150,61 @@ const errorText = "mt-1.5 text-sm font-medium text-[var(--color-brand)]";
         <p id="inq-project-type-error" class={errorText} data-error-for="projectType" hidden></p>
       </div>
     </div>
+
+    <!-- Business + current website (both optional) -->
+    <div class="mt-5 grid gap-5 sm:grid-cols-2">
+      <div>
+        <label class={label} for="inq-business">
+          {copy.businessLabel}
+          <span class="font-normal text-[var(--text-subtle)]">({copy.optional})</span>
+        </label>
+        <input
+          id="inq-business"
+          name="business"
+          type="text"
+          maxlength="120"
+          autocomplete="organization"
+          placeholder={copy.businessPlaceholder}
+          class={`mt-1.5 ${field}`}
+          data-field="business"
+        />
+      </div>
+      <div>
+        <label class={label} for="inq-website">
+          {copy.websiteLabel}
+          <span class="font-normal text-[var(--text-subtle)]">({copy.optional})</span>
+        </label>
+        <input
+          id="inq-website"
+          name="website"
+          type="text"
+          inputmode="url"
+          maxlength="200"
+          autocomplete="url"
+          autocapitalize="off"
+          spellcheck="false"
+          placeholder={copy.websitePlaceholder}
+          class={`mt-1.5 ${field}`}
+          data-field="website"
+        />
+      </div>
+    </div>
+
+    <!-- What they are interested in (optional, any number) -->
+    <fieldset class="mt-5">
+      <legend class={label}>
+        {copy.interestsLegend}
+        <span class="font-normal text-[var(--text-subtle)]">({copy.optional})</span>
+      </legend>
+      <div class="mt-2 grid gap-2 sm:grid-cols-2">
+        {interests.map((o) => (
+          <label class="flex cursor-pointer items-center gap-2.5 rounded-2xl border border-[var(--border-strong)] bg-[var(--surface)] px-4 py-3 text-sm transition-colors hover:border-[var(--color-brand)]/50">
+            <input type="checkbox" name="interests" value={o.value} class="h-4 w-4 shrink-0 accent-[var(--color-brand)]" />
+            <span>{o.label}</span>
+          </label>
+        ))}
+      </div>
+    </fieldset>
 
     <!-- Message -->
     <div class="mt-5">
@@ -392,6 +457,15 @@ const errorText = "mt-1.5 text-sm font-medium text-[var(--color-brand)]";
           projectType: (fieldEl("projectType")?.value || "").trim(),
           message: (fieldEl("message")?.value || "").trim(),
         };
+        // Optional context — never validated client-side, capped server-side.
+        // Kept apart from `values`, which is the set of validated fields.
+        const extra = {
+          business: (form.querySelector<HTMLInputElement>("#inq-business")?.value || "").trim(),
+          website: (form.querySelector<HTMLInputElement>("#inq-website")?.value || "").trim(),
+          interests: Array.from(
+            form.querySelectorAll<HTMLInputElement>('input[name="interests"]:checked'),
+          ).map((el) => el.value),
+        };
 
         const bad = validate(values);
         if (bad.length) {
@@ -417,6 +491,7 @@ const errorText = "mt-1.5 text-sm font-medium text-[var(--color-brand)]";
             headers: { "Content-Type": "application/json" },
             body: JSON.stringify({
               ...values,
+              ...extra,
               company_website: (
                 form.querySelector<HTMLInputElement>("#inq-company-website")?.value || ""
               ).trim(),

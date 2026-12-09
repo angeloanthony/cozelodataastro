@@ -277,7 +277,7 @@ Ellen Cozelos → Cozelos Data → Vernal
 
 Published entity attributes: software engineer · cybersecurity specialist · AI professional · digital strategist · 20+ years · NASA · Department of Defense · aerospace · commercial programs · Columbia University.
 
-> ⚠️ **Two items unverified — do not reinforce until confirmed.**
+> ⚠️ **Two items unverified — do not reinforce until confirmed.** *(Update 2026-11-19: (a) is resolved — the owner confirmed a **Master's in Computer Science from Columbia University**; the site and `Person.hasCredential` now say so. (b) still stands.)*
 > **(a) Degree level.** The site claims a **Master's from Columbia**, including in `Person` schema `alumniOf`. The 2019 company site stated **B.S. Computer Science, Columbia** plus **B.S. Economics, University of Alabama in Huntsville**. Seven years is ample time to have earned a Master's — but it is asserted in structured data on government-facing pages and must be confirmed.
 > **(b) The framing is weaker than the record.** The documented 2019 bio — *"20-year veteran of supporting and leading the development of large, complex data systems as a contractor to the federal government including the U.S. Army, NASA, and Army Corps of Engineers,"* in the roles Database Developer, Software Engineer, Task Lead, Project Lead — is **more specific, more checkable, and better aligned to the registered NAICS codes** than the current "NASA / DoD / aerospace" framing. The rebrand traded a defensible claim for a vaguer, grander one. Recommend reverting once confirmed.
 

@@ -21,9 +21,9 @@ export const site = {
   name: "Cozelos Data",
   legalName: "Cozelos Data",
   tagline:
-    "Everything Your Business Needs to Look Professional Online—and Be Found",
+    "Build. Discover. Grow.",
   description:
-    "Premium digital agency in Vernal, Utah. Custom websites, SEO, video production, advertising, branding, and business automation built to grow local and government businesses.",
+    "Custom website development and digital growth company in Vernal, Utah. Custom-coded websites, website hosting, SEO, AI search visibility, voice search optimization and affiliate marketing integration.",
   url: "https://cozelosdata.com",
   phone: "(435) 219-5120",
   phoneHref: "tel:+14352195120",
@@ -76,6 +76,23 @@ export const site = {
     timezone: "MT",
   },
   founder: "Ellen Cozelos",
+  /**
+   * Cozelos.com — the separate SEO / website-optimization platform. A related
+   * product, NOT this website and not a Cozelos Data service page.
+   *
+   * `live` gates every outbound link to it. Checked 2026-12-08: the domain had
+   * no DNS address record, so a link would have been dead. While `live` is
+   * false the site introduces the platform by name and routes its CTAs to the
+   * internal /search-ai-visibility/ page and the contact page instead. Flip to
+   * true once https://cozelos.com/ actually serves the application — nothing
+   * else needs to change. Feature claims about the platform are deliberately
+   * absent from the copy until they can be verified against the real product.
+   */
+  platform: {
+    name: "Cozelos.com",
+    url: "https://cozelos.com/",
+    live: false,
+  },
   credentials: {
     wosb: "Woman-Owned Small Business (WOSB)",
     duns: "059220399",
@@ -132,6 +149,15 @@ export const commercialFacts = {
   discoverySessionPrice: "$500",
   /** Monthly Maintenance plan rate. */
   maintenancePrice: "$295",
+  /**
+   * Monthly subscription price of Cozelos.com, the separate SEO / website
+   * optimization platform (owner correction, 2026-12-08). This is NOT a
+   * hosting price: website hosting and website development are separate
+   * offerings and have no published figure. Copy around this token must never
+   * imply that the subscription includes hosting, development, or any platform
+   * feature that has not been verified.
+   */
+  platformPrice: "$25",
   /**
    * Typical custom-website build timeline, kickoff to launch — a bare number
    * range, deliberately without a unit word. "Weeks" is prose that
@@ -603,6 +629,8 @@ export const faqs: Faq[] = [
   // — SEO —
   { id: "seo-timeframe", categoryId: "seo" },
   { id: "local-seo", categoryId: "seo" },
+  // Cozelos.com is a separate product: $25/month SEO subscription, not hosting.
+  { id: "cozelos-platform", categoryId: "seo" },
 
   // — Hosting —
   { id: "hosting-provided", categoryId: "hosting" },

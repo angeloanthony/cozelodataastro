@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "title": "Desarrollo de sitios web personalizados con Astro",
+    "description": "Sitios web a medida para su negocio: rápidos, adaptables, aptos para buscadores y con las funciones que necesita. Hospédelo con su proveedor o con nosotros."
+  },
+  "breadcrumb": "Desarrollo de sitios web",
+  "service": {
+    "name": "Desarrollo de sitios web personalizados",
+    "summary": "Sitios web adaptables y programados a medida, construidos con Astro, HTML, CSS y JavaScript, con hospedaje a nombre del cliente o administrado por Cozelos."
+  },
+  "hero": {
+    "eyebrow": "Desarrollo de sitios web personalizados",
+    "title": "Sitios web programados a medida, en torno a cómo funciona su negocio.",
+    "lead": "Diseñamos y desarrollamos cada sitio web para un solo negocio: el suyo. Código real, un diseño hecho para su contenido y únicamente las funciones que sus clientes de verdad van a usar.",
+    "summary": "Cozelos Data desarrolla sitios web programados a medida con Astro, HTML, CSS y JavaScript. Cada proyecto se define y se cotiza de forma individual, y usted elige si hospeda el sitio web con su propio proveedor o mediante una opción de hospedaje con Cozelos Data.",
+    "artAlt": "Ilustración de un editor de código junto a tres diseños de sitios web distintos en pantallas superpuestas."
+  },
+  "sections": [
+    {
+      "eyebrow": "Nuestro enfoque",
+      "title": "Diseñado para su negocio, no adaptado de un tema.",
+      "lead": "Elegir una plantilla, agregar un logotipo y cambiar unos cuantos colores produce un sitio web rápidamente. También significa que su negocio tiene que ajustarse a la plantilla. Nosotros trabajamos al revés.",
+      "items": [
+        { "icon": "pen", "title": "Diseños a medida", "body": "Estructuras de página planeadas en torno a sus servicios, su contenido y las decisiones que sus visitantes necesitan tomar." },
+        { "icon": "layers", "title": "Componentes creados para un fin", "body": "Secciones y herramientas escritas para su sitio web, de modo que nada esté ahí solo porque un tema lo incluía." },
+        { "icon": "bolt", "title": "Experiencias interactivas", "body": "Movimiento e interactividad usados donde ayudan a alguien a entender o a actuar." },
+        { "icon": "browser", "title": "Diseño adaptable", "body": "Diseñado primero para teléfonos, luego para tabletas y computadoras de escritorio, como tres diseños reales." },
+        { "icon": "code", "title": "Código eficiente", "body": "HTML, CSS y JavaScript legibles, sin capas de funciones que nadie usa." },
+        { "icon": "key", "title": "Flexible y portátil", "body": "Tecnologías web estándar que otro desarrollador calificado puede retomar, con espacio para ampliarse más adelante." }
+      ]
+    },
+    {
+      "eyebrow": "Funciones a medida",
+      "title": "La funcionalidad que su negocio necesita.",
+      "lead": "Un restaurante, un contratista, un hotel, una agencia de seguros, un comercio minorista y una publicación en línea necesitan cosas distintas de un sitio web. Estos son ejemplos de lo que podemos construir.",
+      "points": [
+        "Formularios de contacto y de consulta",
+        "Solicitudes de cita",
+        "Funciones de reserva",
+        "Catálogos de productos",
+        "Menús interactivos",
+        "Calculadoras y estimadores",
+        "Herramientas de búsqueda",
+        "Portales para clientes",
+        "Mapas interactivos",
+        "Galerías de imágenes",
+        "Paneles de control para el negocio",
+        "Integraciones con API",
+        "Integraciones de pago",
+        "Sitios web multilingües",
+        "Comercio electrónico, cuando conviene",
+        "Páginas de aterrizaje a medida",
+        "Sistemas de generación de leads"
+      ],
+      "note": "Las funciones se eligen según sus requisitos y se incluyen en el alcance y la cotización de su proyecto. No todas forman parte de un sitio web de nivel básico."
+    },
+    {
+      "eyebrow": "Por qué Astro",
+      "title": "Una base moderna, explicada en términos sencillos.",
+      "lead": "Construimos con Astro, un framework web moderno. Usted no necesita saber cómo funciona. Esto es lo que significa para su sitio web.",
+      "items": [
+        { "icon": "clock", "title": "Páginas que cargan rápido", "body": "Las páginas se preparan con anticipación y se envían listas para mostrarse." },
+        { "icon": "search", "title": "Una base apta para buscadores", "body": "Su contenido está en la página misma, donde los motores de búsqueda y los sistemas de IA pueden leerlo." },
+        { "icon": "bolt", "title": "Interactivo cuando hace falta", "body": "Un sitio web estático no es un sitio limitado. Formularios, animaciones, búsqueda, calculadoras e integraciones se agregan como componentes." },
+        { "icon": "layers", "title": "Menos carga", "body": "Los visitantes descargan lo que la página necesita, no una aplicación completa con cada clic." },
+        { "icon": "rocket", "title": "Espacio para crecer", "body": "Se pueden agregar páginas, idiomas y funciones nuevas sin empezar de cero." },
+        { "icon": "globe", "title": "Entrega eficiente", "body": "Las páginas terminadas pueden servirse desde una red global cercana a cada visitante." }
+      ]
+    },
+    {
+      "eyebrow": "Propiedad y hospedaje",
+      "title": "Dos formas de operar su sitio web. La elección es suya.",
+      "lead": "No queremos que se sienta atado. Antes de empezar, usted decide dónde vive el sitio web.",
+      "options": [
+        {
+          "icon": "key",
+          "title": "Sitio web a nombre del cliente",
+          "body": "Publicamos el sitio web en sus propias cuentas de hospedaje e infraestructura. Usted conserva el control y, si alguna vez deja de trabajar con nosotros, puede contratar a otro desarrollador calificado y seguir adelante.",
+          "points": [
+            "El hospedaje y las cuentas están a su nombre",
+            "Puede continuar por su cuenta",
+            "Sujeto a las licencias de software aplicables, a los servicios de terceros y a los términos que acordemos por escrito"
+          ]
+        },
+        {
+          "icon": "server",
+          "title": "Sitio web administrado por Cozelos",
+          "body": "Hospedamos y administramos el sitio web por usted, para que tenga un solo equipo responsable de mantenerlo en línea.",
+          "points": [
+            "El hospedaje se cotiza aparte del desarrollo",
+            "Un solo punto de contacto para el hospedaje",
+            "Puede pasar a su propio hospedaje más adelante"
+          ]
+        }
+      ],
+      "note": "El hospedaje se acuerda y se cotiza aparte del desarrollo. También es independiente de Cozelos.com, nuestra plataforma de SEO: la suscripción mensual a Cozelos.com de {platformPrice} no incluye el hospedaje."
+    }
+  ],
+  "qa": {
+    "eyebrow": "Preguntas comunes",
+    "title": "Respuestas directas sobre los sitios web personalizados.",
+    "items": [
+      { "q": "¿Cuál es la diferencia entre un sitio web personalizado y un sitio web de plantilla?", "a": "Un sitio web de plantilla parte de un diseño prefabricado que comparten muchos negocios, al que luego se le ponen su logotipo y sus colores. Un sitio web personalizado se diseña y se programa para un solo negocio, de modo que el diseño, el contenido y las funciones siguen la forma en que ese negocio trabaja." },
+      { "q": "¿Un sitio web estático puede tener formularios, reservas o una calculadora?", "a": "Sí. Estático significa que las páginas se preparan con anticipación para que carguen rápido. Las partes interactivas, como formularios, solicitudes de reserva, búsqueda y calculadoras, se agregan como componentes donde se necesitan." },
+      { "q": "¿Soy dueño de mi sitio web?", "a": "Usted elige. Podemos publicar el sitio web en su propio hospedaje y en sus cuentas, o hospedarlo y administrarlo por usted. En ambos casos puede trasladarlo más adelante, sujeto a las licencias de software, a los servicios de terceros y a nuestro acuerdo por escrito." },
+      { "q": "¿Cuánto cuesta un sitio web personalizado?", "a": "El desarrollo se cotiza para cada proyecto, porque el precio depende de las páginas y las funciones que usted necesite. El hospedaje se acuerda aparte, con su propio proveedor o a través de Cozelos Data. Cozelos.com, nuestra plataforma de SEO, es una suscripción independiente y opcional de {platformPrice} al mes." },
+      { "q": "¿El hospedaje está incluido en la suscripción a Cozelos.com?", "a": "No. Cozelos.com es nuestra plataforma de SEO y optimización de sitios web, y su suscripción mensual de {platformPrice} cubre solo la plataforma. El hospedaje y el desarrollo del sitio web van aparte." }
+    ]
+  },
+  "related": {
+    "title": "Lo que viene después del lanzamiento",
+    "links": [
+      { "href": "/search-ai-visibility/", "title": "Visibilidad en búsquedas e IA", "body": "Ayude a los motores de búsqueda, a los asistentes de IA y a la búsqueda por voz a encontrar y entender su negocio." },
+      { "href": "/website-monetization/", "title": "Monetización de sitios web", "body": "Agregue recomendaciones de afiliados relevantes como otra posible fuente de ingresos." },
+      { "href": "/pricing/", "title": "Cómo funcionan los precios", "body": "Vea cómo se cotizan el desarrollo, el hospedaje y la suscripción a Cozelos.com." }
+    ]
+  },
+  "cta": {
+    "title": "Cuéntenos qué necesita hacer su sitio web.",
+    "body": "Describa su negocio y las funciones que tiene en mente. Le responderemos con preguntas, un alcance recomendado y una cotización por escrito.",
+    "primaryLabel": "Solicite una propuesta de sitio web",
+    "secondaryLabel": "Vea nuestro trabajo"
+  }
+}

@@ -1,0 +1,74 @@
+---
+/**
+ * ChannelArt — three small, platform-neutral scenes for the discovery
+ * channels: a search results page, an AI answer that draws on a source, and a
+ * spoken question with a spoken answer. No third-party logos, no numbers.
+ * Pure HTML/CSS; decorative (the card beside it carries the real text).
+ */
+import Icon from "../Icon.astro";
+
+interface Props { variant: "search" | "ai" | "voice"; class?: string }
+const { variant, class: className = "" } = Astro.props;
+const line = "block h-1 rounded-full bg-[var(--border-strong)]";
+---
+<div class:list={["relative h-36 overflow-hidden rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4", className]} aria-hidden="true">
+  {variant === "search" && (
+    <div>
+      <div class="flex items-center gap-2 rounded-full border border-[var(--border-strong)] px-3 py-1.5">
+        <Icon name="search" size={13} class="text-[var(--text-subtle)]" />
+        <span class={`${line} w-2/5`}></span>
+      </div>
+      <div class="mt-3 space-y-2.5">
+        <div class="rounded-lg border border-[var(--color-brand)]/40 bg-[var(--color-brand)]/5 p-2">
+          <span class="block h-1.5 w-3/5 rounded-full bg-[var(--color-brand)]/70"></span>
+          <span class={`${line} mt-1.5 w-11/12`}></span>
+          <span class={`${line} mt-1 w-8/12`}></span>
+        </div>
+        <div class="px-2">
+          <span class="block h-1.5 w-2/5 rounded-full bg-[var(--text-subtle)]/50"></span>
+          <span class={`${line} mt-1.5 w-10/12`}></span>
+        </div>
+      </div>
+    </div>
+  )}
+
+  {variant === "ai" && (
+    <div class="flex h-full flex-col justify-between">
+      <div class="ml-auto w-3/5 rounded-2xl rounded-br-sm bg-[var(--surface-3)] p-2">
+        <span class={`${line} w-full`}></span>
+        <span class={`${line} mt-1 w-7/12`}></span>
+      </div>
+      <div class="w-10/12 rounded-2xl rounded-bl-sm border border-[var(--color-brand)]/35 bg-[var(--color-brand)]/5 p-2.5">
+        <div class="flex items-center gap-1.5 text-[var(--color-brand)] dark:text-[var(--color-brand-400)]">
+          <Icon name="sparkle" size={13} />
+          <span class="block h-1.5 w-2/5 rounded-full bg-current opacity-70"></span>
+        </div>
+        <span class={`${line} mt-2 w-full`}></span>
+        <span class={`${line} mt-1 w-10/12`}></span>
+        <span class="mt-2 inline-flex items-center gap-1 rounded-full border border-[var(--border-strong)] px-2 py-0.5">
+          <Icon name="link" size={10} class="text-[var(--text-subtle)]" />
+          <span class={`${line} w-10`}></span>
+        </span>
+      </div>
+    </div>
+  )}
+
+  {variant === "voice" && (
+    <div class="flex h-full items-center gap-4">
+      <span class="grid h-14 w-14 shrink-0 place-items-center rounded-full bg-[var(--color-brand)] text-white shadow-lg shadow-[var(--color-brand)]/30">
+        <Icon name="mic" size={24} />
+      </span>
+      <div class="min-w-0 flex-1">
+        <div class="flex h-9 items-center gap-[3px]">
+          {[30, 60, 90, 50, 100, 70, 40, 85, 55, 30, 70, 45, 20].map((h) => (
+            <span class="w-1 rounded-full bg-[var(--color-brand)]/60" style={`height:${h}%`}></span>
+          ))}
+        </div>
+        <div class="mt-2.5 rounded-xl border border-[var(--border)] p-2">
+          <span class={`${line} w-full`}></span>
+          <span class={`${line} mt-1 w-8/12`}></span>
+        </div>
+      </div>
+    </div>
+  )}
+</div>

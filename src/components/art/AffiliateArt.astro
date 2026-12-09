@@ -1,0 +1,72 @@
+---
+/**
+ * AffiliateArt — a calm product-recommendation page: a featured pick, a short
+ * comparison table and a visible disclosure line (brief: "Image 7").
+ *
+ * It intentionally looks like editorial content, not a wall of ads. There are
+ * no brand logos, product names, prices or earnings figures — nothing that
+ * could read as an endorsement by, or a result from, a real affiliate program.
+ * Pure HTML/CSS; the three small labels are real localized text.
+ */
+import Icon from "../Icon.astro";
+import Frame from "./Frame.astro";
+
+interface Props {
+  alt: string;
+  pick: string;
+  compare: string;
+  view: string;
+  /** The disclosure sentence, rendered as real text inside the page mockup. */
+  disclosure: string;
+  class?: string;
+}
+const { alt, pick, compare, view, disclosure, class: className = "" } = Astro.props;
+const line = "block h-1 rounded-full bg-[var(--border-strong)]";
+const tones = ["#b91c1c", "#0f766e", "#4338ca"];
+---
+<div class={className} role="img" aria-label={alt}>
+  <Frame url="yourbusiness.com/recommended">
+    <div class="p-4 sm:p-5">
+      <span class="block h-2.5 w-7/12 rounded-full bg-[var(--text)]/75"></span>
+      <span class={`${line} mt-2 w-10/12`}></span>
+
+      <!-- disclosure, shown where a visitor would actually see it -->
+      <p class="mt-3 flex items-start gap-1.5 rounded-lg border border-[var(--border)] bg-[var(--surface-2)] px-2.5 py-2 text-[10px] leading-snug text-[var(--text-muted)] sm:text-[11px]">
+        <Icon name="shield" size={13} class="mt-px shrink-0 text-[var(--color-brand)] dark:text-[var(--color-brand-400)]" />
+        <span>{disclosure}</span>
+      </p>
+
+      <div class="mt-3 grid grid-cols-3 gap-2.5">
+        {tones.map((c, i) => (
+          <div class:list={["relative rounded-xl border p-2", i === 0 ? "border-[var(--color-brand)]/50" : "border-[var(--border)]"]}>
+            {i === 0 && (
+              <span class="absolute -top-2 left-2 rounded-full bg-[var(--color-brand)] px-1.5 py-0.5 text-[9px] font-bold leading-none text-white">{pick}</span>
+            )}
+            <span class="block aspect-square rounded-lg" style={`background: color-mix(in srgb, ${c} 16%, transparent)`}>
+              <span class="mx-auto block h-full w-1/2 translate-y-1/4 rounded-t-lg" style={`background: color-mix(in srgb, ${c} 45%, transparent); height:55%`}></span>
+            </span>
+            <span class={`${line} mt-2 w-10/12`}></span>
+            <span class={`${line} mt-1 w-7/12`}></span>
+            <span class="mt-2 block rounded-full bg-[var(--surface-3)] py-1 text-center text-[9px] font-semibold leading-none text-[var(--text)]">{view}</span>
+          </div>
+        ))}
+      </div>
+
+      <p class="mt-4 text-[10px] font-bold uppercase tracking-[0.14em] text-[var(--text-subtle)]">{compare}</p>
+      <div class="mt-1.5 overflow-hidden rounded-lg border border-[var(--border)]">
+        {[0, 1, 2].map((r) => (
+          <div class:list={["grid grid-cols-4 items-center gap-2 px-2.5 py-1.5", r > 0 && "border-t border-[var(--border)]"]}>
+            <span class={`${line} w-10/12`}></span>
+            {[0, 1, 2].map((cIdx) => (
+              <span class="flex justify-center">
+                {(r + cIdx) % 3 === 2
+                  ? <span class="h-1 w-3 rounded-full bg-[var(--border-strong)]"></span>
+                  : <Icon name="check" size={12} class="text-[var(--color-brand)] dark:text-[var(--color-brand-400)]" />}
+              </span>
+            ))}
+          </div>
+        ))}
+      </div>
+    </div>
+  </Frame>
+</div>

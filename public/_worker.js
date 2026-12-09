@@ -80,6 +80,22 @@ const PROJECT_TYPES = {
   other: "Other / not sure yet",
 };
 
+/**
+ * Optional "interested in" checkboxes.  Slug -> English label.
+ *
+ * Mirrors the `interests` list in src/components/ProjectInquiryForm.astro. Same
+ * two jobs as PROJECT_TYPES: server-side allowlist (anything else is silently
+ * dropped — the field is optional, so an unknown value is not an error) and
+ * English labels for the notification email.
+ */
+const INTERESTS = {
+  "new-website": "A new website",
+  redesign: "A redesign of the current website",
+  "managed-hosting": "Website hosting",
+  "seo-ai-visibility": "SEO, AI visibility or Cozelos.com",
+  "affiliate-monetization": "Affiliate monetization",
+};
+
 /** Locale -> (hreflang, contact page path). Mirrors src/data/i18n.ts LOCALES. */
 const LOCALES = {
   en: { tag: "en-US", path: "/contact/" },
@@ -88,7 +104,7 @@ const LOCALES = {
 };
 
 /** Field length ceilings, enforced server-side regardless of the client. */
-const MAX = { name: 100, email: 254, phone: 40, message: 4000, token: 2048 };
+const MAX = { name: 100, email: 254, phone: 40, message: 4000, token: 2048, business: 120, website: 200 };
 const MIN = { name: 2, message: 10 };
 
 /** Hard cap on the request body. A legitimate inquiry is a few KB at most. */
@@ -204,6 +220,19 @@ async function handleInquiry(request, env, url) {
   const message = str(body.message);
   if (message.length < MIN.message || message.length > MAX.message) invalid.push("message");
   else fields.message = message;
+
+  // Optional context fields. Never required and never a validation error:
+  // over-long values are truncated, unknown interests are dropped.
+  const business = str(body.business).slice(0, MAX.business);
+  if (business) fields.business = business;
+  const website = str(body.website).slice(0, MAX.website);
+  if (website) fields.website = website;
+  const interests = Array.isArray(body.interests)
+    ? [...new Set(body.interests.map(str))].filter((i) =>
+        Object.prototype.hasOwnProperty.call(INTERESTS, i),
+      )
+    : [];
+  if (interests.length) fields.interests = interests;
 
   const locale = Object.prototype.hasOwnProperty.call(LOCALES, str(body.locale))
     ? str(body.locale)
@@ -341,7 +370,10 @@ async function sendNotification(fields, locale, env) {
     `Name:         ${fields.name}`,
     `Email:        ${fields.email}`,
     `Phone:        ${fields.phone || "(not provided)"}`,
+    `Business:     ${fields.business ? clean(fields.business, MAX.business) : "(not provided)"}`,
+    `Website:      ${fields.website ? clean(fields.website, MAX.website) : "(not provided)"}`,
     `Project type: ${label}`,
+    `Interested in: ${fields.interests ? fields.interests.map((i) => INTERESTS[i]).join(", ") : "(nothing ticked)"}`,
     `Locale:       ${meta.tag}`,
     `Source page:  https://cozelosdata.com${meta.path}`,
     `Timestamp:    ${new Date().toISOString()}`,

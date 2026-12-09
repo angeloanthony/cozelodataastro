@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "title": "Custom Website Development — Built With Astro",
+    "description": "Custom-coded websites designed around your business: fast, responsive and search-friendly, with the features you need. Host it with your own provider or through us."
+  },
+  "breadcrumb": "Website Development",
+  "service": {
+    "name": "Custom Website Development",
+    "summary": "Custom-coded, responsive websites built with Astro, HTML, CSS and JavaScript, with customer-owned or Cozelos-managed hosting."
+  },
+  "hero": {
+    "eyebrow": "Custom website development",
+    "title": "Custom-coded websites, built around how your business works.",
+    "lead": "We design and develop each website for one business: yours. Real code, a layout made for your content, and only the features your customers will actually use.",
+    "summary": "Cozelos Data develops custom-coded websites using Astro, HTML, CSS and JavaScript. Every project is scoped and quoted individually, and you choose whether to host the website with your own provider or through a hosting arrangement with Cozelos Data.",
+    "artAlt": "Illustration of a code editor beside three different website layouts on overlapping screens."
+  },
+  "sections": [
+    {
+      "eyebrow": "Our approach",
+      "title": "Designed for your business, not adapted from a theme.",
+      "lead": "Choosing a template, adding a logo and changing a few colors produces a website quickly. It also means your business has to fit the template. We work the other way around.",
+      "items": [
+        { "icon": "pen", "title": "Custom layouts", "body": "Page structures planned around your services, your content and the decisions your visitors need to make." },
+        { "icon": "layers", "title": "Purpose-built components", "body": "Sections and tools written for your website, so nothing is there just because a theme included it." },
+        { "icon": "bolt", "title": "Interactive experiences", "body": "Movement and interactivity used where they help someone understand or act." },
+        { "icon": "browser", "title": "Responsive design", "body": "Designed for phones first, then tablets and desktops, as three real layouts." },
+        { "icon": "code", "title": "Efficient code", "body": "Readable HTML, CSS and JavaScript without layers of unused features." },
+        { "icon": "key", "title": "Flexible and portable", "body": "Standard web technologies that another qualified developer can pick up, with room to expand later." }
+      ]
+    },
+    {
+      "eyebrow": "Custom features",
+      "title": "The functionality your business needs.",
+      "lead": "A restaurant, a contractor, a hotel, an insurance agency, a retailer and an online publisher all need different things from a website. These are examples of what we can build.",
+      "points": [
+        "Contact and inquiry forms",
+        "Appointment requests",
+        "Booking functionality",
+        "Product catalogs",
+        "Interactive menus",
+        "Calculators and estimators",
+        "Search tools",
+        "Customer portals",
+        "Interactive maps",
+        "Image galleries",
+        "Business dashboards",
+        "API integrations",
+        "Payment integrations",
+        "Multilingual websites",
+        "E-commerce, when it fits",
+        "Custom landing pages",
+        "Lead generation systems"
+      ],
+      "note": "Features are chosen for your requirements and included in your project scope and quote. They are not all part of an entry-level website."
+    },
+    {
+      "eyebrow": "Why Astro",
+      "title": "A modern foundation, explained in plain terms.",
+      "lead": "We build with Astro, a modern web framework. You do not need to know how it works. Here is what it means for your website.",
+      "items": [
+        { "icon": "clock", "title": "Fast-loading pages", "body": "Pages are prepared ahead of time and sent ready to display." },
+        { "icon": "search", "title": "Search-friendly foundations", "body": "Your content is in the page itself, where search engines and AI systems can read it." },
+        { "icon": "bolt", "title": "Interactive when needed", "body": "A static website is not a limited one. Forms, animations, search, calculators and integrations are added as components." },
+        { "icon": "layers", "title": "Less overhead", "body": "Visitors download what the page needs, not a full application for every click." },
+        { "icon": "rocket", "title": "Room to grow", "body": "New pages, languages and features can be added without starting again." },
+        { "icon": "globe", "title": "Efficient delivery", "body": "Finished pages can be served from a global network close to each visitor." }
+      ]
+    },
+    {
+      "eyebrow": "Ownership and hosting",
+      "title": "Two ways to run your website. The choice is yours.",
+      "lead": "We do not want you to feel locked in. Before we start, you decide where the website lives.",
+      "options": [
+        {
+          "icon": "key",
+          "title": "Customer-owned website",
+          "body": "We deploy the website under your own hosting and infrastructure accounts. You keep control of it, and if you ever stop working with us you can hire another qualified developer and carry on.",
+          "points": [
+            "Hosting and accounts are in your name",
+            "You can continue independently",
+            "Subject to the applicable software licenses, third-party services and the terms we agree in writing"
+          ]
+        },
+        {
+          "icon": "server",
+          "title": "Cozelos-managed website",
+          "body": "We host and manage the website for you, so you have one team responsible for keeping it online.",
+          "points": [
+            "Hosting is quoted separately from development",
+            "One point of contact for hosting",
+            "You can move to your own hosting later"
+          ]
+        }
+      ],
+      "note": "Hosting is arranged and priced separately from development. It is also separate from Cozelos.com, our SEO platform: the {platformPrice} monthly Cozelos.com subscription does not include hosting."
+    }
+  ],
+  "qa": {
+    "eyebrow": "Common questions",
+    "title": "Straight answers about custom websites.",
+    "items": [
+      { "q": "What is the difference between a custom website and a template website?", "a": "A template website starts from a ready-made design that many businesses share, then gets your logo and colors. A custom website is designed and coded for one business, so the layout, content and features follow how that business works." },
+      { "q": "Can a static website still have forms, booking or a calculator?", "a": "Yes. Static means the pages are prepared in advance so they load quickly. Interactive parts such as forms, booking requests, search and calculators are added as components where they are needed." },
+      { "q": "Do I own my website?", "a": "You choose. We can deploy the website under your own hosting and accounts, or host and manage it for you. In both cases you can move it later, subject to software licenses, third-party services and our written agreement." },
+      { "q": "How much does a custom website cost?", "a": "Development is quoted for each project, because the price depends on the pages and features you need. Hosting is arranged separately, with your own provider or through Cozelos Data. Cozelos.com, our SEO platform, is a separate optional subscription at {platformPrice} a month." },
+      { "q": "Is hosting included in the Cozelos.com subscription?", "a": "No. Cozelos.com is our SEO and website optimization platform, and its {platformPrice} monthly subscription covers the platform only. Hosting and website development are separate." }
+    ]
+  },
+  "related": {
+    "title": "What comes after launch",
+    "links": [
+      { "href": "/search-ai-visibility/", "title": "Search & AI visibility", "body": "Help search engines, AI assistants and voice search find and understand your business." },
+      { "href": "/website-monetization/", "title": "Website monetization", "body": "Add relevant affiliate recommendations as another potential source of revenue." },
+      { "href": "/pricing/", "title": "How pricing works", "body": "See how development, hosting and the Cozelos.com subscription are priced." }
+    ]
+  },
+  "cta": {
+    "title": "Tell us what your website needs to do.",
+    "body": "Describe your business and the features you have in mind. We will reply with questions, a recommended scope and a written quote.",
+    "primaryLabel": "Request a Website Proposal",
+    "secondaryLabel": "See the Work"
+  }
+}

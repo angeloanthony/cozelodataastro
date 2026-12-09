@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "SEO, visibilità nella ricerca AI e ricerca vocale",
+    "description": "Aiuta motori di ricerca, AI e ricerca vocale a trovare e capire la tua attività: SEO tecnica, dati strutturati e contenuti pronti a rispondere, da Cozelos Data."
+  },
+  "breadcrumb": "Visibilità nella ricerca e nell'AI",
+  "service": {
+    "name": "SEO, visibilità nella ricerca AI e ottimizzazione per la ricerca vocale",
+    "summary": "SEO tecnica, dati strutturati e contenuti pronti a rispondere, che aiutano motori di ricerca, sistemi di ricerca basati sull'AI e assistenti vocali a trovare e capire un'attività."
+  },
+  "hero": {
+    "eyebrow": "Visibilità nella ricerca e nell'AI",
+    "title": "Aiuta motori di ricerca, assistenti AI e ricerca vocale a capire la tua attività.",
+    "lead": "Oggi le persone trovano le aziende in più modi rispetto a un tempo. Cercano, chiedono a un assistente AI, parlano a un telefono o a uno speaker. Prepariamo il tuo sito web per tutti e tre.",
+    "summary": "Cozelos Data offre ottimizzazione per i motori di ricerca, visibilità nella ricerca AI e ottimizzazione per la ricerca vocale. Miglioriamo la chiarezza con cui i sistemi di ricerca e di AI possono trovare, leggere e interpretare il sito web di un'attività. Non garantiamo posizionamenti, citazioni o raccomandazioni. L'ottimizzazione continuativa è disponibile tramite Cozelos.com, la nostra piattaforma SEO separata, a {platformPrice} al mese.",
+    "artAlt": "Dashboard illustrativa della visibilità nella ricerca, con pannelli per impressioni nella ricerca, traffico organico, visibilità delle keyword, salute tecnica e contenuti. Non contiene dati reali.",
+    "artLabels": {
+      "impressions": "Impressioni nella ricerca",
+      "traffic": "Traffico organico",
+      "keywords": "Visibilità delle keyword",
+      "health": "Salute tecnica",
+      "content": "Ottimizzazione dei contenuti",
+      "sample": "Layout puramente illustrativo. Non sono dati di clienti."
+    }
+  },
+  "sections": [
+    {
+      "eyebrow": "Ottimizzazione per i motori di ricerca",
+      "title": "Le fondamenta: farsi trovare su Google e Bing.",
+      "lead": "La ricerca tradizionale porta ancora alla maggior parte delle aziende i visitatori di maggior valore. Una buona SEO è un insieme di lavori specifici e verificabili.",
+      "items": [
+        { "icon": "search", "title": "Ricerca delle keyword e intento di ricerca", "body": "Capire le parole che usano i tuoi clienti e cosa stanno cercando di fare quando cercano." },
+        { "icon": "layers", "title": "Architettura del sito e link interni", "body": "Organizzare le pagine in modo che persone e motori di ricerca possano seguire come si collegano i tuoi servizi." },
+        { "icon": "code", "title": "SEO tecnica", "body": "Scansionabilità, indicizzazione, gestione delle sitemap e prestazioni delle pagine." },
+        { "icon": "doc", "title": "Metadati e dati strutturati", "body": "Titoli e descrizioni accurati e markup Schema.org che descrivono ogni pagina." },
+        { "icon": "pen", "title": "Ottimizzazione dei contenuti", "body": "Pagine utili e ben scritte, che rispondono alla domanda con cui il visitatore è arrivato." },
+        { "icon": "pin", "title": "SEO locale", "body": "Dati aziendali coerenti per i clienti che cercano nella tua zona." }
+      ]
+    },
+    {
+      "eyebrow": "Visibilità nella ricerca AI",
+      "title": "Quando i clienti chiedono a un'AI invece di digitare una ricerca.",
+      "lead": "Sempre più persone fanno domande a ChatGPT, Google Gemini, Microsoft Copilot, Grok, Perplexity e strumenti simili. Questi sistemi si basano su informazioni che riescono a trovare e interpretare. Noi rendiamo chiare le tue.",
+      "points": [
+        "Informazioni chiare e strutturate",
+        "Un'identità aziendale coerente in tutto il sito web",
+        "Contenuti pertinenti e autorevoli",
+        "Dati strutturati Schema.org",
+        "Pagine ben organizzate, con titoli descrittivi",
+        "Contenuti orientati alla risposta",
+        "Pagine e risorse scansionabili",
+        "Informazioni aziendali accurate",
+        "Relazioni chiare tra prodotti, servizi e sedi"
+      ],
+      "note": "Nessuno può far sì che un sistema AI raccomandi o citi una determinata azienda, e noi non lo promettiamo. Il nostro lavoro migliora la qualità e l'accessibilità delle informazioni che questi sistemi possono trovare."
+    },
+    {
+      "eyebrow": "Ottimizzazione per la ricerca vocale",
+      "title": "Pronto per le domande che le persone fanno a voce.",
+      "lead": "Le ricerche vocali tramite Apple Siri, Amazon Alexa, Google Assistant e altri strumenti a comando vocale sono di solito domande complete, in linguaggio quotidiano. Il tuo sito web dovrebbe rispondere in modo semplice.",
+      "items": [
+        { "icon": "chat", "title": "Ricerca di keyword conversazionali", "body": "Trovare le domande naturali che i clienti fanno su attività come la tua." },
+        { "icon": "doc", "title": "Contenuti basati sulle domande", "body": "Risposte brevi e dirette, scritte come parlano le persone." },
+        { "icon": "pin", "title": "Informazioni sull'attività locale", "body": "Orari, sede e zona servita accurati e facili da leggere." },
+        { "icon": "code", "title": "Dati strutturati", "body": "Markup che etichetta i dati della tua attività per le macchine." },
+        { "icon": "browser", "title": "Prestazioni adatte ai dispositivi mobili", "body": "Pagine che si caricano e funzionano bene sugli smartphone, da cui arriva la maggior parte delle ricerche vocali." },
+        { "icon": "phone", "title": "Contatti accurati", "body": "Un solo numero di telefono, indirizzo ed email corretti, ovunque." }
+      ],
+      "note": "La presenza nelle risposte degli assistenti vocali non può essere garantita."
+    }
+  ],
+  "callout": {
+    "eyebrow": "La macchina SEO",
+    "title": "Il tuo sito web non dovrebbe mai smettere di migliorare.",
+    "body": "Il lancio di un sito web è solo l'inizio. Cozelos.com è la nostra piattaforma separata di SEO e ottimizzazione dei siti web. Le aziende si abbonano per ottimizzare e aggiornare il proprio sito web mese dopo mese, puntando a una migliore visibilità sui motori di ricerca, negli strumenti di ricerca AI e nella ricerca vocale. Ciò che può fare per un determinato sito web dipende dalle effettive funzionalità della piattaforma.",
+    "note": "Cozelos Data realizza siti web. Cozelos.com è un prodotto in abbonamento separato, con condizioni proprie. Non include l'hosting né lo sviluppo del sito web, e non serve un sito realizzato da Cozelos Data per usarlo: anche un sito web realizzato o ospitato altrove può abbonarsi, purché soddisfi i requisiti di integrazione della piattaforma. Chiedici che cosa supporta oggi la piattaforma.",
+    "priceLabel": "Abbonamento Cozelos.com",
+    "price": "{platformPrice}",
+    "perMonth": "mese",
+    "priceNote": "Solo abbonamento SEO. Hosting e sviluppo sono a parte.",
+    "cta": "Chiedi dell'abbonamento a Cozelos.com",
+    "ctaLive": "Visita Cozelos.com"
+  },
+  "qa": {
+    "eyebrow": "Domande frequenti",
+    "title": "Cosa aspettarsi dal lavoro su ricerca e visibilità AI.",
+    "items": [
+      { "q": "Potete garantire un posizionamento in prima pagina su Google?", "a": "No, e nessun fornitore onesto può farlo. I posizionamenti li decide il motore di ricerca. Noi facciamo il lavoro che li sostiene: salute tecnica, struttura chiara, metadati accurati e contenuti utili." },
+      { "q": "Che cos'è la visibilità nella ricerca AI?", "a": "È la facilità con cui strumenti basati sull'AI come ChatGPT, Gemini, Copilot, Grok e Perplexity riescono a trovare e a capire correttamente la tua attività. Dipende da informazioni chiare, strutturate, coerenti e scansionabili sul tuo sito web." },
+      { "q": "In cosa la ricerca vocale è diversa dalla ricerca tradizionale?", "a": "Le ricerche vocali sono di solito domande complete pronunciate a voce, spesso da un telefono e spesso su qualcosa che si trova nelle vicinanze. I siti web che rispondono direttamente a queste domande e mantengono accurati i dati dell'attività sono più facili da usare per i sistemi vocali." },
+      { "q": "Qual è la differenza tra Cozelos Data e Cozelos.com?", "a": "Cozelos Data progetta e sviluppa siti web, con un prezzo per progetto. Cozelos.com è la nostra piattaforma separata di SEO e ottimizzazione dei siti web, offerta in abbonamento a {platformPrice} al mese. Nessuno dei due include l'altro, e l'hosting non fa parte dell'abbonamento." },
+      { "q": "Posso usare Cozelos.com se il mio sito web è ospitato o è stato realizzato altrove?", "a": "Sì, purché il tuo sito web sia compatibile con i requisiti di integrazione della piattaforma. Non è necessario avere l'hosting con noi né un sito realizzato da Cozelos Data. Contattaci per verificare la compatibilità del tuo sito web." }
+    ]
+  },
+  "related": {
+    "title": "Servizi correlati",
+    "links": [
+      { "href": "/website-development/", "title": "Sviluppo di siti web su misura", "body": "Un sito web veloce e ben strutturato è il punto di partenza per tutto ciò che trovi in questa pagina." },
+      { "href": "/website-monetization/", "title": "Monetizzazione del sito web", "body": "Trasforma il traffico pertinente in un'ulteriore potenziale fonte di ricavi." },
+      { "href": "/services/#seo", "title": "La SEO come servizio continuativo", "body": "Scopri come funziona il nostro servizio SEO mese dopo mese." }
+    ]
+  },
+  "cta": {
+    "title": "Scopri quanto è reperibile oggi la tua attività.",
+    "body": "Inviaci l'indirizzo del tuo sito web. Guarderemo come è probabile che lo leggano i motori di ricerca e i sistemi AI e ti diremo cosa miglioreremmo per primo.",
+    "primaryLabel": "Richiedi un'analisi della visibilità",
+    "secondaryLabel": "Guarda i lavori"
+  }
+}

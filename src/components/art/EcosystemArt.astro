@@ -1,0 +1,131 @@
+---
+/**
+ * EcosystemArt — the homepage hero illustration (brief: "Image 1").
+ *
+ * A custom website on a desktop window and a phone, connected to the channels
+ * that bring it visitors: search, AI answers, voice, and the inquiries and
+ * insight that come back. Drawn entirely in HTML/CSS/SVG — no raster asset —
+ * so it is sharp at any size, follows the light/dark theme, adds no image
+ * request to the LCP path and cannot shift layout (the stage has a fixed
+ * aspect ratio).
+ *
+ * Deliberately shows NO numbers: nothing here can be mistaken for a measured
+ * client result. Chip labels are real, localized text passed in as props.
+ */
+import Icon from "../Icon.astro";
+import Frame from "./Frame.astro";
+
+interface Props {
+  /** Accessible description of the whole illustration. */
+  alt: string;
+  labels: { search: string; ai: string; voice: string; insight: string; inquiries: string };
+  class?: string;
+}
+const { alt, labels, class: className = "" } = Astro.props;
+
+const chip =
+  "absolute z-20 flex items-center gap-2 rounded-2xl border border-white/10 bg-white/[0.07] px-3 py-2 text-[11px] font-semibold leading-none text-white shadow-lg shadow-black/30 backdrop-blur-md sm:text-xs";
+const dot = "grid h-7 w-7 shrink-0 place-items-center rounded-xl bg-[var(--color-brand-500)] text-white";
+---
+<div
+  class:list={["eco relative aspect-[5/4] w-full overflow-hidden rounded-[var(--radius-xl2)] bg-[var(--color-ink)]", className]}
+  role="img"
+  aria-label={alt}
+>
+  <!-- backdrop: warm glow + fine grid -->
+  <div class="pointer-events-none absolute inset-0" aria-hidden="true"
+    style="background: radial-gradient(55% 60% at 50% 46%, color-mix(in srgb, var(--color-brand-500) 38%, transparent), transparent 70%), radial-gradient(40% 45% at 92% 6%, rgba(249,115,22,.22), transparent 70%);"></div>
+  <div class="bg-grid pointer-events-none absolute inset-0 opacity-[0.09]" aria-hidden="true"></div>
+
+  <!-- connectors: from the site out to each channel -->
+  <svg class="pointer-events-none absolute inset-0 h-full w-full" viewBox="0 0 500 400" preserveAspectRatio="none" fill="none" aria-hidden="true">
+    <g stroke="rgba(255,255,255,.34)" stroke-width="1.4" stroke-dasharray="3 6" stroke-linecap="round" class="eco-flow">
+      <path d="M250 190 C 190 130, 130 90, 78 62" />
+      <path d="M250 190 C 320 130, 370 86, 424 60" />
+      <path d="M250 200 C 170 220, 110 250, 62 262" />
+      <path d="M250 210 C 330 250, 380 290, 430 318" />
+      <path d="M250 220 C 220 290, 170 330, 128 352" />
+    </g>
+  </svg>
+
+  <!-- the website: desktop window -->
+  <div class="absolute left-[17%] top-[19%] z-10 w-[58%]" aria-hidden="true">
+    <Frame url="yourbusiness.com" class="!shadow-2xl !shadow-black/50">
+      <div class="p-3 sm:p-4">
+        <div class="flex items-center justify-between">
+          <span class="h-3 w-3 rounded bg-[var(--color-brand)]"></span>
+          <span class="flex gap-2">
+            <span class="h-1 w-5 rounded-full bg-[var(--border-strong)]"></span>
+            <span class="h-1 w-5 rounded-full bg-[var(--border-strong)]"></span>
+            <span class="h-1 w-5 rounded-full bg-[var(--border-strong)]"></span>
+            <span class="h-2.5 w-8 rounded-full bg-[var(--color-brand)]"></span>
+          </span>
+        </div>
+        <div class="mt-3 grid grid-cols-5 gap-3 sm:mt-4">
+          <div class="col-span-3 flex flex-col gap-1.5">
+            <span class="h-2.5 w-11/12 rounded-full bg-[var(--text)]/75"></span>
+            <span class="h-2.5 w-7/12 rounded-full bg-[var(--text)]/75"></span>
+            <span class="mt-1 h-1 w-full rounded-full bg-[var(--border-strong)]"></span>
+            <span class="h-1 w-10/12 rounded-full bg-[var(--border-strong)]"></span>
+            <span class="mt-1.5 flex gap-1.5">
+              <span class="h-4 w-14 rounded-full bg-[var(--color-brand)]"></span>
+              <span class="h-4 w-12 rounded-full border border-[var(--border-strong)]"></span>
+            </span>
+          </div>
+          <div class="col-span-2 rounded-lg bg-[var(--color-brand)]/10 p-2">
+            <span class="block h-full min-h-12 rounded-md" style="background: linear-gradient(135deg, color-mix(in srgb, var(--color-brand-500) 55%, transparent), rgba(249,115,22,.35));"></span>
+          </div>
+        </div>
+        <div class="mt-3 grid grid-cols-3 gap-2">
+          {[0, 1, 2].map(() => (
+            <span class="flex flex-col gap-1 rounded-md border border-[var(--border)] p-1.5">
+              <span class="h-2 w-2 rounded bg-[var(--color-brand)]/60"></span>
+              <span class="h-1 w-full rounded-full bg-[var(--border-strong)]"></span>
+              <span class="h-1 w-8/12 rounded-full bg-[var(--border-strong)]"></span>
+            </span>
+          ))}
+        </div>
+      </div>
+    </Frame>
+  </div>
+
+  <!-- the same website on a phone -->
+  <div class="absolute bottom-[13%] right-[15%] z-10 w-[17%] rounded-[1.1rem] border border-white/15 bg-[var(--surface)] p-1.5 shadow-2xl shadow-black/60" aria-hidden="true">
+    <div class="rounded-[0.8rem] border border-[var(--border)] p-1.5">
+      <span class="mx-auto mb-1.5 block h-1 w-5 rounded-full bg-[var(--border-strong)]"></span>
+      <span class="block h-8 rounded-md sm:h-12" style="background: linear-gradient(135deg, color-mix(in srgb, var(--color-brand-500) 55%, transparent), rgba(249,115,22,.35));"></span>
+      <span class="mt-1.5 block h-1.5 w-10/12 rounded-full bg-[var(--text)]/70"></span>
+      <span class="mt-1 block h-1 w-full rounded-full bg-[var(--border-strong)]"></span>
+      <span class="mt-1 block h-1 w-8/12 rounded-full bg-[var(--border-strong)]"></span>
+      <span class="mt-1.5 block h-3 rounded-full bg-[var(--color-brand)]"></span>
+    </div>
+  </div>
+
+  <!-- channels -->
+  <div class={`${chip} left-[4%] top-[8%]`}>
+    <span class={dot}><Icon name="search" size={15} /></span>{labels.search}
+  </div>
+  <div class={`${chip} right-[4%] top-[7%]`}>
+    <span class={dot}><Icon name="sparkle" size={15} /></span>{labels.ai}
+  </div>
+  <div class={`${chip} left-[3%] top-[60%]`}>
+    <span class={dot}><Icon name="mic" size={15} /></span>{labels.voice}
+  </div>
+  <div class={`${chip} bottom-[6%] left-[14%] hidden sm:flex`}>
+    <span class={dot}><Icon name="chart" size={15} /></span>{labels.insight}
+  </div>
+  <div class={`${chip} bottom-[5%] right-[4%]`}>
+    <span class={dot}><Icon name="mail" size={15} /></span>{labels.inquiries}
+  </div>
+</div>
+
+<style>
+  @media (prefers-reduced-motion: no-preference) {
+    .eco-flow {
+      animation: eco-flow 2.8s linear infinite;
+    }
+  }
+  @keyframes eco-flow {
+    to { stroke-dashoffset: -18; }
+  }
+</style>

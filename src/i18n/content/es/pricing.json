@@ -1,14 +1,64 @@
 {
   "meta": {
-    "title": "Inversión y Precios — Planes de Crecimiento de Diseño Web, Vernal UT",
-    "description": "Precios de nivel inversión de Cozelos Data. Proyectos de sitios web personalizados desde {websiteStartingPrice} y planes mensuales de crecimiento desde {maintenancePrice} — diseñados para generar leads y un ROI duradero."
+    "title": "Precios — Sitios web, hospedaje y SEO con Cozelos.com",
+    "description": "Proyectos de sitios web personalizados desde {websiteStartingPrice}, planes mensuales desde {maintenancePrice} y la suscripción SEO independiente de Cozelos.com por {platformPrice}/mes."
   },
   "breadcrumb": "Inversión",
   "hero": {
     "eyebrow": "Inversión",
-    "title": "Una inversión en crecimiento — con precio pensado para el retorno.",
-    "lead": "No solo construimos sitios web — creamos plataformas de crecimiento completas diseñadas para generar leads, autoridad e ingresos durante años. Así es como estructuramos esa inversión, y exactamente lo que vale.",
-    "summary": "Cozelos Data, una agencia digital en Vernal, Utah, fija precios como una inversión, no como un producto genérico. Los proyectos de sitios web personalizados comienzan en {websiteStartingPrice} (Essential Presence), $4,500 (Professional Growth), y $7,500 (Market Leader), con proyectos Enterprise cotizados desde $10,000. Los planes mensuales de crecimiento continuo van desde {maintenancePrice} (Maintenance) hasta $1,500+ (Full Marketing). Cada proyecto comienza con una Discovery Session de {discoverySessionPrice}, acreditada hacia su proyecto."
+    "title": "Precios claros para su sitio web, su hospedaje y su SEO.",
+    "lead": "El desarrollo del sitio web se cotiza para su proyecto. El hospedaje lo elige usted: su propio proveedor, o a través de Cozelos Data. Cozelos.com, nuestra plataforma de SEO independiente, es una suscripción de {platformPrice} al mes. Así se cotiza cada uno.",
+    "summary": "Cozelos Data, una agencia digital en Vernal, Utah, fija precios como una inversión, no como un producto genérico. Los proyectos de sitios web personalizados comienzan en {websiteStartingPrice} (Essential Presence), $4,500 (Professional Growth), y $7,500 (Market Leader), con proyectos Enterprise cotizados desde $10,000. Los planes mensuales de crecimiento continuo van desde {maintenancePrice} (Maintenance) hasta $1,500+ (Full Marketing). Cada proyecto comienza con una Discovery Session de {discoverySessionPrice}, acreditada hacia su proyecto. Cozelos.com, nuestra plataforma independiente de SEO y optimización de sitios web, es una suscripción de {platformPrice} al mes; no incluye el hospedaje ni el desarrollo."
+  },
+  "overview": {
+    "eyebrow": "Cómo funcionan los precios",
+    "title": "Seis servicios, cada uno con su propio precio.",
+    "lead": "Usted paga solo por lo que su negocio usa. El desarrollo del sitio web se cotiza para su proyecto, el hospedaje es con su proveedor o con nosotros y Cozelos.com, nuestra plataforma de SEO, es una suscripción propia de {platformPrice} al mes.",
+    "items": [
+      {
+        "icon": "code",
+        "href": "/website-development/",
+        "title": "Desarrollo de sitios web personalizados",
+        "price": "Cotizado para su proyecto",
+        "body": "El precio depende de las páginas, el diseño y la funcionalidad que usted necesite. Los niveles de proyecto que aparecen más abajo en esta página muestran nuestros puntos de partida publicados."
+      },
+      {
+        "icon": "server",
+        "href": "/website-development/#ownership",
+        "title": "Hospedaje del sitio web",
+        "price": "Su proveedor o el nuestro",
+        "body": "Hospede el sitio web con su propio proveedor, o deje que Cozelos Data lo hospede con uno de los planes mensuales que aparecen más abajo en esta página. El hospedaje no está incluido en la suscripción a Cozelos.com."
+      },
+      {
+        "icon": "shield",
+        "href": "/services/#ongoing-support",
+        "title": "Mantenimiento y soporte de sitios web",
+        "price": "Planes mensuales desde {maintenancePrice}",
+        "body": "Actualizaciones, cambios y ayuda continua, con hospedaje incluido cuando nosotros hospedamos el sitio web. Vea los planes mensuales más abajo en esta página."
+      },
+      {
+        "icon": "search",
+        "href": "/search-ai-visibility/#cozelos-platform",
+        "title": "Suscripción SEO de Cozelos.com",
+        "price": "{platformPrice} al mes",
+        "body": "Nuestra plataforma independiente de SEO y optimización de sitios web. Suscríbase para optimizar y actualizar su sitio web cada mes. Puede usarse con un sitio web hospedado en otro lugar, siempre que cumpla los requisitos de integración de la plataforma."
+      },
+      {
+        "icon": "tag",
+        "href": "/website-monetization/",
+        "title": "Integración de marketing de afiliados",
+        "price": "Cotizado según sus requisitos",
+        "body": "Páginas de recomendación, diseños comparativos, estructuras de enlaces y avisos, definidos según lo que su sitio web necesita."
+      },
+      {
+        "icon": "bolt",
+        "href": "/website-development/#features",
+        "title": "Funcionalidad avanzada a medida",
+        "price": "Cotizado por separado",
+        "body": "Reservas, portales, calculadoras, integraciones y otras funciones se cotizan según el alcance del proyecto."
+      }
+    ],
+    "note": "El precio mensual de {platformPrice} corresponde solo a la suscripción SEO de Cozelos.com. No incluye el hospedaje, el desarrollo del sitio web, ni revisiones, contenido, integraciones o soporte ilimitados."
   },
   "philosophy": {
     "headline": "El sitio web más caro es el barato que le cuesta clientes.",

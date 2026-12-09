@@ -125,6 +125,22 @@ const serviceSchema = services.map((s) => ({
     <p class="reveal mx-auto max-w-3xl text-center text-lg leading-relaxed text-[var(--text-muted)]" set:html={c.orientationHtml} />
   </Section>
 
+  <!-- The three growth-service pages (2026-12 repositioning) -->
+  <Section eyebrow={c.growth.eyebrow} title={c.growth.title} class="!pb-4">
+    <div class="grid gap-5 md:grid-cols-3">
+      {c.growth.items.map((g: any, i: number) => (
+        <a href={g.href} class="reveal group rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7 transition-[border-color,transform] duration-300 hover:-translate-y-1 hover:border-[var(--color-brand)]/40" data-delay={i * 70}>
+          <span class="grid h-11 w-11 place-items-center rounded-xl bg-[var(--color-brand)]/10 text-[var(--color-brand)] dark:text-[var(--color-brand-400)]"><Icon name={g.icon} size={21} /></span>
+          <h3 class="mt-5 flex items-center justify-between gap-3 font-display text-lg font-bold tracking-tight">
+            {g.title}
+            <Icon name="arrow" size={18} class="shrink-0 text-[var(--color-brand)] transition-transform duration-300 group-hover:translate-x-1 dark:text-[var(--color-brand-400)]" />
+          </h3>
+          <p class="mt-2 text-sm leading-relaxed text-[var(--text-muted)]">{t(g.body)}</p>
+        </a>
+      ))}
+    </div>
+  </Section>
+
   {services.map((s) => {
     const body = bodyFor(s.slug);
     return (

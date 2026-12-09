@@ -53,6 +53,13 @@ const personSchema = {
   url: `${site.url}/ellen-cozelos/`,
   worksFor: { "@id": `${site.url}/#organization` },
   alumniOf: { "@type": "CollegeOrUniversity", name: "Columbia University" },
+  hasCredential: {
+    "@type": "EducationalOccupationalCredential",
+    credentialCategory: "degree",
+    educationalLevel: "Master's",
+    name: "Master of Science in Computer Science",
+    recognizedBy: { "@type": "CollegeOrUniversity", name: "Columbia University" },
+  },
   knowsAbout: [
     "Software Engineering",
     "Cyber Security",

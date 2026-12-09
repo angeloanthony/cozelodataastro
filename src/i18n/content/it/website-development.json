@@ -1,0 +1,124 @@
+{
+  "meta": {
+    "title": "Sviluppo di siti web su misura con Astro",
+    "description": "Siti web con codice su misura per la tua attività: veloci, responsive, adatti alla ricerca, con le funzioni che ti servono. Ospitalo dal tuo provider o tramite noi."
+  },
+  "breadcrumb": "Sviluppo di siti web",
+  "service": {
+    "name": "Sviluppo di siti web su misura",
+    "summary": "Siti web responsive con codice su misura, realizzati con Astro, HTML, CSS e JavaScript, con hosting di proprietà del cliente o gestito da Cozelos."
+  },
+  "hero": {
+    "eyebrow": "Sviluppo di siti web su misura",
+    "title": "Siti web con codice su misura, costruiti intorno a come funziona la tua attività.",
+    "lead": "Progettiamo e sviluppiamo ogni sito web per una sola attività: la tua. Codice vero, un layout pensato per i tuoi contenuti e solo le funzionalità che i tuoi clienti useranno davvero.",
+    "summary": "Cozelos Data sviluppa siti web con codice su misura usando Astro, HTML, CSS e JavaScript. Ogni progetto viene definito e quotato singolarmente, e scegli tu se ospitare il sito web presso il tuo provider o tramite una soluzione di hosting con Cozelos Data.",
+    "artAlt": "Illustrazione di un editor di codice accanto a tre diversi layout di siti web su schermi sovrapposti."
+  },
+  "sections": [
+    {
+      "eyebrow": "Il nostro approccio",
+      "title": "Progettato per la tua attività, non adattato da un tema.",
+      "lead": "Scegliere un template, aggiungere un logo e cambiare qualche colore produce un sito web in fretta. Ma significa anche che è la tua attività a doversi adattare al template. Noi lavoriamo al contrario.",
+      "items": [
+        { "icon": "pen", "title": "Layout su misura", "body": "Strutture di pagina pianificate intorno ai tuoi servizi, ai tuoi contenuti e alle decisioni che i tuoi visitatori devono prendere." },
+        { "icon": "layers", "title": "Componenti realizzati apposta", "body": "Sezioni e strumenti scritti per il tuo sito web: niente è lì solo perché un tema lo includeva." },
+        { "icon": "bolt", "title": "Esperienze interattive", "body": "Movimento e interattività usati dove aiutano una persona a capire o ad agire." },
+        { "icon": "browser", "title": "Design responsive", "body": "Progettato prima per gli smartphone, poi per tablet e computer, come tre layout veri." },
+        { "icon": "code", "title": "Codice efficiente", "body": "HTML, CSS e JavaScript leggibili, senza strati di funzionalità inutilizzate." },
+        { "icon": "key", "title": "Flessibile e trasferibile", "body": "Tecnologie web standard che un altro sviluppatore qualificato può prendere in mano, con spazio per ampliare in seguito." }
+      ]
+    },
+    {
+      "eyebrow": "Funzionalità su misura",
+      "title": "Le funzionalità di cui la tua attività ha bisogno.",
+      "lead": "Un ristorante, un'impresa edile, un hotel, un'agenzia assicurativa, un negozio e un editore online chiedono cose diverse a un sito web. Questi sono esempi di ciò che possiamo realizzare.",
+      "points": [
+        "Moduli di contatto e di richiesta",
+        "Richieste di appuntamento",
+        "Funzioni di prenotazione",
+        "Cataloghi di prodotti",
+        "Menu interattivi",
+        "Calcolatori e strumenti di preventivo",
+        "Strumenti di ricerca",
+        "Aree riservate per i clienti",
+        "Mappe interattive",
+        "Gallerie di immagini",
+        "Dashboard aziendali",
+        "Integrazioni API",
+        "Integrazioni di pagamento",
+        "Siti web multilingue",
+        "E-commerce, quando ha senso",
+        "Landing page su misura",
+        "Sistemi di generazione di lead"
+      ],
+      "note": "Le funzionalità vengono scelte in base alle tue esigenze e incluse nell'ambito e nel preventivo del tuo progetto. Non fanno tutte parte di un sito web di livello base."
+    },
+    {
+      "eyebrow": "Perché Astro",
+      "title": "Una base moderna, spiegata in parole semplici.",
+      "lead": "Costruiamo con Astro, un framework web moderno. Non hai bisogno di sapere come funziona. Ecco cosa significa per il tuo sito web.",
+      "items": [
+        { "icon": "clock", "title": "Pagine che si caricano in fretta", "body": "Le pagine vengono preparate in anticipo e inviate pronte per essere mostrate." },
+        { "icon": "search", "title": "Basi adatte alla ricerca", "body": "I tuoi contenuti sono nella pagina stessa, dove motori di ricerca e sistemi AI possono leggerli." },
+        { "icon": "bolt", "title": "Interattivo quando serve", "body": "Un sito web statico non è un sito limitato. Moduli, animazioni, ricerca, calcolatori e integrazioni vengono aggiunti come componenti." },
+        { "icon": "layers", "title": "Meno peso inutile", "body": "I visitatori scaricano ciò che serve alla pagina, non un'intera applicazione a ogni clic." },
+        { "icon": "rocket", "title": "Spazio per crescere", "body": "Nuove pagine, lingue e funzionalità si possono aggiungere senza ricominciare da capo." },
+        { "icon": "globe", "title": "Distribuzione efficiente", "body": "Le pagine finite possono essere servite da una rete globale, vicino a ogni visitatore." }
+      ]
+    },
+    {
+      "eyebrow": "Proprietà e hosting",
+      "title": "Due modi di gestire il tuo sito web. La scelta è tua.",
+      "lead": "Non vogliamo che tu ti senta vincolato. Prima di iniziare, decidi tu dove vive il sito web.",
+      "options": [
+        {
+          "icon": "key",
+          "title": "Sito web di proprietà del cliente",
+          "body": "Pubblichiamo il sito web sui tuoi account di hosting e infrastruttura. Ne mantieni il controllo e, se un giorno smetti di lavorare con noi, puoi rivolgerti a un altro sviluppatore qualificato e proseguire.",
+          "points": [
+            "Hosting e account sono intestati a te",
+            "Puoi proseguire in autonomia",
+            "Nel rispetto delle licenze software applicabili, dei servizi di terze parti e dei termini concordati per iscritto"
+          ]
+        },
+        {
+          "icon": "server",
+          "title": "Sito web gestito da Cozelos",
+          "body": "Ospitiamo e gestiamo il sito web per te, così hai un solo team responsabile di tenerlo online.",
+          "points": [
+            "L'hosting viene quotato a parte rispetto allo sviluppo",
+            "Un unico punto di contatto per l'hosting",
+            "Puoi passare a un tuo hosting in seguito"
+          ]
+        }
+      ],
+      "note": "L'hosting viene concordato e quotato a parte rispetto allo sviluppo. È distinto anche da Cozelos.com, la nostra piattaforma SEO: l'abbonamento mensile a Cozelos.com da {platformPrice} non include l'hosting."
+    }
+  ],
+  "qa": {
+    "eyebrow": "Domande frequenti",
+    "title": "Risposte dirette sui siti web su misura.",
+    "items": [
+      { "q": "Qual è la differenza tra un sito web su misura e un sito fatto con un template?", "a": "Un sito fatto con un template parte da un design già pronto, condiviso da molte aziende, a cui si aggiungono il tuo logo e i tuoi colori. Un sito web su misura è progettato e programmato per una sola attività: layout, contenuti e funzionalità seguono il modo in cui quell'attività lavora." },
+      { "q": "Un sito web statico può avere comunque moduli, prenotazioni o un calcolatore?", "a": "Sì. Statico significa che le pagine vengono preparate in anticipo, così si caricano in fretta. Le parti interattive, come moduli, richieste di prenotazione, ricerca e calcolatori, vengono aggiunte come componenti dove servono." },
+      { "q": "Il sito web è di mia proprietà?", "a": "Scegli tu. Possiamo pubblicare il sito web sul tuo hosting e sui tuoi account, oppure ospitarlo e gestirlo per te. In entrambi i casi puoi spostarlo in seguito, nel rispetto delle licenze software, dei servizi di terze parti e del nostro accordo scritto." },
+      { "q": "Quanto costa un sito web su misura?", "a": "Lo sviluppo viene quotato per ogni progetto, perché il prezzo dipende dalle pagine e dalle funzionalità che ti servono. L'hosting si concorda a parte, presso il tuo provider o tramite Cozelos Data. Cozelos.com, la nostra piattaforma SEO, è un abbonamento separato e facoltativo da {platformPrice} al mese." },
+      { "q": "L'hosting è incluso nell'abbonamento a Cozelos.com?", "a": "No. Cozelos.com è la nostra piattaforma di SEO e ottimizzazione dei siti web, e il suo abbonamento mensile da {platformPrice} riguarda solo la piattaforma. L'hosting e lo sviluppo del sito web sono a parte." }
+    ]
+  },
+  "related": {
+    "title": "Cosa viene dopo il lancio",
+    "links": [
+      { "href": "/search-ai-visibility/", "title": "Visibilità nella ricerca e nell'AI", "body": "Aiuta motori di ricerca, assistenti AI e ricerca vocale a trovare e capire la tua attività." },
+      { "href": "/website-monetization/", "title": "Monetizzazione del sito web", "body": "Aggiungi consigli di affiliazione pertinenti come ulteriore potenziale fonte di ricavi." },
+      { "href": "/pricing/", "title": "Come funzionano i prezzi", "body": "Scopri come vengono definiti i prezzi di sviluppo, hosting e abbonamento a Cozelos.com." }
+    ]
+  },
+  "cta": {
+    "title": "Raccontaci cosa deve fare il tuo sito web.",
+    "body": "Descrivi la tua attività e le funzionalità che hai in mente. Ti risponderemo con alcune domande, un ambito di progetto consigliato e un preventivo scritto.",
+    "primaryLabel": "Richiedi una proposta per il tuo sito web",
+    "secondaryLabel": "Guarda i lavori"
+  }
+}

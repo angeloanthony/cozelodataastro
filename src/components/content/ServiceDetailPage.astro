@@ -1,0 +1,251 @@
+---
+/**
+ * ServiceDetailPage — ONE template for the three growth-service pages added
+ * in the 2026-12 repositioning:
+ *
+ *   /website-development/     custom development, why Astro, ownership & hosting
+ *   /search-ai-visibility/    SEO, AI search visibility, voice search, Cozelos.com
+ *   /website-monetization/    affiliate marketing integration
+ *
+ * Each page is a thin wrapper that passes its content key; this component
+ * reads src/i18n/content/<locale>/<key>.json and renders whatever blocks that
+ * file contains. Block type is inferred from the data present, so the JSON
+ * carries no layout identifiers a translator could corrupt:
+ *
+ *   section.items    -> icon cards          section.points  -> checklist
+ *   section.options  -> two-way comparison  section.note    -> scope/caveat note
+ *   callout          -> the Cozelos.com platform band
+ *   disclosure       -> the affiliate disclosure block
+ *   qa               -> plain question/answer list (visible HTML; deliberately
+ *                       NOT FAQPage schema — /faq/ owns that entity)
+ *
+ * Structured data: one Service node per page via BaseLayout's `services`
+ * prop, provider = the single Organization node. No prices, ratings or
+ * reviews are emitted.
+ */
+import BaseLayout from "../../layouts/BaseLayout.astro";
+import PageHero from "../PageHero.astro";
+import Section from "../Section.astro";
+import SectionLabel from "../SectionLabel.astro";
+import CTASection from "../CTASection.astro";
+import Button from "../Button.astro";
+import Icon from "../Icon.astro";
+import DevWorkspaceArt from "../art/DevWorkspaceArt.astro";
+import SeoDashboardArt from "../art/SeoDashboardArt.astro";
+import AffiliateArt from "../art/AffiliateArt.astro";
+import ChannelArt from "../art/ChannelArt.astro";
+import { site, commercialFacts } from "../../data/site";
+import { getLangFromUrl, t as tNav } from "../../data/i18n";
+import { getPageContent, localizeHref, interp } from "../../i18n/content";
+
+interface Props {
+  /** Content key = URL slug (see src/i18n/content-pages.ts). */
+  page: "website-development" | "search-ai-visibility" | "website-monetization";
+}
+const { page } = Astro.props;
+
+const lang = getLangFromUrl(Astro.url);
+const c = getPageContent<any>(page, lang);
+const L = (href: string) => localizeHref(href, lang);
+const t = (s: string) => interp(s, commercialFacts);
+const path = L(`/${page}/`);
+
+const breadcrumbs = [
+  { name: tNav("nav.home", lang), href: L("/") },
+  { name: tNav("nav.services", lang), href: L("/services/") },
+  { name: c.breadcrumb, href: path },
+];
+const serviceSchema = [{ name: c.service.name, description: c.service.summary, path }];
+
+// Section anchors, by position in each page's `sections` array. These are
+// URL fragments other pages link to (/website-development/#ownership,
+// #features …), so they live here as identity rather than in translatable JSON.
+const SECTION_IDS: Record<string, string[]> = {
+  "website-development": ["approach", "features", "astro", "ownership"],
+  "search-ai-visibility": ["seo", "ai", "voice"],
+  "website-monetization": ["how-it-works", "opportunities", "what-we-do"],
+};
+const sections = (c.sections as any[]).map((s, i) => ({ ...s, id: SECTION_IDS[page][i] ?? `section-${i + 1}` }));
+
+const accent = "text-[var(--color-brand)] dark:text-[var(--color-brand-400)]";
+// Platform CTA: outbound only once Cozelos.com is actually reachable.
+const platformLive = site.platform.live;
+// Small channel scenes that accompany the three sections of the search page.
+const channelFor: Record<string, "search" | "ai" | "voice"> = { seo: "search", ai: "ai", voice: "voice" };
+---
+<BaseLayout
+  title={c.meta.title}
+  description={t(c.meta.description)}
+  breadcrumbs={breadcrumbs}
+  services={serviceSchema}
+>
+  <PageHero
+    eyebrow={c.hero.eyebrow}
+    title={c.hero.title}
+    lead={c.hero.lead}
+    summary={t(c.hero.summary)}
+    breadcrumbs={breadcrumbs}
+  >
+    {page === "website-development" && <DevWorkspaceArt alt={c.hero.artAlt} />}
+    {page === "search-ai-visibility" && <SeoDashboardArt alt={c.hero.artAlt} labels={c.hero.artLabels} />}
+    {page === "website-monetization" && (
+      <AffiliateArt
+        alt={c.hero.artAlt}
+        pick={c.hero.artLabels.pick}
+        compare={c.hero.artLabels.compare}
+        view={c.hero.artLabels.view}
+        disclosure={c.disclosure.text}
+      />
+    )}
+  </PageHero>
+
+  {sections.map((s: any, idx: number) => (
+    <section id={s.id} class:list={["scroll-mt-28", idx % 2 === 1 && "bg-[var(--surface-2)]"]}>
+      <div class="container-x py-16 sm:py-20">
+        <div class:list={["grid gap-10", channelFor[s.id] && page === "search-ai-visibility" && "lg:grid-cols-12 lg:items-end"]}>
+          <div class:list={["max-w-3xl", channelFor[s.id] && page === "search-ai-visibility" && "lg:col-span-8"]}>
+            <div class="reveal"><SectionLabel>{s.eyebrow}</SectionLabel></div>
+            <h2 class="reveal mt-4 font-display text-3xl font-extrabold tracking-tight sm:text-4xl" data-delay="60">{s.title}</h2>
+            {s.lead && <p class="reveal mt-4 text-lg leading-relaxed text-[var(--text-muted)]" data-delay="120">{s.lead}</p>}
+          </div>
+          {channelFor[s.id] && page === "search-ai-visibility" && (
+            <ChannelArt variant={channelFor[s.id]} class="reveal lg:col-span-4" />
+          )}
+        </div>
+
+        {s.items && (
+          <ul class:list={["mt-10 grid gap-x-10 gap-y-8 sm:grid-cols-2", s.items.length % 3 === 0 && "lg:grid-cols-3"]}>
+            {s.items.map((it: any, i: number) => (
+              <li class="reveal flex gap-4" data-delay={(i % 3) * 60}>
+                <span class={`grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[var(--color-brand)]/10 ${accent}`}><Icon name={it.icon} size={21} /></span>
+                <div>
+                  <h3 class="font-display text-lg font-bold tracking-tight">{it.title}</h3>
+                  <p class="mt-1 text-sm leading-relaxed text-[var(--text-muted)]">{it.body}</p>
+                </div>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {s.points && (
+          <ul class="reveal mt-10 grid gap-x-8 gap-y-3 sm:grid-cols-2 lg:grid-cols-3">
+            {s.points.map((pt: string) => (
+              <li class="flex gap-3 border-b border-[var(--border)] pb-3">
+                <Icon name="check" size={18} class={`mt-0.5 shrink-0 ${accent}`} /><span>{pt}</span>
+              </li>
+            ))}
+          </ul>
+        )}
+
+        {s.options && (
+          <div class="mt-10 grid gap-6 md:grid-cols-2">
+            {s.options.map((o: any, i: number) => (
+              <article class="reveal flex flex-col rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-7 sm:p-9" data-delay={i * 90}>
+                <span class={`grid h-12 w-12 place-items-center rounded-2xl bg-[var(--color-brand)]/10 ${accent}`}><Icon name={o.icon} size={24} /></span>
+                <h3 class="mt-5 font-display text-2xl font-bold tracking-tight">{o.title}</h3>
+                <p class="mt-3 flex-1 leading-relaxed text-[var(--text-muted)]">{o.body}</p>
+                <ul class="mt-6 space-y-2.5 border-t border-[var(--border)] pt-6 text-sm">
+                  {o.points.map((pt: string) => (
+                    <li class="flex gap-2.5"><Icon name="check" size={16} class={`mt-0.5 shrink-0 ${accent}`} /><span>{t(pt)}</span></li>
+                  ))}
+                </ul>
+              </article>
+            ))}
+          </div>
+        )}
+
+        {s.note && (
+          <p class="reveal mt-8 max-w-3xl rounded-2xl border border-[var(--border)] border-l-4 border-l-[var(--color-brand)] bg-[var(--surface)] p-5 text-sm leading-relaxed text-[var(--text-muted)]">{t(s.note)}</p>
+        )}
+      </div>
+    </section>
+  ))}
+
+  {c.callout && (
+    <Section id="cozelos-platform" class="scroll-mt-28">
+      <div class="reveal relative overflow-hidden rounded-[var(--radius-xl2)] bg-[var(--color-ink)] p-8 sm:p-12">
+        <div class="pointer-events-none absolute inset-0 opacity-70" aria-hidden="true"
+          style="background: radial-gradient(50% 90% at 0% 0%, color-mix(in srgb, var(--color-brand) 45%, transparent), transparent 60%);"></div>
+        <div class="relative max-w-3xl">
+          <p class="text-xs font-bold uppercase tracking-[0.18em] text-white/60">{c.callout.eyebrow} · {site.platform.name}</p>
+          <h2 class="mt-3 font-display text-3xl font-extrabold tracking-tight text-white sm:text-4xl">{c.callout.title}</h2>
+          <p class="mt-5 text-base leading-relaxed text-white/75">{c.callout.body}</p>
+          <div class="mt-7 inline-block rounded-2xl border border-white/15 bg-white/5 px-6 py-5">
+            <p class="text-xs font-bold uppercase tracking-[0.16em] text-white/60">{c.callout.priceLabel}</p>
+            <p class="mt-1 flex items-baseline gap-1 font-display font-extrabold tracking-tight text-white">
+              <span class="text-5xl">{t(c.callout.price)}</span>
+              <span class="text-lg text-white/70">/{c.callout.perMonth}</span>
+            </p>
+            <p class="mt-2 text-sm leading-relaxed text-white/60">{c.callout.priceNote}</p>
+          </div>
+          <p class="mt-6 text-sm leading-relaxed text-white/55">{c.callout.note}</p>
+          <div class="mt-8">
+            {platformLive
+              ? <Button href={site.platform.url} size="lg" icon="external" external>{c.callout.ctaLive}</Button>
+              : <Button href={L("/contact/")} size="lg" icon="arrow">{c.callout.cta}</Button>}
+          </div>
+        </div>
+      </div>
+    </Section>
+  )}
+
+  {c.disclosure && (
+    <Section id="disclosure" class="scroll-mt-28">
+      <div class="grid gap-10 lg:grid-cols-2 lg:items-start">
+        <div>
+          <div class="reveal"><SectionLabel>{c.disclosure.eyebrow}</SectionLabel></div>
+          <h2 class="reveal mt-4 font-display text-3xl font-extrabold tracking-tight sm:text-4xl" data-delay="60">{c.disclosure.title}</h2>
+          <p class="reveal mt-4 text-lg leading-relaxed text-[var(--text-muted)]" data-delay="120">{c.disclosure.body}</p>
+          <ul class="reveal mt-6 space-y-3" data-delay="160">
+            {c.disclosure.cautions.map((x: string) => (
+              <li class="flex gap-3"><Icon name="shield" size={18} class={`mt-0.5 shrink-0 ${accent}`} /><span>{x}</span></li>
+            ))}
+          </ul>
+        </div>
+        <figure class="reveal rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7 sm:p-9" data-delay="120">
+          <figcaption class="text-xs font-bold uppercase tracking-[0.16em] text-[var(--text-subtle)]">{c.disclosure.label}</figcaption>
+          <blockquote class="mt-4 font-display text-xl font-semibold leading-snug tracking-tight">{c.disclosure.text}</blockquote>
+        </figure>
+      </div>
+    </Section>
+  )}
+
+  <!-- Question-and-answer block: plain language, visible in the HTML -->
+  <section id="questions" class="scroll-mt-28 bg-[var(--surface-2)]">
+    <div class="container-x py-16 sm:py-20">
+      <div class="reveal max-w-2xl">
+        <SectionLabel>{c.qa.eyebrow}</SectionLabel>
+        <h2 class="mt-4 font-display text-3xl font-extrabold tracking-tight sm:text-4xl">{c.qa.title}</h2>
+      </div>
+      <dl class="mt-10 grid gap-x-12 gap-y-8 md:grid-cols-2">
+        {c.qa.items.map((x: any, i: number) => (
+          <div class="reveal" data-delay={(i % 2) * 80}>
+            <dt class="font-display text-lg font-bold tracking-tight">{x.q}</dt>
+            <dd class="mt-2 leading-relaxed text-[var(--text-muted)]">{t(x.a)}</dd>
+          </div>
+        ))}
+      </dl>
+    </div>
+  </section>
+
+  <Section title={c.related.title}>
+    <div class="grid gap-5 md:grid-cols-3">
+      {c.related.links.map((l: any, i: number) => (
+        <a href={l.href} class="reveal group rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7 transition-[border-color,transform] duration-300 hover:-translate-y-1 hover:border-[var(--color-brand)]/40" data-delay={i * 70}>
+          <h3 class="flex items-center justify-between gap-3 font-display text-lg font-bold tracking-tight">
+            {l.title}
+            <Icon name="arrow" size={18} class={`shrink-0 transition-transform duration-300 group-hover:translate-x-1 ${accent}`} />
+          </h3>
+          <p class="mt-2 text-sm leading-relaxed text-[var(--text-muted)]">{l.body}</p>
+        </a>
+      ))}
+    </div>
+  </Section>
+
+  <CTASection
+    title={c.cta.title}
+    body={c.cta.body}
+    primaryLabel={c.cta.primaryLabel}
+    secondaryLabel={c.cta.secondaryLabel}
+  />
+</BaseLayout>

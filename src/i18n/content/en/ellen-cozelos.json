@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Ellen Cozelos — Founder of Cozelos Data | Technology Leader",
-    "description": "Ellen Cozelos founded Cozelos Data — software engineer, cybersecurity and AI leader, 20+ years across NASA and DoD, Master's from Columbia University."
+    "description": "Ellen Cozelos founded Cozelos Data — software engineer, cybersecurity and AI leader, 20+ years across NASA and DoD, Master's in Computer Science, Columbia."
   },
   "breadcrumb": "Ellen Cozelos",
   "breadcrumbCompany": "Company",
@@ -9,7 +9,7 @@
     "eyebrow": "Founder · Cozelos Data",
     "title": "Enterprise technology, brought home to the businesses that matter.",
     "lead": "For more than 20 years, Ellen Cozelos built secure, mission-critical systems for NASA and the Department of Defense. Today she brings that same standard to businesses across Eastern Utah and beyond — because great technology shouldn't be reserved for the few.",
-    "summary": "Ellen Cozelos is the founder of Cozelos Data, a software engineer, cybersecurity specialist, AI specialist, and digital marketing professional with more than 20 years of experience across NASA, Department of Defense, aerospace, and commercial programs. She holds a Master's degree from Columbia University and brings enterprise-grade technology to businesses throughout Eastern Utah and beyond, guided by a simple principle: if it is important to our clients, it is important to us."
+    "summary": "Ellen Cozelos is the founder of Cozelos Data, a software engineer, cybersecurity specialist, AI specialist, and digital marketing professional with more than 20 years of experience across NASA, Department of Defense, aerospace, and commercial programs. She holds a Master's degree in Computer Science from Columbia University and brings enterprise-grade technology to businesses throughout Eastern Utah and beyond, guided by a simple principle: if it is important to our clients, it is important to us."
   },
   "card": {
     "initials": "EC",
@@ -26,7 +26,7 @@
     "paragraphsHtml": [
       "Ellen Cozelos has spent her career on the hard part. More than the code, more than the credentials, she is the strategist clients rely on to turn complex technology into decisions that move a business forward — building for <span class=\"font-semibold text-[var(--text)]\">consequence</span>, the kind of systems where a single line carries real weight and “good enough” was never an option.",
       "For more than two decades, Ellen supported mission-critical software development for <span class=\"font-semibold text-[var(--text)]\">NASA and Department of Defense</span> programs: secure, reliable, scalable systems engineered for environments where precision and performance aren't features but requirements. From Huntsville, Alabama — a city synonymous with aerospace — she learned a standard of work that most of the commercial world rarely sees.",
-      "Her path was never narrow. Across government, aerospace, and commercial sectors, Ellen became fluent in disciplines that usually live in separate departments: <span class=\"font-semibold text-[var(--text)]\">software engineering, cybersecurity, artificial intelligence, digital marketing, and emerging technologies</span>. She earned a Master's degree from Columbia University and kept learning — because the technologies that move businesses forward never stop evolving.",
+      "Her path was never narrow. Across government, aerospace, and commercial sectors, Ellen became fluent in disciplines that usually live in separate departments: <span class=\"font-semibold text-[var(--text)]\">software engineering, cybersecurity, artificial intelligence, digital marketing, and emerging technologies</span>. She earned a Master's degree in Computer Science from Columbia University and kept learning — because the technologies that move businesses forward never stop evolving.",
       "That rare combination is the reason Cozelos Data exists. Ellen founded the company on a conviction she'd felt for years: the businesses that power our communities — the contractors, clinics, hotels, and family shops — deserve the same caliber of technology as the agencies and enterprises she'd spent her career serving. Not a watered-down template. The real thing.",
       "What makes her a trusted advisor isn't only the technical depth — it's how she leads with it. Ellen believes the best results come from genuine partnership, and she operates by a principle that has guided every engagement of her career:"
     ],
@@ -36,7 +36,7 @@
   "stats": [
     { "stat": "20+ yrs", "label": "Delivering innovative technology solutions" },
     { "stat": "NASA & DoD", "label": "Mission-critical software programs" },
-    { "stat": "Columbia", "label": "Master's degree" },
+    { "stat": "Columbia", "label": "Master's in Computer Science" },
     { "stat": "5 fields", "label": "Engineering · Security · AI · Marketing · Strategy" }
   ],
   "expertiseSection": {

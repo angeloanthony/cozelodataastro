@@ -1,6 +1,6 @@
 {
-  "schemaDescription": "Agencia digital premium en Vernal, Utah. Sitios web personalizados, SEO, producción de video, publicidad, branding y automatización empresarial para hacer crecer negocios locales y gubernamentales.",
-  "slogan": "Fortalecer los negocios. Mejorar la vida.",
+  "schemaDescription": "Empresa de desarrollo de sitios web personalizados y crecimiento digital en Vernal, Utah. Sitios web programados a medida, hospedaje, SEO, visibilidad en búsquedas con IA, optimización para búsqueda por voz e integración de marketing de afiliados.",
+  "slogan": "Fortaleciendo los negocios y mejorando la vida",
   "services": {
     "website-design": { "title": "Diseño y Desarrollo Web", "short": "Sitios web personalizados y cinematográficos diseñados para convertir." },
     "video-production": { "title": "Producción de Video", "short": "Video cinematográfico que eleva su marca en cada plataforma." },
@@ -13,10 +13,10 @@
     "hours": "Lun–Vie · {opens} – {closes} {timezone}"
   },
   "footer": {
-    "brandHeadline": "Creamos Activos Digitales que Hacen Crecer los Negocios.",
-    "tagline": "Fortalecer los negocios. Mejorar la vida.",
+    "brandHeadline": "Construya. Destaque. Crezca.",
+    "tagline": "Fortaleciendo los negocios y mejorando la vida",
     "locality": "Vernal, Utah • Atendemos a clientes en todo el país.",
-    "description": "Creamos activos digitales que hacen crecer los negocios — diseño, SEO, marketing, video y automatización, diseñados para fortalecer negocios y mejorar vidas. Agencia digital premium en Vernal, Utah.",
+    "description": "Desarrollo de sitios web personalizados, hospedaje, visibilidad en búsquedas e IA y monetización de sitios web — creados para fortalecer los negocios y mejorar la vida. Con sede en Vernal, Utah.",
     "review": "Dejar una Reseña",
     "about": "Acerca de",
     "ellen": "Ellen Cozelos",
@@ -24,6 +24,9 @@
     "approach": "Nuestro Enfoque",
     "faq": "Preguntas Frecuentes",
     "government": "Gobierno",
+    "webDev": "Desarrollo Web Personalizado",
+    "searchAi": "Visibilidad en Búsquedas e IA",
+    "monetization": "Monetización de Sitios Web",
     "payment": "Pagar Factura",
     "privacy": "Privacidad",
     "terms": "Términos",

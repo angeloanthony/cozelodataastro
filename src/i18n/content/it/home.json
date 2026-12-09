@@ -1,196 +1,194 @@
 {
   "meta": {
-    "title": "Web Design & SEO a Vernal, Utah — Siti su Misura Pensati per il Posizionamento",
-    "description": "Agenzia digitale premium a Vernal, Utah. Siti web su misura, SEO, video, pubblicità, branding e automazione, pensati per far crescere la tua attività. Chiamaci al (435) 219-5120."
-  },
-  "marquee": {
-    "items": ["Tour Operator", "Hotel", "Sanità", "Disinfestazione", "Self Storage", "Genealogia", "Servizi di Lusso", "Studi Legali", "Ristoranti", "Imprese Edili", "Settore Pubblico", "Medicare"],
-    "srLabel": "Settori serviti"
+    "title": "Siti web su misura e SEO a Vernal, Utah | Cozelos Data",
+    "description": "Cozelos Data crea siti web veloci, con codice su misura, e ti aiuta a farti trovare tra ricerca, risposte AI e ricerca vocale. SEO con Cozelos.com: {platformPrice}/mese."
   },
   "hero": {
     "badge": "Woman-Owned Small Business · Vernal, Utah",
-    "h1Prefix": "Costruiamo asset digitali pensati per",
-    "h1GradientLead": "far crescere",
-    "rotatingWords": ["Aziende.", "Ricavi.", "Portata."],
-    "tagline": "Rafforzare le aziende. Migliorare la vita.",
-    "kicker": "Veloce. Sicuro. Pensato per il posizionamento.",
-    "lead": "Progettiamo e realizziamo sistemi digitali completi che generano lead, costruiscono autorevolezza e creano crescita duratura.",
-    "summaryHtml": "Cozelos Data è un'agenzia digitale Woman-Owned a Vernal, Utah, che realizza siti web su misura, SEO, video e marketing per imprese locali e per il settore pubblico. I progetti su misura partono da {websiteStartingPrice}, si caricano in meno di un secondo e tutto resta tuo — dominio, codice e contenuti.",
-    "trust": {
-      "fromPrice": "A partire da {websiteStartingPrice}",
-      "ownEverything": "Tutto resta tuo",
-      "noLockIns": "Nessun vincolo"
+    "h1Words": ["Costruisci.", "Fatti trovare.", "Cresci."],
+    "kicker": "Il tuo sito web dovrebbe fare molto più che esistere.",
+    "lead": "Siti web su misura, progettati per le prestazioni. Visibilità digitale pensata per farti trovare. Opportunità di monetizzazione intelligenti, costruite per far crescere la tua attività.",
+    "summaryHtml": "Cozelos Data è un'azienda di sviluppo web Woman-Owned con sede a Vernal, Utah. Realizziamo siti web con codice su misura, quotati per progetto, e aiutiamo le aziende a farsi trovare più facilmente sui motori di ricerca, nelle risposte AI e nella ricerca vocale. Cozelos.com, la nostra piattaforma separata di SEO e ottimizzazione dei siti web, è un abbonamento da {platformPrice} al mese.",
+    "primaryCta": "Costruisci il tuo sito web",
+    "secondaryCta": "Scopri i nostri servizi di crescita",
+    "trust": ["Codice su misura, non un template", "Scegli tu chi lo ospita", "Abbonamento SEO Cozelos.com: {platformPrice}/mese"],
+    "art": {
+      "alt": "Illustrazione di un sito web su misura su un computer e su uno smartphone, collegato a ricerca, risposte AI, ricerca vocale, analytics e richieste dei clienti.",
+      "labels": {
+        "search": "Ricerca",
+        "ai": "Risposte AI",
+        "voice": "Voce",
+        "insight": "Dati",
+        "inquiries": "Richieste"
+      }
+    }
+  },
+  "flow": {
+    "eyebrow": "Il quadro completo",
+    "title": "Un unico percorso connesso, dalla prima realizzazione alla crescita dell'attività.",
+    "steps": [
+      { "icon": "code", "label": "Sito web su misura" },
+      { "icon": "server", "label": "Hosting" },
+      { "icon": "search", "label": "SEO" },
+      { "icon": "sparkle", "label": "Visibilità AI" },
+      { "icon": "users", "label": "Visitatori" },
+      { "icon": "mail", "label": "Lead" },
+      { "icon": "tag", "label": "Monetizzazione" },
+      { "icon": "chart", "label": "Crescita dell'attività" }
+    ],
+    "caption": "Ogni fase è costruita per sostenere la successiva. Ciò che produce dipende dal tuo mercato, dai tuoi contenuti e dal tempo: noi progettiamo le condizioni, non promettiamo i numeri."
+  },
+  "different": {
+    "eyebrow": "Cosa ci rende diversi",
+    "title": "Non l'ennesimo sito fatto con un template.",
+    "lead": "Molti siti web nascono da un tema già pronto, con un logo nuovo e colori nuovi. I nostri partono dalla tua attività: cosa vendi, a chi ti rivolgi e cosa deve fare un visitatore subito dopo. Poi lo progettiamo e lo programmiamo per questo.",
+    "templateLabel": "Assemblato da un template",
+    "customLabel": "Costruito intorno alla tua attività",
+    "quote": "Il tuo sito web dovrebbe essere progettato intorno alla tua attività, non costretto dentro un template generico.",
+    "points": [
+      { "icon": "pen", "title": "Design su misura", "body": "Layout disegnati per i tuoi contenuti e i tuoi clienti, non ricombinati da una libreria di temi." },
+      { "icon": "code", "title": "Codice pulito", "body": "Scritto in HTML, CSS e JavaScript che possiamo leggere, mantenere e consegnare." },
+      { "icon": "layers", "title": "Architettura moderna", "body": "Realizzato con Astro: le pagine arrivano pronte da leggere, invece di essere assemblate nel browser del visitatore." },
+      { "icon": "bolt", "title": "Interattivo dove serve", "body": "Moduli, calcolatori, ricerca, mappe e prenotazioni vengono aggiunti come componenti realizzati appositamente." },
+      { "icon": "clock", "title": "Attento alle prestazioni", "body": "Ogni immagine, font e script deve guadagnarsi il suo posto, perché le pagine lente perdono visitatori." },
+      { "icon": "key", "title": "Proprietà flessibile", "body": "Ospitalo tu oppure lascia che lo gestiamo noi. In nessuno dei due casi resti vincolato." }
+    ]
+  },
+  "build": {
+    "eyebrow": "Sviluppo di siti web su misura",
+    "title": "Costruito intorno alla tua attività.",
+    "lead": "Un ristorante non ha bisogno dello stesso sito web di un'impresa edile, di un hotel o di un editore online. Pianifichiamo pagine, funzionalità e layout in base a come funziona davvero la tua attività.",
+    "types": [
+      { "label": "Servizi professionali", "body": "Competenze e credenziali chiare, e un modo semplice per mettersi in contatto." },
+      { "label": "Imprese edili e artigiani", "body": "Zone servite, foto dei lavori e richieste di preventivo." },
+      { "label": "Ristoranti", "body": "Menu, orari e posizione facili da leggere su uno smartphone." },
+      { "label": "Hotel", "body": "Camere, tariffe e un percorso chiaro verso la prenotazione." },
+      { "label": "Negozi", "body": "Cataloghi di prodotti, con vendita online quando ha senso." },
+      { "label": "Attività locali", "body": "Informazioni accurate, indicazioni stradali e contatto con un solo tocco." },
+      { "label": "Editori online", "body": "Articoli e guide organizzati per essere letti e trovati." },
+      { "label": "Attività specializzate", "body": "Calcolatori, strumenti e integrazioni costruiti per un compito preciso." }
+    ],
+    "conceptNote": "I layout qui sopra sono concept di esempio che mostrano approcci diversi. Non sono progetti realizzati per clienti.",
+    "cta": "Scopri come costruiamo i siti web"
+  },
+  "hosting": {
+    "eyebrow": "Hosting e proprietà",
+    "title": "Il tuo sito web. L'hosting che scegli tu.",
+    "lead": "Un sito web su misura non dovrebbe mai tenere in ostaggio la tua attività. Ospitalo presso il tuo provider di hosting, oppure chiedici una soluzione di hosting tramite Cozelos Data.",
+    "separateTitle": "Tre cose distinte, ognuna con il suo prezzo",
+    "separate": [
+      { "title": "Sviluppo del sito web", "body": "Quotato per il tuo progetto" },
+      { "title": "Hosting del sito web", "body": "Il tuo provider, oppure una soluzione con Cozelos Data" },
+      { "title": "Abbonamento SEO Cozelos.com", "body": "{platformPrice} al mese, separato e facoltativo" }
+    ],
+    "separateNote": "L'hosting del sito web non fa parte dell'abbonamento a Cozelos.com.",
+    "options": [
+      {
+        "icon": "key",
+        "title": "È tuo e lo ospiti tu",
+        "body": "Pubblichiamo il sito web su hosting e account intestati a te. Mantieni il controllo e puoi rivolgerti a un altro sviluppatore qualificato in qualsiasi momento.",
+        "points": ["I tuoi account, il tuo accesso", "Libertà di cambiare fornitore", "Nel rispetto delle licenze software, dei servizi di terze parti e del nostro accordo"]
+      },
+      {
+        "icon": "server",
+        "title": "Lo ospitiamo e lo gestiamo noi",
+        "body": "Ospitiamo il sito web per te e ci occupiamo della parte tecnica necessaria a tenerlo online, così hai un solo team da chiamare.",
+        "points": ["L'hosting viene quotato a parte rispetto allo sviluppo", "Un unico punto di contatto", "Puoi passare a un tuo hosting in seguito, se lo desideri"]
+      }
+    ],
+    "cta": "Richiedi una proposta per il tuo sito web",
+    "pricingLink": "Scopri come funzionano i prezzi"
+  },
+  "discover": {
+    "eyebrow": "Visibilità nella ricerca e nell'AI",
+    "title": "Fatti trovare oltre la ricerca tradizionale.",
+    "lead": "Le persone cercano ancora su Google e Bing. Ma fanno anche domande agli assistenti AI e parlano al telefono. Strutturiamo il tuo sito web in modo che ciascuno di questi sistemi possa trovare, leggere e capire la tua attività.",
+    "channels": [
+      { "icon": "search", "title": "Motori di ricerca", "body": "SEO tecnica, una struttura del sito chiara, metadati e contenuti che corrispondono a ciò che le persone cercano davvero." },
+      { "icon": "sparkle", "title": "Visibilità tramite AI", "body": "Informazioni strutturate, coerenti e pronte a diventare risposta, che strumenti come ChatGPT, Gemini, Copilot, Grok e Perplexity possono interpretare." },
+      { "icon": "mic", "title": "Ricerca vocale", "body": "Risposte in linguaggio semplice alle domande che i clienti fanno a voce tramite Siri, Alexa e Google Assistant." }
+    ],
+    "platform": {
+      "eyebrow": "La macchina SEO",
+      "title": "Il tuo sito web non dovrebbe mai smettere di migliorare.",
+      "body": "Il lancio di un sito web è solo l'inizio. Cozelos.com è la nostra piattaforma separata di SEO e ottimizzazione dei siti web. Le aziende si abbonano per ottimizzare e aggiornare il proprio sito web mese dopo mese, puntando a una migliore visibilità sui motori di ricerca, negli strumenti di ricerca AI e nella ricerca vocale.",
+      "note": "Cozelos.com è un prodotto separato da Cozelos Data. L'abbonamento non include l'hosting né lo sviluppo del sito web. Puoi usarlo anche con un sito web realizzato o ospitato da altri, purché il sito soddisfi i requisiti di integrazione della piattaforma. Chiedici che cosa supporta oggi la piattaforma.",
+      "priceLabel": "Abbonamento Cozelos.com",
+      "price": "{platformPrice}",
+      "perMonth": "mese",
+      "priceNote": "Solo abbonamento SEO. Hosting e sviluppo sono a parte."
     },
-    "cards": {
-      "lighthouseLabel": "Lighthouse",
-      "performanceValue": "99",
-      "performanceLabel": "Prestazioni",
-      "rankingLabel": "Posizionamento",
-      "rankingValue": "#1",
-      "rankingCaption": "Ricerca locale",
-      "loadTimeLabel": "Tempo di Caricamento",
-      "loadTimeValue": "0.9s",
-      "loadTimeCaption": "Primo rendering",
-      "businessesBadge": "35+ Aziende",
-      "businessesCaption": "Servite in tutto lo Utah"
-    }
+    "cta": "Scopri l'ottimizzazione Cozelos",
+    "disclaimer": "Nessuno può promettere posizionamenti, raccomandazioni da parte dell'AI o risposte degli assistenti vocali. Ciò che miglioriamo è la chiarezza con cui questi sistemi possono trovare e capire la tua attività."
   },
-  "problem": {
-    "line1": "Ogni giorno, potenziali clienti cercano aziende come la tua.",
-    "line2": ["Alcuni trovano i tuoi concorrenti.", "Altri non ti trovano affatto."],
-    "bodyHtml": "La tua presenza online dovrebbe essere il tuo <span class=\"font-semibold text-[var(--text)]\">dipendente più instancabile</span> — capace di guadagnare fiducia, generare lead e creare opportunità 24 ore su 24. Per questo costruiamo sistemi digitali, non semplici siti web."
-  },
-  "whyDifferent": {
-    "eyebrow": "Perché Siamo Diversi",
-    "title": "La differenza è netta.",
-    "columnTypical": "Agenzia Tipica",
-    "columnUs": "Cozelos Data",
-    "rows": [
-      { "typical": "Template predefiniti", "us": "Costruito su misura" },
-      { "typical": "Lento", "us": "Fulmineo" },
-      { "typical": "Dipendente da plugin", "us": "Architettura snella" },
-      { "typical": "Tu affitti", "us": "Tu possiedi" },
-      { "typical": "Costruiscono e se ne vanno", "us": "Partner di lungo periodo" },
-      { "typical": "Metriche di vanità", "us": "Risultati concreti" }
-    ]
-  },
-  "mission": {
-    "label": "La Nostra Missione",
-    "headlineHtml": "Non ci limitiamo a costruire siti web &mdash; costruiamo <span class=\"text-gradient\">asset digitali che fanno crescere le imprese.</span>",
-    "tagline": "Rafforzare le aziende. Migliorare la vita.",
-    "body": "Un sito web è una spesa. Una piattaforma di crescita è un investimento — uno che genera lead, autorevolezza e ricavi per anni. Non costruiamo pagine che restano ferme online. Costruiamo sistemi che lavorano ogni giorno per la tua attività."
-  },
-  "quoteBlock": {
-    "quotePlain": "La tecnologia non fa crescere le aziende. ",
-    "quoteGradient": "La strategia sì.",
-    "caption": "La tecnologia si limita a rendere scalabile una grande strategia."
-  },
-  "philosophy": {
-    "eyebrow": "La Nostra Filosofia",
-    "title": "Quattro convinzioni dietro ogni progetto.",
-    "lead": "Un buon lavoro digitale non è un insieme di funzionalità. È una sequenza — ogni livello conquista il successivo.",
-    "pillars": [
-      { "n": "01", "title": "Un design curato conquista l'attenzione.", "body": "Le prime impressioni si formano in millisecondi. Un design cinematografico e intenzionale guadagna la fiducia necessaria a farsi leggere." },
-      { "n": "02", "title": "Le prestazioni mantengono i visitatori coinvolti.", "body": "La velocità è rispetto. Caricamenti sotto il secondo e animazioni fluide catturano l'attenzione invece di mettere alla prova la pazienza." },
-      { "n": "03", "title": "La SEO porta clienti.", "body": "La visibilità è la differenza tra una brochure e una pipeline. Costruiamo per essere trovati da chi ti sta già cercando." },
-      { "n": "04", "title": "La strategia trasforma i clienti in crescita.", "body": "Design, velocità e ricerca contano solo se puntano a un risultato. Ogni decisione si traduce in ricavi." }
+  "monetize": {
+    "eyebrow": "Monetizzazione del sito web",
+    "title": "Trasforma il tuo sito web in un'ulteriore opportunità di business.",
+    "lead": "Il marketing di affiliazione permette a un'azienda di consigliare prodotti o servizi pertinenti di altre aziende. Quando un visitatore segue il tuo link e completa un acquisto idoneo, potresti ricevere una commissione secondo i termini di quel programma.",
+    "points": [
+      "Pagine di consigli e confronto tra prodotti",
+      "Guide all'acquisto e pagine di risorse",
+      "Link di affiliazione organizzati per essere facili da gestire",
+      "Informative chiare, collocate dove i visitatori possono vederle"
     ],
-    "cta": "Scopri il Metodo Cozelos"
-  },
-  "whyChooseUs": {
-    "eyebrow": "Perché Cozelos Data",
-    "title": "Perché le aziende ambiziose scelgono noi.",
-    "lead": "Un sito web è un costo. Una piattaforma di crescita è un vantaggio competitivo. Ecco cosa ci distingue.",
-    "reasons": [
-      { "icon": "bolt", "title": "Sistemi, non pagine", "body": "Colleghiamo design, SEO, marketing e automazione in un unico sistema pensato per crescere nel tempo — non un insieme scollegato di deliverable." },
-      { "icon": "clock", "title": "Progettati per la velocità", "body": "Tempi di caricamento sotto il secondo, costruiti a mano. I siti più veloci si posizionano meglio, convertono di più e rispettano il tempo di ogni visitatore." },
-      { "icon": "search", "title": "Costruiti per essere trovati", "body": "Architettura SEO e per la ricerca AI integrate fin dal primo giorno, così i clienti giusti ti trovano nel momento in cui ti stanno cercando." },
-      { "icon": "lock", "title": "Tutto resta tuo", "body": "Il tuo dominio, il tuo codice, i tuoi contenuti. Nessun vincolo proprietario, nessun canone che ti tiene in ostaggio — solo asset che ti appartengono." },
-      { "icon": "target", "title": "Misurati sui risultati", "body": "Rendicontiamo i risultati che contano — lead, posizionamento e ricavi — non metriche di vanità che fanno bella figura solo su una slide." },
-      { "icon": "shield", "title": "Un partner di lungo periodo", "body": "Ogni traguardo documentato, ogni sito monitorato e migliorato. Restiamo coinvolti ben oltre il lancio." }
-    ],
-    "cta": "Scopri perché le aziende scelgono noi"
-  },
-  "stats": {
-    "labels": {
-      "websites": "Siti Realizzati",
-      "years": "Anni di Esperienza",
-      "businesses": "Aziende Servite",
-      "projects": "Progetti Completati"
+    "examplesNote": "Amazon Associates e il programma di affiliazione di Temu sono due esempi. Ogni programma decide chi accettare, dove operare e quanto pagare.",
+    "disclosureLabel": "Esempio di informativa",
+    "disclosure": "Alcuni link presenti su questo sito web potrebbero essere link di affiliazione. Se effettui un acquisto tramite questi link, potremmo ricevere una commissione senza alcun costo aggiuntivo per te.",
+    "caution": "Le commissioni non sono mai garantite. I risultati dipendono dal tuo pubblico, dal tuo traffico, dai prodotti che scegli e dai termini di ciascun programma.",
+    "cta": "Scopri la monetizzazione del sito web",
+    "art": {
+      "alt": "Illustrazione di una pagina di consigli sui prodotti con una tabella di confronto, schede prodotto e un'informativa di affiliazione ben visibile.",
+      "pick": "La nostra scelta",
+      "compare": "Confronta",
+      "view": "Vedi il prodotto"
     }
-  },
-  "founder": {
-    "eyebrow": "La Guida Dietro il Lavoro",
-    "title": "Conosci Ellen Cozelos.",
-    "titles": ["Ingegnere del Software", "Specialista di Cybersecurity", "Esperta di AI", "Strategist Digitale"],
-    "bodyHtml": "Oltre 20 anni a supporto di <span class=\"font-semibold text-[var(--text)]\">programmi NASA e Department of Defense</span>, e di organizzazioni commerciali — portando oggi lo stesso standard enterprise alle imprese come la tua. Il tipo di partner che considera il tuo successo come l'unico obiettivo che conta.",
-    "cta": "Scopri di più",
-    "card": {
-      "name": "Ellen Cozelos",
-      "role": "Fondatrice e Principal",
-      "imageAlt": "Cozelos Data — fondata da Ellen Cozelos a Vernal, Utah"
-    }
-  },
-  "services": {
-    "eyebrow": "Cosa Facciamo",
-    "title": "Sei discipline. Un unico sistema di crescita.",
-    "lead": "Sei servizi, un sistema connesso. Ognuno rafforza gli altri — e fa crescere la tua attività più velocemente.",
-    "cta": "Scopri tutti i servizi"
-  },
-  "whoWeWorkWith": {
-    "eyebrow": "Con Chi Lavoriamo",
-    "title": "Pensato per le aziende che prendono sul serio il proprio lavoro.",
-    "lead": "Il tuo settore ha i suoi clienti, il suo linguaggio e la sua concorrenza. Queste sono le aziende che aiutiamo a vincere online ogni giorno.",
-    "industries": [
-      { "icon": "doc", "label": "Studi Legali" },
-      { "icon": "shield", "label": "Professionisti Sanitari" },
-      { "icon": "building", "label": "Imprese Edili" },
-      { "icon": "pin", "label": "Aziende del Turismo" },
-      { "icon": "award", "label": "Settore Pubblico" },
-      { "icon": "star", "label": "Piccole Imprese" },
-      { "icon": "bolt", "label": "Produttori" },
-      { "icon": "chat", "label": "Organizzazioni No-Profit" }
-    ]
   },
   "process": {
-    "eyebrow": "Come Lavoriamo",
-    "title": "Un percorso collaudato dall'idea alla crescita.",
-    "lead": "Nessun mistero, nessuna sorpresa. Un percorso chiaro dalla prima chiamata a una crescita duratura.",
+    "eyebrow": "Come funziona",
+    "title": "Dalla prima conversazione alla crescita continua.",
     "steps": [
-      { "n": "01", "title": "Scoperta e Strategia", "body": "Partiamo dalla tua attività — obiettivi, clienti e i risultati che definiscono il successo. Strategia prima dei pixel." },
-      { "n": "02", "title": "Design e Architettura", "body": "Design cinematografico incontra architettura SEO. Mappiamo ogni pagina, messaggio e percorso di conversione prima di scrivere una riga di codice." },
-      { "n": "03", "title": "Costruzione e Ingegneria", "body": "Costruito a mano per velocità, sicurezza e scalabilità. Nessun template appesantito — solo ingegneria pulita, veloce e su misura." },
-      { "n": "04", "title": "Lancio e Ottimizzazione", "body": "Andiamo online con analytics, indicizzazione e prestazioni già calibrate — poi osserviamo i dati e perfezioniamo." },
-      { "n": "05", "title": "Crescita e Supporto", "body": "L'asset si mette al lavoro. SEO, contenuti e manutenzione continui lo mantengono in crescita, in conversione e in miglioramento." }
+      { "n": "01", "icon": "compass", "title": "Scoperta", "body": "Conosciamo la tua attività, i tuoi clienti e i tuoi obiettivi." },
+      { "n": "02", "icon": "pen", "title": "Design", "body": "Creiamo un concept di sito web su misura da sottoporti." },
+      { "n": "03", "icon": "code", "title": "Sviluppo", "body": "Lo realizziamo con tecnologie web moderne." },
+      { "n": "04", "icon": "rocket", "title": "Lancio", "body": "Pubblichiamo il sito web e verifichiamo che funzioni." },
+      { "n": "05", "icon": "search", "title": "Ottimizzazione", "body": "Miglioriamo la preparazione alla ricerca e la visibilità." },
+      { "n": "06", "icon": "chart", "title": "Crescita", "body": "Aggiungiamo funzionalità, contenuti e monetizzazione quando ti servono." }
     ]
   },
-  "results": {
-    "eyebrow": "I Risultati",
-    "title": "Aziende più forti, in ogni misura.",
-    "lead": "Non compri un sito web. Compri risultati — quelli che si vedono nel tuo posizionamento, nei tuoi lead e nel tuo fatturato.",
-    "items": ["Siti più veloci", "Migliore posizionamento su Google", "Più lead qualificati", "Tassi di conversione più alti", "Maggiore credibilità", "Manutenzione più economica nel tempo"]
+  "tech": {
+    "eyebrow": "La nostra tecnologia",
+    "title": "Strumenti moderni, scelti per ciò che fanno per te.",
+    "lead": "Stai comprando risultati, non un framework. Ecco gli strumenti che usiamo e il motivo per cui ciascuno conta per la tua attività.",
+    "items": [
+      { "name": "Astro", "body": "Un framework moderno che invia al browser pagine già pronte, così i tuoi contenuti compaiono rapidamente." },
+      { "name": "HTML", "body": "Pagine ben strutturate che motori di ricerca, sistemi AI e screen reader possono leggere." },
+      { "name": "CSS", "body": "Un design pensato per il tuo brand, che si adatta a smartphone, tablet e computer." },
+      { "name": "JavaScript", "body": "Interattività dove aiuta i tuoi clienti, e nessuna dove servirebbe solo a rallentare la pagina." },
+      { "name": "Cloudflare", "body": "Una rete globale che distribuisce il tuo sito web da un punto vicino a ogni visitatore." }
+    ],
+    "note": "Un sito web statico può comunque essere interattivo. Moduli, calcolatori, ricerca, mappe, prenotazioni e integrazioni vengono aggiunti ovunque servano alla tua attività.",
+    "art": {
+      "alt": "Illustrazione di un unico sito web distribuito rapidamente a un computer, un tablet e uno smartphone da una rete globale."
+    }
+  },
+  "credibility": {
+    "body": "Cozelos Data è una Woman-Owned Small Business fondata da Ellen Cozelos, ingegnere del software con oltre 20 anni di esperienza.",
+    "founderCta": "Conosci Ellen Cozelos",
+    "companyCta": "L'azienda"
   },
   "portfolio": {
-    "eyebrow": "Lavori in Evidenza",
-    "title": "Aziende reali. Crescita misurabile.",
-    "lead": "Aziende dello Utah che abbiamo portato dall'invisibilità alla richiesta. Scopri le storie complete nel portfolio.",
-    "cta": "Vedi tutti i progetti"
-  },
-  "testimonials": {
-    "eyebrow": "La Voce dei Clienti",
-    "title": "Non hanno comprato un sito web. Hanno costruito un asset.",
+    "eyebrow": "Portfolio",
+    "title": "Progetti reali, realizzati per aziende reali.",
+    "lead": "Una selezione di siti web che abbiamo progettato e sviluppato. Apri un progetto per vedere cosa è stato realizzato e come funziona.",
+    "cta": "Vedi tutti i progetti",
     "reviewPrompt": "Hai lavorato con noi? Condividi la tua esperienza.",
-    "reviewCta": "Lascia una Recensione su Google",
-    "reviewAria": "Lascia una recensione su Google (si apre in una nuova scheda)",
-    "items": [
-      { "quote": "Il nostro vecchio sito impiegava otto secondi a caricarsi e non si posizionava da nessuna parte. Il nuovo sito si carica all'istante e finalmente riceviamo chiamate da persone che ci hanno trovato su Google.", "author": "Tour Operator", "role": "Adventure Tours, Vernal UT" },
-      { "quote": "Non ci hanno semplicemente consegnato un sito web — hanno costruito un sistema. Prenotazioni, SEO e brand lavorano insieme. Sembra il sito di un'azienda dieci volte più grande della nostra.", "author": "Titolare Struttura Ricettiva", "role": "Vernal, UT" },
-      { "quote": "Prezzi onesti, milestone chiare, e rispondono davvero al telefono. Per noi era importante possedere tutto. La migliore decisione che abbiamo preso scegliendo un'agenzia.", "author": "Studio Sanitario", "role": "Uintah Basin, UT" },
-      { "quote": "Il sito di genealogia bilingue che hanno costruito si posiziona in due lingue ed è bellissimo da leggere. I clienti ci dicono continuamente quanto sia professionale.", "author": "Direttrice Ricerca", "role": "Forebear Find" }
-    ]
-  },
-  "promise": {
-    "eyebrow": "La Nostra Promessa",
-    "title": "Alcune cose su cui non scenderemo mai a compromessi.",
-    "items": ["Ogni progetto è costruito su misura", "Il dominio è tuo", "Il codice è tuo", "I contenuti sono tuoi", "Nessun vincolo", "Nessuna scorciatoia", "Nessun template travestito da lavoro su misura"],
-    "closing": "Costruiamo sistemi digitali pensati per servire la tua attività per anni."
-  },
-  "investment": {
-    "eyebrow": "L'Investimento",
-    "title": "Un investimento in crescita — con un prezzo pensato per il ritorno.",
-    "body": "I progetti su misura partono da {websiteStartingPrice}, con piani mensili di crescita a partire da {maintenancePrice}. Ogni collaborazione inizia con una sessione strategica — il cui costo viene detratto dal progetto.",
-    "cta": "Scopri Investimento e Piani"
-  },
-  "faqTeaser": {
-    "eyebrow": "Domande Frequenti",
-    "title": "Tutto quello che vuoi davvero chiedere.",
-    "lead": "Prezzi, tempistiche, proprietà — risposte dirette prima ancora di sentirci al telefono.",
-    "cta": "Leggi tutte le 25 FAQ"
+    "reviewCta": "Lascia una recensione su Google",
+    "reviewAria": "Lascia una recensione su Google (si apre in una nuova scheda)"
   },
   "finalCta": {
-    "title": "Costruiamo la tua piattaforma di crescita.",
-    "body": "Raccontaci della tua attività. Ti mostreremo esattamente cosa costruiremmo — e la crescita che è pensata per generare.",
-    "primaryLabel": "Inizia il Tuo Progetto",
-    "secondaryLabel": "Guarda i Lavori"
+    "title": "Costruiamo qualcosa che faccia avanzare la tua attività.",
+    "body": "Che ti serva un nuovo sito web, una presenza online migliore, più visibilità nella ricerca o nuovi modi per monetizzare il tuo sito, Cozelos Data può aiutarti a costruire la prossima fase del tuo business digitale.",
+    "primaryLabel": "Inizia il tuo progetto",
+    "secondaryLabel": "Contatta Cozelos Data"
   }
 }

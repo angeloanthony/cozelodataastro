@@ -1,0 +1,109 @@
+{
+  "meta": {
+    "title": "SEO, visibilidad en IA y búsqueda por voz",
+    "description": "Cozelos Data ayuda a buscadores, IA y asistentes de voz a encontrar y entender su negocio: SEO técnico, datos estructurados y contenido listo para responder."
+  },
+  "breadcrumb": "Visibilidad en búsquedas e IA",
+  "service": {
+    "name": "SEO, visibilidad en búsquedas con IA y optimización para búsqueda por voz",
+    "summary": "SEO técnico, datos estructurados y contenido listo para responder que ayudan a los motores de búsqueda, a los sistemas de descubrimiento impulsados por IA y a los asistentes de voz a encontrar y entender un negocio."
+  },
+  "hero": {
+    "eyebrow": "Visibilidad en búsquedas e IA",
+    "title": "Ayude a los buscadores, a los asistentes de IA y a la búsqueda por voz a entender su negocio.",
+    "lead": "La gente encuentra negocios de más maneras que antes. Busca, le pregunta a un asistente de IA y le habla a un teléfono o a una bocina. Preparamos su sitio web para las tres.",
+    "summary": "Cozelos Data ofrece optimización para motores de búsqueda, visibilidad en búsquedas con IA y optimización para búsqueda por voz. Mejoramos la claridad con la que los sistemas de búsqueda y de IA pueden encontrar, leer e interpretar el sitio web de un negocio. No garantizamos posiciones, citas ni recomendaciones. La optimización continua está disponible a través de Cozelos.com, nuestra plataforma de SEO independiente, por {platformPrice} al mes.",
+    "artAlt": "Panel ilustrativo de visibilidad en búsquedas con secciones de impresiones de búsqueda, tráfico orgánico, visibilidad de palabras clave, salud técnica y contenido. No contiene datos reales.",
+    "artLabels": {
+      "impressions": "Impresiones de búsqueda",
+      "traffic": "Tráfico orgánico",
+      "keywords": "Visibilidad de palabras clave",
+      "health": "Salud técnica",
+      "content": "Optimización de contenido",
+      "sample": "Diseño solo ilustrativo. No son datos de clientes."
+    }
+  },
+  "sections": [
+    {
+      "eyebrow": "Optimización para motores de búsqueda",
+      "title": "La base: que lo encuentren en Google y Bing.",
+      "lead": "La búsqueda tradicional sigue llevando a la mayoría de los negocios sus visitantes más valiosos. Un buen SEO es un conjunto de trabajos específicos y verificables.",
+      "items": [
+        { "icon": "search", "title": "Investigación de palabras clave e intención de búsqueda", "body": "Entender las palabras que usan sus clientes y qué intentan hacer cuando buscan." },
+        { "icon": "layers", "title": "Arquitectura del sitio y enlaces internos", "body": "Organizar las páginas para que las personas y los motores de búsqueda puedan seguir cómo se relacionan sus servicios." },
+        { "icon": "code", "title": "SEO técnico", "body": "Rastreo, indexación, gestión del sitemap y rendimiento de las páginas." },
+        { "icon": "doc", "title": "Metadatos y datos estructurados", "body": "Títulos y descripciones precisos, y marcado de Schema.org que describe cada página." },
+        { "icon": "pen", "title": "Optimización de contenido", "body": "Páginas útiles y bien escritas que responden la pregunta con la que llegó el visitante." },
+        { "icon": "pin", "title": "SEO local", "body": "Datos del negocio coherentes para los clientes que buscan en su zona." }
+      ]
+    },
+    {
+      "eyebrow": "Visibilidad en búsquedas con IA",
+      "title": "Cuando los clientes le preguntan a una IA en lugar de escribir una búsqueda.",
+      "lead": "Cada vez más personas hacen sus preguntas en ChatGPT, Google Gemini, Microsoft Copilot, Grok, Perplexity y herramientas similares. Esos sistemas dependen de la información que pueden encontrar e interpretar. Nosotros hacemos que la suya sea clara.",
+      "points": [
+        "Información clara y estructurada",
+        "Una identidad de negocio coherente en todo su sitio web",
+        "Contenido relevante y con autoridad",
+        "Datos estructurados de Schema.org",
+        "Páginas bien organizadas con encabezados descriptivos",
+        "Contenido orientado a dar respuestas",
+        "Páginas y recursos rastreables",
+        "Información precisa del negocio",
+        "Relaciones claras entre productos, servicios y ubicaciones"
+      ],
+      "note": "Nadie puede hacer que un sistema de IA recomiende o cite a un negocio en particular, y nosotros no lo prometemos. Nuestro trabajo mejora la calidad y la accesibilidad de la información que esos sistemas pueden descubrir."
+    },
+    {
+      "eyebrow": "Optimización para búsqueda por voz",
+      "title": "Listo para las preguntas que la gente hace en voz alta.",
+      "lead": "Las búsquedas por voz a través de Apple Siri, Amazon Alexa, Google Assistant y otras herramientas con voz suelen ser preguntas completas en lenguaje cotidiano. Su sitio web debería responderlas con claridad.",
+      "items": [
+        { "icon": "chat", "title": "Investigación de palabras clave conversacionales", "body": "Encontrar las preguntas naturales que los clientes hacen sobre negocios como el suyo." },
+        { "icon": "doc", "title": "Contenido basado en preguntas", "body": "Respuestas breves y directas, escritas como habla la gente." },
+        { "icon": "pin", "title": "Información del negocio local", "body": "Horario, ubicación y área de servicio precisos y fáciles de leer." },
+        { "icon": "code", "title": "Datos estructurados", "body": "Marcado que etiqueta los datos de su negocio para las máquinas." },
+        { "icon": "browser", "title": "Buen rendimiento en móviles", "body": "Páginas que cargan y funcionan bien en los teléfonos, de donde proviene la mayoría de las búsquedas por voz." },
+        { "icon": "phone", "title": "Información de contacto precisa", "body": "Un solo número de teléfono, una sola dirección y un solo correo electrónico, correctos en todas partes." }
+      ],
+      "note": "No se puede garantizar la aparición en las respuestas de los asistentes de voz."
+    }
+  ],
+  "callout": {
+    "eyebrow": "La máquina de SEO",
+    "title": "Su sitio web nunca debería dejar de mejorar.",
+    "body": "Lanzar un sitio web es solo el comienzo. Cozelos.com es nuestra plataforma independiente de SEO y optimización de sitios web. Los negocios se suscriben para optimizar y actualizar su sitio web mes a mes, buscando una mejor visibilidad en buscadores, herramientas de descubrimiento con IA y búsquedas por voz. Lo que puede hacer por un sitio web concreto depende de las capacidades reales de la plataforma.",
+    "note": "Cozelos Data crea sitios web. Cozelos.com es un producto por suscripción independiente, con sus propios términos. No incluye el hospedaje ni el desarrollo del sitio web, y no hace falta un sitio web creado por Cozelos Data para usarlo: un sitio web creado u hospedado en otro lugar también puede suscribirse, siempre que cumpla los requisitos de integración de la plataforma. Pregúntenos qué admite actualmente la plataforma.",
+    "priceLabel": "Suscripción a Cozelos.com",
+    "price": "{platformPrice}",
+    "perMonth": "mes",
+    "priceNote": "Solo suscripción SEO. El hospedaje y el desarrollo van aparte.",
+    "cta": "Pregunte por la suscripción a Cozelos.com",
+    "ctaLive": "Visite Cozelos.com"
+  },
+  "qa": {
+    "eyebrow": "Preguntas comunes",
+    "title": "Qué esperar del trabajo de visibilidad en búsquedas e IA.",
+    "items": [
+      { "q": "¿Pueden garantizar una posición en la primera página de Google?", "a": "No, y ningún proveedor honesto puede hacerlo. Las posiciones las decide el motor de búsqueda. Nosotros hacemos el trabajo que las respalda: salud técnica, estructura clara, metadatos precisos y contenido útil." },
+      { "q": "¿Qué es la visibilidad en búsquedas con IA?", "a": "Es la facilidad con la que herramientas impulsadas por IA, como ChatGPT, Gemini, Copilot, Grok y Perplexity, pueden encontrar y entender correctamente su negocio. Depende de que la información de su sitio web sea clara, estructurada, coherente y rastreable." },
+      { "q": "¿En qué se diferencia la búsqueda por voz de la búsqueda normal?", "a": "Las búsquedas por voz suelen decirse como preguntas completas, a menudo desde un teléfono y a menudo sobre algo cercano. A los sistemas de voz les resulta más fácil usar los sitios web que responden esas preguntas directamente y mantienen precisos los datos de su negocio." },
+      { "q": "¿Cuál es la diferencia entre Cozelos Data y Cozelos.com?", "a": "Cozelos Data diseña y desarrolla sitios web, con un precio por proyecto. Cozelos.com es nuestra plataforma independiente de SEO y optimización de sitios web, ofrecida como suscripción de {platformPrice} al mes. Ninguno incluye al otro, y el hospedaje no forma parte de la suscripción." },
+      { "q": "¿Puedo usar Cozelos.com si mi sitio web está hospedado o fue creado en otro lugar?", "a": "Sí, siempre que su sitio web sea compatible con los requisitos de integración de la plataforma. No es necesario hospedarlo con nosotros ni tener un sitio web creado por Cozelos Data. Contáctenos para confirmar la compatibilidad de su sitio web." }
+    ]
+  },
+  "related": {
+    "title": "Servicios relacionados",
+    "links": [
+      { "href": "/website-development/", "title": "Desarrollo de sitios web personalizados", "body": "Un sitio web rápido y bien estructurado es el punto de partida de todo lo que aparece en esta página." },
+      { "href": "/website-monetization/", "title": "Monetización de sitios web", "body": "Convierta el tráfico relevante en otra posible fuente de ingresos." },
+      { "href": "/services/#seo", "title": "SEO como servicio continuo", "body": "Vea cómo funciona nuestro servicio de SEO mes a mes." }
+    ]
+  },
+  "cta": {
+    "title": "Averigüe qué tan fácil es encontrar su negocio hoy.",
+    "body": "Envíenos la dirección de su sitio web. Revisaremos cómo es probable que lo lean los motores de búsqueda y los sistemas de IA, y le diremos qué mejoraríamos primero.",
+    "primaryLabel": "Solicite una revisión de visibilidad",
+    "secondaryLabel": "Vea nuestro trabajo"
+  }
+}

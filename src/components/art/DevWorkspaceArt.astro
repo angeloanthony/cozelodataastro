@@ -1,0 +1,39 @@
+---
+/**
+ * DevWorkspaceArt — a developer's workspace: an editor with code beside
+ * several different website layouts on overlapping screens (brief: "Image 2").
+ * Communicates craft and variety. The layouts reuse SiteSketch, so they are
+ * the same labelled sample concepts — never client work. Pure HTML/CSS.
+ */
+import SiteSketch from "./SiteSketch.astro";
+
+interface Props { alt: string; class?: string }
+const { alt, class: className = "" } = Astro.props;
+// [indent, width%, tone] — abstract code lines, no real text.
+const code: [number, number, string][] = [
+  [0, 42, "brand"], [1, 64, "muted"], [2, 50, "muted"], [2, 72, "warm"], [1, 30, "muted"],
+  [0, 20, "brand"], [1, 58, "muted"], [2, 44, "warm"], [2, 66, "muted"], [1, 36, "muted"], [0, 18, "brand"],
+];
+const tone: Record<string, string> = {
+  brand: "background: var(--color-brand-400)",
+  warm: "background: #fb923c",
+  muted: "background: rgba(255,255,255,.28)",
+};
+---
+<div class:list={["relative aspect-[5/4] w-full", className]} role="img" aria-label={alt}>
+  <!-- editor -->
+  <div class="absolute left-0 top-[6%] w-[58%] overflow-hidden rounded-xl border border-white/10 bg-[var(--color-ink)] shadow-2xl shadow-black/30" aria-hidden="true">
+    <div class="flex items-center gap-1.5 border-b border-white/10 px-3 py-2">
+      <span class="h-2 w-2 rounded-full bg-white/25"></span><span class="h-2 w-2 rounded-full bg-white/25"></span><span class="h-2 w-2 rounded-full bg-white/25"></span>
+    </div>
+    <div class="space-y-2 p-4">
+      {code.map(([ind, w, tn]) => (
+        <span class="block h-1.5 rounded-full" style={`margin-left:${ind * 14}px; width:${w}%; ${tone[tn]}`}></span>
+      ))}
+    </div>
+  </div>
+  <!-- three different sites -->
+  <div class="absolute right-0 top-0 w-[46%]" aria-hidden="true"><SiteSketch variant="hotel" /></div>
+  <div class="absolute bottom-[4%] right-[8%] w-[44%]" aria-hidden="true"><SiteSketch variant="retail" /></div>
+  <div class="absolute bottom-0 left-[10%] w-[38%]" aria-hidden="true"><SiteSketch variant="contractor" /></div>
+</div>

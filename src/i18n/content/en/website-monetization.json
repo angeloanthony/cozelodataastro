@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "title": "Website Monetization & Affiliate Marketing",
+    "description": "Add relevant affiliate recommendations to your website: product pages, comparisons, buying guides and clear disclosures, built by Cozelos Data. No income is guaranteed."
+  },
+  "breadcrumb": "Website Monetization",
+  "service": {
+    "name": "Affiliate Marketing Integration and Website Monetization",
+    "summary": "Design and development of affiliate content for business websites: product recommendation pages, comparison layouts, buying guides, link structures and disclosures."
+  },
+  "hero": {
+    "eyebrow": "Website monetization",
+    "title": "Give your website another way to earn.",
+    "lead": "If your audience trusts your recommendations, relevant affiliate partnerships can become an additional revenue opportunity. We build the pages, links and disclosures that make it work properly.",
+    "summary": "Cozelos Data helps businesses integrate affiliate marketing into their websites, including product recommendation pages, comparison layouts, buying guides and disclosure practices. Participation depends on each affiliate program's approval and terms, and commissions are never guaranteed.",
+    "artAlt": "Illustration of a product recommendation page with a featured pick, a comparison table and a visible affiliate disclosure.",
+    "artLabels": {
+      "pick": "Our pick",
+      "compare": "Compare",
+      "view": "View product"
+    }
+  },
+  "sections": [
+    {
+      "eyebrow": "Affiliate marketing, simply",
+      "title": "How affiliate marketing works.",
+      "lead": "The idea is straightforward, and it is the same for a small local business as for a large publisher.",
+      "items": [
+        { "icon": "star", "title": "You recommend", "body": "Your website recommends a product or service from another company that is relevant to your audience." },
+        { "icon": "link", "title": "A visitor follows your link", "body": "The link identifies your website to the affiliate program." },
+        { "icon": "tag", "title": "You may earn a commission", "body": "If the visitor completes an eligible purchase or action, the program may pay a commission under its terms." }
+      ]
+    },
+    {
+      "eyebrow": "Where the opportunities are",
+      "title": "Examples of affiliate programs and content.",
+      "lead": "The right partners depend on your business and your audience. These are common starting points.",
+      "items": [
+        { "icon": "card", "title": "Amazon Associates", "body": "Relevant products, product recommendations, comparison pages, resource pages, buying guides and product-related articles." },
+        { "icon": "tag", "title": "Temu affiliate opportunities", "body": "Relevant products, promotional recommendations, product discovery pages and eligible referral links." },
+        { "icon": "globe", "title": "Other partners", "body": "Software companies, business services, hosting companies, travel services, retailers, industry-specific suppliers and online marketplaces." }
+      ],
+      "note": "Not every company offers an affiliate program in every country or for every business. Taking part depends on each program's eligibility requirements, approval, terms and geographic availability. Cozelos Data is not affiliated with these companies and cannot approve an application on their behalf."
+    },
+    {
+      "eyebrow": "What we provide",
+      "title": "Affiliate content that belongs on your website.",
+      "lead": "Affiliate content should feel like a useful part of your website, never like a wall of advertisements. We design it to fit your brand and your audience.",
+      "points": [
+        "Identifying relevant affiliate opportunities",
+        "Structuring product recommendation pages",
+        "Integrating affiliate links",
+        "Creating product comparison layouts",
+        "Building buying guides",
+        "Developing content around products and services",
+        "Designing clean product displays",
+        "Adding appropriate calls to action",
+        "Organizing affiliate content",
+        "Building tracking-friendly link structures",
+        "Creating dedicated affiliate landing pages"
+      ]
+    }
+  ],
+  "disclosure": {
+    "eyebrow": "Transparency",
+    "title": "Disclosure comes first.",
+    "body": "Websites that use affiliate links must tell visitors. We place a clear disclosure where people can reasonably see it, in line with the requirements that apply to you and to each program.",
+    "label": "Example disclosure",
+    "text": "Some links on this website may be affiliate links. If you make a purchase through these links, we may earn a commission at no additional cost to you.",
+    "cautions": [
+      "Commissions are not guaranteed.",
+      "Adding affiliate links does not automatically produce income.",
+      "Results depend on audience relevance, traffic, conversions, product selection, commission structures and program terms."
+    ]
+  },
+  "qa": {
+    "eyebrow": "Common questions",
+    "title": "Before you add affiliate links.",
+    "items": [
+      { "q": "What is affiliate marketing?", "a": "Affiliate marketing is when a website recommends another company's product or service and may earn a commission when a visitor follows its link and completes an eligible purchase or action. The affiliate program sets the rules and the rates." },
+      { "q": "Will affiliate links make my business money?", "a": "They can, but nothing is guaranteed. Earnings depend on how relevant the products are to your audience, how much traffic you have, how many visitors buy, and the terms of each program." },
+      { "q": "Can any business join Amazon Associates or Temu's affiliate program?", "a": "Each program has its own eligibility rules, approval process and country availability. We can prepare your website and content, but the program decides whether to accept you." },
+      { "q": "Do I have to disclose affiliate links?", "a": "Yes. Visitors should be told clearly that you may earn a commission. We build the disclosure into the page so it is easy to see." }
+    ]
+  },
+  "related": {
+    "title": "Related services",
+    "links": [
+      { "href": "/search-ai-visibility/", "title": "Search & AI visibility", "body": "Affiliate content only earns when the right people can find it." },
+      { "href": "/website-development/", "title": "Custom website development", "body": "Recommendation pages work best as part of a website built for your business." },
+      { "href": "/pricing/", "title": "How pricing works", "body": "Affiliate integration is quoted according to your requirements." }
+    ]
+  },
+  "cta": {
+    "title": "Could affiliate content suit your website?",
+    "body": "Tell us about your business and your audience. We will give you an honest view of whether affiliate marketing fits, and what building it would involve.",
+    "primaryLabel": "Discuss Website Monetization",
+    "secondaryLabel": "See the Work"
+  }
+}

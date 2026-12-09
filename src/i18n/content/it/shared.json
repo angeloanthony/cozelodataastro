@@ -1,6 +1,6 @@
 {
-  "schemaDescription": "Agenzia digitale premium a Vernal, Utah. Siti web su misura, SEO, produzione video, pubblicità, branding e automazione aziendale, progettati per far crescere attività locali e pubbliche.",
-  "slogan": "Rafforzare le aziende. Migliorare la vita.",
+  "schemaDescription": "Azienda di sviluppo di siti web su misura e crescita digitale a Vernal, Utah. Siti web con codice su misura, hosting, SEO, visibilità nella ricerca AI, ottimizzazione per la ricerca vocale e integrazione del marketing di affiliazione.",
+  "slogan": "Rendere le aziende più forti e la vita migliore",
   "services": {
     "website-design": { "title": "Design e sviluppo web", "short": "Siti web su misura e cinematografici, progettati per convertire." },
     "video-production": { "title": "Produzione video", "short": "Video cinematografici che elevano il tuo brand su ogni piattaforma." },
@@ -13,10 +13,10 @@
     "hours": "Lun–Ven · {opens} – {closes} {timezone}"
   },
   "footer": {
-    "brandHeadline": "Costruiamo asset digitali che fanno crescere le imprese.",
-    "tagline": "Rafforzare le aziende. Migliorare la vita.",
+    "brandHeadline": "Costruisci. Fatti trovare. Cresci.",
+    "tagline": "Rendere le aziende più forti e la vita migliore",
     "locality": "Vernal, Utah • Al servizio di clienti in tutti gli Stati Uniti.",
-    "description": "Costruiamo asset digitali che fanno crescere le imprese — design, SEO, marketing, video e automazione, progettati per rendere le aziende più forti e la vita migliore. Agenzia digitale premium a Vernal, Utah.",
+    "description": "Sviluppo di siti web su misura, hosting, visibilità nella ricerca e nell’AI e monetizzazione del sito web — pensati per rendere le aziende più forti e la vita migliore. Con sede a Vernal, Utah.",
     "review": "Lascia una recensione",
     "about": "Chi siamo",
     "ellen": "Ellen Cozelos",
@@ -24,6 +24,9 @@
     "approach": "Il nostro approccio",
     "faq": "FAQ",
     "government": "Settore pubblico",
+    "webDev": "Sviluppo di siti web su misura",
+    "searchAi": "Visibilità nella ricerca e nell’AI",
+    "monetization": "Monetizzazione del sito web",
     "payment": "Paga la fattura",
     "privacy": "Privacy",
     "terms": "Termini",

@@ -1,14 +1,28 @@
 {
   "meta": {
-    "title": "Investment & Pricing — Web Design Growth Plans, Vernal UT",
-    "description": "Investment-grade pricing from Cozelos Data. Custom website projects from {websiteStartingPrice} and monthly growth plans from {maintenancePrice} — built to generate leads and lasting ROI."
+    "title": "Pricing — Custom Websites, Hosting & Cozelos.com SEO",
+    "description": "Custom website projects from {websiteStartingPrice}, monthly plans from {maintenancePrice}, and the separate Cozelos.com SEO subscription at {platformPrice}/month. See how each is priced."
   },
   "breadcrumb": "Investment",
   "hero": {
     "eyebrow": "Investment",
-    "title": "An investment in growth — priced for return.",
-    "lead": "We don't simply build websites — we create complete growth platforms engineered to generate leads, authority, and revenue for years. Here's how we structure that investment, and exactly what it's worth.",
-    "summary": "Cozelos Data, a digital agency in Vernal, Utah, prices work as an investment, not a commodity. Custom website projects start at {websiteStartingPrice} (Essential Presence), $4,500 (Professional Growth), and $7,500 (Market Leader), with Enterprise builds scoped from $10,000. Ongoing monthly growth plans run from {maintenancePrice} (Maintenance) to $1,500+ (Full Marketing). Every project begins with a {discoverySessionPrice} Discovery Session, credited toward your build."
+    "title": "Clear pricing for your website, your hosting and your SEO.",
+    "lead": "Website development is quoted for your project. Hosting is your choice: your own provider, or through Cozelos Data. Cozelos.com, our separate SEO platform, is a {platformPrice} monthly subscription. Here is how each one is priced.",
+    "summary": "Cozelos Data, a digital agency in Vernal, Utah, prices work as an investment, not a commodity. Custom website projects start at {websiteStartingPrice} (Essential Presence), $4,500 (Professional Growth), and $7,500 (Market Leader), with Enterprise builds scoped from $10,000. Ongoing monthly growth plans run from {maintenancePrice} (Maintenance) to $1,500+ (Full Marketing). Every project begins with a {discoverySessionPrice} Discovery Session, credited toward your build. Cozelos.com, our separate SEO and website optimization platform, is a {platformPrice} monthly subscription; it does not include hosting or development."
+  },
+  "overview": {
+    "eyebrow": "How pricing works",
+    "title": "Six services, each priced on its own.",
+    "lead": "You only pay for what your business uses. Website development is quoted for your project, hosting is with your own provider or through us, and Cozelos.com, our SEO platform, is its own {platformPrice} monthly subscription.",
+    "items": [
+      { "icon": "code", "href": "/website-development/", "title": "Custom website development", "price": "Quoted for your project", "body": "Priced according to the pages, design and functionality you need. The project tiers further down this page show our published starting points." },
+      { "icon": "server", "href": "/website-development/#ownership", "title": "Website hosting", "price": "Your provider or ours", "body": "Host the website with your own hosting provider, or have Cozelos Data host it as part of a monthly plan further down this page. Hosting is not included in the Cozelos.com subscription." },
+      { "icon": "shield", "href": "/services/#ongoing-support", "title": "Website maintenance and support", "price": "Monthly plans from {maintenancePrice}", "body": "Updates, changes and ongoing help, with hosting included when we host the website. See the monthly plans further down this page." },
+      { "icon": "search", "href": "/search-ai-visibility/#cozelos-platform", "title": "Cozelos.com SEO subscription", "price": "{platformPrice} a month", "body": "Our separate SEO and website optimization platform. Subscribe to optimize and update your website each month. It can be used with a website hosted elsewhere, provided the website meets the platform's integration requirements." },
+      { "icon": "tag", "href": "/website-monetization/", "title": "Affiliate marketing integration", "price": "Quoted for your requirements", "body": "Recommendation pages, comparison layouts, link structures and disclosures, scoped to what your website needs." },
+      { "icon": "bolt", "href": "/website-development/#features", "title": "Advanced custom functionality", "price": "Quoted separately", "body": "Booking, portals, calculators, integrations and other features are priced by project scope." }
+    ],
+    "note": "The {platformPrice} monthly price is for the Cozelos.com SEO subscription only. It does not include website hosting, website development, or unlimited revisions, content, integrations or support."
   },
   "philosophy": {
     "headline": "The most expensive website is the cheap one that costs you customers.",

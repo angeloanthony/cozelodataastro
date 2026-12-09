@@ -1,34 +1,40 @@
 # Cozelos Data
 
-> Premium digital agency in Vernal, Utah. We build custom websites, SEO, video, online marketing, branding, and business automation for local and government clients.
+> Custom website development and digital growth company in Vernal, Utah. Cozelos Data builds custom-coded websites, priced per project, and helps businesses become easier to find in search engines, AI-powered discovery tools and voice search. It also integrates affiliate marketing for website monetization.
 
 ## About
-Cozelos Data is a Woman-Owned Small Business (WOSB) digital agency headquartered in Vernal, Utah. We build cinematic, fast, search-optimized websites and the marketing systems that make them work. Clients own everything we build — domain, hosting, code, and content.
+Cozelos Data is a Woman-Owned Small Business (WOSB) headquartered in Vernal, Utah, founded by Ellen Cozelos. Websites are custom-coded with Astro, HTML, CSS and JavaScript rather than assembled from a template. Customers choose whether the website is deployed under their own hosting accounts or hosted and managed by Cozelos Data.
 
 - Phone: (435) 219-5120
 - Email: ellen.cozelos@cozelosdata.com
 - Location: 431 East Main St. Suite 201, Vernal, UT 84078
 - Hours: Mon–Fri 9:00 AM – 5:00 PM MT
+- Languages: English, Italian, Spanish
 
 ## Services
-- Website Design & Development: Custom, mobile-first, sub-second websites. Projects start at $2,500.
-- SEO Optimization: Pillar-and-spoke architecture, JSON-LD schema, AI search optimization.
-- Video Production: 4K aerial drone footage, on-location filming, cinematic color grading.
-- Online Marketing: Meta & Google Ads, conversion tracking, landing pages, monthly reporting.
-- Business Automation: AI assistants, scheduling, CRM integration, workflow automation.
-- Ongoing Support: Monthly growth plans from $295/month — maintenance, security, SEO, and marketing.
+- Custom Website Development: custom-coded, responsive websites built around each business, with features such as forms, booking, catalogs, calculators, maps, multilingual content and integrations. Quoted per project.
+- Website Hosting: customers can host with their own hosting provider or ask about a hosting arrangement through Cozelos Data. Hosting is arranged separately from development and is not part of the Cozelos.com subscription.
+- SEO, AI Search Visibility and Voice Search Optimization: technical SEO, site architecture, metadata, Schema.org structured data and answer-ready content. Cozelos Data does not guarantee rankings, AI citations or voice-assistant placement.
+- Website Monetization: affiliate marketing integration, including product recommendation pages, comparison layouts, buying guides, link structures and disclosures. Participation depends on each affiliate program's approval and terms; commissions are not guaranteed.
+- Also offered: video production, online marketing, business automation, and ongoing maintenance and support.
+
+## Related product
+Cozelos.com is a separate SEO and website optimization platform from the same team, offered as a subscription at $25 per month. Customers subscribe to optimize and update their websites on a monthly basis. The subscription does not include website hosting or website development. It can be used with a website built or hosted elsewhere, provided the website meets the platform's integration requirements. Rankings, traffic and AI recommendations are not guaranteed. Platform features should be confirmed with Cozelos Data directly.
 
 ## Government Contracting
 WOSB-eligible. DUNS 059220399. CAGE 897W0. NAICS 513210, 541511 (primary), 541512, 541513. Section 508 / WCAG 2.1 AA accessible. Capability statement available on request.
 
 ## Key Pages
 - Home: https://cozelosdata.com/
-- Services: https://cozelosdata.com/services/
+- Custom Website Development: https://cozelosdata.com/website-development/
+- Search & AI Visibility: https://cozelosdata.com/search-ai-visibility/
+- Website Monetization: https://cozelosdata.com/website-monetization/
+- All Services: https://cozelosdata.com/services/
+- Pricing: https://cozelosdata.com/pricing/
+- Portfolio: https://cozelosdata.com/portfolio/
 - Founder — Ellen Cozelos: https://cozelosdata.com/ellen-cozelos/
 - Why Cozelos Data: https://cozelosdata.com/why-cozelos-data/
-- Our Approach (incl. the Cozelos Method framework): https://cozelosdata.com/our-approach/
-- Pricing: https://cozelosdata.com/pricing/
+- Our Approach: https://cozelosdata.com/our-approach/
 - FAQ: https://cozelosdata.com/faq/
-- Portfolio: https://cozelosdata.com/portfolio/
 - Company: https://cozelosdata.com/company/
 - Contact: https://cozelosdata.com/contact/

@@ -18,6 +18,9 @@ import PortfolioPage from "../../components/content/PortfolioPage.astro";
 import PaymentPage from "../../components/content/PaymentPage.astro";
 import PrivacyPage from "../../components/content/PrivacyPage.astro";
 import TermsPage from "../../components/content/TermsPage.astro";
+import WebsiteDevelopmentPage from "../../components/content/WebsiteDevelopmentPage.astro";
+import SearchAiVisibilityPage from "../../components/content/SearchAiVisibilityPage.astro";
+import WebsiteMonetizationPage from "../../components/content/WebsiteMonetizationPage.astro";
 
 const COMPONENTS: Record<string, any> = {
   home: HomePage,
@@ -33,6 +36,9 @@ const COMPONENTS: Record<string, any> = {
   payment: PaymentPage,
   privacy: PrivacyPage,
   terms: TermsPage,
+  "website-development": WebsiteDevelopmentPage,
+  "search-ai-visibility": SearchAiVisibilityPage,
+  "website-monetization": WebsiteMonetizationPage,
 };
 
 export function getStaticPaths() {

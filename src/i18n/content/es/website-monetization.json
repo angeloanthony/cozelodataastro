@@ -1,0 +1,100 @@
+{
+  "meta": {
+    "title": "Monetización web y marketing de afiliados",
+    "description": "Recomendaciones de afiliados relevantes en su sitio: páginas de productos, comparaciones, guías de compra y avisos claros, por Cozelos Data. Sin ingresos garantizados."
+  },
+  "breadcrumb": "Monetización de sitios web",
+  "service": {
+    "name": "Integración de marketing de afiliados y monetización de sitios web",
+    "summary": "Diseño y desarrollo de contenido de afiliados para sitios web de negocios: páginas de recomendación de productos, diseños comparativos, guías de compra, estructuras de enlaces y avisos."
+  },
+  "hero": {
+    "eyebrow": "Monetización de sitios web",
+    "title": "Dele a su sitio web otra forma de generar ingresos.",
+    "lead": "Si su audiencia confía en sus recomendaciones, las alianzas de afiliados relevantes pueden convertirse en una oportunidad adicional de ingresos. Nosotros construimos las páginas, los enlaces y los avisos que hacen que funcione como es debido.",
+    "summary": "Cozelos Data ayuda a los negocios a integrar el marketing de afiliados en sus sitios web, incluidas páginas de recomendación de productos, diseños comparativos, guías de compra y prácticas de divulgación. La participación depende de la aprobación y los términos de cada programa de afiliados, y las comisiones nunca están garantizadas.",
+    "artAlt": "Ilustración de una página de recomendación de productos con una elección destacada, una tabla comparativa y un aviso de afiliación visible.",
+    "artLabels": {
+      "pick": "Nuestra elección",
+      "compare": "Comparar",
+      "view": "Ver producto"
+    }
+  },
+  "sections": [
+    {
+      "eyebrow": "El marketing de afiliados, en sencillo",
+      "title": "Cómo funciona el marketing de afiliados.",
+      "lead": "La idea es sencilla, y es la misma para un pequeño negocio local que para una gran publicación.",
+      "items": [
+        { "icon": "star", "title": "Usted recomienda", "body": "Su sitio web recomienda un producto o servicio de otra empresa que es relevante para su audiencia." },
+        { "icon": "link", "title": "Un visitante sigue su enlace", "body": "El enlace identifica a su sitio web ante el programa de afiliados." },
+        { "icon": "tag", "title": "Usted puede ganar una comisión", "body": "Si el visitante completa una compra o acción elegible, el programa puede pagar una comisión conforme a sus términos." }
+      ]
+    },
+    {
+      "eyebrow": "Dónde están las oportunidades",
+      "title": "Ejemplos de programas y contenido de afiliados.",
+      "lead": "Los socios adecuados dependen de su negocio y de su audiencia. Estos son puntos de partida comunes.",
+      "items": [
+        { "icon": "card", "title": "Amazon Associates", "body": "Productos relevantes, recomendaciones de productos, páginas comparativas, páginas de recursos, guías de compra y artículos relacionados con productos." },
+        { "icon": "tag", "title": "Oportunidades de afiliación con Temu", "body": "Productos relevantes, recomendaciones promocionales, páginas para descubrir productos y enlaces de referidos elegibles." },
+        { "icon": "globe", "title": "Otros socios", "body": "Empresas de software, servicios para negocios, empresas de hospedaje, servicios de viaje, comercios minoristas, proveedores especializados por industria y mercados en línea." }
+      ],
+      "note": "No todas las empresas ofrecen un programa de afiliados en todos los países ni para todos los negocios. La participación depende de los requisitos de elegibilidad, la aprobación, los términos y la disponibilidad geográfica de cada programa. Cozelos Data no está afiliada a estas empresas y no puede aprobar una solicitud en su nombre."
+    },
+    {
+      "eyebrow": "Lo que ofrecemos",
+      "title": "Contenido de afiliados que encaja en su sitio web.",
+      "lead": "El contenido de afiliados debe sentirse como una parte útil de su sitio web, nunca como un muro de anuncios. Lo diseñamos para que se ajuste a su marca y a su audiencia.",
+      "points": [
+        "Identificar oportunidades de afiliados relevantes",
+        "Estructurar páginas de recomendación de productos",
+        "Integrar enlaces de afiliado",
+        "Crear diseños de comparación de productos",
+        "Elaborar guías de compra",
+        "Desarrollar contenido en torno a productos y servicios",
+        "Diseñar presentaciones de producto limpias",
+        "Agregar llamados a la acción apropiados",
+        "Organizar el contenido de afiliados",
+        "Crear estructuras de enlaces fáciles de rastrear",
+        "Crear páginas de aterrizaje dedicadas a afiliados"
+      ]
+    }
+  ],
+  "disclosure": {
+    "eyebrow": "Transparencia",
+    "title": "El aviso va primero.",
+    "body": "Los sitios web que usan enlaces de afiliado deben informarlo a los visitantes. Colocamos un aviso claro donde las personas puedan verlo razonablemente, de acuerdo con los requisitos que se aplican a usted y a cada programa.",
+    "label": "Ejemplo de aviso",
+    "text": "Algunos enlaces de este sitio web pueden ser enlaces de afiliado. Si usted realiza una compra a través de estos enlaces, podemos ganar una comisión sin costo adicional para usted.",
+    "cautions": [
+      "Las comisiones no están garantizadas.",
+      "Agregar enlaces de afiliado no produce ingresos automáticamente.",
+      "Los resultados dependen de la relevancia para la audiencia, el tráfico, las conversiones, la selección de productos, las estructuras de comisión y los términos de cada programa."
+    ]
+  },
+  "qa": {
+    "eyebrow": "Preguntas comunes",
+    "title": "Antes de agregar enlaces de afiliado.",
+    "items": [
+      { "q": "¿Qué es el marketing de afiliados?", "a": "El marketing de afiliados consiste en que un sitio web recomienda el producto o servicio de otra empresa y puede ganar una comisión cuando un visitante sigue su enlace y completa una compra o acción elegible. El programa de afiliados establece las reglas y las tarifas." },
+      { "q": "¿Los enlaces de afiliado le darán dinero a mi negocio?", "a": "Pueden hacerlo, pero nada está garantizado. Las ganancias dependen de qué tan relevantes sean los productos para su audiencia, de cuánto tráfico tenga, de cuántos visitantes compren y de los términos de cada programa." },
+      { "q": "¿Cualquier negocio puede unirse a Amazon Associates o al programa de afiliados de Temu?", "a": "Cada programa tiene sus propias reglas de elegibilidad, su proceso de aprobación y su disponibilidad por país. Nosotros podemos preparar su sitio web y su contenido, pero el programa decide si lo acepta." },
+      { "q": "¿Tengo que informar sobre los enlaces de afiliado?", "a": "Sí. A los visitantes se les debe decir claramente que usted puede ganar una comisión. Integramos el aviso en la página para que sea fácil de ver." }
+    ]
+  },
+  "related": {
+    "title": "Servicios relacionados",
+    "links": [
+      { "href": "/search-ai-visibility/", "title": "Visibilidad en búsquedas e IA", "body": "El contenido de afiliados solo genera ingresos cuando las personas adecuadas pueden encontrarlo." },
+      { "href": "/website-development/", "title": "Desarrollo de sitios web personalizados", "body": "Las páginas de recomendación funcionan mejor como parte de un sitio web construido para su negocio." },
+      { "href": "/pricing/", "title": "Cómo funcionan los precios", "body": "La integración de afiliados se cotiza según sus requisitos." }
+    ]
+  },
+  "cta": {
+    "title": "¿El contenido de afiliados podría convenirle a su sitio web?",
+    "body": "Cuéntenos sobre su negocio y su audiencia. Le daremos una opinión honesta sobre si el marketing de afiliados le conviene y qué implicaría construirlo.",
+    "primaryLabel": "Hablemos de monetización de sitios web",
+    "secondaryLabel": "Vea nuestro trabajo"
+  }
+}

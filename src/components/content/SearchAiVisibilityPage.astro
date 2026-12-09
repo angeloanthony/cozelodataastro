@@ -1,0 +1,7 @@
+---
+// Thin wrapper: the page is implemented once in ServiceDetailPage.astro and
+// driven by src/i18n/content/<locale>/search-ai-visibility.json. It exists so both the master
+// route and the localized dynamic route can render it without props.
+import ServiceDetailPage from "./ServiceDetailPage.astro";
+---
+<ServiceDetailPage page="search-ai-visibility" />
