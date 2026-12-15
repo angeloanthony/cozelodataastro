@@ -7,7 +7,7 @@
     "online-marketing": { "title": "Marketing online", "short": "Traffico a pagamento e contenuti social che convertono davvero." },
     "seo": { "title": "Ottimizzazione SEO", "short": "Fatti trovare dai clienti che ti stanno già cercando." },
     "business-automation": { "title": "Automazione aziendale", "short": "AI e automazione che ti restituiscono ore preziose ogni settimana." },
-    "ongoing-support": { "title": "SEO continuativa e aggiornamenti del sito", "short": "Il tuo sito web continua a migliorare dopo il lancio, a {platformPrice} al mese." }
+    "ongoing-support": { "title": "SEO continuativa con Cozelos.com", "short": "Scopri che cosa migliorare dopo il lancio, a {platformPrice} al mese." }
   },
   "business": {
     "hours": "Lun–Ven · {opens} – {closes} {timezone}"
@@ -27,7 +27,7 @@
     "webDev": "Sviluppo di siti web su misura",
     "searchAi": "Visibilità nella ricerca e nell’AI",
     "monetization": "Monetizzazione del sito web",
-    "cozelos": "SEO continuativa e aggiornamenti del sito",
+    "cozelos": "Abbonamento SEO Cozelos.com",
     "payment": "Paga la fattura",
     "privacy": "Privacy",
     "terms": "Termini",

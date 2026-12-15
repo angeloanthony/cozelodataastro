@@ -54,21 +54,10 @@ const offerSchema = {
   "@context": "https://schema.org",
   "@type": "OfferCatalog",
   "@id": `${site.url}/pricing/#offers`,
-  name: "Custom websites and continued SEO",
+  name: "Cozelos.com SEO subscription",
   url: `${site.url}/pricing/`,
   provider: orgRef,
   itemListElement: [
-    {
-      "@type": "Offer",
-      name: m.included.website.title,
-      category: "Website design and development",
-      seller: orgRef,
-      priceSpecification: {
-        "@type": "PriceSpecification",
-        priceCurrency: "USD",
-        minPrice: num(commercialFacts.websiteStartingPrice),
-      },
-    },
     {
       "@type": "Offer",
       name: m.included.monthly.title,
@@ -128,7 +117,7 @@ const offerSchema = {
         <h3 class="font-display text-xl font-bold tracking-tight">{c.included.website.title}</h3>
         <p class="mt-4 text-xs font-semibold uppercase tracking-wide text-[var(--text-subtle)]">{c.included.website.prefix}</p>
         <p class="font-display text-5xl font-extrabold tracking-tight">{tk(c.included.website.price)}</p>
-        <p class="text-xs text-[var(--text-subtle)]">{c.included.website.suffix}</p>
+        <p class="mt-2 text-xs text-[var(--text-subtle)]">{c.included.website.suffix}</p>
         <ul class="mt-6 flex-1 space-y-2.5">
           {c.included.website.items.map((f: string) => (
             <li class="flex items-start gap-2 text-sm text-[var(--text-muted)]">

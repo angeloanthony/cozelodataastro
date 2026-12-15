@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Desarrollo de sitios web personalizados con Astro",
-    "description": "Sitios web programados a medida desde {websiteStartingPrice}: rápidos, adaptables, con SEO básico, indexación y sitemap incluidos. Hospedaje gratuito en Cloudflare."
+    "description": "Sitios web a medida para su negocio: rápidos, adaptables y aptos para buscadores, cotizados para su proyecto. Hospedaje gratuito en Cloudflare."
   },
   "breadcrumb": "Desarrollo de sitios web",
   "service": {
@@ -12,7 +12,7 @@
     "eyebrow": "Desarrollo de sitios web personalizados",
     "title": "Sitios web programados a medida, en torno a cómo funciona su negocio.",
     "lead": "Diseñamos y desarrollamos cada sitio web para un solo negocio: el suyo. Código real, un diseño hecho para su contenido y únicamente las funciones que sus clientes de verdad van a usar.",
-    "summary": "Cozelos Data desarrolla sitios web programados a medida con Astro, HTML, CSS y JavaScript, desde {websiteStartingPrice}. Ese precio incluye SEO básico para todos los buscadores, indexación y envío del sitemap. Los sitios más grandes y las funciones adicionales se cotizan por proyecto. Los sitios se publican en Cloudflare sin tarifa de hospedaje, o con su propio proveedor.",
+    "summary": "Cozelos Data desarrolla sitios web programados a medida con Astro, HTML, CSS y JavaScript. Cada proyecto se define y se cotiza de forma individual. Los sitios se publican en Cloudflare sin tarifa de hospedaje, o con su propio proveedor.",
     "artAlt": "Ilustración de un editor de código junto a tres diseños de sitios web distintos en pantallas superpuestas."
   },
   "sections": [
@@ -93,7 +93,7 @@
           ]
         }
       ],
-      "note": "El hospedaje en Cloudflare es gratuito. Es independiente de la suscripción de {platformPrice} al mes para SEO continuo y actualizaciones del sitio web."
+      "note": "El hospedaje en Cloudflare es gratuito. Es independiente de la suscripción de {platformPrice} al mes para la suscripción SEO de Cozelos.com."
     }
   ],
   "qa": {
@@ -103,8 +103,8 @@
       { "q": "¿Cuál es la diferencia entre un sitio web personalizado y un sitio web de plantilla?", "a": "Un sitio web de plantilla parte de un diseño prefabricado que comparten muchos negocios, al que luego se le ponen su logotipo y sus colores. Un sitio web personalizado se diseña y se programa para un solo negocio, de modo que el diseño, el contenido y las funciones siguen la forma en que ese negocio trabaja." },
       { "q": "¿Un sitio web estático puede tener formularios, reservas o una calculadora?", "a": "Sí. Estático significa que las páginas se preparan con anticipación para que carguen rápido. Las partes interactivas, como formularios, solicitudes de reserva, búsqueda y calculadoras, se agregan como componentes donde se necesitan." },
       { "q": "¿Soy dueño de mi sitio web?", "a": "Usted elige. Podemos publicar el sitio web en sus propias cuentas, o publicarlo nosotros en Cloudflare. En ambos casos puede trasladarlo más adelante, sujeto a las licencias de software, a los servicios de terceros y a nuestro acuerdo por escrito." },
-      { "q": "¿Cuánto cuesta un sitio web personalizado?", "a": "Los sitios web personalizados comienzan en {websiteStartingPrice}, con SEO básico para todos los buscadores, indexación y envío del sitemap incluidos. Los sitios más grandes y las funciones adicionales se cotizan por proyecto. El hospedaje en Cloudflare es gratuito, y el SEO continuo y las actualizaciones del sitio web son opcionales, por {platformPrice} al mes." },
-      { "q": "¿El hospedaje está incluido en la suscripción de {platformPrice} al mes?", "a": "El hospedaje en Cloudflare es gratuito, así que no hay nada que incluir. Los {platformPrice} al mes pagan el SEO continuo y las actualizaciones de SEO de su sitio web." }
+      { "q": "¿Cuánto cuesta un sitio web personalizado?", "a": "El desarrollo se cotiza para cada proyecto, porque el precio depende de las páginas y las funciones que usted necesite. El hospedaje en Cloudflare es gratuito, y la suscripción SEO de Cozelos.com es opcional, por {platformPrice} al mes." },
+      { "q": "¿El hospedaje está incluido en la suscripción de {platformPrice} al mes?", "a": "El hospedaje en Cloudflare es gratuito, así que no hay nada que incluir. Los {platformPrice} al mes son por la suscripción SEO de Cozelos.com." }
     ]
   },
   "related": {
@@ -112,7 +112,7 @@
     "links": [
       { "href": "/search-ai-visibility/", "title": "Visibilidad en búsquedas e IA", "body": "Ayude a los motores de búsqueda, a los asistentes de IA y a la búsqueda por voz a encontrar y entender su negocio." },
       { "href": "/website-monetization/", "title": "Monetización de sitios web", "body": "Agregue recomendaciones de afiliados relevantes como otra posible fuente de ingresos." },
-      { "href": "/pricing/", "title": "Cómo funcionan los precios", "body": "Dos precios: el sitio web y el SEO continuo cada mes. El hospedaje es gratuito." }
+      { "href": "/pricing/", "title": "Cómo funcionan los precios", "body": "Cómo se cotizan el sitio web, el hospedaje y la suscripción SEO de Cozelos.com." }
     ]
   },
   "cta": {

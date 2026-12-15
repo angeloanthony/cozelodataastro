@@ -73,8 +73,8 @@
     "eyebrow": "The SEO machine",
     "title": "Your Website Should Never Stop Improving.",
     "body": "Launching a website is only the beginning. Cozelos.com is our separate SEO platform. It reads your Google Search Console data, read-only, turns it into a prioritized list of SEO opportunities with the evidence behind each one, and measures what happens after you act.",
-    "note": "Cozelos Data builds websites. Cozelos.com is a separate product with its own terms. The platform is read-only: it analyses your Search Console data and shows what to improve. For {platformPrice} a month, Cozelos Data makes the SEO updates to your website. New pages, redesigns and new features are quoted separately.",
-    "priceLabel": "Continued SEO and updates",
+    "note": "Cozelos Data builds websites. Cozelos.com is a separate product with its own terms. The platform is read-only: it analyses your Search Console data and shows what to improve. Changes to your website are not part of the subscription; Cozelos Data can make them as separately quoted work. New pages, redesigns and new features are quoted separately.",
+    "priceLabel": "Cozelos.com subscription",
     "price": "{platformPrice}",
     "perMonth": "month",
     "priceNote": "Optional. Cancel anytime. Hosting is free and separate.",
@@ -88,8 +88,8 @@
       { "q": "Can you guarantee a first-page ranking on Google?", "a": "No, and no honest provider can. Rankings are decided by the search engine. We do the work that supports them: technical health, clear structure, accurate metadata and useful content." },
       { "q": "What is AI search visibility?", "a": "It is how easily AI-powered tools such as ChatGPT, Gemini, Copilot, Grok and Perplexity can find and correctly understand your business. It depends on clear, structured, consistent and crawlable information on your website." },
       { "q": "How is voice search different from regular search?", "a": "Voice searches are usually spoken as complete questions, often from a phone and often about something nearby. Websites that answer those questions directly and keep their business details accurate are easier for voice systems to use." },
-      { "q": "What is the difference between Cozelos Data and Cozelos.com?", "a": "Cozelos Data designs and develops websites, from {websiteStartingPrice}. Cozelos.com is our separate SEO platform, which analyses your Google Search Console data and shows what to improve first. For {platformPrice} a month you get continued SEO through it, with the updates made by Cozelos Data." },
-      { "q": "Can I use Cozelos.com if my website is hosted or was built somewhere else?", "a": "Yes. Cozelos.com works with any website that is set up in Google Search Console. For a website we did not build, we need access to it to make the SEO updates." }
+      { "q": "What is the difference between Cozelos Data and Cozelos.com?", "a": "Cozelos Data designs and develops websites, quoted for each project. Cozelos.com is our separate SEO platform, which analyses your Google Search Console data and shows what to improve first. It costs {platformPrice} a month; changes to your website are quoted separately by Cozelos Data." },
+      { "q": "Can I use Cozelos.com if my website is hosted or was built somewhere else?", "a": "Yes. Cozelos.com works with any website that is set up in Google Search Console." }
     ]
   },
   "related": {

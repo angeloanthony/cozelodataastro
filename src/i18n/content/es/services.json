@@ -8,7 +8,7 @@
     "eyebrow": "Lo Que Hacemos",
     "title": "Seis disciplinas. Un sistema diseñado para hacer crecer su negocio.",
     "lead": "Un equipo, sin brechas entre diseño, contenido y marketing. Cada servicio a continuación responde las cuatro preguntas que importan: el problema, la solución, el beneficio y el valor a largo plazo.",
-    "summary": "Cozelos Data entrega seis servicios conectados desde un equipo en Vernal, Utah — diseño de sitios web, SEO, producción de video, marketing en línea, automatización empresarial y soporte continuo — para que el diseño, el contenido y el marketing se multipliquen en lugar de competir. Los sitios web personalizados comienzan en {websiteStartingPrice}, con SEO continuo y actualizaciones del sitio por {platformPrice} al mes.",
+    "summary": "Cozelos Data entrega seis servicios conectados desde un equipo en Vernal, Utah — diseño de sitios web, SEO, producción de video, marketing en línea, automatización empresarial y soporte continuo — para que el diseño, el contenido y el marketing se multipliquen en lugar de competir. Los sitios web personalizados se cotizan para cada proyecto, y la suscripción SEO de Cozelos.com cuesta {platformPrice} al mes.",
     "videoTitle": "Cómo trabaja Cozelos Data — un resumen rápido",
     "videoCaption": "Vea un resumen de 90 segundos sobre cómo trabajamos y qué puede esperar."
   },
@@ -73,7 +73,7 @@
         "Panel de analítica",
         "Documentación de lanzamiento y entrega"
       ],
-      "cta": "Desde {websiteStartingPrice}"
+      "cta": "Solicite una cotización"
     },
     "video-production": {
       "problem": "Las fotos no pueden capturar la energía, la escala y la credibilidad de su negocio — y en un feed lleno de competidores, las imágenes estáticas se desplazan en menos de un segundo.",
@@ -189,12 +189,11 @@
     },
     "ongoing-support": {
       "problem": "La mayoría de los sitios web se crean una vez y luego se abandonan. Los precios, servicios y datos se desactualizan, y los pequeños problemas de búsqueda nunca se corrigen.",
-      "why": "Por {platformPrice} al mes, Cozelos.com lee sus datos de Google Search Console e indica qué mejorar primero, y Cozelos Data hace las actualizaciones de SEO de su sitio web. Cada cambio queda registrado, para que usted vea qué ocurrió después.",
+      "why": "Por {platformPrice} al mes, Cozelos.com lee sus datos de Google Search Console e indica qué mejorar primero. Los cambios en su sitio web los cotiza por separado Cozelos Data.",
       "results": "Un sitio web que se mantiene correcto y sigue mejorando, con cada cambio basado en sus propios datos de búsqueda y no en suposiciones.",
-      "value": "Un sitio web bien cuidado conserva su valor en lugar de quedarse atrás. Nunca se garantizan posiciones ni tráfico: lo que usted paga es un trabajo continuo y basado en la evidencia.",
+      "value": "Un sitio web que se mantiene actualizado conserva su valor en lugar de quedarse atrás. Nunca se garantizan posiciones ni tráfico: lo que usted paga es orientación basada en la evidencia.",
       "benefits": [
         "Recomendaciones a partir de sus datos de Search Console",
-        "Actualizaciones de SEO hechas por Cozelos Data",
         "Cambios registrados y con seguimiento",
         "Informes de progreso periódicos",
         "Sin contrato a largo plazo",
@@ -203,12 +202,12 @@
       "process": [
         "Conecte Search Console, en solo lectura",
         "Revisamos las oportunidades priorizadas",
-        "Hacemos las actualizaciones de SEO",
+        "Haga los cambios, o pídanos una cotización",
         "Damos seguimiento a cada cambio",
         "Lo repetimos cada mes"
       ],
       "deliverables": [
-        "Actualizaciones de SEO mensuales",
+        "Recomendaciones priorizadas",
         "Seguimiento de cambios",
         "Informes de progreso",
         "Un equipo al que puede llamar"

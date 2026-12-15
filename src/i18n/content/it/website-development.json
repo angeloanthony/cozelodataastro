@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Sviluppo di siti web su misura con Astro",
-    "description": "Siti web con codice su misura da {websiteStartingPrice}: veloci, responsive, con SEO di base, indicizzazione e sitemap incluse. Hosting gratuito su Cloudflare."
+    "description": "Siti web con codice su misura per la tua attività: veloci, responsive e adatti alla ricerca, con preventivo personalizzato. Hosting gratuito su Cloudflare."
   },
   "breadcrumb": "Sviluppo di siti web",
   "service": {
@@ -12,7 +12,7 @@
     "eyebrow": "Sviluppo di siti web su misura",
     "title": "Siti web con codice su misura, costruiti intorno a come funziona la tua attività.",
     "lead": "Progettiamo e sviluppiamo ogni sito web per una sola attività: la tua. Codice vero, un layout pensato per i tuoi contenuti e solo le funzionalità che i tuoi clienti useranno davvero.",
-    "summary": "Cozelos Data sviluppa siti web con codice su misura usando Astro, HTML, CSS e JavaScript, a partire da {websiteStartingPrice}. Il prezzo include la SEO di base per tutti i motori di ricerca, l'indicizzazione e l'invio della sitemap. I siti più grandi e le funzionalità aggiuntive vengono quotati per progetto. I siti vengono pubblicati su Cloudflare senza costi di hosting, oppure presso il tuo provider.",
+    "summary": "Cozelos Data sviluppa siti web con codice su misura usando Astro, HTML, CSS e JavaScript. Ogni progetto viene definito con un preventivo dedicato. I siti vengono pubblicati su Cloudflare senza costi di hosting, oppure presso il tuo provider.",
     "artAlt": "Illustrazione di un editor di codice accanto a tre diversi layout di siti web su schermi sovrapposti."
   },
   "sections": [
@@ -93,7 +93,7 @@
           ]
         }
       ],
-      "note": "L'hosting su Cloudflare è gratuito. È distinto dall'abbonamento da {platformPrice} al mese per SEO continuativa e aggiornamenti del sito web."
+      "note": "L'hosting su Cloudflare è gratuito. È distinto dall'abbonamento da {platformPrice} al mese per l'abbonamento SEO Cozelos.com."
     }
   ],
   "qa": {
@@ -103,8 +103,8 @@
       { "q": "Qual è la differenza tra un sito web su misura e un sito fatto con un template?", "a": "Un sito fatto con un template parte da un design già pronto, condiviso da molte aziende, a cui si aggiungono il tuo logo e i tuoi colori. Un sito web su misura è progettato e programmato per una sola attività: layout, contenuti e funzionalità seguono il modo in cui quell'attività lavora." },
       { "q": "Un sito web statico può avere comunque moduli, prenotazioni o un calcolatore?", "a": "Sì. Statico significa che le pagine vengono preparate in anticipo, così si caricano in fretta. Le parti interattive, come moduli, richieste di prenotazione, ricerca e calcolatori, vengono aggiunte come componenti dove servono." },
       { "q": "Il sito web è di mia proprietà?", "a": "Scegli tu. Possiamo pubblicare il sito web sui tuoi account, oppure pubblicarlo noi su Cloudflare. In entrambi i casi puoi spostarlo in seguito, nel rispetto delle licenze software, dei servizi di terze parti e del nostro accordo scritto." },
-      { "q": "Quanto costa un sito web su misura?", "a": "I siti web su misura partono da {websiteStartingPrice}, con SEO di base per tutti i motori di ricerca, indicizzazione e invio della sitemap inclusi. I siti più grandi e le funzionalità aggiuntive vengono quotati per progetto. L'hosting su Cloudflare è gratuito, e SEO continuativa e aggiornamenti del sito web sono facoltativi, a {platformPrice} al mese." },
-      { "q": "L'hosting è incluso nell'abbonamento da {platformPrice} al mese?", "a": "L'hosting su Cloudflare è gratuito, quindi non c'è nulla da includere. I {platformPrice} al mese pagano la SEO continuativa e gli aggiornamenti SEO del tuo sito web." }
+      { "q": "Quanto costa un sito web su misura?", "a": "Per lo sviluppo facciamo un preventivo per ogni progetto, perché il prezzo dipende dalle pagine e dalle funzionalità che ti servono. L'hosting su Cloudflare è gratuito, e l'abbonamento SEO Cozelos.com è facoltativo, a {platformPrice} al mese." },
+      { "q": "L'hosting è incluso nell'abbonamento da {platformPrice} al mese?", "a": "L'hosting su Cloudflare è gratuito, quindi non c'è nulla da includere. I {platformPrice} al mese sono per l'abbonamento SEO Cozelos.com." }
     ]
   },
   "related": {
@@ -112,7 +112,7 @@
     "links": [
       { "href": "/search-ai-visibility/", "title": "Visibilità nella ricerca e nell'AI", "body": "Aiuta motori di ricerca, assistenti AI e ricerca vocale a trovare e capire la tua attività." },
       { "href": "/website-monetization/", "title": "Monetizzazione del sito web", "body": "Aggiungi consigli di affiliazione pertinenti come ulteriore potenziale fonte di ricavi." },
-      { "href": "/pricing/", "title": "Come funzionano i prezzi", "body": "Due prezzi: il sito web e la SEO continuativa ogni mese. L’hosting è gratuito." }
+      { "href": "/pricing/", "title": "Come funzionano i prezzi", "body": "Come vengono definiti i prezzi di sito web, hosting e abbonamento SEO Cozelos.com." }
     ]
   },
   "cta": {

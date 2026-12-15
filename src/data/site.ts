@@ -144,9 +144,8 @@ export const site = {
  */
 export const commercialFacts = {
   /**
-   * Starting price for a custom website (owner decision, 2026-12-14). Includes
-   * basic SEO for all search engines, indexing and sitemap submission. Larger
-   * websites and extra features are quoted per project. Hosting on Cloudflare is free.
+   * NOT PUBLISHED (owner, 2026-12-14): the $1,000 website offer is withdrawn
+   * until its scope and terms are final; no page renders this value.
    */
   websiteStartingPrice: "$1,000",
   /** Retired 2026-12-14 with the Discovery Session; no page renders it. */
@@ -154,11 +153,9 @@ export const commercialFacts = {
   /** Retired 2026-12-14 with the monthly plans; no page renders it. */
   maintenancePrice: "$295",
   /**
-   * Monthly price for continued SEO and website updates (owner, 2026-12-14):
-   * Cozelos.com, the separate read-only SEO platform, finds what to improve, and
-   * Cozelos Data makes the SEO updates. NOT a hosting price (hosting on
-   * Cloudflare is free). New pages, redesigns and new features are quoted
-   * separately; copy must never imply otherwise.
+   * Monthly price of the Cozelos.com SEO subscription (owner, 2026-12-14,
+   * Option A): the read-only platform's price. It does not include
+   * implementation; Cozelos Data quotes that separately. NOT a hosting price.
    */
   platformPrice: "$25",
   /**
@@ -268,8 +265,8 @@ export const services: Service[] = [
   {
     slug: "ongoing-support",
     index: "06",
-    title: "Continued SEO & Website Updates",
-    short: "Your website keeps improving after launch, for $25 a month.",
+    title: "Ongoing SEO with Cozelos.com",
+    short: "Know what to improve after launch, for $25 a month.",
     icon: "shield",
     image: "services/ongoing-support.webp",
   },

@@ -1,6 +1,6 @@
 # Cozelos Data
 
-> Custom website development and digital growth company in Vernal, Utah. Cozelos Data builds custom-coded websites from $1,000 and helps businesses become easier to find in search engines, AI-powered discovery tools and voice search. It also integrates affiliate marketing for website monetization.
+> Custom website development and digital growth company in Vernal, Utah. Cozelos Data builds custom-coded websites, quoted per project, and helps businesses become easier to find in search engines, AI-powered discovery tools and voice search. It also integrates affiliate marketing for website monetization.
 
 ## About
 Cozelos Data is a Woman-Owned Small Business (WOSB) headquartered in Vernal, Utah, founded by Ellen Cozelos. Websites are custom-coded with Astro, HTML, CSS and JavaScript rather than assembled from a template. Websites are published on Cloudflare, where hosting is free, or under the customer's own accounts.
@@ -12,15 +12,15 @@ Cozelos Data is a Woman-Owned Small Business (WOSB) headquartered in Vernal, Uta
 - Languages: English, Italian, Spanish
 
 ## Services
-- Custom Website Development: custom-coded, responsive websites built around each business, with features such as forms, booking, catalogs, calculators, maps, multilingual content and integrations. From $1,000, including basic SEO for all search engines, indexing and sitemap submission; larger websites and extra features are quoted per project.
+- Custom Website Development: custom-coded, responsive websites built around each business, with features such as forms, booking, catalogs, calculators, maps, multilingual content and integrations. Quoted per project.
 - Website Hosting: free on Cloudflare, or with the customer's own provider. Hosting is not part of the monthly subscription.
-- Continued SEO and Website Updates: $25 per month. Cozelos.com finds what to improve from the customer's Google Search Console data, and Cozelos Data makes the SEO updates. New pages, redesigns and new features are quoted separately. Cancel anytime.
+- Cozelos.com SEO Subscription: $25 per month. Cozelos.com reads the customer's Google Search Console data, read-only, and shows what to improve; it never changes the website. Changes are quoted separately by Cozelos Data. Cancel anytime.
 - SEO, AI Search Visibility and Voice Search Optimization: technical SEO, site architecture, metadata, Schema.org structured data and answer-ready content. Cozelos Data does not guarantee rankings, AI citations or voice-assistant placement.
 - Website Monetization: affiliate marketing integration, including product recommendation pages, comparison layouts, buying guides, link structures and disclosures. Participation depends on each affiliate program's approval and terms; commissions are not guaranteed.
 - Also offered: video production, online marketing and business automation.
 
 ## Related product
-Cozelos.com (https://cozelos.com/) is a separate SEO platform from the same team. It reads a website's Google Search Console data, read-only, ranks SEO opportunities with the evidence behind each one, and tracks changes at 28, 60 and 90 days. It never changes the website itself. Through Cozelos Data it is offered as continued SEO and website updates for $25 per month, with the updates made by Cozelos Data. It works with any website set up in Google Search Console, wherever it is hosted. Sign-up opens at launch. Rankings, traffic and AI recommendations are not guaranteed.
+Cozelos.com (https://cozelos.com/) is a separate SEO platform from the same team. It reads a website's Google Search Console data, read-only, ranks SEO opportunities with the evidence behind each one, and tracks changes at 28, 60 and 90 days. It never changes the website itself. It costs $25 per month; implementing its recommendations is quoted separately by Cozelos Data. It works with any website set up in Google Search Console, wherever it is hosted. Sign-up opens at launch. Rankings, traffic and AI recommendations are not guaranteed.
 
 ## Government Contracting
 WOSB-eligible. DUNS 059220399. CAGE 897W0. NAICS 513210, 541511 (primary), 541512, 541513. Section 508 / WCAG 2.1 AA accessible. Capability statement available on request.

@@ -1,18 +1,18 @@
 {
   "meta": {
-    "title": "Continued SEO & Website Updates — {platformPrice} a Month",
-    "description": "Continued SEO and website updates for {platformPrice} a month. Cozelos.com finds what to improve from your Search Console data; Cozelos Data makes the SEO updates."
+    "title": "Cozelos.com SEO Subscription — {platformPrice} a Month",
+    "description": "The Cozelos.com SEO subscription is {platformPrice} a month. Cozelos.com finds what to improve from your Search Console data; Cozelos Data can make changes as quoted work."
   },
-  "breadcrumb": "Continued SEO & Website Updates",
+  "breadcrumb": "Cozelos.com SEO Subscription",
   "service": {
-    "name": "Continued SEO & Website Updates",
-    "summary": "Continued SEO and website updates for a monthly subscription, using Cozelos.com, a separate SEO platform that turns Google Search Console data into prioritized recommendations."
+    "name": "Cozelos.com SEO Subscription",
+    "summary": "A monthly subscription to Cozelos.com, a separate SEO platform that turns Google Search Console data into prioritized recommendations."
   },
   "hero": {
     "eyebrow": "The SEO machine · Cozelos.com",
-    "title": "Continued SEO and website updates, for {platformPrice} a month.",
-    "lead": "Cozelos.com is our separate SEO platform. It turns your own Google Search Console data into a prioritized list of what to improve, with the evidence behind each item. Cozelos Data then makes the SEO updates to your website.",
-    "summary": "For {platformPrice} a month you get continued SEO and website updates. Cozelos.com, a separate product from Cozelos Data, reads your Google Search Console data, read-only, and ranks your SEO opportunities with the evidence behind each one. Cozelos Data makes the SEO updates to your website. New pages, redesigns and new features are quoted separately, and hosting on Cloudflare is free. No rankings or traffic are guaranteed.",
+    "title": "The Cozelos.com SEO subscription, for {platformPrice} a month.",
+    "lead": "Cozelos.com is our separate SEO platform. It turns your own Google Search Console data into a prioritized list of what to improve, with the evidence behind each item.",
+    "summary": "For {platformPrice} a month you get the Cozelos.com SEO subscription. Cozelos.com, a separate product from Cozelos Data, reads your Google Search Console data, read-only, and ranks your SEO opportunities with the evidence behind each one. Changes to your website are not included; Cozelos Data can make them as separately quoted work. Hosting on Cloudflare is free. No rankings or traffic are guaranteed.",
     "artAlt": "Illustration of a search results page with one result highlighted."
   },
   "sections": [
@@ -67,7 +67,7 @@
         {
           "icon": "clock",
           "title": "Change tracking",
-          "body": "Every SEO update is recorded, and the page's performance is compared with before at 28, 60 and 90 days."
+          "body": "Record a change and see how the page performed at 28, 60 and 90 days compared with before."
         },
         {
           "icon": "doc",
@@ -75,17 +75,17 @@
           "body": "A regular summary of how your website is doing and what to work on next."
         }
       ],
-      "note": "The platform itself is read-only and never changes your website. The SEO updates are made by Cozelos Data, as part of the {platformPrice} a month."
+      "note": "The platform itself is read-only and never changes your website. Changes to your website are not part of the {platformPrice} a month; Cozelos Data can make them as separately quoted work."
     },
     {
       "eyebrow": "What it is, and what it is not",
       "title": "Three things, priced up front.",
-      "lead": "A website, its hosting and its continued SEO are three separate things. You can have any one without the others.",
+      "lead": "A website, its hosting and its SEO subscription are three separate things. You can have any one without the others.",
       "items": [
         {
           "icon": "code",
           "title": "Website development",
-          "body": "Custom websites built by Cozelos Data, from {websiteStartingPrice}. Not part of the subscription."
+          "body": "Custom websites built by Cozelos Data, quoted for each project. Not part of the subscription."
         },
         {
           "icon": "server",
@@ -94,11 +94,11 @@
         },
         {
           "icon": "sparkle",
-          "title": "Continued SEO and updates",
-          "body": "{platformPrice} a month: Cozelos.com shows what to improve, and Cozelos Data makes the SEO updates. This is the subscription."
+          "title": "Cozelos.com subscription",
+          "body": "{platformPrice} a month: Cozelos.com shows what to improve. This is the subscription."
         }
       ],
-      "note": "The subscription covers SEO work on your existing website. New pages, redesigns, new features and consulting are scoped and quoted separately."
+      "note": "The subscription does not include making changes to your website. Changes, new pages, redesigns, new features and consulting are scoped and quoted separately by Cozelos Data."
     },
     {
       "eyebrow": "Who it is for",
@@ -110,7 +110,7 @@
         "A website on your own hosting provider",
         "A business that wants steady improvement, not a one-time project"
       ],
-      "note": "You connect Search Console with your own Google account, read-only, and can disconnect at any time. For a website we did not build, we also need access to it to make the SEO updates. A new website may show little data at first."
+      "note": "You connect Search Console with your own Google account, read-only, and can disconnect at any time. A new website may show little data at first."
     },
     {
       "eyebrow": "Getting started",
@@ -129,8 +129,8 @@
         },
         {
           "icon": "rocket",
-          "title": "We make the SEO updates",
-          "body": "You see your best opportunities first, each with the evidence behind it, and Cozelos Data makes the SEO updates and tracks the results."
+          "title": "Get prioritized recommendations",
+          "body": "See your best opportunities first, each with the evidence behind it, then track the changes you make."
         }
       ]
     }
@@ -140,7 +140,7 @@
     "title": "Your Website Should Never Stop Improving.",
     "body": "Launching a website is only the beginning. Cozelos.com is our separate SEO platform. It reads your Google Search Console data, read-only, turns it into a prioritized list of SEO opportunities with the evidence behind each one, and measures what happens after you act.",
     "note": "Cozelos.com is a separate product from Cozelos Data, with its own terms. You can cancel at any time. Results depend on your market and your content; rankings and traffic are not guaranteed.",
-    "priceLabel": "Continued SEO and updates",
+    "priceLabel": "Cozelos.com subscription",
     "price": "{platformPrice}",
     "perMonth": "month",
     "priceNote": "Optional. Cancel anytime. Hosting is free and separate.",
@@ -153,15 +153,15 @@
     "items": [
       {
         "q": "Is the {platformPrice} a month for hosting?",
-        "a": "No. Hosting is free on Cloudflare and is separate. The {platformPrice} a month pays for continued SEO and SEO updates to your website."
+        "a": "No. Hosting on Cloudflare is free and is separate. The {platformPrice} a month is for the Cozelos.com subscription."
       },
       {
         "q": "Do I need a website built by Cozelos Data?",
-        "a": "No. Any website that is set up in Google Search Console can use it, whoever built it and wherever it is hosted. For a website we did not build, we need access to make the updates."
+        "a": "No. Any website that is set up in Google Search Console can use it, whoever built it and wherever it is hosted."
       },
       {
         "q": "Who makes the changes to my website?",
-        "a": "Cozelos Data does. The Cozelos.com platform is read-only: it analyses your Search Console data and recommends. The SEO updates it points to are made by Cozelos Data as part of the {platformPrice} a month."
+        "a": "You do, or Cozelos Data can as separately quoted work. The Cozelos.com platform is read-only: it analyses your Search Console data and recommends. Changes are not part of the {platformPrice} a month."
       },
       {
         "q": "Will my rankings improve?",
@@ -189,14 +189,14 @@
       {
         "href": "/pricing/",
         "title": "How pricing works",
-        "body": "A website from $1,000 and continued SEO for $25 a month. Hosting is free."
+        "body": "A website quoted for your project, and the Cozelos.com SEO subscription for $25 a month. Hosting is free."
       }
     ]
   },
   "cta": {
-    "title": "Ready for continued SEO?",
+    "title": "Want to know what to fix first?",
     "body": "Tell us your website address. We will confirm it can be connected and help you get started.",
-    "primaryLabel": "Start Continued SEO",
+    "primaryLabel": "Ask About Cozelos.com",
     "secondaryLabel": "See the Work"
   }
 }

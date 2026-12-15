@@ -73,8 +73,8 @@
     "eyebrow": "La máquina de SEO",
     "title": "Su sitio web nunca debería dejar de mejorar.",
     "body": "Lanzar un sitio web es solo el comienzo. Cozelos.com es nuestra plataforma de SEO independiente. Lee sus datos de Google Search Console en modo de solo lectura, los convierte en una lista priorizada de oportunidades de SEO, con la evidencia detrás de cada una, y mide lo que ocurre después de que usted actúa.",
-    "note": "Cozelos Data crea sitios web. Cozelos.com es un producto independiente, con sus propios términos. La plataforma es de solo lectura: analiza sus datos de Search Console e indica qué mejorar. Por {platformPrice} al mes, Cozelos Data hace las actualizaciones de SEO de su sitio web. Las páginas nuevas, los rediseños y las funciones nuevas se cotizan por separado.",
-    "priceLabel": "SEO continuo y actualizaciones",
+    "note": "Cozelos Data crea sitios web. Cozelos.com es un producto independiente, con sus propios términos. La plataforma es de solo lectura: analiza sus datos de Search Console e indica qué mejorar. Los cambios en su sitio web no forman parte de la suscripción; Cozelos Data puede hacerlos como trabajo cotizado aparte. Las páginas nuevas, los rediseños y las funciones nuevas se cotizan por separado.",
+    "priceLabel": "Suscripción a Cozelos.com",
     "price": "{platformPrice}",
     "perMonth": "mes",
     "priceNote": "Opcional. Cancele cuando quiera. El hospedaje es gratuito y aparte.",
@@ -88,8 +88,8 @@
       { "q": "¿Pueden garantizar una posición en la primera página de Google?", "a": "No, y ningún proveedor honesto puede hacerlo. Las posiciones las decide el motor de búsqueda. Nosotros hacemos el trabajo que las respalda: salud técnica, estructura clara, metadatos precisos y contenido útil." },
       { "q": "¿Qué es la visibilidad en búsquedas con IA?", "a": "Es la facilidad con la que herramientas impulsadas por IA, como ChatGPT, Gemini, Copilot, Grok y Perplexity, pueden encontrar y entender correctamente su negocio. Depende de que la información de su sitio web sea clara, estructurada, coherente y rastreable." },
       { "q": "¿En qué se diferencia la búsqueda por voz de la búsqueda normal?", "a": "Las búsquedas por voz suelen decirse como preguntas completas, a menudo desde un teléfono y a menudo sobre algo cercano. A los sistemas de voz les resulta más fácil usar los sitios web que responden esas preguntas directamente y mantienen precisos los datos de su negocio." },
-      { "q": "¿Cuál es la diferencia entre Cozelos Data y Cozelos.com?", "a": "Cozelos Data diseña y desarrolla sitios web, desde {websiteStartingPrice}. Cozelos.com es nuestra plataforma de SEO independiente, que analiza sus datos de Google Search Console e indica qué mejorar primero. Por {platformPrice} al mes usted obtiene SEO continuo a través de ella, con las actualizaciones hechas por Cozelos Data." },
-      { "q": "¿Puedo usar Cozelos.com si mi sitio web está hospedado o fue creado en otro lugar?", "a": "Sí. Cozelos.com funciona con cualquier sitio web configurado en Google Search Console. Para un sitio web que no creamos nosotros, necesitamos acceso para hacer las actualizaciones de SEO." }
+      { "q": "¿Cuál es la diferencia entre Cozelos Data y Cozelos.com?", "a": "Cozelos Data diseña y desarrolla sitios web, cotizados para cada proyecto. Cozelos.com es nuestra plataforma de SEO independiente, que analiza sus datos de Google Search Console e indica qué mejorar primero. Cuesta {platformPrice} al mes; los cambios en su sitio web los cotiza por separado Cozelos Data." },
+      { "q": "¿Puedo usar Cozelos.com si mi sitio web está hospedado o fue creado en otro lugar?", "a": "Sí. Cozelos.com funciona con cualquier sitio web configurado en Google Search Console." }
     ]
   },
   "related": {

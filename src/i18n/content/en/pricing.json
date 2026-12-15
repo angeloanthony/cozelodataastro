@@ -1,33 +1,33 @@
 {
   "meta": {
-    "title": "Pricing — Websites From {websiteStartingPrice}, SEO for {platformPrice} a Month",
-    "description": "Custom websites from {websiteStartingPrice}, including basic SEO, indexing and sitemap submission. Continued SEO and website updates for {platformPrice} a month. Hosting on Cloudflare is free."
+    "title": "Pricing — Custom Websites, Hosting & Cozelos.com SEO",
+    "description": "Custom websites quoted for your project, free hosting on Cloudflare, and the Cozelos.com SEO subscription for {platformPrice} a month."
   },
   "breadcrumb": "Pricing",
   "hero": {
     "eyebrow": "Pricing",
-    "title": "Two prices. A website from {websiteStartingPrice}, and SEO for {platformPrice} a month.",
-    "lead": "A custom website starts at {websiteStartingPrice} and includes basic SEO for all search engines, indexing and sitemap submission. After launch, continued SEO and website updates are {platformPrice} a month. Hosting on Cloudflare is free.",
-    "summary": "Cozelos Data, a web development company in Vernal, Utah, builds custom websites from {websiteStartingPrice}. That price includes basic SEO for all search engines, indexing and sitemap submission. Continued SEO and website updates cost {platformPrice} a month through Cozelos.com, our separate SEO platform, with the updates made by Cozelos Data. Websites are hosted on Cloudflare at no hosting cost. Larger websites and extra features are quoted for the project."
+    "title": "Clear pricing for your website, your hosting and your SEO.",
+    "lead": "A custom website is quoted for your project. Hosting on Cloudflare is free. After launch, the Cozelos.com SEO subscription is {platformPrice} a month.",
+    "summary": "Cozelos Data, a web development company in Vernal, Utah, builds custom websites, quoted for each project. The Cozelos.com SEO subscription costs {platformPrice} a month: Cozelos.com, our separate SEO platform, shows what to improve, and changes are quoted separately by Cozelos Data. Websites are hosted on Cloudflare at no hosting cost."
   },
   "overview": {
     "eyebrow": "How pricing works",
     "title": "Simple pricing, stated up front.",
-    "lead": "You pay once for the website and, if you want it, a small monthly amount to keep improving it. Hosting costs nothing.",
+    "lead": "You pay once for the website and, if you want it, a small monthly amount for the Cozelos.com SEO subscription. Hosting costs nothing.",
     "items": [
       {
         "icon": "code",
         "href": "/website-development/",
         "title": "Custom website",
-        "price": "From {websiteStartingPrice}",
-        "body": "Designed and coded for your business, with basic SEO for all search engines, indexing and sitemap submission included."
+        "price": "Quoted for your project",
+        "body": "Designed and coded for your business, and quoted for the pages and features you need."
       },
       {
         "icon": "sparkle",
         "href": "/cozelos-seo-subscription/",
-        "title": "Continued SEO and website updates",
+        "title": "Cozelos.com SEO subscription",
         "price": "{platformPrice} a month",
-        "body": "Ongoing SEO through Cozelos.com, with the SEO updates to your website made by Cozelos Data. Optional, and you can cancel at any time."
+        "body": "Prioritized SEO recommendations from Cozelos.com, our separate SEO platform. Changes to your website are quoted separately. Optional, and you can cancel at any time."
       },
       {
         "icon": "server",
@@ -44,21 +44,19 @@
         "body": "More pages, booking, portals, calculators, integrations, affiliate pages and other additions are priced by scope, in writing, before work begins."
       }
     ],
-    "note": "The {platformPrice} monthly price covers continued SEO and SEO updates to your existing website. New pages, redesigns and new features are quoted separately."
+    "note": "The {platformPrice} monthly price is for the Cozelos.com SEO subscription. Changes to your website, new pages, redesigns and new features are quoted separately."
   },
   "included": {
     "eyebrow": "What is included",
     "title": "What each price covers.",
     "website": {
       "title": "Custom website",
-      "prefix": "From",
-      "price": "{websiteStartingPrice}",
+      "prefix": "Price",
+      "price": "Custom quote",
       "suffix": "one-time",
       "items": [
         "Custom design and code, not a template",
         "Responsive on phones, tablets and desktops",
-        "Basic SEO for all search engines",
-        "Indexing and sitemap submission",
         "Published on Cloudflare, with no hosting fee",
         "You own the website and can move it"
       ],
@@ -66,17 +64,16 @@
       "cta": "Request a Website Proposal"
     },
     "monthly": {
-      "title": "Continued SEO and website updates",
+      "title": "Cozelos.com SEO subscription",
       "price": "{platformPrice}",
       "items": [
         "Ongoing SEO through Cozelos.com, our separate SEO platform",
         "Recommendations based on your own Google Search Console data",
-        "SEO updates to your website made by Cozelos Data",
         "Changes tracked, so you can see what happened",
         "No long-term contract; cancel anytime"
       ],
-      "note": "Covers SEO work on your existing website. New pages, redesigns and new features are quoted separately. Rankings and traffic are not guaranteed.",
-      "cta": "Ask About Continued SEO"
+      "note": "Cozelos.com recommends; changes to your website are quoted separately by Cozelos Data. Rankings and traffic are not guaranteed.",
+      "cta": "Ask About Cozelos.com"
     }
   },
   "perMonth": "month",

@@ -1,33 +1,33 @@
 {
   "meta": {
-    "title": "Prezzi — Siti web da {websiteStartingPrice}, SEO a {platformPrice} al mese",
-    "description": "Siti web su misura da {websiteStartingPrice}, con SEO di base, indicizzazione e sitemap incluse. SEO continuativa e aggiornamenti a {platformPrice} al mese. Hosting gratuito."
+    "title": "Prezzi — Siti web su misura, hosting e SEO Cozelos.com",
+    "description": "Siti web su misura con preventivo personalizzato, hosting gratuito su Cloudflare e l’abbonamento SEO Cozelos.com a {platformPrice} al mese."
   },
   "breadcrumb": "Prezzi",
   "hero": {
     "eyebrow": "Prezzi",
-    "title": "Due prezzi. Un sito web da {websiteStartingPrice}, e la SEO a {platformPrice} al mese.",
-    "lead": "Un sito web su misura parte da {websiteStartingPrice} e include la SEO di base per tutti i motori di ricerca, l’indicizzazione e l’invio della sitemap. Dopo il lancio, SEO continuativa e aggiornamenti del sito web costano {platformPrice} al mese. L’hosting su Cloudflare è gratuito.",
-    "summary": "Cozelos Data, azienda di sviluppo web a Vernal, Utah, realizza siti web su misura a partire da {websiteStartingPrice}. Il prezzo include la SEO di base per tutti i motori di ricerca, l’indicizzazione e l’invio della sitemap. SEO continuativa e aggiornamenti del sito web costano {platformPrice} al mese tramite Cozelos.com, la nostra piattaforma SEO separata, con gli aggiornamenti eseguiti da Cozelos Data. I siti sono ospitati su Cloudflare senza costi di hosting. I siti più grandi e le funzionalità aggiuntive vengono quotati per progetto."
+    "title": "Prezzi chiari per il tuo sito web, il tuo hosting e la tua SEO.",
+    "lead": "Per un sito web su misura ricevi un preventivo personalizzato. L’hosting su Cloudflare è gratuito. Dopo il lancio, l’abbonamento SEO Cozelos.com costa {platformPrice} al mese.",
+    "summary": "Cozelos Data, azienda di sviluppo web a Vernal, Utah, realizza siti web su misura, con un preventivo per ogni progetto. L’abbonamento SEO Cozelos.com costa {platformPrice} al mese: Cozelos.com, la nostra piattaforma SEO separata, indica che cosa migliorare, e per le modifiche Cozelos Data prepara un preventivo a parte. I siti sono ospitati su Cloudflare senza costi di hosting."
   },
   "overview": {
     "eyebrow": "Come funzionano i prezzi",
     "title": "Prezzi semplici, dichiarati subito.",
-    "lead": "Paghi una volta il sito web e, se lo desideri, una piccola quota mensile per continuare a migliorarlo. L’hosting non costa nulla.",
+    "lead": "Paghi una volta il sito web e, se lo desideri, una piccola quota mensile per l’abbonamento SEO Cozelos.com. L’hosting non costa nulla.",
     "items": [
       {
         "icon": "code",
         "href": "/website-development/",
         "title": "Sito web su misura",
-        "price": "Da {websiteStartingPrice}",
-        "body": "Progettato e sviluppato per la tua attività, con SEO di base per tutti i motori di ricerca, indicizzazione e invio della sitemap inclusi."
+        "price": "Preventivo personalizzato",
+        "body": "Progettato e sviluppato per la tua attività, con un preventivo basato sulle pagine e sulle funzionalità che ti servono."
       },
       {
         "icon": "sparkle",
         "href": "/cozelos-seo-subscription/",
-        "title": "SEO continuativa e aggiornamenti del sito",
+        "title": "Abbonamento SEO Cozelos.com",
         "price": "{platformPrice} al mese",
-        "body": "SEO continuativa tramite Cozelos.com, con gli aggiornamenti SEO del tuo sito web eseguiti da Cozelos Data. Facoltativo, e puoi disdire in qualsiasi momento."
+        "body": "Raccomandazioni SEO in ordine di priorità da Cozelos.com, la nostra piattaforma SEO separata. Per le modifiche al tuo sito web si fa un preventivo a parte. Facoltativo, e puoi disdire in qualsiasi momento."
       },
       {
         "icon": "server",
@@ -40,25 +40,23 @@
         "icon": "bolt",
         "href": "/website-development/#features",
         "title": "Siti più grandi e funzionalità aggiuntive",
-        "price": "Quotato per il tuo progetto",
+        "price": "Preventivo personalizzato",
         "body": "Più pagine, prenotazioni, aree riservate, calcolatori, integrazioni, pagine di affiliazione e altre aggiunte hanno un prezzo basato sull’ambito, per iscritto, prima dell’inizio dei lavori."
       }
     ],
-    "note": "Il prezzo mensile di {platformPrice} copre la SEO continuativa e gli aggiornamenti SEO del tuo sito web esistente. Nuove pagine, restyling e nuove funzionalità vengono quotati a parte."
+    "note": "Il prezzo mensile di {platformPrice} riguarda l’abbonamento SEO Cozelos.com. Per modifiche al tuo sito web, nuove pagine, restyling e nuove funzionalità si fa un preventivo a parte."
   },
   "included": {
     "eyebrow": "Che cosa è incluso",
     "title": "Che cosa copre ogni prezzo.",
     "website": {
       "title": "Sito web su misura",
-      "prefix": "Da",
-      "price": "{websiteStartingPrice}",
+      "prefix": "Prezzo",
+      "price": "Su preventivo",
       "suffix": "una tantum",
       "items": [
         "Design e codice su misura, non un template",
         "Responsive su telefoni, tablet e desktop",
-        "SEO di base per tutti i motori di ricerca",
-        "Indicizzazione e invio della sitemap",
         "Pubblicato su Cloudflare, senza costi di hosting",
         "Il sito web è tuo e puoi spostarlo"
       ],
@@ -66,17 +64,16 @@
       "cta": "Richiedi una proposta"
     },
     "monthly": {
-      "title": "SEO continuativa e aggiornamenti del sito",
+      "title": "Abbonamento SEO Cozelos.com",
       "price": "{platformPrice}",
       "items": [
         "SEO continuativa tramite Cozelos.com, la nostra piattaforma SEO separata",
         "Raccomandazioni basate sui tuoi dati di Google Search Console",
-        "Aggiornamenti SEO del tuo sito web eseguiti da Cozelos Data",
         "Modifiche tracciate, per vedere che cosa è successo",
         "Nessun contratto a lungo termine; disdici quando vuoi"
       ],
-      "note": "Copre il lavoro SEO sul tuo sito web esistente. Nuove pagine, restyling e nuove funzionalità vengono quotati a parte. Posizionamenti e traffico non sono garantiti.",
-      "cta": "Chiedi della SEO continuativa"
+      "note": "Cozelos.com fornisce raccomandazioni; per le modifiche al tuo sito web Cozelos Data prepara un preventivo a parte. Posizionamenti e traffico non sono garantiti.",
+      "cta": "Chiedi informazioni su Cozelos.com"
     }
   },
   "perMonth": "mese",

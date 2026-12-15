@@ -1,18 +1,18 @@
 {
   "meta": {
-    "title": "SEO continuo y actualizaciones — {platformPrice} al mes",
-    "description": "SEO continuo y actualizaciones del sitio web por {platformPrice} al mes. Cozelos.com encuentra qué mejorar en sus datos de Search Console; Cozelos Data hace las actualizaciones."
+    "title": "Suscripción SEO de Cozelos.com — {platformPrice} al mes",
+    "description": "La suscripción SEO de Cozelos.com cuesta {platformPrice} al mes. Cozelos.com encuentra qué mejorar en sus datos de Search Console; Cozelos Data puede hacer cambios cotizados."
   },
-  "breadcrumb": "SEO continuo y actualizaciones del sitio",
+  "breadcrumb": "Suscripción SEO de Cozelos.com",
   "service": {
-    "name": "SEO continuo y actualizaciones del sitio",
-    "summary": "SEO continuo y actualizaciones del sitio web por suscripción mensual, mediante Cozelos.com, una plataforma de SEO independiente que convierte los datos de Google Search Console en recomendaciones priorizadas."
+    "name": "Suscripción SEO de Cozelos.com",
+    "summary": "Una suscripción mensual a Cozelos.com, una plataforma de SEO independiente que convierte los datos de Google Search Console en recomendaciones priorizadas."
   },
   "hero": {
     "eyebrow": "La máquina de SEO · Cozelos.com",
-    "title": "SEO continuo y actualizaciones del sitio web, por {platformPrice} al mes.",
-    "lead": "Cozelos.com es nuestra plataforma de SEO independiente. Convierte sus propios datos de Google Search Console en una lista priorizada de lo que conviene mejorar, con la evidencia detrás de cada punto. Después, Cozelos Data hace las actualizaciones de SEO de su sitio web.",
-    "summary": "Por {platformPrice} al mes usted obtiene SEO continuo y actualizaciones del sitio web. Cozelos.com, un producto independiente de Cozelos Data, lee sus datos de Google Search Console en modo de solo lectura y ordena sus oportunidades de SEO por prioridad, con la evidencia detrás de cada una. Cozelos Data hace las actualizaciones de SEO de su sitio web. Las páginas nuevas, los rediseños y las funciones nuevas se cotizan por separado, y el hospedaje en Cloudflare es gratuito. No se garantizan posiciones ni tráfico.",
+    "title": "La suscripción SEO de Cozelos.com, por {platformPrice} al mes.",
+    "lead": "Cozelos.com es nuestra plataforma de SEO independiente. Convierte sus propios datos de Google Search Console en una lista priorizada de lo que conviene mejorar, con la evidencia detrás de cada punto.",
+    "summary": "Por {platformPrice} al mes usted obtiene la suscripción SEO de Cozelos.com. Cozelos.com, un producto independiente de Cozelos Data, lee sus datos de Google Search Console en modo de solo lectura y ordena sus oportunidades de SEO por prioridad, con la evidencia detrás de cada una. Los cambios en su sitio web no están incluidos; Cozelos Data puede hacerlos como trabajo cotizado aparte. El hospedaje en Cloudflare es gratuito. No se garantizan posiciones ni tráfico.",
     "artAlt": "Ilustración de una página de resultados de búsqueda con un resultado destacado."
   },
   "sections": [
@@ -67,7 +67,7 @@
         {
           "icon": "clock",
           "title": "Seguimiento de cambios",
-          "body": "Cada actualización de SEO queda registrada, y el rendimiento de la página se compara con el anterior a los 28, 60 y 90 días."
+          "body": "Registre un cambio y vea cómo rindió la página a los 28, 60 y 90 días en comparación con antes."
         },
         {
           "icon": "doc",
@@ -75,17 +75,17 @@
           "body": "Un resumen periódico de cómo va su sitio web y en qué trabajar a continuación."
         }
       ],
-      "note": "La plataforma es de solo lectura y nunca modifica su sitio web. Las actualizaciones de SEO las hace Cozelos Data, como parte de los {platformPrice} al mes."
+      "note": "La plataforma es de solo lectura y nunca modifica su sitio web. Los cambios en su sitio web no forman parte de los {platformPrice} al mes; Cozelos Data puede hacerlos como trabajo cotizado aparte."
     },
     {
       "eyebrow": "Qué es y qué no es",
       "title": "Tres cosas, con precios claros.",
-      "lead": "Un sitio web, su hospedaje y su SEO continuo son tres cosas distintas. Usted puede tener cualquiera sin las otras.",
+      "lead": "Un sitio web, su hospedaje y su suscripción de SEO son tres cosas distintas. Usted puede tener cualquiera sin las otras.",
       "items": [
         {
           "icon": "code",
           "title": "Desarrollo del sitio web",
-          "body": "Sitios web personalizados creados por Cozelos Data, desde {websiteStartingPrice}. No forma parte de la suscripción."
+          "body": "Sitios web personalizados creados por Cozelos Data, cotizados para cada proyecto. No forma parte de la suscripción."
         },
         {
           "icon": "server",
@@ -94,11 +94,11 @@
         },
         {
           "icon": "sparkle",
-          "title": "SEO continuo y actualizaciones",
-          "body": "{platformPrice} al mes: Cozelos.com indica qué mejorar y Cozelos Data hace las actualizaciones de SEO. Esta es la suscripción."
+          "title": "Suscripción a Cozelos.com",
+          "body": "{platformPrice} al mes: Cozelos.com indica qué mejorar. Esta es la suscripción."
         }
       ],
-      "note": "La suscripción cubre el trabajo de SEO en su sitio web actual. Las páginas nuevas, los rediseños, las funciones nuevas y la consultoría se definen y se cotizan por separado."
+      "note": "La suscripción no incluye cambios en su sitio web. Los cambios, las páginas nuevas, los rediseños, las funciones nuevas y la consultoría los define y cotiza por separado Cozelos Data."
     },
     {
       "eyebrow": "Para quién es",
@@ -110,7 +110,7 @@
         "Un sitio web en su propio proveedor de hospedaje",
         "Un negocio que busca una mejora constante, no un proyecto de una sola vez"
       ],
-      "note": "Usted conecta Search Console con su propia cuenta de Google, en modo de solo lectura, y puede desconectarse en cualquier momento. Para un sitio web que no creamos nosotros, también necesitamos acceso para hacer las actualizaciones de SEO. Un sitio web nuevo puede mostrar pocos datos al principio."
+      "note": "Usted conecta Search Console con su propia cuenta de Google, en modo de solo lectura, y puede desconectarse en cualquier momento. Un sitio web nuevo puede mostrar pocos datos al principio."
     },
     {
       "eyebrow": "Cómo empezar",
@@ -129,8 +129,8 @@
         },
         {
           "icon": "rocket",
-          "title": "Hacemos las actualizaciones de SEO",
-          "body": "Usted ve primero sus mejores oportunidades, cada una con la evidencia que la respalda; Cozelos Data hace las actualizaciones de SEO y da seguimiento a los resultados."
+          "title": "Reciba recomendaciones priorizadas",
+          "body": "Vea primero sus mejores oportunidades, cada una con la evidencia que la respalda, y luego dé seguimiento a los cambios que haga."
         }
       ]
     }
@@ -140,7 +140,7 @@
     "title": "Su sitio web nunca debería dejar de mejorar.",
     "body": "Lanzar un sitio web es solo el comienzo. Cozelos.com es nuestra plataforma de SEO independiente. Lee sus datos de Google Search Console en modo de solo lectura, los convierte en una lista priorizada de oportunidades de SEO, con la evidencia detrás de cada una, y mide lo que ocurre después de que usted actúa.",
     "note": "Cozelos.com es un producto independiente de Cozelos Data, con sus propios términos. Puede cancelar en cualquier momento. Los resultados dependen de su mercado y su contenido; no se garantizan posiciones ni tráfico.",
-    "priceLabel": "SEO continuo y actualizaciones",
+    "priceLabel": "Suscripción a Cozelos.com",
     "price": "{platformPrice}",
     "perMonth": "mes",
     "priceNote": "Opcional. Cancele cuando quiera. El hospedaje es gratuito y aparte.",
@@ -153,15 +153,15 @@
     "items": [
       {
         "q": "¿Los {platformPrice} al mes son por el hospedaje?",
-        "a": "No. El hospedaje en Cloudflare es gratuito y va aparte. Los {platformPrice} al mes pagan el SEO continuo y las actualizaciones de SEO de su sitio web."
+        "a": "No. El hospedaje en Cloudflare es gratuito y va aparte. Los {platformPrice} al mes son por la suscripción a Cozelos.com."
       },
       {
         "q": "¿Necesito un sitio web creado por Cozelos Data?",
-        "a": "No. Cualquier sitio web configurado en Google Search Console puede usarlo, sin importar quién lo creó ni dónde está hospedado. Para un sitio que no creamos nosotros, necesitamos acceso para hacer las actualizaciones."
+        "a": "No. Cualquier sitio web configurado en Google Search Console puede usarlo, sin importar quién lo creó ni dónde está hospedado."
       },
       {
         "q": "¿Quién hace los cambios en mi sitio web?",
-        "a": "Cozelos Data. La plataforma Cozelos.com es de solo lectura: analiza sus datos de Search Console y recomienda. Las actualizaciones de SEO que señala las hace Cozelos Data como parte de los {platformPrice} al mes."
+        "a": "Usted, o Cozelos Data como trabajo cotizado aparte. La plataforma Cozelos.com es de solo lectura: analiza sus datos de Search Console y recomienda. Los cambios no forman parte de los {platformPrice} al mes."
       },
       {
         "q": "¿Mejorarán mis posiciones?",
@@ -189,14 +189,14 @@
       {
         "href": "/pricing/",
         "title": "Cómo funcionan los precios",
-        "body": "Un sitio web desde $1,000 y SEO continuo por $25 al mes. El hospedaje es gratuito."
+        "body": "Un sitio web cotizado para su proyecto y la suscripción SEO de Cozelos.com por $25 al mes. El hospedaje es gratuito."
       }
     ]
   },
   "cta": {
-    "title": "¿Listo para un SEO continuo?",
+    "title": "¿Quiere saber qué arreglar primero?",
     "body": "Díganos la dirección de su sitio web. Le confirmaremos que puede conectarse y le ayudaremos a empezar.",
-    "primaryLabel": "Empiece con SEO continuo",
+    "primaryLabel": "Pregunte por Cozelos.com",
     "secondaryLabel": "Vea el trabajo"
   }
 }

@@ -8,7 +8,7 @@
     "eyebrow": "Domande e Risposte",
     "title": "Tutto quello che vuoi davvero chiedere.",
     "lead": "Risposte dirette su prezzi, tempistiche, proprietà, SEO, hosting, manutenzione, AI, video e marketing — prima ancora di parlarci al telefono.",
-    "summary": "Le domande più comuni su come lavorare con Cozelos Data: i siti web su misura partono da {websiteStartingPrice}, con SEO di base, indicizzazione e invio della sitemap inclusi; la maggior parte dei siti viene lanciata in {websiteTimelineWeeks} settimane; i clienti possiedono dominio, codice e contenuti al 100%; la SEO è integrata in ogni sito, senza garanzie di posizionamento; SEO continuativa e aggiornamenti del sito web costano {platformPrice} al mese tramite Cozelos.com, la nostra piattaforma SEO separata. L’hosting su Cloudflare è gratuito."
+    "summary": "Le domande più comuni su come lavorare con Cozelos Data: i siti web su misura hanno un preventivo per ogni progetto; la maggior parte dei siti viene lanciata in {websiteTimelineWeeks} settimane; i clienti possiedono dominio, codice e contenuti al 100%; la SEO è integrata in ogni sito, senza garanzie di posizionamento; l’abbonamento SEO Cozelos.com, della nostra piattaforma SEO separata, costa {platformPrice} al mese. L’hosting su Cloudflare è gratuito."
   },
   "categoriesNavLabel": "Categorie delle FAQ",
   "categories": {
@@ -27,7 +27,7 @@
   "faqs": {
     "website-cost": {
       "q": "Quanto costa un sito web su misura?",
-      "a": "I siti web su misura di Cozelos Data partono da {websiteStartingPrice}. Il prezzo include la SEO di base per tutti i motori di ricerca, l’indicizzazione e l’invio della sitemap. I siti più grandi e le funzionalità aggiuntive vengono quotati per progetto, e ricevi il prezzo per iscritto prima dell’inizio dei lavori."
+      "a": "Per i siti web su misura di Cozelos Data facciamo un preventivo per ogni progetto, perché il prezzo dipende dalle pagine e dalle funzionalità che ti servono. Ricevi il prezzo per iscritto prima dell’inizio dei lavori."
     },
     "build-duration": {
       "q": "Quanto tempo serve per realizzare un sito web?",
@@ -43,7 +43,7 @@
     },
     "hidden-fees": {
       "q": "Ci sono costi nascosti o fatture a sorpresa?",
-      "a": "No. Il prezzo del tuo progetto viene approvato per iscritto prima dell’inizio dei lavori, quindi non cambia a metà progetto. L’unico costo ricorrente è facoltativo: {platformPrice} al mese per SEO continuativa e aggiornamenti del sito web. L’hosting su Cloudflare è gratuito."
+      "a": "No. Il prezzo del tuo progetto viene approvato per iscritto prima dell’inizio dei lavori, quindi non cambia a metà progetto. L’unico costo ricorrente è facoltativo: {platformPrice} al mese per l’abbonamento SEO Cozelos.com. L’hosting su Cloudflare è gratuito."
     },
     "custom-vs-template-cost": {
       "q": "Perché un sito web su misura costa più di un template?",
@@ -67,11 +67,11 @@
     },
     "cozelos-platform": {
       "q": "Che cos’è Cozelos.com? È la stessa cosa di Cozelos Data?",
-      "a": "No. Cozelos Data realizza siti web su misura, a partire da {websiteStartingPrice}. Cozelos.com è la nostra piattaforma SEO separata: legge i tuoi dati di Google Search Console in sola lettura e produce un elenco in ordine di priorità di ciò che conviene migliorare, con le evidenze alla base di ogni voce. Con {platformPrice} al mese hai la SEO continuativa tramite la piattaforma, con gli aggiornamenti SEO eseguiti da Cozelos Data. L’hosting non fa parte dell’abbonamento."
+      "a": "No. Cozelos Data realizza siti web su misura, con un preventivo per ogni progetto. Cozelos.com è la nostra piattaforma SEO separata: legge i tuoi dati di Google Search Console in sola lettura e produce un elenco in ordine di priorità di ciò che conviene migliorare, con le evidenze alla base di ogni voce. Costa {platformPrice} al mese e non modifica il tuo sito web; Cozelos Data può occuparsi delle modifiche su preventivo, a parte. L’hosting non fa parte dell’abbonamento."
     },
     "hosting-provided": {
       "q": "Fornite l'hosting del sito web?",
-      "a": "Sì. Pubblichiamo il tuo sito web su Cloudflare, dove ospitare un sito di questo tipo non costa nulla: non c’è quindi alcun costo di hosting. Se preferisci, puoi ospitarlo presso il tuo provider. L’hosting è distinto dall’abbonamento da {platformPrice} al mese per la SEO continuativa."
+      "a": "Sì. Pubblichiamo il tuo sito web su Cloudflare, dove ospitare un sito di questo tipo non costa nulla: non c’è quindi alcun costo di hosting. Se preferisci, puoi ospitarlo presso il tuo provider. L’hosting è distinto dall’abbonamento SEO Cozelos.com da {platformPrice} al mese."
     },
     "website-security": {
       "q": "Il mio sito web è al sicuro dagli hacker?",
@@ -79,11 +79,11 @@
     },
     "maintenance-plan-needed": {
       "q": "Mi serve un piano mensile dopo il lancio?",
-      "a": "Nessun piano è obbligatorio. Se vuoi che il tuo sito web continui a migliorare, SEO continuativa e aggiornamenti del sito costano {platformPrice} al mese: Cozelos.com indica che cosa migliorare in base ai tuoi dati di Search Console, e Cozelos Data esegue gli aggiornamenti SEO. Puoi disdire in qualsiasi momento."
+      "a": "Nessun piano è obbligatorio. Se vuoi sapere che cosa migliorare, l’abbonamento SEO Cozelos.com costa {platformPrice} al mese: indica che cosa migliorare in base ai tuoi dati di Search Console. Le modifiche le fai tu, oppure le fa Cozelos Data su preventivo, a parte. Puoi disdire in qualsiasi momento."
     },
     "maintenance-inclusions": {
       "q": "Che cosa include l’abbonamento mensile?",
-      "a": "L’abbonamento da {platformPrice} al mese copre la SEO continuativa e gli aggiornamenti SEO del tuo sito web esistente, in base ai tuoi dati di Search Console. Nuove pagine, restyling e nuove funzionalità vengono quotati a parte. L’hosting su Cloudflare è gratuito e non fa parte dell’abbonamento."
+      "a": "L’abbonamento da {platformPrice} al mese ti dà accesso a Cozelos.com, la nostra piattaforma SEO separata, che indica che cosa migliorare in base ai tuoi dati di Search Console. Non include modifiche al tuo sito web: per queste, come per nuove pagine, restyling e nuove funzionalità, si fa un preventivo a parte. L’hosting su Cloudflare è gratuito e non fa parte dell’abbonamento."
     },
     "ai-integration": {
       "q": "Potete aggiungere l'AI al mio sito web o alla mia attività?",
@@ -119,7 +119,7 @@
     },
     "post-launch-support": {
       "q": "Cosa succede dopo il lancio del mio sito web?",
-      "a": "Il lancio è l’inizio, non la fine. Richiediamo l’indicizzazione del tuo sito web e inviamo la sitemap. Dopo, SEO continuativa e aggiornamenti del sito sono disponibili a {platformPrice} al mese, e nuove pagine o funzionalità vengono quotate quando ti servono."
+      "a": "Il lancio è l’inizio, non la fine. Richiediamo l’indicizzazione del tuo sito web e inviamo la sitemap. Dopo, l’abbonamento SEO Cozelos.com è disponibile a {platformPrice} al mese, e per modifiche, nuove pagine o funzionalità ricevi un preventivo quando ti servono."
     },
     "government-contracting": {
       "q": "Lavorate con enti governativi?",

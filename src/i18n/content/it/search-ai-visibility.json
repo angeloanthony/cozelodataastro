@@ -73,8 +73,8 @@
     "eyebrow": "La macchina SEO",
     "title": "Il tuo sito web non dovrebbe mai smettere di migliorare.",
     "body": "Il lancio di un sito web è solo l’inizio. Cozelos.com è la nostra piattaforma SEO separata. Legge i tuoi dati di Google Search Console in sola lettura, li trasforma in un elenco di opportunità SEO in ordine di priorità, con le evidenze alla base di ciascuna, e misura che cosa succede dopo i tuoi interventi.",
-    "note": "Cozelos Data realizza siti web. Cozelos.com è un prodotto separato, con condizioni proprie. La piattaforma è in sola lettura: analizza i tuoi dati di Search Console e indica che cosa migliorare. Con {platformPrice} al mese, Cozelos Data esegue gli aggiornamenti SEO del tuo sito web. Nuove pagine, restyling e nuove funzionalità vengono quotati a parte.",
-    "priceLabel": "SEO continuativa e aggiornamenti",
+    "note": "Cozelos Data realizza siti web. Cozelos.com è un prodotto separato, con condizioni proprie. La piattaforma è in sola lettura: analizza i tuoi dati di Search Console e indica che cosa migliorare. Le modifiche al tuo sito web non fanno parte dell’abbonamento; Cozelos Data può realizzarle su preventivo, come nuove pagine, restyling e nuove funzionalità.",
+    "priceLabel": "Abbonamento Cozelos.com",
     "price": "{platformPrice}",
     "perMonth": "mese",
     "priceNote": "Facoltativo. Disdici quando vuoi. L'hosting è gratuito e a parte.",
@@ -88,8 +88,8 @@
       { "q": "Potete garantire un posizionamento in prima pagina su Google?", "a": "No, e nessun fornitore onesto può farlo. I posizionamenti li decide il motore di ricerca. Noi facciamo il lavoro che li sostiene: salute tecnica, struttura chiara, metadati accurati e contenuti utili." },
       { "q": "Che cos'è la visibilità nella ricerca AI?", "a": "È la facilità con cui strumenti basati sull'AI come ChatGPT, Gemini, Copilot, Grok e Perplexity riescono a trovare e a capire correttamente la tua attività. Dipende da informazioni chiare, strutturate, coerenti e scansionabili sul tuo sito web." },
       { "q": "In cosa la ricerca vocale è diversa dalla ricerca tradizionale?", "a": "Le ricerche vocali sono di solito domande complete pronunciate a voce, spesso da un telefono e spesso su qualcosa che si trova nelle vicinanze. I siti web che rispondono direttamente a queste domande e mantengono accurati i dati dell'attività sono più facili da usare per i sistemi vocali." },
-      { "q": "Qual è la differenza tra Cozelos Data e Cozelos.com?", "a": "Cozelos Data progetta e sviluppa siti web, a partire da {websiteStartingPrice}. Cozelos.com è la nostra piattaforma SEO separata, che analizza i tuoi dati di Google Search Console e indica che cosa migliorare per primo. Con {platformPrice} al mese hai la SEO continuativa tramite la piattaforma, con gli aggiornamenti eseguiti da Cozelos Data." },
-      { "q": "Posso usare Cozelos.com se il mio sito web è ospitato o è stato realizzato altrove?", "a": "Sì. Cozelos.com funziona con qualsiasi sito web configurato in Google Search Console. Per un sito web che non abbiamo realizzato noi, ci serve l'accesso per eseguire gli aggiornamenti SEO." }
+      { "q": "Qual è la differenza tra Cozelos Data e Cozelos.com?", "a": "Cozelos Data progetta e sviluppa siti web, con un preventivo per ogni progetto. Cozelos.com è la nostra piattaforma SEO separata, che analizza i tuoi dati di Google Search Console e indica che cosa migliorare per primo. Costa {platformPrice} al mese; per le modifiche al tuo sito web Cozelos Data prepara un preventivo a parte." },
+      { "q": "Posso usare Cozelos.com se il mio sito web è ospitato o è stato realizzato altrove?", "a": "Sì. Cozelos.com funziona con qualsiasi sito web configurato in Google Search Console." }
     ]
   },
   "related": {

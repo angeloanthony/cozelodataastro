@@ -8,7 +8,7 @@
     "eyebrow": "Questions & Answers",
     "title": "Everything you actually want to ask.",
     "lead": "Straight answers on pricing, timelines, ownership, SEO, hosting, maintenance, AI, video, and marketing — before you ever get on a call.",
-    "summary": "Common questions about working with Cozelos Data: custom websites start at {websiteStartingPrice}, including basic SEO, indexing and sitemap submission; most sites launch in {websiteTimelineWeeks} weeks; clients own their domain, code, and content outright; SEO is built into every site, with no ranking guarantees; and continued SEO and website updates cost {platformPrice} a month through Cozelos.com, our separate SEO platform. Hosting on Cloudflare is free."
+    "summary": "Common questions about working with Cozelos Data: custom websites are quoted for each project; most sites launch in {websiteTimelineWeeks} weeks; clients own their domain, code, and content outright; SEO is built into every site, with no ranking guarantees; and the Cozelos.com SEO subscription, from our separate SEO platform, is {platformPrice} a month. Hosting on Cloudflare is free."
   },
   "categoriesNavLabel": "FAQ categories",
   "categories": {
@@ -27,7 +27,7 @@
   "faqs": {
     "website-cost": {
       "q": "How much does a custom website cost?",
-      "a": "Custom websites from Cozelos Data start at {websiteStartingPrice}. That price includes basic SEO for all search engines, indexing and sitemap submission. Larger websites and extra features are quoted for the project, and you receive the price in writing before any work starts."
+      "a": "Custom websites from Cozelos Data are quoted for each project, because the price depends on the pages and features you need. You receive the price in writing before any work starts."
     },
     "build-duration": {
       "q": "How long does it take to build a website?",
@@ -43,7 +43,7 @@
     },
     "hidden-fees": {
       "q": "Are there any hidden fees or surprise invoices?",
-      "a": "No. Your project price is approved in writing before any work begins, so it never changes mid-build. The only ongoing cost is optional: {platformPrice} a month for continued SEO and website updates. Hosting on Cloudflare is free."
+      "a": "No. Your project price is approved in writing before any work begins, so it never changes mid-build. The only ongoing cost is optional: {platformPrice} a month for the Cozelos.com SEO subscription. Hosting on Cloudflare is free."
     },
     "custom-vs-template-cost": {
       "q": "Why does a custom website cost more than a template?",
@@ -67,11 +67,11 @@
     },
     "cozelos-platform": {
       "q": "What is Cozelos.com? Is it the same as Cozelos Data?",
-      "a": "No. Cozelos Data builds custom websites, from {websiteStartingPrice}. Cozelos.com is our separate SEO platform: it reads your Google Search Console data, read-only, and produces a prioritized list of what to improve, with the evidence behind each item. For {platformPrice} a month you get continued SEO through the platform, with the SEO updates made by Cozelos Data. Hosting is not part of the subscription."
+      "a": "No. Cozelos Data builds custom websites, quoted for each project. Cozelos.com is our separate SEO platform: it reads your Google Search Console data, read-only, and produces a prioritized list of what to improve, with the evidence behind each item. It costs {platformPrice} a month and does not make changes to your website; Cozelos Data can make them as separately quoted work. Hosting is not part of the subscription."
     },
     "hosting-provided": {
       "q": "Do you provide website hosting?",
-      "a": "Yes. We publish your website on Cloudflare, where hosting a website like this costs nothing, so there is no hosting fee. If you prefer, you can host it with your own provider instead. Hosting is separate from the {platformPrice}/month subscription for continued SEO."
+      "a": "Yes. We publish your website on Cloudflare, where hosting a website like this costs nothing, so there is no hosting fee. If you prefer, you can host it with your own provider instead. Hosting is separate from the {platformPrice}/month Cozelos.com SEO subscription."
     },
     "website-security": {
       "q": "Is my website secure from hackers?",
@@ -79,11 +79,11 @@
     },
     "maintenance-plan-needed": {
       "q": "Do I need a monthly plan after launch?",
-      "a": "No plan is required. If you want your website to keep improving, continued SEO and website updates are {platformPrice} a month: Cozelos.com shows what to improve from your Search Console data, and Cozelos Data makes the SEO updates. You can cancel at any time."
+      "a": "No plan is required. If you want to know what to improve, the Cozelos.com SEO subscription is {platformPrice} a month: it shows what to improve from your Search Console data. Changes are made by you, or by Cozelos Data as separately quoted work. You can cancel at any time."
     },
     "maintenance-inclusions": {
       "q": "What does the monthly subscription include?",
-      "a": "The {platformPrice} monthly subscription covers continued SEO and SEO updates to your existing website, based on your own Search Console data. New pages, redesigns and new features are quoted separately. Hosting on Cloudflare is free and is not part of the subscription."
+      "a": "The {platformPrice} monthly subscription gives you access to Cozelos.com, our separate SEO platform, which shows what to improve based on your own Search Console data. It does not include changes to your website; those, new pages, redesigns and new features are quoted separately. Hosting on Cloudflare is free and is not part of the subscription."
     },
     "ai-integration": {
       "q": "Can you add AI to my website or business?",
@@ -119,7 +119,7 @@
     },
     "post-launch-support": {
       "q": "What happens after my website launches?",
-      "a": "Launch is the beginning, not the end. We submit your website for indexing and submit its sitemap. After that, continued SEO and website updates are available for {platformPrice} a month, and new pages or features are quoted as you need them."
+      "a": "Launch is the beginning, not the end. We submit your website for indexing and submit its sitemap. After that, the Cozelos.com SEO subscription is available for {platformPrice} a month, and changes, new pages or features are quoted as you need them."
     },
     "government-contracting": {
       "q": "Do you work with government agencies?",

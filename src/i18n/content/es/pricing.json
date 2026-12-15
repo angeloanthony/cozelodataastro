@@ -1,33 +1,33 @@
 {
   "meta": {
-    "title": "Precios — Sitios web desde {websiteStartingPrice}, SEO por {platformPrice} al mes",
-    "description": "Sitios web desde {websiteStartingPrice}, con SEO básico, indexación y sitemap incluidos. SEO continuo y actualizaciones por {platformPrice} al mes. Hospedaje gratuito en Cloudflare."
+    "title": "Precios — Sitios web, hospedaje y SEO con Cozelos.com",
+    "description": "Sitios web cotizados para su proyecto, hospedaje gratuito en Cloudflare y la suscripción SEO de Cozelos.com por {platformPrice} al mes."
   },
   "breadcrumb": "Precios",
   "hero": {
     "eyebrow": "Precios",
-    "title": "Dos precios. Un sitio web desde {websiteStartingPrice}, y SEO por {platformPrice} al mes.",
-    "lead": "Un sitio web personalizado comienza en {websiteStartingPrice} e incluye SEO básico para todos los buscadores, indexación y envío del sitemap. Después del lanzamiento, el SEO continuo y las actualizaciones del sitio web cuestan {platformPrice} al mes. El hospedaje en Cloudflare es gratuito.",
-    "summary": "Cozelos Data, una empresa de desarrollo web en Vernal, Utah, crea sitios web personalizados desde {websiteStartingPrice}. Ese precio incluye SEO básico para todos los buscadores, indexación y envío del sitemap. El SEO continuo y las actualizaciones del sitio web cuestan {platformPrice} al mes a través de Cozelos.com, nuestra plataforma de SEO independiente, con las actualizaciones hechas por Cozelos Data. Los sitios se hospedan en Cloudflare sin tarifa de hospedaje. Los sitios más grandes y las funciones adicionales se cotizan por proyecto."
+    "title": "Precios claros para su sitio web, su hospedaje y su SEO.",
+    "lead": "Un sitio web personalizado se cotiza para su proyecto. El hospedaje en Cloudflare es gratuito. Después del lanzamiento, la suscripción SEO de Cozelos.com cuesta {platformPrice} al mes.",
+    "summary": "Cozelos Data, una empresa de desarrollo web en Vernal, Utah, crea sitios web personalizados, cotizados para cada proyecto. La suscripción SEO de Cozelos.com cuesta {platformPrice} al mes: Cozelos.com, nuestra plataforma de SEO independiente, indica qué mejorar, y los cambios los cotiza por separado Cozelos Data. Los sitios se hospedan en Cloudflare sin tarifa de hospedaje."
   },
   "overview": {
     "eyebrow": "Cómo funcionan los precios",
     "title": "Precios sencillos, indicados desde el principio.",
-    "lead": "Usted paga una vez por el sitio web y, si lo desea, una pequeña cuota mensual para seguir mejorándolo. El hospedaje no cuesta nada.",
+    "lead": "Usted paga una vez por el sitio web y, si lo desea, una pequeña cuota mensual por la suscripción SEO de Cozelos.com. El hospedaje no cuesta nada.",
     "items": [
       {
         "icon": "code",
         "href": "/website-development/",
         "title": "Sitio web personalizado",
-        "price": "Desde {websiteStartingPrice}",
-        "body": "Diseñado y programado para su negocio, con SEO básico para todos los buscadores, indexación y envío del sitemap incluidos."
+        "price": "Cotizado para su proyecto",
+        "body": "Diseñado y programado para su negocio, y cotizado según las páginas y las funciones que necesite."
       },
       {
         "icon": "sparkle",
         "href": "/cozelos-seo-subscription/",
-        "title": "SEO continuo y actualizaciones del sitio",
+        "title": "Suscripción SEO de Cozelos.com",
         "price": "{platformPrice} al mes",
-        "body": "SEO continuo a través de Cozelos.com, con las actualizaciones de SEO de su sitio web hechas por Cozelos Data. Opcional, y puede cancelar en cualquier momento."
+        "body": "Recomendaciones de SEO priorizadas de Cozelos.com, nuestra plataforma de SEO independiente. Los cambios en su sitio web se cotizan por separado. Opcional, y puede cancelar en cualquier momento."
       },
       {
         "icon": "server",
@@ -44,21 +44,19 @@
         "body": "Más páginas, reservas, portales, calculadoras, integraciones, páginas de afiliados y otras adiciones se cotizan según el alcance, por escrito, antes de comenzar el trabajo."
       }
     ],
-    "note": "El precio mensual de {platformPrice} cubre el SEO continuo y las actualizaciones de SEO de su sitio web actual. Las páginas nuevas, los rediseños y las funciones nuevas se cotizan por separado."
+    "note": "El precio mensual de {platformPrice} corresponde a la suscripción SEO de Cozelos.com. Los cambios en su sitio web, las páginas nuevas, los rediseños y las funciones nuevas se cotizan por separado."
   },
   "included": {
     "eyebrow": "Qué incluye",
     "title": "Qué cubre cada precio.",
     "website": {
       "title": "Sitio web personalizado",
-      "prefix": "Desde",
-      "price": "{websiteStartingPrice}",
+      "prefix": "Precio",
+      "price": "A cotizar",
       "suffix": "pago único",
       "items": [
         "Diseño y código a medida, no una plantilla",
         "Adaptable a teléfonos, tabletas y computadoras",
-        "SEO básico para todos los buscadores",
-        "Indexación y envío del sitemap",
         "Publicado en Cloudflare, sin tarifa de hospedaje",
         "El sitio web es suyo y puede trasladarlo"
       ],
@@ -66,17 +64,16 @@
       "cta": "Solicite una propuesta"
     },
     "monthly": {
-      "title": "SEO continuo y actualizaciones del sitio",
+      "title": "Suscripción SEO de Cozelos.com",
       "price": "{platformPrice}",
       "items": [
         "SEO continuo a través de Cozelos.com, nuestra plataforma de SEO independiente",
         "Recomendaciones basadas en sus propios datos de Google Search Console",
-        "Actualizaciones de SEO de su sitio web hechas por Cozelos Data",
         "Cambios registrados, para ver qué ocurrió",
         "Sin contrato a largo plazo; cancele cuando quiera"
       ],
-      "note": "Cubre el trabajo de SEO en su sitio web actual. Las páginas nuevas, los rediseños y las funciones nuevas se cotizan por separado. No se garantizan posiciones ni tráfico.",
-      "cta": "Pregunte por el SEO continuo"
+      "note": "Cozelos.com recomienda; los cambios en su sitio web los cotiza por separado Cozelos Data. No se garantizan posiciones ni tráfico.",
+      "cta": "Pregunte por Cozelos.com"
     }
   },
   "perMonth": "mes",

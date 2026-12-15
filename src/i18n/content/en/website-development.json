@@ -1,7 +1,7 @@
 {
   "meta": {
     "title": "Custom Website Development — Built With Astro",
-    "description": "Custom-coded websites from {websiteStartingPrice}: fast, responsive, with basic SEO, indexing and sitemap submission included. Free hosting on Cloudflare."
+    "description": "Custom-coded websites designed around your business: fast, responsive and search-friendly, quoted for your project. Free hosting on Cloudflare."
   },
   "breadcrumb": "Website Development",
   "service": {
@@ -12,7 +12,7 @@
     "eyebrow": "Custom website development",
     "title": "Custom-coded websites, built around how your business works.",
     "lead": "We design and develop each website for one business: yours. Real code, a layout made for your content, and only the features your customers will actually use.",
-    "summary": "Cozelos Data develops custom-coded websites using Astro, HTML, CSS and JavaScript, from {websiteStartingPrice}. That price includes basic SEO for all search engines, indexing and sitemap submission. Larger websites and extra features are quoted for the project. Websites are published on Cloudflare with no hosting fee, or with your own provider.",
+    "summary": "Cozelos Data develops custom-coded websites using Astro, HTML, CSS and JavaScript. Every project is scoped and quoted individually. Websites are published on Cloudflare with no hosting fee, or with your own provider.",
     "artAlt": "Illustration of a code editor beside three different website layouts on overlapping screens."
   },
   "sections": [
@@ -93,7 +93,7 @@
           ]
         }
       ],
-      "note": "Hosting on Cloudflare is free. It is separate from the {platformPrice} monthly subscription for continued SEO and website updates."
+      "note": "Hosting on Cloudflare is free. It is separate from the {platformPrice} monthly subscription for the Cozelos.com SEO subscription."
     }
   ],
   "qa": {
@@ -103,8 +103,8 @@
       { "q": "What is the difference between a custom website and a template website?", "a": "A template website starts from a ready-made design that many businesses share, then gets your logo and colors. A custom website is designed and coded for one business, so the layout, content and features follow how that business works." },
       { "q": "Can a static website still have forms, booking or a calculator?", "a": "Yes. Static means the pages are prepared in advance so they load quickly. Interactive parts such as forms, booking requests, search and calculators are added as components where they are needed." },
       { "q": "Do I own my website?", "a": "You choose. We can deploy the website under your own accounts, or publish it on Cloudflare for you. In both cases you can move it later, subject to software licenses, third-party services and our written agreement." },
-      { "q": "How much does a custom website cost?", "a": "Custom websites start at {websiteStartingPrice}, including basic SEO for all search engines, indexing and sitemap submission. Larger websites and extra features are quoted for the project. Hosting on Cloudflare is free, and continued SEO and website updates are an optional {platformPrice} a month." },
-      { "q": "Is hosting included in the {platformPrice} monthly subscription?", "a": "Hosting is free on Cloudflare, so there is nothing to include. The {platformPrice} a month pays for continued SEO and SEO updates to your website." }
+      { "q": "How much does a custom website cost?", "a": "Development is quoted for each project, because the price depends on the pages and features you need. Hosting on Cloudflare is free, and the Cozelos.com SEO subscription is an optional {platformPrice} a month." },
+      { "q": "Is hosting included in the {platformPrice} monthly subscription?", "a": "Hosting is free on Cloudflare, so there is nothing to include. The {platformPrice} a month is for the Cozelos.com SEO subscription." }
     ]
   },
   "related": {
@@ -112,7 +112,7 @@
     "links": [
       { "href": "/search-ai-visibility/", "title": "Search & AI visibility", "body": "Help search engines, AI assistants and voice search find and understand your business." },
       { "href": "/website-monetization/", "title": "Website monetization", "body": "Add relevant affiliate recommendations as another potential source of revenue." },
-      { "href": "/pricing/", "title": "How pricing works", "body": "Two prices: the website, and continued SEO each month. Hosting is free." }
+      { "href": "/pricing/", "title": "How pricing works", "body": "How the website, hosting and the Cozelos.com SEO subscription are priced." }
     ]
   },
   "cta": {

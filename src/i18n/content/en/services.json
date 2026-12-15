@@ -8,7 +8,7 @@
     "eyebrow": "What We Do",
     "title": "Six disciplines. One system built to grow your business.",
     "lead": "One team, no gaps between design, content, and marketing. Each service below answers the four questions that matter: the problem, the solution, the benefit, and the long-term value.",
-    "summary": "Cozelos Data delivers six connected services from one Vernal, Utah team — website design, SEO, video production, online marketing, business automation, and ongoing support — so design, content, and marketing compound instead of competing. Custom websites start at {websiteStartingPrice}, with continued SEO and website updates for {platformPrice} a month.",
+    "summary": "Cozelos Data delivers six connected services from one Vernal, Utah team — website design, SEO, video production, online marketing, business automation, and ongoing support — so design, content, and marketing compound instead of competing. Custom websites are quoted for each project, and the Cozelos.com SEO subscription is {platformPrice} a month.",
     "videoTitle": "How Cozelos Data works — a quick overview",
     "videoCaption": "Watch a 90-second overview of how we work and what you can expect."
   },
@@ -73,7 +73,7 @@
         "Analytics dashboard",
         "Launch + handoff documentation"
       ],
-      "cta": "Starting at {websiteStartingPrice}"
+      "cta": "Request a Quote"
     },
     "video-production": {
       "problem": "Photos can't capture the energy, scale, and credibility of your business — and in a feed full of competitors, static images get scrolled past in under a second.",
@@ -189,12 +189,11 @@
     },
     "ongoing-support": {
       "problem": "Most websites are built once and then left alone. Prices, services and details go out of date, and small search problems are never fixed.",
-      "why": "For {platformPrice} a month, Cozelos.com reads your Google Search Console data and shows what to improve first, and Cozelos Data makes the SEO updates to your website. Every change is recorded, so you can see what happened afterwards.",
+      "why": "For {platformPrice} a month, Cozelos.com reads your Google Search Console data and shows what to improve first. Changes to your website are quoted separately by Cozelos Data.",
       "results": "A website that stays accurate and keeps being improved, with each change based on your own search data rather than guesswork.",
-      "value": "A website that is looked after holds its value instead of slowly falling behind. Rankings and traffic are never guaranteed; what you pay for is continued, evidence-based work.",
+      "value": "A website that's kept up to date holds its value instead of slowly falling behind. Rankings and traffic are never guaranteed; what you pay for is evidence-based guidance.",
       "benefits": [
         "Recommendations from your own Search Console data",
-        "SEO updates made by Cozelos Data",
         "Changes recorded and tracked",
         "Regular progress reports",
         "No long-term contract",
@@ -203,12 +202,12 @@
       "process": [
         "Connect Search Console, read-only",
         "Review the prioritized opportunities",
-        "Make the SEO updates",
+        "Make the changes, or have us quote them",
         "Track each change",
         "Repeat every month"
       ],
       "deliverables": [
-        "Monthly SEO updates",
+        "Prioritized recommendations",
         "Change tracking",
         "Progress reports",
         "A team you can call"
