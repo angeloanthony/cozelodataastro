@@ -108,7 +108,7 @@
         "A website built by Cozelos Data",
         "A website built by another developer",
         "A website on your own hosting provider",
-        "A business that wants steady improvement, not a one-time project"
+        "A website owner who wants to know what to fix first"
       ],
       "note": "You connect Search Console with your own Google account, read-only, and can disconnect at any time. A new website may show little data at first."
     },
@@ -139,7 +139,7 @@
     "eyebrow": "The SEO machine",
     "title": "Your Website Should Never Stop Improving.",
     "body": "Launching a website is only the beginning. Cozelos.com is our separate SEO platform. It reads your Google Search Console data, read-only, turns it into a prioritized list of SEO opportunities with the evidence behind each one, and measures what happens after you act.",
-    "note": "Cozelos.com is a separate product from Cozelos Data, with its own terms. You can cancel at any time. Results depend on your market and your content; rankings and traffic are not guaranteed.",
+    "note": "Cozelos.com is a separate product from Cozelos Data, with its own terms. You can cancel at any time. Results depend on your market, your content and the changes made; rankings and traffic are not guaranteed.",
     "priceLabel": "Cozelos.com subscription",
     "price": "{platformPrice}",
     "perMonth": "month",
@@ -160,16 +160,16 @@
         "a": "No. Any website that is set up in Google Search Console can use it, whoever built it and wherever it is hosted."
       },
       {
-        "q": "Who makes the changes to my website?",
-        "a": "You do, or Cozelos Data can as separately quoted work. The Cozelos.com platform is read-only: it analyses your Search Console data and recommends. Changes are not part of the {platformPrice} a month."
+        "q": "Does Cozelos.com change my website?",
+        "a": "No. It has read-only access to your Search Console data. It recommends, and you decide what to change. It does not write or publish content."
       },
       {
         "q": "Will my rankings improve?",
         "a": "No one can promise that, because search engines decide what they show. Cozelos.com shows where the evidence points and measures what happens after you act."
       },
       {
-        "q": "What is not included?",
-        "a": "New pages, redesigns, new features and consulting. Those are scoped and quoted like any other development work."
+        "q": "Can Cozelos Data make the changes for me?",
+        "a": "Yes, as separate work that you authorize. The subscription covers the platform; implementing recommendations on your website is scoped and quoted like any other development work."
       }
     ]
   },
@@ -195,7 +195,7 @@
   },
   "cta": {
     "title": "Want to know what to fix first?",
-    "body": "Tell us your website address. We will confirm it can be connected and help you get started.",
+    "body": "Visit Cozelos.com to be notified at launch, or ask us how it would work with your website.",
     "primaryLabel": "Ask About Cozelos.com",
     "secondaryLabel": "See the Work"
   }

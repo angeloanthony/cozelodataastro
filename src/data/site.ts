@@ -55,7 +55,7 @@ export const site = {
    */
   turnstileSiteKey: "",
   address: {
-    street: "431 East Main St. Suite 201",
+    street: "431 East Main St.",
     city: "Vernal",
     region: "UT",
     regionFull: "Utah",
@@ -265,7 +265,7 @@ export const services: Service[] = [
   {
     slug: "ongoing-support",
     index: "06",
-    title: "Ongoing SEO with Cozelos.com",
+    title: "SEO Guidance with Cozelos.com",
     short: "Know what to improve after launch, for $25 a month.",
     icon: "shield",
     image: "services/ongoing-support.webp",

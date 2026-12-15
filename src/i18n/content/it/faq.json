@@ -75,7 +75,7 @@
     },
     "website-security": {
       "q": "Il mio sito web è al sicuro dagli hacker?",
-      "a": "Sì. Costruiamo siti web statici e irrobustiti, con una superficie di attacco molto ridotta — niente pannelli di amministrazione sconfinati né plugin vulnerabili da sfruttare. Ogni sito viene consegnato con crittografia SSL, monitoraggio della sicurezza e backup quotidiani, così resta sicuro, online e protetto."
+      "a": "Sì. Costruiamo siti web statici e irrobustiti, con una superficie di attacco molto ridotta — niente pannelli di amministrazione sconfinati né plugin vulnerabili da sfruttare. Ogni sito viene consegnato con crittografia SSL."
     },
     "maintenance-plan-needed": {
       "q": "Mi serve un piano mensile dopo il lancio?",

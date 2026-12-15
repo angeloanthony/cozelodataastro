@@ -7,7 +7,7 @@
     "online-marketing": { "title": "Marketing en Línea", "short": "Tráfico pagado y contenido social que realmente convierte." },
     "seo": { "title": "Optimización SEO", "short": "Que lo encuentren los clientes que ya lo están buscando." },
     "business-automation": { "title": "Automatización Empresarial", "short": "IA y automatización que le devuelven horas cada semana." },
-    "ongoing-support": { "title": "SEO continuo con Cozelos.com", "short": "Sepa qué mejorar después del lanzamiento, por {platformPrice} al mes." }
+    "ongoing-support": { "title": "Orientación SEO con Cozelos.com", "short": "Sepa qué mejorar después del lanzamiento, por {platformPrice} al mes." }
   },
   "business": {
     "hours": "Lun–Vie · {opens} – {closes} {timezone}"

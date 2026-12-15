@@ -8,7 +8,7 @@
     "eyebrow": "Perché Cozelos Data",
     "title": "Le agenzie ti vendono un sito web. Noi ti consegniamo un asset.",
     "lead": "Un sito web è una spesa una tantum. Un asset digitale è un investimento che si moltiplica — genera lead, autorevolezza e fatturato per anni. Ecco perché le aziende ambiziose in Utah e altrove scelgono noi per costruirlo.",
-    "summary": "Le aziende scelgono Cozelos Data perché partiamo dalla strategia, diamo ai clienti la piena proprietà di dominio, codice e contenuti, costruiamo siti scritti a mano che si caricano in meno di un secondo, li rendiamo sicuri, progettiamo ogni pagina per un ROI misurabile e restiamo come partner a lungo termine che migliora il sito trimestre dopo trimestre."
+    "summary": "Le aziende scelgono Cozelos Data perché partiamo dalla strategia, diamo ai clienti la piena proprietà di dominio, codice e contenuti, costruiamo siti scritti a mano e orientati alle prestazioni, li rendiamo sicuri, progettiamo ogni pagina per un ROI misurabile e restiamo un partner a lungo termine a cui puoi rivolgerti dopo il lancio."
   },
   "difference": {
     "eyebrow": "La differenza",
@@ -19,7 +19,7 @@
   },
   "contrast": [
     { "commodity": "Sembra un template che chiunque potrebbe comprare", "asset": "Su misura e cinematografico — inconfondibilmente tuo" },
-    { "commodity": "Lento, appesantito e pieno di plugin", "asset": "Scritto a mano, sotto il secondo e sicuro" },
+    { "commodity": "Lento, appesantito e pieno di plugin", "asset": "Scritto a mano, veloce e sicuro" },
     { "commodity": "Lo affitti — hosting e builder bloccati", "asset": "Possiedi dominio, codice e contenuti" },
     { "commodity": "SEO aggiunta alla fine, quando va bene", "asset": "SEO e ricerca AI progettate dal primo giorno" },
     { "commodity": "Costruito una volta e poi abbandonato", "asset": "Mantenuto e migliorato ogni trimestre" },
@@ -53,10 +53,10 @@
       "n": "03",
       "icon": "bolt",
       "title": "Progettato per la velocità",
-      "lead": "Caricamento sotto il secondo, costruito a mano.",
-      "body": "Metà dei tuoi visitatori se ne va se una pagina impiega più di tre secondi a caricarsi — e se ne va prima ancora di vedere cosa offri. Costruiamo siti leggeri, scritti a mano, che si disegnano in meno di un secondo su uno smartphone e su reti reali. La velocità non è una metrica di vanità: è posizionamento migliore su Google, costi pubblicitari più bassi e molti più clienti che restano.",
-      "stat": "<1s",
-      "statLabel": "Primo rendering sui siti che costruiamo."
+      "lead": "Orientato alle prestazioni, costruito a mano.",
+      "body": "Una pagina lenta perde visitatori prima che vedano che cosa offri. Costruiamo siti web leggeri, scritti a mano, progettati per caricarsi velocemente, rispondere subito e offrire un’ottima esperienza d’uso sia sugli smartphone sia sui computer. La velocità non è una metrica di vanità: fa parte del modo in cui un sito web trattiene i visitatori che conquista.",
+      "stat": "Leggero",
+      "statLabel": "Pagine scritte a mano, senza il peso dei page builder."
     },
     {
       "n": "04",
@@ -81,7 +81,7 @@
       "icon": "chat",
       "title": "Una partnership a lungo termine",
       "lead": "Non costruiamo e spariamo. Restiamo coinvolti.",
-      "body": "Dopo il lancio manteniamo il tuo asset veloce, sicuro e in crescita — monitorando l’uptime, aggiornando i contenuti e migliorando la SEO trimestre dopo trimestre. Quando la tua attività cresce, la tua presenza digitale cresce con lei. Ottieni un partner che ci mette la faccia e ha un interesse nei tuoi risultati, non un fornitore che sparisce appena incassa la fattura.",
+      "body": "Dopo il lancio, l’abbonamento a Cozelos.com ({platformPrice} al mese) può indicarti che cosa migliorare, e Cozelos Data può fare le modifiche su preventivo, a parte. Quando la tua attività cresce, la tua presenza digitale cresce con lei. Hai un partner coinvolto nei tuoi risultati, non un fornitore che sparisce appena la fattura è pagata.",
       "stat": "Trimestre dopo trimestre",
       "statLabel": "Il tuo sito resta veloce, sicuro e aggiornato — non più lento."
     }

@@ -75,7 +75,7 @@
     },
     "website-security": {
       "q": "¿Mi sitio web está seguro contra hackers?",
-      "a": "Sí. Construimos sitios web estáticos y reforzados con una superficie de ataque muy pequeña — sin paneles de administración extensos ni plugins vulnerables que explotar. Cada sitio se entrega con cifrado SSL, monitoreo de seguridad y copias de seguridad diarias, para que permanezca seguro, en línea y protegido."
+      "a": "Sí. Construimos sitios web estáticos y reforzados con una superficie de ataque muy pequeña — sin paneles de administración extensos ni plugins vulnerables que explotar. Cada sitio se entrega con cifrado SSL."
     },
     "maintenance-plan-needed": {
       "q": "¿Necesito un plan mensual después del lanzamiento?",

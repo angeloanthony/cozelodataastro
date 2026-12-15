@@ -108,7 +108,7 @@
         "Un sitio web creado por Cozelos Data",
         "Un sitio web creado por otro desarrollador",
         "Un sitio web en su propio proveedor de hospedaje",
-        "Un negocio que busca una mejora constante, no un proyecto de una sola vez"
+        "Quien quiere saber qué arreglar primero en su sitio web"
       ],
       "note": "Usted conecta Search Console con su propia cuenta de Google, en modo de solo lectura, y puede desconectarse en cualquier momento. Un sitio web nuevo puede mostrar pocos datos al principio."
     },
@@ -139,7 +139,7 @@
     "eyebrow": "La máquina de SEO",
     "title": "Su sitio web nunca debería dejar de mejorar.",
     "body": "Lanzar un sitio web es solo el comienzo. Cozelos.com es nuestra plataforma de SEO independiente. Lee sus datos de Google Search Console en modo de solo lectura, los convierte en una lista priorizada de oportunidades de SEO, con la evidencia detrás de cada una, y mide lo que ocurre después de que usted actúa.",
-    "note": "Cozelos.com es un producto independiente de Cozelos Data, con sus propios términos. Puede cancelar en cualquier momento. Los resultados dependen de su mercado y su contenido; no se garantizan posiciones ni tráfico.",
+    "note": "Cozelos.com es un producto independiente de Cozelos Data, con sus propios términos. Puede cancelar en cualquier momento. Los resultados dependen de su mercado, su contenido y los cambios que se hagan; no se garantizan posiciones ni tráfico.",
     "priceLabel": "Suscripción a Cozelos.com",
     "price": "{platformPrice}",
     "perMonth": "mes",
@@ -160,16 +160,16 @@
         "a": "No. Cualquier sitio web configurado en Google Search Console puede usarlo, sin importar quién lo creó ni dónde está hospedado."
       },
       {
-        "q": "¿Quién hace los cambios en mi sitio web?",
-        "a": "Usted, o Cozelos Data como trabajo cotizado aparte. La plataforma Cozelos.com es de solo lectura: analiza sus datos de Search Console y recomienda. Los cambios no forman parte de los {platformPrice} al mes."
+        "q": "¿Cozelos.com modifica mi sitio web?",
+        "a": "No. Tiene acceso de solo lectura a sus datos de Search Console. Recomienda, y usted decide qué cambiar. No escribe ni publica contenido."
       },
       {
         "q": "¿Mejorarán mis posiciones?",
         "a": "Nadie puede prometerlo, porque los buscadores deciden qué mostrar. Cozelos.com muestra hacia dónde apunta la evidencia y mide lo que ocurre después de que usted actúa."
       },
       {
-        "q": "¿Qué no está incluido?",
-        "a": "Páginas nuevas, rediseños, funciones nuevas y consultoría. Se definen y se cotizan como cualquier otro trabajo de desarrollo."
+        "q": "¿Cozelos Data puede hacer los cambios por mí?",
+        "a": "Sí, como trabajo aparte que usted autoriza. La suscripción cubre la plataforma; implementar las recomendaciones en su sitio web se define y se cotiza como cualquier otro trabajo de desarrollo."
       }
     ]
   },
@@ -195,7 +195,7 @@
   },
   "cta": {
     "title": "¿Quiere saber qué arreglar primero?",
-    "body": "Díganos la dirección de su sitio web. Le confirmaremos que puede conectarse y le ayudaremos a empezar.",
+    "body": "Visite Cozelos.com para que le avisen en el lanzamiento, o pregúntenos cómo funcionaría con su sitio web.",
     "primaryLabel": "Pregunte por Cozelos.com",
     "secondaryLabel": "Vea el trabajo"
   }

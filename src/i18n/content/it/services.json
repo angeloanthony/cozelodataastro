@@ -49,13 +49,13 @@
   "services": {
     "website-design": {
       "problem": "Il tuo sito web è il tuo dipendente più instancabile — la prima impressione, l'argomento di vendita e la vetrina, tutto insieme. Un template lento e generico allontana silenziosamente i clienti che hai pagato per attirare, facendoti perdere lead che non hai mai nemmeno saputo di avere.",
-      "why": "Progettiamo e costruiamo siti web su misura a Vernal, Utah — realizzati a mano, mobile-first e ottimizzati per la ricerca fin dalla prima riga di codice. Ogni pagina si carica in meno di un secondo ed è costruita intorno al momento esatto in cui un visitatore decide di chiamare, compilare un modulo o acquistare.",
+      "why": "Progettiamo e costruiamo siti web su misura a Vernal, Utah — realizzati a mano, mobile-first e ottimizzati per la ricerca fin dalla prima riga di codice. Ogni pagina è costruita per caricarsi velocemente e intorno al momento esatto in cui un visitatore decide di chiamare, compilare un modulo o acquistare.",
       "results": "Più lead qualificati, tassi di conversione più alti e una presenza online professionale che finalmente rispecchia la qualità del tuo lavoro — così le aziende che ti trovano ti prendono sul serio.",
       "value": "Un sito web veloce e su misura è un asset che si apprezza nel tempo. Continua a posizionarsi, convertire e guadagnare fiducia per anni — richiedendo meno ricostruzioni e meno manutenzione rispetto al template economico che ha sostituito.",
       "benefits": [
         "Design completamente su misura — mai un template",
         "Mobile-first, responsive su ogni schermo",
-        "Tempi di caricamento sotto il secondo",
+        "Pagine orientate alle prestazioni, veloci da caricare",
         "Testi e layout ottimizzati per la conversione",
         "Hosting gratuito su Cloudflare e supporto al lancio",
         "Accessibile secondo gli standard WCAG 2.1 AA"
@@ -191,7 +191,7 @@
       "problem": "La maggior parte dei siti web viene realizzata una volta e poi lasciata a sé stessa. Prezzi, servizi e dettagli invecchiano, e i piccoli problemi di ricerca non vengono mai risolti.",
       "why": "Con {platformPrice} al mese, Cozelos.com legge i tuoi dati di Google Search Console e indica che cosa migliorare per primo. Per le modifiche al tuo sito web, Cozelos Data prepara un preventivo a parte.",
       "results": "Priorità chiare per il tuo sito web, ciascuna basata sui tuoi dati di ricerca invece che su supposizioni.",
-      "value": "Un sito web mantenuto aggiornato conserva il suo valore invece di restare indietro. Posizionamenti e traffico non sono mai garantiti: paghi indicazioni basate sulle evidenze.",
+      "value": "Sapere che cosa aggiornare aiuta un sito web a conservare il suo valore invece di restare indietro. Posizionamenti e traffico non sono mai garantiti: paghi indicazioni basate sulle evidenze.",
       "benefits": [
         "Raccomandazioni dai tuoi dati di Search Console",
         "Modifiche registrate e monitorate",
@@ -200,17 +200,17 @@
         "Disdici quando vuoi"
       ],
       "process": [
-        "Colleghi Search Console, in sola lettura",
-        "Esaminiamo le opportunità in ordine di priorità",
+        "Collega Search Console, in sola lettura",
+        "Esamina le opportunità in ordine di priorità",
         "Fai le modifiche, o chiedici un preventivo",
-        "Monitoriamo ogni modifica",
-        "Ripetiamo ogni mese"
+        "Monitora ogni modifica",
+        "Ripeti ogni mese"
       ],
       "deliverables": [
         "Raccomandazioni in ordine di priorità",
         "Monitoraggio delle modifiche",
         "Report sui progressi",
-        "Un team che puoi chiamare"
+        "Applicazione su preventivo, facoltativa"
       ],
       "cta": "Scopri l’abbonamento SEO da $25"
     }

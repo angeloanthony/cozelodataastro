@@ -41,7 +41,7 @@
         "href": "/website-development/#features",
         "title": "Larger websites and extra features",
         "price": "Quoted for your project",
-        "body": "More pages, booking, portals, calculators, integrations, affiliate pages and other additions are priced by scope, in writing, before work begins."
+        "body": "More pages, booking, portals, calculators, integrations, affiliate pages, implementing SEO recommendations and other additions are priced by scope, in writing, before work begins."
       }
     ],
     "note": "The {platformPrice} monthly price is for the Cozelos.com SEO subscription. Changes to your website, new pages, redesigns and new features are quoted separately."
@@ -68,8 +68,9 @@
       "price": "{platformPrice}",
       "items": [
         "Access to Cozelos.com, our separate SEO platform",
-        "Recommendations based on your own Google Search Console data",
-        "Changes tracked, so you can see what happened",
+        "Search performance and keyword opportunities for every page",
+        "Prioritized recommendations, each with the evidence behind it",
+        "Change tracking at 28, 60 and 90 days",
         "No long-term contract; cancel anytime"
       ],
       "note": "Cozelos.com recommends; changes to your website are quoted separately by Cozelos Data. Rankings and traffic are not guaranteed.",
@@ -95,7 +96,7 @@
       {
         "icon": "bolt",
         "title": "Engineered to perform",
-        "body": "Every site is built for sub-second load times. Performance is a deliverable we hold ourselves to, not a maybe."
+        "body": "Performance-focused websites engineered for fast loading, responsiveness, and an excellent user experience."
       },
       {
         "icon": "chat",
@@ -104,8 +105,8 @@
       },
       {
         "icon": "shield",
-        "title": "Secure & backed up",
-        "body": "Hardened static builds, SSL, daily backups, and monitoring keep your asset safe and online."
+        "title": "Secure by design",
+        "body": "Hardened static builds with SSL and a very small attack surface: no admin panels or plugins to exploit."
       },
       {
         "icon": "check",

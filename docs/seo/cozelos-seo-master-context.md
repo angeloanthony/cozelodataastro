@@ -285,7 +285,7 @@ Published entity attributes: software engineer · cybersecurity specialist · AI
 
 ```
 Cozelos Data
-431 East Main St. Suite 201
+431 East Main St.
 Vernal, UT 84078
 (435) 219-5120
 Mon–Fri, 9:00 AM – 5:00 PM MT

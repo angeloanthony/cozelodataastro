@@ -49,13 +49,13 @@
   "services": {
     "website-design": {
       "problem": "Your website is your hardest-working employee — the first impression, the sales pitch, and the storefront all at once. A slow, generic template quietly turns away the customers you paid to attract, costing you leads you never even knew you had.",
-      "why": "We design and build custom websites in Vernal, Utah — engineered by hand, mobile-first, and optimized for search from the first line of code. Every page loads in under a second and is built around the exact moment a visitor decides to call, fill out a form, or buy.",
+      "why": "We design and build custom websites in Vernal, Utah — engineered by hand, mobile-first, and optimized for search from the first line of code. Every page is built to load fast and around the exact moment a visitor decides to call, fill out a form, or buy.",
       "results": "More qualified leads, higher conversion rates, and a professional online presence that finally reflects the quality of your work — so the businesses that find you take you seriously.",
       "value": "A fast, custom website is an appreciating asset. It keeps ranking, converting, and earning trust for years — needing fewer rebuilds and less maintenance than the cheap template it replaced.",
       "benefits": [
         "Fully custom design — never a template",
         "Mobile-first, responsive on every screen",
-        "Sub-second load times",
+        "Performance-focused, fast-loading pages",
         "Conversion-optimized copy and layout",
         "Free hosting on Cloudflare and launch support",
         "Accessible to WCAG 2.1 AA standards"
@@ -191,7 +191,7 @@
       "problem": "Most websites are built once and then left alone. Prices, services and details go out of date, and small search problems are never fixed.",
       "why": "For {platformPrice} a month, Cozelos.com reads your Google Search Console data and shows what to improve first. Changes to your website are quoted separately by Cozelos Data.",
       "results": "Clear priorities for your website, each based on your own search data rather than guesswork.",
-      "value": "A website that's kept up to date holds its value instead of slowly falling behind. Rankings and traffic are never guaranteed; what you pay for is evidence-based guidance.",
+      "value": "Knowing what to update helps a website hold its value instead of slowly falling behind. Rankings and traffic are never guaranteed; what you pay for is evidence-based guidance.",
       "benefits": [
         "Recommendations from your own Search Console data",
         "Changes recorded and tracked",
@@ -210,7 +210,7 @@
         "Prioritized recommendations",
         "Change tracking",
         "Progress reports",
-        "A team you can call"
+        "Optional quoted implementation"
       ],
       "cta": "See the $25 SEO Subscription"
     }

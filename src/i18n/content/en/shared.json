@@ -7,7 +7,7 @@
     "online-marketing": { "title": "Online Marketing", "short": "Paid traffic and social content that actually converts." },
     "seo": { "title": "SEO Optimization", "short": "Be found by the customers already searching for you." },
     "business-automation": { "title": "Business Automation", "short": "AI and automation that give you hours back every week." },
-    "ongoing-support": { "title": "Ongoing SEO with Cozelos.com", "short": "Know what to improve after launch, for {platformPrice} a month." }
+    "ongoing-support": { "title": "SEO Guidance with Cozelos.com", "short": "Know what to improve after launch, for {platformPrice} a month." }
   },
   "business": {
     "hours": "Mon–Fri · {opens} – {closes} {timezone}"

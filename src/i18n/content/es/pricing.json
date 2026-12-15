@@ -41,7 +41,7 @@
         "href": "/website-development/#features",
         "title": "Sitios más grandes y funciones adicionales",
         "price": "Cotizado para su proyecto",
-        "body": "Más páginas, reservas, portales, calculadoras, integraciones, páginas de afiliados y otras adiciones se cotizan según el alcance, por escrito, antes de comenzar el trabajo."
+        "body": "Más páginas, reservas, portales, calculadoras, integraciones, páginas de afiliados, la implementación de recomendaciones de SEO y otras adiciones se cotizan según el alcance, por escrito, antes de comenzar el trabajo."
       }
     ],
     "note": "El precio mensual de {platformPrice} corresponde a la suscripción SEO de Cozelos.com. Los cambios en su sitio web, las páginas nuevas, los rediseños y las funciones nuevas se cotizan por separado."
@@ -68,8 +68,9 @@
       "price": "{platformPrice}",
       "items": [
         "Acceso a Cozelos.com, nuestra plataforma de SEO independiente",
-        "Recomendaciones basadas en sus propios datos de Google Search Console",
-        "Cambios registrados, para ver qué ocurrió",
+        "Rendimiento en búsquedas y oportunidades de palabras clave para cada página",
+        "Recomendaciones priorizadas, cada una con la evidencia que la respalda",
+        "Seguimiento de cambios a los 28, 60 y 90 días",
         "Sin contrato a largo plazo; cancele cuando quiera"
       ],
       "note": "Cozelos.com recomienda; los cambios en su sitio web los cotiza por separado Cozelos Data. No se garantizan posiciones ni tráfico.",
@@ -95,7 +96,7 @@
       {
         "icon": "bolt",
         "title": "Diseñado para el rendimiento",
-        "body": "Cada sitio está construido para tiempos de carga de menos de un segundo. El rendimiento es un entregable al que nos comprometemos, no un tal vez."
+        "body": "Sitios web enfocados en el rendimiento, diseñados para cargar rápido, responder de inmediato y ofrecer una excelente experiencia de uso."
       },
       {
         "icon": "chat",
@@ -104,8 +105,8 @@
       },
       {
         "icon": "shield",
-        "title": "Seguro y respaldado",
-        "body": "Proyectos estáticos reforzados, SSL, copias de seguridad diarias y monitoreo mantienen su activo seguro y en línea."
+        "title": "Seguro por diseño",
+        "body": "Proyectos estáticos reforzados, con SSL y una superficie de ataque muy pequeña: sin paneles de administración ni plugins que explotar."
       },
       {
         "icon": "check",

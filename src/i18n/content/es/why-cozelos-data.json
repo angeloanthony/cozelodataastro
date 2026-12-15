@@ -8,7 +8,7 @@
     "eyebrow": "Por Qué Cozelos Data",
     "title": "La mayoría de las agencias le venden un sitio web. Nosotros le entregamos un activo.",
     "lead": "Un sitio web es un gasto único. Un activo digital es una inversión que se multiplica — generando leads, autoridad e ingresos durante años. Esta es la razón por la que negocios ambiciosos en todo Utah y más allá confían en nosotros para construir el suyo.",
-    "summary": "Los negocios eligen Cozelos Data porque lideramos con estrategia, damos a los clientes propiedad total de su dominio, código y contenido, construimos sitios hechos a mano que cargan en menos de un segundo, los protegemos contra ataques, diseñamos cada página para un ROI medible, y permanecemos como socios a largo plazo que mantienen el sitio mejorando trimestre tras trimestre."
+    "summary": "Los negocios eligen Cozelos Data porque lideramos con estrategia, damos a los clientes propiedad total de su dominio, código y contenido, construimos sitios hechos a mano y enfocados en el rendimiento, los protegemos contra ataques, diseñamos cada página para un ROI medible, y seguimos siendo un socio a largo plazo al que puede acudir después del lanzamiento."
   },
   "difference": {
     "eyebrow": "La Diferencia",
@@ -24,7 +24,7 @@
     },
     {
       "commodity": "Lento, sobrecargado y dependiente de plugins",
-      "asset": "Hecho a mano, ultrarrápido y seguro"
+      "asset": "Hecho a mano, rápido y seguro"
     },
     {
       "commodity": "Usted lo alquila — hospedaje y constructores cerrados",
@@ -71,10 +71,10 @@
       "n": "03",
       "icon": "bolt",
       "title": "Diseñado para la velocidad",
-      "lead": "Tiempos de carga de menos de un segundo, hechos a mano.",
-      "body": "La mitad de sus visitantes se van si una página tarda más de tres segundos en cargar — y se van antes de ver siquiera lo que usted ofrece. Construimos sitios ligeros y hechos a mano que se muestran en menos de un segundo en un teléfono, en redes reales. La velocidad no es una métrica vanidosa; es mejor posicionamiento en Google, menores costos de publicidad y muchos más clientes que realmente se quedan.",
-      "stat": "<1s",
-      "statLabel": "Primera carga en los sitios web que construimos."
+      "lead": "Enfocado en el rendimiento, hecho a mano.",
+      "body": "Una página lenta pierde visitantes antes de que vean lo que usted ofrece. Construimos sitios web ligeros y hechos a mano, diseñados para cargar rápido, responder de inmediato y ofrecer una excelente experiencia de uso tanto en teléfonos como en computadoras. La velocidad no es una métrica vanidosa: es parte de cómo un sitio web conserva a los visitantes que consigue.",
+      "stat": "Ligero",
+      "statLabel": "Páginas hechas a mano, sin el peso de los creadores de páginas."
     },
     {
       "n": "04",
@@ -99,7 +99,7 @@
       "icon": "chat",
       "title": "Una asociación a largo plazo",
       "lead": "No lo construimos y desaparecemos. Seguimos invertidos.",
-      "body": "Después del lanzamiento, mantenemos su activo rápido, seguro y en ascenso — monitoreando el tiempo de actividad, actualizando contenido y mejorando el SEO trimestre tras trimestre. Cuando su negocio crece, su presencia digital crece con él. Usted obtiene un socio con intereses en juego y una participación en sus resultados, no un proveedor que desaparece en cuanto se cobra la factura.",
+      "body": "Después del lanzamiento, la suscripción a Cozelos.com ({platformPrice} al mes) puede indicarle qué mejorar, y Cozelos Data puede hacer los cambios como trabajo cotizado aparte. Cuando su negocio crece, su presencia digital crece con él. Usted tiene un socio comprometido con sus resultados, no un proveedor que desaparece en cuanto se paga la factura.",
       "stat": "Trimestre tras trimestre",
       "statLabel": "Su sitio se mantiene rápido, seguro y actualizado — no más lento."
     }

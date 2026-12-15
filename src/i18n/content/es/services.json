@@ -49,13 +49,13 @@
   "services": {
     "website-design": {
       "problem": "Su sitio web es su empleado más trabajador — la primera impresión, el discurso de ventas y la vitrina, todo al mismo tiempo. Una plantilla lenta y genérica silenciosamente aleja a los clientes que usted pagó por atraer, costándole leads que ni siquiera sabía que tenía.",
-      "why": "Diseñamos y construimos sitios web personalizados en Vernal, Utah — hechos a mano, con enfoque móvil primero, y optimizados para la búsqueda desde la primera línea de código. Cada página carga en menos de un segundo y está construida en torno al momento exacto en que un visitante decide llamar, llenar un formulario o comprar.",
+      "why": "Diseñamos y construimos sitios web personalizados en Vernal, Utah — hechos a mano, con enfoque móvil primero, y optimizados para la búsqueda desde la primera línea de código. Cada página está construida para cargar rápido y en torno al momento exacto en que un visitante decide llamar, llenar un formulario o comprar.",
       "results": "Más leads calificados, tasas de conversión más altas y una presencia en línea profesional que por fin refleja la calidad de su trabajo — para que los negocios que lo encuentran lo tomen en serio.",
       "value": "Un sitio web rápido y personalizado es un activo que se aprecia. Sigue posicionando, convirtiendo y ganando confianza durante años — necesitando menos reconstrucciones y menos mantenimiento que la plantilla barata que reemplazó.",
       "benefits": [
         "Diseño completamente personalizado — nunca una plantilla",
         "Enfoque móvil primero, responsivo en cualquier pantalla",
-        "Tiempos de carga de menos de un segundo",
+        "Páginas enfocadas en el rendimiento, de carga rápida",
         "Copy y diseño optimizados para la conversión",
         "Hospedaje gratuito en Cloudflare y soporte de lanzamiento",
         "Accesible conforme al estándar WCAG 2.1 AA"
@@ -191,7 +191,7 @@
       "problem": "La mayoría de los sitios web se crean una vez y luego se abandonan. Los precios, servicios y datos se desactualizan, y los pequeños problemas de búsqueda nunca se corrigen.",
       "why": "Por {platformPrice} al mes, Cozelos.com lee sus datos de Google Search Console e indica qué mejorar primero. Los cambios en su sitio web los cotiza por separado Cozelos Data.",
       "results": "Prioridades claras para su sitio web, cada una basada en sus propios datos de búsqueda y no en suposiciones.",
-      "value": "Un sitio web que se mantiene actualizado conserva su valor en lugar de quedarse atrás. Nunca se garantizan posiciones ni tráfico: lo que usted paga es orientación basada en la evidencia.",
+      "value": "Saber qué actualizar ayuda a que un sitio web conserve su valor en lugar de quedarse atrás. Nunca se garantizan posiciones ni tráfico: lo que usted paga es orientación basada en la evidencia.",
       "benefits": [
         "Recomendaciones a partir de sus datos de Search Console",
         "Cambios registrados y con seguimiento",
@@ -201,16 +201,16 @@
       ],
       "process": [
         "Conecte Search Console, en solo lectura",
-        "Revisamos las oportunidades priorizadas",
+        "Revise las oportunidades priorizadas",
         "Haga los cambios, o pídanos una cotización",
-        "Damos seguimiento a cada cambio",
-        "Lo repetimos cada mes"
+        "Dé seguimiento a cada cambio",
+        "Repita cada mes"
       ],
       "deliverables": [
         "Recomendaciones priorizadas",
         "Seguimiento de cambios",
         "Informes de progreso",
-        "Un equipo al que puede llamar"
+        "Implementación cotizada, opcional"
       ],
       "cta": "Vea la suscripción de SEO de $25"
     }

@@ -41,7 +41,7 @@
         "href": "/website-development/#features",
         "title": "Siti più grandi e funzionalità aggiuntive",
         "price": "Preventivo personalizzato",
-        "body": "Più pagine, prenotazioni, aree riservate, calcolatori, integrazioni, pagine di affiliazione e altre aggiunte hanno un prezzo basato sull’ambito, per iscritto, prima dell’inizio dei lavori."
+        "body": "Più pagine, prenotazioni, aree riservate, calcolatori, integrazioni, pagine di affiliazione, applicazione delle raccomandazioni SEO e altre aggiunte hanno un prezzo basato sull’ambito, per iscritto, prima dell’inizio dei lavori."
       }
     ],
     "note": "Il prezzo mensile di {platformPrice} riguarda l’abbonamento SEO Cozelos.com. Per modifiche al tuo sito web, nuove pagine, restyling e nuove funzionalità si fa un preventivo a parte."
@@ -68,8 +68,9 @@
       "price": "{platformPrice}",
       "items": [
         "Accesso a Cozelos.com, la nostra piattaforma SEO separata",
-        "Raccomandazioni basate sui tuoi dati di Google Search Console",
-        "Modifiche tracciate, per vedere che cosa è successo",
+        "Prestazioni nella ricerca e opportunità di parole chiave per ogni pagina",
+        "Raccomandazioni in ordine di priorità, ciascuna con le evidenze alla base",
+        "Monitoraggio delle modifiche a 28, 60 e 90 giorni",
         "Nessun contratto a lungo termine; disdici quando vuoi"
       ],
       "note": "Cozelos.com fornisce raccomandazioni; per le modifiche al tuo sito web Cozelos Data prepara un preventivo a parte. Posizionamenti e traffico non sono garantiti.",
@@ -95,7 +96,7 @@
       {
         "icon": "bolt",
         "title": "Progettato per rendere",
-        "body": "Ogni sito è costruito per caricarsi in meno di un secondo. Le prestazioni sono un risultato di cui rispondiamo, non un forse."
+        "body": "Siti web orientati alle prestazioni, progettati per caricarsi velocemente, rispondere subito e offrire un’ottima esperienza d’uso."
       },
       {
         "icon": "chat",
@@ -104,8 +105,8 @@
       },
       {
         "icon": "shield",
-        "title": "Sicuro e con backup",
-        "body": "Build statiche irrobustite, SSL, backup quotidiani e monitoraggio mantengono il tuo asset sicuro e online."
+        "title": "Sicuro per progettazione",
+        "body": "Build statiche irrobustite, con SSL e una superficie di attacco molto ridotta: niente pannelli di amministrazione né plugin da sfruttare."
       },
       {
         "icon": "check",

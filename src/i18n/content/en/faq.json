@@ -75,7 +75,7 @@
     },
     "website-security": {
       "q": "Is my website secure from hackers?",
-      "a": "Yes. We build static, hardened websites with a very small attack surface — no sprawling admin panels or vulnerable plugins to exploit. Every site ships with SSL encryption, security monitoring, and daily backups, so it stays safe, online, and protected."
+      "a": "Yes. We build static, hardened websites with a very small attack surface — no sprawling admin panels or vulnerable plugins to exploit. Every site ships with SSL encryption."
     },
     "maintenance-plan-needed": {
       "q": "Do I need a monthly plan after launch?",
