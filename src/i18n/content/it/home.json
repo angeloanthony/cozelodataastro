@@ -1,17 +1,17 @@
 {
   "meta": {
     "title": "Siti web su misura e SEO a Vernal, Utah | Cozelos Data",
-    "description": "Cozelos Data crea siti web veloci, con codice su misura, e ti aiuta a farti trovare tra ricerca, risposte AI e ricerca vocale. SEO con Cozelos.com: {platformPrice}/mese."
+    "description": "Cozelos Data crea siti web veloci, con codice su misura, da {websiteStartingPrice}, con SEO di base, indicizzazione e sitemap incluse. SEO continuativa: {platformPrice}/mese."
   },
   "hero": {
     "badge": "Woman-Owned Small Business · Vernal, Utah",
     "h1Words": ["Costruisci.", "Fatti trovare.", "Cresci."],
     "kicker": "Il tuo sito web dovrebbe fare molto più che esistere.",
     "lead": "Siti web su misura, progettati per le prestazioni. Visibilità digitale pensata per farti trovare. Opportunità di monetizzazione intelligenti, costruite per far crescere la tua attività.",
-    "summaryHtml": "Cozelos Data è un'azienda di sviluppo web Woman-Owned con sede a Vernal, Utah. Realizziamo siti web con codice su misura, quotati per progetto, e aiutiamo le aziende a farsi trovare più facilmente sui motori di ricerca, nelle risposte AI e nella ricerca vocale. Cozelos.com, la nostra piattaforma separata di SEO e ottimizzazione dei siti web, è un abbonamento da {platformPrice} al mese.",
+    "summaryHtml": "Cozelos Data è un'azienda di sviluppo web Woman-Owned con sede a Vernal, Utah. Realizziamo siti web con codice su misura a partire da {websiteStartingPrice}, con SEO di base per tutti i motori di ricerca, indicizzazione e invio della sitemap inclusi. SEO continuativa e aggiornamenti del sito web costano {platformPrice} al mese tramite Cozelos.com, la nostra piattaforma SEO separata. L'hosting su Cloudflare è gratuito.",
     "primaryCta": "Costruisci il tuo sito web",
     "secondaryCta": "Scopri i nostri servizi di crescita",
-    "trust": ["Codice su misura, non un template", "Scegli tu chi lo ospita", "Abbonamento SEO Cozelos.com: {platformPrice}/mese"],
+    "trust": ["Codice su misura, non un template", "Siti web da {websiteStartingPrice}", "SEO continuativa: {platformPrice}/mese"],
     "art": {
       "alt": "Illustrazione di un sito web su misura su un computer e su uno smartphone, collegato a ricerca, risposte AI, ricerca vocale, analytics e richieste dei clienti.",
       "labels": {
@@ -73,15 +73,15 @@
   },
   "hosting": {
     "eyebrow": "Hosting e proprietà",
-    "title": "Il tuo sito web. L'hosting che scegli tu.",
-    "lead": "Un sito web su misura non dovrebbe mai tenere in ostaggio la tua attività. Ospitalo presso il tuo provider di hosting, oppure chiedici una soluzione di hosting tramite Cozelos Data.",
-    "separateTitle": "Tre cose distinte, ognuna con il suo prezzo",
+    "title": "Un sito web da {websiteStartingPrice}. L'hosting è gratuito.",
+    "lead": "Un sito web su misura non dovrebbe mai tenere in ostaggio la tua attività, né portare con sé un conto mensile pesante. Lo pubblichiamo su Cloudflare, dove l'hosting non costa nulla, e puoi spostarlo quando vuoi.",
+    "separateTitle": "Tre cose, con prezzi chiari",
     "separate": [
-      { "title": "Sviluppo del sito web", "body": "Quotato per il tuo progetto" },
-      { "title": "Hosting del sito web", "body": "Il tuo provider, oppure una soluzione con Cozelos Data" },
-      { "title": "Abbonamento SEO Cozelos.com", "body": "{platformPrice} al mese, separato e facoltativo" }
+      { "title": "Sviluppo del sito web", "body": "Da {websiteStartingPrice}, con SEO di base, indicizzazione e invio della sitemap inclusi" },
+      { "title": "Hosting del sito web", "body": "Gratuito su Cloudflare, oppure presso il tuo provider" },
+      { "title": "SEO continuativa e aggiornamenti del sito", "body": "{platformPrice} al mese tramite Cozelos.com, facoltativo" }
     ],
-    "separateNote": "L'hosting del sito web non fa parte dell'abbonamento a Cozelos.com.",
+    "separateNote": "I siti più grandi e le funzionalità aggiuntive vengono quotati per progetto.",
     "options": [
       {
         "icon": "key",
@@ -91,9 +91,9 @@
       },
       {
         "icon": "server",
-        "title": "Lo ospitiamo e lo gestiamo noi",
-        "body": "Ospitiamo il sito web per te e ci occupiamo della parte tecnica necessaria a tenerlo online, così hai un solo team da chiamare.",
-        "points": ["L'hosting viene quotato a parte rispetto allo sviluppo", "Un unico punto di contatto", "Puoi passare a un tuo hosting in seguito, se lo desideri"]
+        "title": "Lo pubblichiamo su Cloudflare",
+        "body": "Pubblichiamo il sito web su Cloudflare per te, così hai un unico team a cui rivolgerti.",
+        "points": ["Nessun costo di hosting", "Un unico punto di contatto", "Puoi passare a un tuo hosting in seguito, se lo desideri"]
       }
     ],
     "cta": "Richiedi una proposta per il tuo sito web",
@@ -111,12 +111,12 @@
     "platform": {
       "eyebrow": "La macchina SEO",
       "title": "Il tuo sito web non dovrebbe mai smettere di migliorare.",
-      "body": "Il lancio di un sito web è solo l'inizio. Cozelos.com è la nostra piattaforma separata di SEO e ottimizzazione dei siti web. Le aziende si abbonano per ottimizzare e aggiornare il proprio sito web mese dopo mese, puntando a una migliore visibilità sui motori di ricerca, negli strumenti di ricerca AI e nella ricerca vocale.",
-      "note": "Cozelos.com è un prodotto separato da Cozelos Data. L'abbonamento non include l'hosting né lo sviluppo del sito web. Puoi usarlo anche con un sito web realizzato o ospitato da altri, purché il sito soddisfi i requisiti di integrazione della piattaforma. Chiedici che cosa supporta oggi la piattaforma.",
-      "priceLabel": "Abbonamento Cozelos.com",
+      "body": "Il lancio di un sito web è solo l’inizio. Cozelos.com è la nostra piattaforma SEO separata. Legge i tuoi dati di Google Search Console in sola lettura, li trasforma in un elenco di opportunità SEO in ordine di priorità, con le evidenze alla base di ciascuna, e misura che cosa succede dopo i tuoi interventi.",
+      "note": "Cozelos.com è un prodotto separato da Cozelos Data. La piattaforma legge i tuoi dati di Search Console e indica che cosa migliorare per primo; con {platformPrice} al mese, Cozelos Data esegue gli aggiornamenti SEO del tuo sito web. Nuove pagine, restyling e nuove funzionalità vengono quotati a parte.",
+      "priceLabel": "SEO continuativa e aggiornamenti",
       "price": "{platformPrice}",
       "perMonth": "mese",
-      "priceNote": "Solo abbonamento SEO. Hosting e sviluppo sono a parte."
+      "priceNote": "Facoltativo. Disdici quando vuoi. L'hosting è gratuito e a parte."
     },
     "cta": "Scopri l'ottimizzazione Cozelos",
     "disclaimer": "Nessuno può promettere posizionamenti, raccomandazioni da parte dell'AI o risposte degli assistenti vocali. Ciò che miglioriamo è la chiarezza con cui questi sistemi possono trovare e capire la tua attività."

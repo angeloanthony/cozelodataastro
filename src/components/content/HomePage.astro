@@ -213,7 +213,7 @@ const accent = "text-[var(--color-brand)] dark:text-[var(--color-brand-400)]";
       <div class="grid gap-12 lg:grid-cols-12">
         <div class="lg:col-span-5">
           <div class="reveal"><SectionLabel>{c.hosting.eyebrow}</SectionLabel></div>
-          <h2 class="reveal mt-4 font-display text-3xl font-extrabold tracking-tight sm:text-4xl" data-delay="60">{c.hosting.title}</h2>
+          <h2 class="reveal mt-4 font-display text-3xl font-extrabold tracking-tight sm:text-4xl" data-delay="60">{t(c.hosting.title)}</h2>
           <p class="reveal mt-4 text-lg leading-relaxed text-[var(--text-muted)]" data-delay="120">{c.hosting.lead}</p>
 
           <div class="reveal mt-8 rounded-3xl border border-[var(--color-brand)]/30 bg-[var(--surface)] p-7" data-delay="160">
@@ -275,7 +275,7 @@ const accent = "text-[var(--color-brand)] dark:text-[var(--color-brand-400)]";
           <p class="text-xs font-bold uppercase tracking-[0.18em] text-white/60">{c.discover.platform.eyebrow} · {site.platform.name}</p>
           <h3 class="mt-3 font-display text-2xl font-extrabold tracking-tight text-white sm:text-4xl">{c.discover.platform.title}</h3>
           <p class="mt-4 max-w-2xl text-base leading-relaxed text-white/75">{c.discover.platform.body}</p>
-          <p class="mt-4 max-w-2xl text-sm leading-relaxed text-white/50">{c.discover.platform.note}</p>
+          <p class="mt-4 max-w-2xl text-sm leading-relaxed text-white/50">{t(c.discover.platform.note)}</p>
         </div>
         <div class="lg:col-span-4 lg:justify-self-end">
           <p class="text-xs font-bold uppercase tracking-[0.16em] text-white/60">{c.discover.platform.priceLabel}</p>

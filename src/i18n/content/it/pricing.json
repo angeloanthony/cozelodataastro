@@ -1,235 +1,85 @@
 {
   "meta": {
-    "title": "Prezzi — Siti web su misura, hosting e SEO Cozelos.com",
-    "description": "Progetti di sito web su misura da {websiteStartingPrice}, piani mensili da {maintenancePrice} e l’abbonamento SEO separato a Cozelos.com da {platformPrice}/mese. Scopri come si definisce ogni prezzo."
+    "title": "Prezzi — Siti web da {websiteStartingPrice}, SEO a {platformPrice} al mese",
+    "description": "Siti web su misura da {websiteStartingPrice}, con SEO di base, indicizzazione e sitemap incluse. SEO continuativa e aggiornamenti a {platformPrice} al mese. Hosting gratuito."
   },
-  "breadcrumb": "Investimento",
+  "breadcrumb": "Prezzi",
   "hero": {
-    "eyebrow": "Investimento",
-    "title": "Prezzi chiari per il tuo sito web, il tuo hosting e la tua SEO.",
-    "lead": "Lo sviluppo del sito web viene quotato per il tuo progetto. L’hosting lo scegli tu: il tuo provider, oppure tramite Cozelos Data. Cozelos.com, la nostra piattaforma SEO separata, è un abbonamento da {platformPrice} al mese. Ecco come si definisce il prezzo di ciascuno.",
-    "summary": "Cozelos Data, agenzia digitale a Vernal, Utah, tratta il proprio lavoro come un investimento, non come una merce. I progetti di sito web su misura partono da {websiteStartingPrice} (Essential Presence), $4,500 (Professional Growth) e $7,500 (Market Leader), mentre le realizzazioni Enterprise sono quotate a partire da $10,000. I piani di crescita mensili vanno da {maintenancePrice} (Maintenance) a $1,500+ (Full Marketing). Ogni progetto inizia con una Discovery Session da {discoverySessionPrice}, accreditata sul costo della realizzazione. Cozelos.com, la nostra piattaforma separata di SEO e ottimizzazione dei siti web, è un abbonamento da {platformPrice} al mese; non include né l’hosting né lo sviluppo."
+    "eyebrow": "Prezzi",
+    "title": "Due prezzi. Un sito web da {websiteStartingPrice}, e la SEO a {platformPrice} al mese.",
+    "lead": "Un sito web su misura parte da {websiteStartingPrice} e include la SEO di base per tutti i motori di ricerca, l’indicizzazione e l’invio della sitemap. Dopo il lancio, SEO continuativa e aggiornamenti del sito web costano {platformPrice} al mese. L’hosting su Cloudflare è gratuito.",
+    "summary": "Cozelos Data, azienda di sviluppo web a Vernal, Utah, realizza siti web su misura a partire da {websiteStartingPrice}. Il prezzo include la SEO di base per tutti i motori di ricerca, l’indicizzazione e l’invio della sitemap. SEO continuativa e aggiornamenti del sito web costano {platformPrice} al mese tramite Cozelos.com, la nostra piattaforma SEO separata, con gli aggiornamenti eseguiti da Cozelos Data. I siti sono ospitati su Cloudflare senza costi di hosting. I siti più grandi e le funzionalità aggiuntive vengono quotati per progetto."
   },
   "overview": {
     "eyebrow": "Come funzionano i prezzi",
-    "title": "Sei servizi, ognuno con il suo prezzo.",
-    "lead": "Paghi solo ciò che la tua attività utilizza. Lo sviluppo del sito web viene quotato per il tuo progetto, l’hosting è presso il tuo provider o tramite noi e Cozelos.com, la nostra piattaforma SEO, è un abbonamento a sé da {platformPrice} al mese.",
+    "title": "Prezzi semplici, dichiarati subito.",
+    "lead": "Paghi una volta il sito web e, se lo desideri, una piccola quota mensile per continuare a migliorarlo. L’hosting non costa nulla.",
     "items": [
       {
         "icon": "code",
         "href": "/website-development/",
-        "title": "Sviluppo di siti web su misura",
-        "price": "Quotato per il tuo progetto",
-        "body": "Il prezzo dipende dalle pagine, dal design e dalle funzionalità che ti servono. I livelli di progetto più in basso in questa pagina mostrano i nostri prezzi di partenza pubblicati."
+        "title": "Sito web su misura",
+        "price": "Da {websiteStartingPrice}",
+        "body": "Progettato e sviluppato per la tua attività, con SEO di base per tutti i motori di ricerca, indicizzazione e invio della sitemap inclusi."
+      },
+      {
+        "icon": "sparkle",
+        "href": "/cozelos-seo-subscription/",
+        "title": "SEO continuativa e aggiornamenti del sito",
+        "price": "{platformPrice} al mese",
+        "body": "SEO continuativa tramite Cozelos.com, con gli aggiornamenti SEO del tuo sito web eseguiti da Cozelos Data. Facoltativo, e puoi disdire in qualsiasi momento."
       },
       {
         "icon": "server",
         "href": "/website-development/#ownership",
         "title": "Hosting del sito web",
-        "price": "Il tuo provider o il nostro",
-        "body": "Ospita il sito web presso il tuo provider di hosting, oppure affidane l’hosting a Cozelos Data con uno dei piani mensili più in basso in questa pagina. L’hosting non è incluso nell’abbonamento a Cozelos.com."
-      },
-      {
-        "icon": "shield",
-        "href": "/services/#ongoing-support",
-        "title": "Manutenzione e supporto del sito web",
-        "price": "Piani mensili da {maintenancePrice}",
-        "body": "Aggiornamenti, modifiche e assistenza continuativa, con hosting incluso quando il sito web è ospitato da noi. Consulta i piani mensili più in basso in questa pagina."
-      },
-      {
-        "icon": "search",
-        "href": "/cozelos-seo-subscription/",
-        "title": "Abbonamento SEO Cozelos.com",
-        "price": "{platformPrice} al mese",
-        "body": "La nostra piattaforma separata di SEO e ottimizzazione dei siti web. Ti abboni per ottimizzare e aggiornare il tuo sito web ogni mese. Si può usare anche con un sito web ospitato altrove, purché soddisfi i requisiti di integrazione della piattaforma."
-      },
-      {
-        "icon": "tag",
-        "href": "/website-monetization/",
-        "title": "Integrazione del marketing di affiliazione",
-        "price": "Quotato sulle tue esigenze",
-        "body": "Pagine di consigli, layout di confronto, strutture di link e informative, definiti in base a ciò che serve al tuo sito web."
+        "price": "Gratuito su Cloudflare",
+        "body": "Pubblichiamo il tuo sito web su Cloudflare, dove ospitarlo non costa nulla. Puoi anche ospitarlo presso il tuo provider."
       },
       {
         "icon": "bolt",
         "href": "/website-development/#features",
-        "title": "Funzionalità avanzate su misura",
-        "price": "Quotato a parte",
-        "body": "Prenotazioni, aree riservate, calcolatori, integrazioni e altre funzionalità hanno un prezzo basato sull’ambito del progetto."
+        "title": "Siti più grandi e funzionalità aggiuntive",
+        "price": "Quotato per il tuo progetto",
+        "body": "Più pagine, prenotazioni, aree riservate, calcolatori, integrazioni, pagine di affiliazione e altre aggiunte hanno un prezzo basato sull’ambito, per iscritto, prima dell’inizio dei lavori."
       }
     ],
-    "note": "Il prezzo mensile di {platformPrice} riguarda solo l’abbonamento SEO a Cozelos.com. Non include l’hosting, lo sviluppo del sito web, né revisioni, contenuti, integrazioni o supporto illimitati."
+    "note": "Il prezzo mensile di {platformPrice} copre la SEO continuativa e gli aggiornamenti SEO del tuo sito web esistente. Nuove pagine, restyling e nuove funzionalità vengono quotati a parte."
   },
-  "philosophy": {
-    "headline": "Il sito web più costoso è quello economico che ti fa perdere clienti.",
-    "bodyHtml": "Un template a basso costo che si carica lentamente, non si posiziona da nessuna parte e non converte nessuno non è economico — è una perdita ricorrente. Una piattaforma di crescita costruita bene è l’opposto: si ripaga con nuovo business e continua a rendere per anni — ed è <a href=\"/why-cozelos-data/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">il motivo per cui costruiamo un asset invece di un sito web</a>. Qui sotto trovi com’è fatto quell’investimento."
-  },
-  "discovery": {
-    "badge": "Inizia da qui",
-    "title": "Discovery Session",
-    "bodyHtml": "Ogni grande progetto parte dalla strategia. In una sessione di lavoro mirata mappiamo i tuoi obiettivi, i tuoi clienti e la tua concorrenza — poi ti consegniamo un piano chiaro e un preventivo a prezzo fisso. È l’ora a più alto rendimento che dedicherai alla tua presenza digitale, e il costo viene <strong class=\"text-[var(--text)]\">accreditato per intero</strong> sul tuo progetto quando decidi di procedere.",
-    "priceLabel": "Strategia e roadmap",
-    "price": "{discoverySessionPrice}",
-    "priceNote": "Accreditato sul costo della realizzazione",
-    "cta": "Prenota una sessione"
-  },
-  "tiersSection": {
-    "eyebrow": "Costruisci l’asset",
-    "title": "Investimenti di progetto una tantum.",
-    "lead": "Scegli lo scope che corrisponde alla tua ambizione. Ogni livello è completamente su misura, costruito a mano, veloce, sicuro e di tua proprietà — nessun template, nessun vincolo."
-  },
-  "tiers": [
-    {
-      "highlight": false,
-      "name": "Essential Presence",
+  "included": {
+    "eyebrow": "Che cosa è incluso",
+    "title": "Che cosa copre ogni prezzo.",
+    "website": {
+      "title": "Sito web su misura",
+      "prefix": "Da",
       "price": "{websiteStartingPrice}",
-      "prefix": "A partire da",
       "suffix": "una tantum",
-      "summary": "Per le aziende che hanno bisogno di una presenza professionale, veloce e credibile — fatta bene la prima volta.",
-      "features": [
-        "Design completamente su misura — mai un template",
-        "Fino a ~5 pagine principali",
-        "Mobile-first, caricamento sotto il secondo",
-        "Fondamenta SEO on-page",
-        "Moduli di contatto e configurazione analytics",
-        "Indicizzazione Google e supporto al lancio"
+      "items": [
+        "Design e codice su misura, non un template",
+        "Responsive su telefoni, tablet e desktop",
+        "SEO di base per tutti i motori di ricerca",
+        "Indicizzazione e invio della sitemap",
+        "Pubblicato su Cloudflare, senza costi di hosting",
+        "Il sito web è tuo e puoi spostarlo"
       ],
-      "outcome": "Trasmetti solidità, carica all’istante e inizia a farti trovare."
+      "note": "Il prezzo finale dipende dalle pagine e dalle funzionalità che ti servono e viene confermato per iscritto prima dell’inizio dei lavori.",
+      "cta": "Richiedi una proposta"
     },
-    {
-      "highlight": true,
-      "name": "Professional Growth",
-      "price": "$4,500",
-      "prefix": "A partire da",
-      "suffix": "una tantum",
-      "summary": "Per le aziende in crescita che vogliono conquistare attivamente clienti — non limitarsi a esistere online.",
-      "features": [
-        "Tutto ciò che include Essential Presence",
-        "Architettura di pagine ampliata",
-        "SEO avanzata e locale con schema markup",
-        "Copywriting orientato alla conversione",
-        "Ottimizzazione delle prestazioni e Core Web Vitals",
-        "Strategia dei contenuti e messaggio"
+    "monthly": {
+      "title": "SEO continuativa e aggiornamenti del sito",
+      "price": "{platformPrice}",
+      "items": [
+        "SEO continuativa tramite Cozelos.com, la nostra piattaforma SEO separata",
+        "Raccomandazioni basate sui tuoi dati di Google Search Console",
+        "Aggiornamenti SEO del tuo sito web eseguiti da Cozelos Data",
+        "Modifiche tracciate, per vedere che cosa è successo",
+        "Nessun contratto a lungo termine; disdici quando vuoi"
       ],
-      "outcome": "Trasforma il traffico in lead qualificati e supera i concorrenti locali nei posizionamenti."
-    },
-    {
-      "highlight": false,
-      "name": "Market Leader",
-      "price": "$7,500",
-      "prefix": "A partire da",
-      "suffix": "una tantum",
-      "summary": "Per le aziende pronte a dominare il proprio mercato e a diventare la scelta ovvia.",
-      "features": [
-        "Tutto ciò che include Professional Growth",
-        "Ampia architettura pillar-and-spoke",
-        "Funzionalità su misura e strumenti interattivi",
-        "Integrazione video e animazioni cinematografiche",
-        "Analytics avanzati e automazione AI",
-        "Strategia di conversione continuativa"
-      ],
-      "outcome": "Conquista i primi posti nella ricerca e costruisci un marchio di cui i clienti si fidano a prima vista."
-    },
-    {
-      "highlight": false,
-      "name": "Enterprise",
-      "price": "Su misura",
-      "prefix": "$10,000–$30,000+",
-      "suffix": "quotato su misura",
-      "summary": "Per enti pubblici, realtà multi-sede e progetti complessi con requisiti importanti.",
-      "features": [
-        "Scope e architettura su misura",
-        "Integrazioni di sistema e dati",
-        "Conformità e accessibilità (WCAG, CMS)",
-        "Realizzazioni multi-sito o multi-sede",
-        "Team di progetto dedicato",
-        "Supporto prioritario e SLA"
-      ],
-      "outcome": "Una piattaforma digitale progettata sulle tue esatte esigenze operative."
+      "note": "Copre il lavoro SEO sul tuo sito web esistente. Nuove pagine, restyling e nuove funzionalità vengono quotati a parte. Posizionamenti e traffico non sono garantiti.",
+      "cta": "Chiedi della SEO continuativa"
     }
-  ],
-  "tierBadge": "Il più scelto",
-  "payoffLabel": "Il risultato: ",
-  "tierCta": "Inizia ora",
-  "tierCtaEnterprise": "Richiedi un preventivo",
-  "tiersNote": "Ogni preventivo è fissato per iscritto prima dell’inizio dei lavori. Nessuna nota in calce con \"a partire da\", nessuna fattura a sorpresa.",
-  "plansSection": {
-    "eyebrow": "Fai crescere l’asset",
-    "title": "Piani di crescita mensili.",
-    "lead": "Un sito lanciato e poi dimenticato perde valore in silenzio. Questi piani mantengono il tuo veloce, sicuro e in salita — così l’asset si apprezza invece di deteriorarsi."
   },
-  "plans": [
-    {
-      "highlight": false,
-      "name": "Maintenance",
-      "price": "{maintenancePrice}",
-      "summary": "Mantieni il tuo asset veloce, sicuro e online.",
-      "features": [
-        "Hosting, SSL e monitoraggio dell’uptime",
-        "Monitoraggio della sicurezza e backup quotidiani",
-        "Ottimizzazione delle prestazioni",
-        "Piccole modifiche ai contenuti",
-        "Supporto tecnico prioritario"
-      ]
-    },
-    {
-      "highlight": true,
-      "name": "SEO Growth",
-      "price": "$495",
-      "summary": "Tutto ciò che include Maintenance, più crescita attiva nella ricerca.",
-      "features": [
-        "Tutto ciò che include Maintenance",
-        "Monitoraggio delle keyword e SEO tecnica",
-        "Ottimizzazione del Google Business Profile",
-        "Report mensili sui posizionamenti",
-        "Suggerimenti sui contenuti"
-      ]
-    },
-    {
-      "highlight": false,
-      "name": "Authority",
-      "price": "$795",
-      "summary": "Contenuti e link che si accumulano e costruiscono autorevolezza di mercato.",
-      "features": [
-        "Tutto ciò che include SEO Growth",
-        "Nuovi articoli SEO ogni mese",
-        "Link interni e architettura dei contenuti",
-        "Creazione di landing page",
-        "Analisi della concorrenza"
-      ]
-    },
-    {
-      "highlight": false,
-      "name": "Full Marketing",
-      "price": "$1,500+",
-      "summary": "Un motore di crescita completo e gestito, con acquisizione a pagamento.",
-      "features": [
-        "Tutto ciò che include Authority",
-        "Gestione delle campagne Google e Meta",
-        "Produzione creativa e A/B testing",
-        "Ottimizzazione del tasso di conversione",
-        "Un partner di crescita dedicato"
-      ]
-    }
-  ],
   "perMonth": "mese",
-  "planCta": "Scegli {name}",
-  "math": {
-    "eyebrow": "I conti veri",
-    "title": "Perché un asset su misura costa di più — e rende di più.",
-    "p1": "Una realizzazione Cozelos Data su misura non è un tema generico farcito di plugin. È un sistema costruito a mano che si carica in meno di un secondo, ha una superficie di attacco molto più ridotta e richiede meno manutenzione fin dal primo giorno. Ogni pagina è ottimizzata per prestazioni e ricerca fin dall’inizio — perché l’obiettivo non è mai stato \"un sito web\". L’obiettivo è più clienti.",
-    "p2": "Ecco perché fissiamo il prezzo in base al risultato, non al numero di pagine. Non stai pagando dei pixel — stai investendo in un asset che genera visibilità, credibilità e fatturato molto dopo il giorno del lancio.",
-    "p3Html": "Per un quadro dettagliato di ciò che viene effettivamente costruito, guarda <a href=\"/services/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">che cosa include ciascuno dei sei servizi</a>. Le domande su tempi, proprietà o su cosa succede dopo il lancio trovano risposta nelle <a href=\"/faq/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">domande frequenti</a>.",
-    "buysTitle": "Che cosa ottieni con il tuo investimento",
-    "buys": [
-      "Un asset di tua piena proprietà — dominio, codice e contenuti",
-      "Velocità che trattiene i visitatori sulla pagina e sostiene la tua visibilità nella ricerca",
-      "Visibilità SEO e nella ricerca AI che si accumula nel tempo",
-      "Una realizzazione sicura, a bassa manutenzione, che invecchia bene",
-      "Prezzi fissi e trasparenti, senza fatture a sorpresa",
-      "Un partner coinvolto nei tuoi risultati, non solo nel tuo lancio"
-    ]
-  },
   "guarantees": {
     "eyebrow": "La nostra promessa",
     "title": "Garanzie, per iscritto.",
@@ -243,7 +93,7 @@
       {
         "icon": "doc",
         "title": "Preventivo fisso, per iscritto",
-        "body": "Il tuo prezzo è approvato per iscritto prima che inizi qualsiasi lavoro. Nessuna fattura a sorpresa, nessuna nota in calce con 'a partire da'."
+        "body": "Il tuo prezzo viene approvato per iscritto prima dell’inizio dei lavori. Nessuna fattura a sorpresa."
       },
       {
         "icon": "bolt",
@@ -262,15 +112,15 @@
       },
       {
         "icon": "check",
-        "title": "Piani mese per mese",
-        "body": "I piani continuativi si adattano a te — puoi aumentare o ridurre in qualsiasi momento. Nessun contratto a lungo termine che ti blocca."
+        "title": "Disdici quando vuoi",
+        "body": "L’abbonamento mensile non ha contratti a lungo termine."
       }
     ]
   },
   "cta": {
-    "title": "Definiamo insieme il tuo investimento.",
-    "body": "Inizia con una Discovery Session. Mapperemo l’opportunità, ti consiglieremo il livello giusto e ti daremo un preventivo a prezzo fisso — accreditato sul costo della realizzazione.",
-    "primaryLabel": "Prenota una Discovery Session",
+    "title": "Dicci che cosa ti serve.",
+    "body": "Descrivi la tua attività e il sito web che hai in mente. Ti risponderemo con un prezzo per iscritto prima di iniziare qualsiasi lavoro.",
+    "primaryLabel": "Richiedi una proposta",
     "secondaryLabel": "Guarda i lavori"
   }
 }

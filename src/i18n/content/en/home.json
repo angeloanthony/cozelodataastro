@@ -1,17 +1,17 @@
 {
   "meta": {
     "title": "Custom Website Development & SEO in Vernal, Utah | Cozelos Data",
-    "description": "Cozelos Data builds fast, custom-coded websites and helps businesses get found in search, AI answers and voice search. Cozelos.com SEO plan: {platformPrice}/month."
+    "description": "Cozelos Data builds fast, custom-coded websites from {websiteStartingPrice}, with basic SEO, indexing and sitemap submission included. Continued SEO: {platformPrice}/month."
   },
   "hero": {
     "badge": "Woman-Owned Small Business · Vernal, Utah",
     "h1Words": ["Build.", "Discover.", "Grow."],
     "kicker": "Your website should do more than exist.",
     "lead": "Custom websites engineered for performance. Digital visibility designed for discovery. Smart monetization opportunities built for business growth.",
-    "summaryHtml": "Cozelos Data is a Woman-Owned web development company in Vernal, Utah. We build custom-coded websites, quoted per project, and help businesses become easier to find in search engines, AI answers and voice search. Cozelos.com, our separate SEO and website optimization platform, is a {platformPrice}-a-month subscription.",
+    "summaryHtml": "Cozelos Data is a Woman-Owned web development company in Vernal, Utah. We build custom-coded websites from {websiteStartingPrice}, including basic SEO for all search engines, indexing and sitemap submission. Continued SEO and website updates are {platformPrice} a month through Cozelos.com, our separate SEO platform. Hosting on Cloudflare is free.",
     "primaryCta": "Build Your Website",
     "secondaryCta": "Explore Our Growth Services",
-    "trust": ["Custom-coded, not templated", "You choose who hosts it", "Cozelos.com SEO subscription: {platformPrice}/month"],
+    "trust": ["Custom-coded, not templated", "Websites from {websiteStartingPrice}", "Continued SEO: {platformPrice}/month"],
     "art": {
       "alt": "Illustration of a custom website on a desktop and a phone, connected to search, AI answers, voice search, analytics and customer inquiries.",
       "labels": {
@@ -73,15 +73,15 @@
   },
   "hosting": {
     "eyebrow": "Hosting & ownership",
-    "title": "Your Website. Your Choice of Hosting.",
-    "lead": "A custom website should never hold your business hostage. Host it with your own hosting provider, or ask us about a hosting arrangement through Cozelos Data.",
-    "separateTitle": "Three separate things, each priced on its own",
+    "title": "A Website From {websiteStartingPrice}. Hosting Is Free.",
+    "lead": "A custom website should never hold your business hostage, or come with a heavy monthly bill. We publish it on Cloudflare, where hosting costs nothing, and you can move it whenever you like.",
+    "separateTitle": "Three things, priced up front",
     "separate": [
-      { "title": "Website development", "body": "Quoted for your project" },
-      { "title": "Website hosting", "body": "Your own provider, or an arrangement with Cozelos Data" },
-      { "title": "Cozelos.com SEO subscription", "body": "{platformPrice} a month, separate and optional" }
+      { "title": "Website development", "body": "From {websiteStartingPrice}, with basic SEO, indexing and sitemap submission included" },
+      { "title": "Website hosting", "body": "Free on Cloudflare, or with your own provider" },
+      { "title": "Continued SEO and website updates", "body": "{platformPrice} a month through Cozelos.com, optional" }
     ],
-    "separateNote": "Website hosting is not part of the Cozelos.com subscription.",
+    "separateNote": "Larger websites and extra features are quoted for the project.",
     "options": [
       {
         "icon": "key",
@@ -91,9 +91,9 @@
       },
       {
         "icon": "server",
-        "title": "We host and manage it",
-        "body": "We host the website for you and look after the technical side of keeping it online, so you have one team to call.",
-        "points": ["Hosting is quoted separately from development", "One point of contact", "Move to your own hosting later if you choose"]
+        "title": "We publish it on Cloudflare",
+        "body": "We deploy the website on Cloudflare for you, so you have one team to call.",
+        "points": ["No hosting fee", "One point of contact", "Move to your own hosting later if you choose"]
       }
     ],
     "cta": "Request a Website Proposal",
@@ -111,12 +111,12 @@
     "platform": {
       "eyebrow": "The SEO machine",
       "title": "Your Website Should Never Stop Improving.",
-      "body": "Launching a website is only the beginning. Cozelos.com is our separate SEO and website optimization platform. Businesses subscribe to optimize and update their websites month after month, working toward better visibility in search engines, AI discovery tools and voice search.",
-      "note": "Cozelos.com is a separate product from Cozelos Data. The subscription does not include website hosting or development. You can use it with a website built or hosted by someone else, provided the website meets the platform's integration requirements. Ask us what the platform currently supports.",
-      "priceLabel": "Cozelos.com subscription",
+      "body": "Launching a website is only the beginning. Cozelos.com is our separate SEO platform. It reads your Google Search Console data, read-only, turns it into a prioritized list of SEO opportunities with the evidence behind each one, and measures what happens after you act.",
+      "note": "Cozelos.com is a separate product from Cozelos Data. The platform reads your Search Console data and shows what to improve first; for {platformPrice} a month, Cozelos Data makes the SEO updates to your website. New pages, redesigns and new features are quoted separately.",
+      "priceLabel": "Continued SEO and updates",
       "price": "{platformPrice}",
       "perMonth": "month",
-      "priceNote": "SEO subscription only. Hosting and development are separate."
+      "priceNote": "Optional. Cancel anytime. Hosting is free and separate."
     },
     "cta": "Explore Cozelos Optimization",
     "disclaimer": "No one can promise rankings, AI recommendations or voice-assistant answers. What we improve is how clearly these systems can find and understand your business."

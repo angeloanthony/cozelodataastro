@@ -203,7 +203,7 @@ const serviceSchema = services.map((s) => ({
             </div>
           </div>
 
-          <a href={contactHref} class="mt-6 inline-flex items-center gap-2 rounded-full bg-[var(--color-brand)] px-6 py-3 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5">
+          <a href={s.slug === "ongoing-support" ? localizeHref("/cozelos-seo-subscription/", lang) : contactHref} class="mt-6 inline-flex items-center gap-2 rounded-full bg-[var(--color-brand)] px-6 py-3 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5">
             {body.cta}<Icon name="arrow" size={16} />
           </a>
         </div>

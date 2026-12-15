@@ -1,235 +1,85 @@
 {
   "meta": {
-    "title": "Precios — Sitios web, hospedaje y SEO con Cozelos.com",
-    "description": "Proyectos de sitios web personalizados desde {websiteStartingPrice}, planes mensuales desde {maintenancePrice} y la suscripción SEO independiente de Cozelos.com por {platformPrice}/mes."
+    "title": "Precios — Sitios web desde {websiteStartingPrice}, SEO por {platformPrice} al mes",
+    "description": "Sitios web desde {websiteStartingPrice}, con SEO básico, indexación y sitemap incluidos. SEO continuo y actualizaciones por {platformPrice} al mes. Hospedaje gratuito en Cloudflare."
   },
-  "breadcrumb": "Inversión",
+  "breadcrumb": "Precios",
   "hero": {
-    "eyebrow": "Inversión",
-    "title": "Precios claros para su sitio web, su hospedaje y su SEO.",
-    "lead": "El desarrollo del sitio web se cotiza para su proyecto. El hospedaje lo elige usted: su propio proveedor, o a través de Cozelos Data. Cozelos.com, nuestra plataforma de SEO independiente, es una suscripción de {platformPrice} al mes. Así se cotiza cada uno.",
-    "summary": "Cozelos Data, una agencia digital en Vernal, Utah, fija precios como una inversión, no como un producto genérico. Los proyectos de sitios web personalizados comienzan en {websiteStartingPrice} (Essential Presence), $4,500 (Professional Growth), y $7,500 (Market Leader), con proyectos Enterprise cotizados desde $10,000. Los planes mensuales de crecimiento continuo van desde {maintenancePrice} (Maintenance) hasta $1,500+ (Full Marketing). Cada proyecto comienza con una Discovery Session de {discoverySessionPrice}, acreditada hacia su proyecto. Cozelos.com, nuestra plataforma independiente de SEO y optimización de sitios web, es una suscripción de {platformPrice} al mes; no incluye el hospedaje ni el desarrollo."
+    "eyebrow": "Precios",
+    "title": "Dos precios. Un sitio web desde {websiteStartingPrice}, y SEO por {platformPrice} al mes.",
+    "lead": "Un sitio web personalizado comienza en {websiteStartingPrice} e incluye SEO básico para todos los buscadores, indexación y envío del sitemap. Después del lanzamiento, el SEO continuo y las actualizaciones del sitio web cuestan {platformPrice} al mes. El hospedaje en Cloudflare es gratuito.",
+    "summary": "Cozelos Data, una empresa de desarrollo web en Vernal, Utah, crea sitios web personalizados desde {websiteStartingPrice}. Ese precio incluye SEO básico para todos los buscadores, indexación y envío del sitemap. El SEO continuo y las actualizaciones del sitio web cuestan {platformPrice} al mes a través de Cozelos.com, nuestra plataforma de SEO independiente, con las actualizaciones hechas por Cozelos Data. Los sitios se hospedan en Cloudflare sin tarifa de hospedaje. Los sitios más grandes y las funciones adicionales se cotizan por proyecto."
   },
   "overview": {
     "eyebrow": "Cómo funcionan los precios",
-    "title": "Seis servicios, cada uno con su propio precio.",
-    "lead": "Usted paga solo por lo que su negocio usa. El desarrollo del sitio web se cotiza para su proyecto, el hospedaje es con su proveedor o con nosotros y Cozelos.com, nuestra plataforma de SEO, es una suscripción propia de {platformPrice} al mes.",
+    "title": "Precios sencillos, indicados desde el principio.",
+    "lead": "Usted paga una vez por el sitio web y, si lo desea, una pequeña cuota mensual para seguir mejorándolo. El hospedaje no cuesta nada.",
     "items": [
       {
         "icon": "code",
         "href": "/website-development/",
-        "title": "Desarrollo de sitios web personalizados",
-        "price": "Cotizado para su proyecto",
-        "body": "El precio depende de las páginas, el diseño y la funcionalidad que usted necesite. Los niveles de proyecto que aparecen más abajo en esta página muestran nuestros puntos de partida publicados."
+        "title": "Sitio web personalizado",
+        "price": "Desde {websiteStartingPrice}",
+        "body": "Diseñado y programado para su negocio, con SEO básico para todos los buscadores, indexación y envío del sitemap incluidos."
+      },
+      {
+        "icon": "sparkle",
+        "href": "/cozelos-seo-subscription/",
+        "title": "SEO continuo y actualizaciones del sitio",
+        "price": "{platformPrice} al mes",
+        "body": "SEO continuo a través de Cozelos.com, con las actualizaciones de SEO de su sitio web hechas por Cozelos Data. Opcional, y puede cancelar en cualquier momento."
       },
       {
         "icon": "server",
         "href": "/website-development/#ownership",
         "title": "Hospedaje del sitio web",
-        "price": "Su proveedor o el nuestro",
-        "body": "Hospede el sitio web con su propio proveedor, o deje que Cozelos Data lo hospede con uno de los planes mensuales que aparecen más abajo en esta página. El hospedaje no está incluido en la suscripción a Cozelos.com."
-      },
-      {
-        "icon": "shield",
-        "href": "/services/#ongoing-support",
-        "title": "Mantenimiento y soporte de sitios web",
-        "price": "Planes mensuales desde {maintenancePrice}",
-        "body": "Actualizaciones, cambios y ayuda continua, con hospedaje incluido cuando nosotros hospedamos el sitio web. Vea los planes mensuales más abajo en esta página."
-      },
-      {
-        "icon": "search",
-        "href": "/cozelos-seo-subscription/",
-        "title": "Suscripción SEO de Cozelos.com",
-        "price": "{platformPrice} al mes",
-        "body": "Nuestra plataforma independiente de SEO y optimización de sitios web. Suscríbase para optimizar y actualizar su sitio web cada mes. Puede usarse con un sitio web hospedado en otro lugar, siempre que cumpla los requisitos de integración de la plataforma."
-      },
-      {
-        "icon": "tag",
-        "href": "/website-monetization/",
-        "title": "Integración de marketing de afiliados",
-        "price": "Cotizado según sus requisitos",
-        "body": "Páginas de recomendación, diseños comparativos, estructuras de enlaces y avisos, definidos según lo que su sitio web necesita."
+        "price": "Gratuito en Cloudflare",
+        "body": "Publicamos su sitio web en Cloudflare, donde hospedarlo no cuesta nada. También puede hospedarlo con su propio proveedor."
       },
       {
         "icon": "bolt",
         "href": "/website-development/#features",
-        "title": "Funcionalidad avanzada a medida",
-        "price": "Cotizado por separado",
-        "body": "Reservas, portales, calculadoras, integraciones y otras funciones se cotizan según el alcance del proyecto."
+        "title": "Sitios más grandes y funciones adicionales",
+        "price": "Cotizado para su proyecto",
+        "body": "Más páginas, reservas, portales, calculadoras, integraciones, páginas de afiliados y otras adiciones se cotizan según el alcance, por escrito, antes de comenzar el trabajo."
       }
     ],
-    "note": "El precio mensual de {platformPrice} corresponde solo a la suscripción SEO de Cozelos.com. No incluye el hospedaje, el desarrollo del sitio web, ni revisiones, contenido, integraciones o soporte ilimitados."
+    "note": "El precio mensual de {platformPrice} cubre el SEO continuo y las actualizaciones de SEO de su sitio web actual. Las páginas nuevas, los rediseños y las funciones nuevas se cotizan por separado."
   },
-  "philosophy": {
-    "headline": "El sitio web más caro es el barato que le cuesta clientes.",
-    "bodyHtml": "Una plantilla de ganga que carga lentamente, no posiciona en ningún lado y no convierte a nadie no es barata — es una pérdida recurrente. Una plataforma de crecimiento bien construida es lo opuesto: se paga sola con nuevos negocios, y luego sigue generando ganancias durante años — que es <a href=\"/why-cozelos-data/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">por qué construimos un activo en lugar de un sitio web</a>. A continuación, en qué consiste esa inversión."
-  },
-  "discovery": {
-    "badge": "Empiece aquí",
-    "title": "Discovery Session",
-    "bodyHtml": "Todo gran proyecto comienza con estrategia. En una sesión de trabajo enfocada, mapeamos sus objetivos, sus clientes y su competencia — luego le entregamos un plan claro y una cotización fija. Es la hora de mayor impacto que invertirá en su presencia digital, y la tarifa se <strong class=\"text-[var(--text)]\">acredita en su totalidad</strong> hacia su proyecto cuando decide avanzar.",
-    "priceLabel": "Estrategia y hoja de ruta",
-    "price": "{discoverySessionPrice}",
-    "priceNote": "Acreditado hacia su proyecto",
-    "cta": "Reserve una Sesión"
-  },
-  "tiersSection": {
-    "eyebrow": "Construya el Activo",
-    "title": "Inversiones de proyecto de una sola vez.",
-    "lead": "Elija el alcance que coincide con su ambición. Cada nivel es completamente personalizado, hecho a mano, rápido, seguro y suyo para poseer — sin plantillas, sin ataduras."
-  },
-  "tiers": [
-    {
-      "highlight": false,
-      "name": "Essential Presence",
+  "included": {
+    "eyebrow": "Qué incluye",
+    "title": "Qué cubre cada precio.",
+    "website": {
+      "title": "Sitio web personalizado",
+      "prefix": "Desde",
       "price": "{websiteStartingPrice}",
-      "prefix": "Desde",
       "suffix": "pago único",
-      "summary": "Para negocios que necesitan una presencia profesional, rápida y creíble — hecha bien desde la primera vez.",
-      "features": [
-        "Diseño completamente personalizado — nunca una plantilla",
-        "Hasta ~5 páginas principales",
-        "Diseño móvil primero, cargas de menos de un segundo",
-        "Fundamento de SEO en la página",
-        "Formularios de contacto y configuración de analítica",
-        "Indexación en Google y soporte de lanzamiento"
+      "items": [
+        "Diseño y código a medida, no una plantilla",
+        "Adaptable a teléfonos, tabletas y computadoras",
+        "SEO básico para todos los buscadores",
+        "Indexación y envío del sitemap",
+        "Publicado en Cloudflare, sin tarifa de hospedaje",
+        "El sitio web es suyo y puede trasladarlo"
       ],
-      "outcome": "Luzca establecido, cargue al instante y comience a ser encontrado."
+      "note": "El precio final depende de las páginas y las funciones que usted necesite y se confirma por escrito antes de comenzar el trabajo.",
+      "cta": "Solicite una propuesta"
     },
-    {
-      "highlight": true,
-      "name": "Professional Growth",
-      "price": "$4,500",
-      "prefix": "Desde",
-      "suffix": "pago único",
-      "summary": "Para negocios en crecimiento que quieren ganar clientes activamente — no solo existir en línea.",
-      "features": [
-        "Todo lo de Essential Presence",
-        "Arquitectura de páginas ampliada",
-        "SEO avanzado y local con marcado de esquema",
-        "Redacción enfocada en la conversión",
-        "Ajuste de rendimiento y Core Web Vitals",
-        "Estrategia de contenido y mensajes"
+    "monthly": {
+      "title": "SEO continuo y actualizaciones del sitio",
+      "price": "{platformPrice}",
+      "items": [
+        "SEO continuo a través de Cozelos.com, nuestra plataforma de SEO independiente",
+        "Recomendaciones basadas en sus propios datos de Google Search Console",
+        "Actualizaciones de SEO de su sitio web hechas por Cozelos Data",
+        "Cambios registrados, para ver qué ocurrió",
+        "Sin contrato a largo plazo; cancele cuando quiera"
       ],
-      "outcome": "Convierta el tráfico en leads calificados y supere a su competencia local."
-    },
-    {
-      "highlight": false,
-      "name": "Market Leader",
-      "price": "$7,500",
-      "prefix": "Desde",
-      "suffix": "pago único",
-      "summary": "Para negocios listos para dominar su mercado y convertirse en la elección obvia.",
-      "features": [
-        "Todo lo de Professional Growth",
-        "Arquitectura amplia de pilares y ramificaciones",
-        "Funcionalidad personalizada y herramientas interactivas",
-        "Integración de video y movimiento cinematográfico",
-        "Analítica avanzada y automatización con IA",
-        "Estrategia de conversión continua"
-      ],
-      "outcome": "Domine la parte alta de las búsquedas y construya una marca en la que los clientes confían a primera vista."
-    },
-    {
-      "highlight": false,
-      "name": "Enterprise",
-      "price": "Personalizado",
-      "prefix": "$10,000–$30,000+",
-      "suffix": "cotizado a la medida",
-      "summary": "Para gobierno, múltiples ubicaciones y proyectos complejos con requisitos serios.",
-      "features": [
-        "Alcance y arquitectura a la medida",
-        "Integraciones de sistemas y datos",
-        "Cumplimiento y accesibilidad (WCAG, CMS)",
-        "Proyectos multisitio o multiubicación",
-        "Equipo de proyecto dedicado",
-        "Soporte prioritario y SLAs"
-      ],
-      "outcome": "Una plataforma digital diseñada para sus necesidades operativas exactas."
+      "note": "Cubre el trabajo de SEO en su sitio web actual. Las páginas nuevas, los rediseños y las funciones nuevas se cotizan por separado. No se garantizan posiciones ni tráfico.",
+      "cta": "Pregunte por el SEO continuo"
     }
-  ],
-  "tierBadge": "Más Popular",
-  "payoffLabel": "El resultado: ",
-  "tierCta": "Comenzar",
-  "tierCtaEnterprise": "Solicitar una Cotización",
-  "tiersNote": "Cada cotización se fija por escrito antes de comenzar el trabajo. Sin notas de \"desde\", sin facturas sorpresa.",
-  "plansSection": {
-    "eyebrow": "Haga Crecer el Activo",
-    "title": "Planes mensuales de crecimiento.",
-    "lead": "Un sitio web lanzado y olvidado pierde valor silenciosamente. Estos planes mantienen el suyo rápido, seguro y en ascenso — para que el activo se aprecie en lugar de deteriorarse."
   },
-  "plans": [
-    {
-      "highlight": false,
-      "name": "Maintenance",
-      "price": "{maintenancePrice}",
-      "summary": "Mantenga su activo rápido, seguro y en línea.",
-      "features": [
-        "Hospedaje, SSL y monitoreo de tiempo de actividad",
-        "Monitoreo de seguridad y copias de seguridad diarias",
-        "Optimización de rendimiento",
-        "Ediciones menores de contenido",
-        "Soporte técnico prioritario"
-      ]
-    },
-    {
-      "highlight": true,
-      "name": "SEO Growth",
-      "price": "$495",
-      "summary": "Todo lo de Maintenance, más crecimiento activo en búsquedas.",
-      "features": [
-        "Todo lo de Maintenance",
-        "Seguimiento de palabras clave y SEO técnico",
-        "Optimización de Google Business Profile",
-        "Reportes mensuales de posicionamiento",
-        "Recomendaciones de contenido"
-      ]
-    },
-    {
-      "highlight": false,
-      "name": "Authority",
-      "price": "$795",
-      "summary": "Contenido y enlaces que se multiplican y construyen autoridad de mercado.",
-      "features": [
-        "Todo lo de SEO Growth",
-        "Nuevos artículos de SEO cada mes",
-        "Enlazado interno y arquitectura de contenido",
-        "Creación de páginas de aterrizaje",
-        "Análisis de la competencia"
-      ]
-    },
-    {
-      "highlight": false,
-      "name": "Full Marketing",
-      "price": "$1,500+",
-      "summary": "Un motor de crecimiento completo y gestionado con adquisición pagada.",
-      "features": [
-        "Todo lo de Authority",
-        "Gestión de anuncios en Google y Meta",
-        "Producción creativa y pruebas A/B",
-        "Optimización de tasa de conversión",
-        "Un socio de crecimiento dedicado"
-      ]
-    }
-  ],
   "perMonth": "mes",
-  "planCta": "Elegir {name}",
-  "math": {
-    "eyebrow": "Las Matemáticas Reales",
-    "title": "Por qué un activo personalizado cuesta más — y retorna más.",
-    "p1": "Un proyecto personalizado de Cozelos Data no es un tema genérico cargado de plugins. Es un sistema diseñado a mano que carga en menos de un segundo, tiene una superficie de ataque mucho más pequeña y necesita menos mantenimiento desde el primer día. Cada página está optimizada para el rendimiento y la búsqueda desde el inicio — porque el objetivo nunca fue \"un sitio web\". El objetivo son más clientes.",
-    "p2": "Por eso fijamos precios según el resultado, no según el número de páginas. Usted no está pagando por píxeles — está invirtiendo en un activo que genera visibilidad, credibilidad e ingresos mucho después del día del lanzamiento.",
-    "p3Html": "Para un vistazo detallado de lo que realmente se construye, vea <a href=\"/services/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">lo que incluye cada uno de los seis servicios</a>. Las preguntas sobre plazos, propiedad, o qué pasa después del lanzamiento se responden en las <a href=\"/faq/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">preguntas frecuentes</a>.",
-    "buysTitle": "Lo que su inversión compra",
-    "buys": [
-      "Un activo del que es dueño por completo — dominio, código y contenido",
-      "Velocidad que mantiene a los visitantes en la página y apoya su visibilidad en buscadores",
-      "Visibilidad en SEO y búsqueda por IA que se multiplica con el tiempo",
-      "Un proyecto seguro y de bajo mantenimiento que envejece bien",
-      "Precios fijos y transparentes sin facturas sorpresa",
-      "Un socio invertido en sus resultados, no solo en su lanzamiento"
-    ]
-  },
   "guarantees": {
     "eyebrow": "Nuestra Promesa",
     "title": "Garantías, por escrito.",
@@ -243,7 +93,7 @@
       {
         "icon": "doc",
         "title": "Cotización fija, por escrito",
-        "body": "Su precio se aprueba por escrito antes de comenzar cualquier trabajo. Sin facturas sorpresa, sin notas de \"desde\"."
+        "body": "Su precio se aprueba por escrito antes de comenzar cualquier trabajo. Sin facturas sorpresa."
       },
       {
         "icon": "bolt",
@@ -262,15 +112,15 @@
       },
       {
         "icon": "check",
-        "title": "Planes mes a mes",
-        "body": "Los planes continuos se ajustan a usted — suba o baje en cualquier momento. Sin contratos a largo plazo que lo aten."
+        "title": "Cancele cuando quiera",
+        "body": "La suscripción mensual no tiene contratos a largo plazo."
       }
     ]
   },
   "cta": {
-    "title": "Definamos el alcance de su inversión.",
-    "body": "Comience con una Discovery Session. Mapearemos la oportunidad, recomendaremos el nivel adecuado, y le daremos una cotización fija — acreditada hacia su proyecto.",
-    "primaryLabel": "Reserve una Discovery Session",
+    "title": "Díganos qué necesita.",
+    "body": "Describa su negocio y el sitio web que tiene en mente. Le responderemos con un precio por escrito antes de comenzar cualquier trabajo.",
+    "primaryLabel": "Solicite una propuesta",
     "secondaryLabel": "Vea Nuestro Trabajo"
   }
 }

@@ -35,9 +35,9 @@
     "title": "Bueno saberlo."
   },
   "faqs": [
-    { "q": "¿Qué métodos de pago aceptan?", "a": "Las principales tarjetas de crédito y débito, transferencia bancaria ACH, y cheques comerciales. Los planes de mantenimiento recurrentes pueden configurarse para pago automático." },
+    { "q": "¿Qué métodos de pago aceptan?", "a": "Las principales tarjetas de crédito y débito, transferencia bancaria ACH, y cheques comerciales. Las suscripciones mensuales pueden configurarse para pago automático." },
     { "q": "¿El pago en línea es seguro?", "a": "Sí. Los pagos se procesan a través de un procesador de pagos cifrado y compatible con PCI. Nunca vemos ni almacenamos los detalles completos de su tarjeta." },
-    { "q": "¿Cuándo se vence el pago?", "a": "La mayoría de los proyectos se facturan 50% al inicio y 50% en el lanzamiento. Los planes de mantenimiento se facturan mensualmente. Los términos siempre se confirman por escrito primero." },
+    { "q": "¿Cuándo se vence el pago?", "a": "La mayoría de los proyectos se facturan 50% al inicio y 50% en el lanzamiento. Las suscripciones mensuales se facturan mensualmente. Los términos siempre se confirman por escrito primero." },
     { "q": "¿Puedo obtener un recibo o un W-9?", "a": "Por supuesto. Los recibos son automáticos, y con gusto le proporcionamos un W-9 o cualquier documentación que su contabilidad necesite." }
   ],
   "cta": {

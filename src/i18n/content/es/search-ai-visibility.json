@@ -12,7 +12,7 @@
     "eyebrow": "Visibilidad en búsquedas e IA",
     "title": "Ayude a los buscadores, a los asistentes de IA y a la búsqueda por voz a entender su negocio.",
     "lead": "La gente encuentra negocios de más maneras que antes. Busca, le pregunta a un asistente de IA y le habla a un teléfono o a una bocina. Preparamos su sitio web para las tres.",
-    "summary": "Cozelos Data ofrece optimización para motores de búsqueda, visibilidad en búsquedas con IA y optimización para búsqueda por voz. Mejoramos la claridad con la que los sistemas de búsqueda y de IA pueden encontrar, leer e interpretar el sitio web de un negocio. No garantizamos posiciones, citas ni recomendaciones. La optimización continua está disponible a través de Cozelos.com, nuestra plataforma de SEO independiente, por {platformPrice} al mes.",
+    "summary": "Cozelos Data ofrece optimización para motores de búsqueda, visibilidad en búsquedas con IA y optimización para búsqueda por voz. Mejoramos la claridad con la que los sistemas de búsqueda y de IA pueden encontrar, leer e interpretar el sitio web de un negocio. No garantizamos posiciones, citas ni recomendaciones. Cozelos.com, nuestra plataforma de SEO independiente, convierte los datos de Google Search Console en recomendaciones priorizadas por {platformPrice} al mes.",
     "artAlt": "Panel ilustrativo de visibilidad en búsquedas con secciones de impresiones de búsqueda, tráfico orgánico, visibilidad de palabras clave, salud técnica y contenido. No contiene datos reales.",
     "artLabels": {
       "impressions": "Impresiones de búsqueda",
@@ -72,12 +72,12 @@
   "callout": {
     "eyebrow": "La máquina de SEO",
     "title": "Su sitio web nunca debería dejar de mejorar.",
-    "body": "Lanzar un sitio web es solo el comienzo. Cozelos.com es nuestra plataforma independiente de SEO y optimización de sitios web. Los negocios se suscriben para optimizar y actualizar su sitio web mes a mes, buscando una mejor visibilidad en buscadores, herramientas de descubrimiento con IA y búsquedas por voz. Lo que puede hacer por un sitio web concreto depende de las capacidades reales de la plataforma.",
-    "note": "Cozelos Data crea sitios web. Cozelos.com es un producto por suscripción independiente, con sus propios términos. No incluye el hospedaje ni el desarrollo del sitio web, y no hace falta un sitio web creado por Cozelos Data para usarlo: un sitio web creado u hospedado en otro lugar también puede suscribirse, siempre que cumpla los requisitos de integración de la plataforma. Pregúntenos qué admite actualmente la plataforma.",
-    "priceLabel": "Suscripción a Cozelos.com",
+    "body": "Lanzar un sitio web es solo el comienzo. Cozelos.com es nuestra plataforma de SEO independiente. Lee sus datos de Google Search Console en modo de solo lectura, los convierte en una lista priorizada de oportunidades de SEO, con la evidencia detrás de cada una, y mide lo que ocurre después de que usted actúa.",
+    "note": "Cozelos Data crea sitios web. Cozelos.com es un producto independiente, con sus propios términos. La plataforma es de solo lectura: analiza sus datos de Search Console e indica qué mejorar. Por {platformPrice} al mes, Cozelos Data hace las actualizaciones de SEO de su sitio web. Las páginas nuevas, los rediseños y las funciones nuevas se cotizan por separado.",
+    "priceLabel": "SEO continuo y actualizaciones",
     "price": "{platformPrice}",
     "perMonth": "mes",
-    "priceNote": "Solo suscripción SEO. El hospedaje y el desarrollo van aparte.",
+    "priceNote": "Opcional. Cancele cuando quiera. El hospedaje es gratuito y aparte.",
     "cta": "Vea la suscripción a Cozelos.com",
     "ctaLive": "Visite Cozelos.com"
   },
@@ -88,8 +88,8 @@
       { "q": "¿Pueden garantizar una posición en la primera página de Google?", "a": "No, y ningún proveedor honesto puede hacerlo. Las posiciones las decide el motor de búsqueda. Nosotros hacemos el trabajo que las respalda: salud técnica, estructura clara, metadatos precisos y contenido útil." },
       { "q": "¿Qué es la visibilidad en búsquedas con IA?", "a": "Es la facilidad con la que herramientas impulsadas por IA, como ChatGPT, Gemini, Copilot, Grok y Perplexity, pueden encontrar y entender correctamente su negocio. Depende de que la información de su sitio web sea clara, estructurada, coherente y rastreable." },
       { "q": "¿En qué se diferencia la búsqueda por voz de la búsqueda normal?", "a": "Las búsquedas por voz suelen decirse como preguntas completas, a menudo desde un teléfono y a menudo sobre algo cercano. A los sistemas de voz les resulta más fácil usar los sitios web que responden esas preguntas directamente y mantienen precisos los datos de su negocio." },
-      { "q": "¿Cuál es la diferencia entre Cozelos Data y Cozelos.com?", "a": "Cozelos Data diseña y desarrolla sitios web, con un precio por proyecto. Cozelos.com es nuestra plataforma independiente de SEO y optimización de sitios web, ofrecida como suscripción de {platformPrice} al mes. Ninguno incluye al otro, y el hospedaje no forma parte de la suscripción." },
-      { "q": "¿Puedo usar Cozelos.com si mi sitio web está hospedado o fue creado en otro lugar?", "a": "Sí, siempre que su sitio web sea compatible con los requisitos de integración de la plataforma. No es necesario hospedarlo con nosotros ni tener un sitio web creado por Cozelos Data. Contáctenos para confirmar la compatibilidad de su sitio web." }
+      { "q": "¿Cuál es la diferencia entre Cozelos Data y Cozelos.com?", "a": "Cozelos Data diseña y desarrolla sitios web, desde {websiteStartingPrice}. Cozelos.com es nuestra plataforma de SEO independiente, que analiza sus datos de Google Search Console e indica qué mejorar primero. Por {platformPrice} al mes usted obtiene SEO continuo a través de ella, con las actualizaciones hechas por Cozelos Data." },
+      { "q": "¿Puedo usar Cozelos.com si mi sitio web está hospedado o fue creado en otro lugar?", "a": "Sí. Cozelos.com funciona con cualquier sitio web configurado en Google Search Console. Para un sitio web que no creamos nosotros, necesitamos acceso para hacer las actualizaciones de SEO." }
     ]
   },
   "related": {

@@ -143,19 +143,22 @@ export const site = {
  * number without either copy retyping it.
  */
 export const commercialFacts = {
-  /** Lowest one-time price for a custom website build (Essential Presence tier). */
-  websiteStartingPrice: "$2,500",
-  /** Fee for the initial Discovery Session; credited toward the build. */
+  /**
+   * Starting price for a custom website (owner decision, 2026-12-14). Includes
+   * basic SEO for all search engines, indexing and sitemap submission. Larger
+   * websites and extra features are quoted per project. Hosting on Cloudflare is free.
+   */
+  websiteStartingPrice: "$1,000",
+  /** Retired 2026-12-14 with the Discovery Session; no page renders it. */
   discoverySessionPrice: "$500",
-  /** Monthly Maintenance plan rate. */
+  /** Retired 2026-12-14 with the monthly plans; no page renders it. */
   maintenancePrice: "$295",
   /**
-   * Monthly subscription price of Cozelos.com, the separate SEO / website
-   * optimization platform (owner correction, 2026-12-08). This is NOT a
-   * hosting price: website hosting and website development are separate
-   * offerings and have no published figure. Copy around this token must never
-   * imply that the subscription includes hosting, development, or any platform
-   * feature that has not been verified.
+   * Monthly price for continued SEO and website updates (owner, 2026-12-14):
+   * Cozelos.com, the separate read-only SEO platform, finds what to improve, and
+   * Cozelos Data makes the SEO updates. NOT a hosting price (hosting on
+   * Cloudflare is free). New pages, redesigns and new features are quoted
+   * separately; copy must never imply otherwise.
    */
   platformPrice: "$25",
   /**
@@ -265,8 +268,8 @@ export const services: Service[] = [
   {
     slug: "ongoing-support",
     index: "06",
-    title: "Ongoing Support & Maintenance",
-    short: "We keep your site fast, secure, and improving every quarter.",
+    title: "Continued SEO & Website Updates",
+    short: "Your website keeps improving after launch, for $25 a month.",
     icon: "shield",
     image: "services/ongoing-support.webp",
   },

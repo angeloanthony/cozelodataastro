@@ -8,18 +8,33 @@
     "eyebrow": "What We Do",
     "title": "Six disciplines. One system built to grow your business.",
     "lead": "One team, no gaps between design, content, and marketing. Each service below answers the four questions that matter: the problem, the solution, the benefit, and the long-term value.",
-    "summary": "Cozelos Data delivers six connected services from one Vernal, Utah team — website design, SEO, video production, online marketing, business automation, and ongoing support — so design, content, and marketing compound instead of competing. Custom website projects start at {websiteStartingPrice}, with monthly growth plans from {maintenancePrice}.",
+    "summary": "Cozelos Data delivers six connected services from one Vernal, Utah team — website design, SEO, video production, online marketing, business automation, and ongoing support — so design, content, and marketing compound instead of competing. Custom websites start at {websiteStartingPrice}, with continued SEO and website updates for {platformPrice} a month.",
     "videoTitle": "How Cozelos Data works — a quick overview",
     "videoCaption": "Watch a 90-second overview of how we work and what you can expect."
   },
-  "orientationHtml": "Every service below is built on the same four layers — design, performance, search, and strategy — described in <a href=\"/our-approach/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">our approach to building digital assets</a>. You can see what each one costs on the <a href=\"/pricing/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">investment and monthly growth plans</a> page, or see them working together in <a href=\"/portfolio/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">real Utah client builds</a>. Every one is delivered by the same small team, led by <a href=\"/ellen-cozelos/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">founder Ellen Cozelos</a>.",
+  "orientationHtml": "Every service below is built on the same four layers — design, performance, search, and strategy — described in <a href=\"/our-approach/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">our approach to building digital assets</a>. You can see what each one costs on the <a href=\"/pricing/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">pricing</a> page, or see them working together in <a href=\"/portfolio/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">real Utah client builds</a>. Every one is delivered by the same small team, led by <a href=\"/ellen-cozelos/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">founder Ellen Cozelos</a>.",
   "growth": {
     "eyebrow": "Build. Discover. Grow.",
     "title": "Three ways we help your website work harder.",
     "items": [
-      { "icon": "code", "href": "/website-development/", "title": "Custom website development", "body": "Custom-coded websites built around your business, hosted with your own provider or through us." },
-      { "icon": "sparkle", "href": "/search-ai-visibility/", "title": "Search & AI visibility", "body": "SEO, AI search visibility and voice search optimization, plus Cozelos.com, our separate SEO platform, as a {platformPrice} monthly subscription." },
-      { "icon": "tag", "href": "/website-monetization/", "title": "Website monetization", "body": "Affiliate marketing integration for businesses that want another potential revenue stream." }
+      {
+        "icon": "code",
+        "href": "/website-development/",
+        "title": "Custom website development",
+        "body": "Custom-coded websites built around your business, hosted with your own provider or through us."
+      },
+      {
+        "icon": "sparkle",
+        "href": "/search-ai-visibility/",
+        "title": "Search & AI visibility",
+        "body": "SEO, AI search visibility and voice search optimization, plus Cozelos.com, our separate SEO platform, as a {platformPrice} monthly subscription."
+      },
+      {
+        "icon": "tag",
+        "href": "/website-monetization/",
+        "title": "Website monetization",
+        "body": "Affiliate marketing integration for businesses that want another potential revenue stream."
+      }
     ]
   },
   "sectionLabels": {
@@ -42,7 +57,7 @@
         "Mobile-first, responsive on every screen",
         "Sub-second load times",
         "Conversion-optimized copy and layout",
-        "Hosting, domain, and launch support included",
+        "Free hosting on Cloudflare and launch support",
         "Accessible to WCAG 2.1 AA standards"
       ],
       "process": [
@@ -173,32 +188,32 @@
       "cta": "Explore Automation"
     },
     "ongoing-support": {
-      "problem": "Most websites are built once and maintained by no one — slowly breaking, slowing down, and quietly falling out of Google's rankings until they need an expensive rebuild.",
-      "why": "Our website maintenance plan keeps your site fast, secure, and improving — security monitoring, daily backups, performance tuning, content updates, and uptime monitoring handled for you, every month.",
-      "results": "Reliable uptime, compounding SEO, and the peace of mind that your digital asset keeps getting better — without surprise invoices or technical headaches.",
-      "value": "A maintained website holds its value instead of decaying. Quarter over quarter it stays fast, secure and current, and outlasts the competitors who let theirs rot — protecting the investment you made.",
+      "problem": "Most websites are built once and then left alone. Prices, services and details go out of date, and small search problems are never fixed.",
+      "why": "For {platformPrice} a month, Cozelos.com reads your Google Search Console data and shows what to improve first, and Cozelos Data makes the SEO updates to your website. Every change is recorded, so you can see what happened afterwards.",
+      "results": "A website that stays accurate and keeps being improved, with each change based on your own search data rather than guesswork.",
+      "value": "A website that is looked after holds its value instead of slowly falling behind. Rankings and traffic are never guaranteed; what you pay for is continued, evidence-based work.",
       "benefits": [
-        "Monthly content updates",
-        "Security monitoring",
-        "Daily backups",
-        "Performance optimization",
-        "Uptime monitoring",
-        "Priority technical support"
+        "Recommendations from your own Search Console data",
+        "SEO updates made by Cozelos Data",
+        "Changes recorded and tracked",
+        "Regular progress reports",
+        "No long-term contract",
+        "Cancel anytime"
       ],
       "process": [
-        "Onboarding & access",
-        "Baseline performance audit",
-        "Monthly update cadence",
-        "Quarterly optimization",
-        "Priority support"
+        "Connect Search Console, read-only",
+        "Review the prioritized opportunities",
+        "Make the SEO updates",
+        "Track each change",
+        "Repeat every month"
       ],
       "deliverables": [
-        "Monthly maintenance",
-        "Backup & security monitoring",
-        "Quarterly performance report",
-        "Priority support channel"
+        "Monthly SEO updates",
+        "Change tracking",
+        "Progress reports",
+        "A team you can call"
       ],
-      "cta": "View Maintenance Plan"
+      "cta": "See the $25 SEO Subscription"
     }
   },
   "cta": {

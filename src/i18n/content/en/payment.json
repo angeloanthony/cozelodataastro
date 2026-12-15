@@ -35,9 +35,9 @@
     "title": "Good to know."
   },
   "faqs": [
-    { "q": "What payment methods do you accept?", "a": "Major credit and debit cards, ACH bank transfer, and business checks. Recurring maintenance plans can be set to auto-pay." },
+    { "q": "What payment methods do you accept?", "a": "Major credit and debit cards, ACH bank transfer, and business checks. Monthly subscriptions can be set to auto-pay." },
     { "q": "Is online payment secure?", "a": "Yes. Payments are processed through a PCI-compliant, encrypted payment processor. We never see or store your full card details." },
-    { "q": "When is payment due?", "a": "Most projects are billed 50% to start and 50% at launch. Maintenance plans are billed monthly. Terms are always confirmed in writing first." },
+    { "q": "When is payment due?", "a": "Most projects are billed 50% to start and 50% at launch. Monthly subscriptions are billed monthly. Terms are always confirmed in writing first." },
     { "q": "Can I get a receipt or W-9?", "a": "Absolutely. Receipts are automatic, and we're happy to provide a W-9 or any documentation your bookkeeping needs." }
   ],
   "cta": {

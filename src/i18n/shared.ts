@@ -48,8 +48,9 @@ import {
   type Service,
   projects as PROJECT_STRUCTURE,
   type Project,
+  commercialFacts,
 } from "../data/site";
-import { getPageContent } from "./content";
+import { getPageContent, interp } from "./content";
 
 export interface SharedContent {
   /**
@@ -148,7 +149,8 @@ export function getServices(locale: string): Service[] {
   return SERVICE_STRUCTURE.map((s) => ({
     ...s,
     title: shared.services?.[s.slug]?.title ?? s.title,
-    short: shared.services?.[s.slug]?.short ?? s.short,
+    // `short` may carry a {price} token (the $25 subscription card).
+    short: interp(shared.services?.[s.slug]?.short ?? s.short, commercialFacts),
   }));
 }
 

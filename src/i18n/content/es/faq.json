@@ -8,7 +8,7 @@
     "eyebrow": "Preguntas y Respuestas",
     "title": "Todo lo que realmente quiere preguntar.",
     "lead": "Respuestas directas sobre precios, plazos, propiedad, SEO, hospedaje, mantenimiento, IA, video y marketing — antes de llegar a una llamada.",
-    "summary": "Preguntas comunes sobre trabajar con Cozelos Data: los proyectos de sitios web personalizados comienzan en {websiteStartingPrice} con una Discovery Session de {discoverySessionPrice} acreditada hacia el proyecto; la mayoría de los sitios se lanzan en {websiteTimelineWeeks} semanas; los clientes son dueños de su dominio, código y contenido por completo; el SEO está integrado en cada sitio, sin garantías de posicionamiento; y los planes mensuales de crecimiento van desde {maintenancePrice}/mes. Cozelos.com, nuestra plataforma independiente de SEO y optimización de sitios web, es una suscripción de {platformPrice} al mes y no incluye el hospedaje ni el desarrollo."
+    "summary": "Preguntas comunes sobre trabajar con Cozelos Data: los sitios web personalizados comienzan en {websiteStartingPrice}, con SEO básico, indexación y envío del sitemap incluidos; la mayoría de los sitios se lanzan en {websiteTimelineWeeks} semanas; los clientes son dueños de su dominio, código y contenido por completo; el SEO está integrado en cada sitio, sin garantías de posicionamiento; y el SEO continuo y las actualizaciones del sitio web cuestan {platformPrice} al mes a través de Cozelos.com, nuestra plataforma de SEO independiente. El hospedaje en Cloudflare es gratuito."
   },
   "categoriesNavLabel": "Categorías de preguntas frecuentes",
   "categories": {
@@ -17,7 +17,7 @@
     "ownership": "Propiedad",
     "seo": "SEO",
     "hosting": "Hospedaje",
-    "maintenance": "Mantenimiento",
+    "maintenance": "SEO mensual",
     "ai": "IA",
     "video": "Video",
     "marketing": "Marketing",
@@ -27,7 +27,7 @@
   "faqs": {
     "website-cost": {
       "q": "¿Cuánto cuesta un sitio web personalizado?",
-      "a": "Los proyectos de sitios web personalizados de Cozelos Data comienzan en {websiteStartingPrice} para Essential Presence, $4,500 para Professional Growth, y $7,500 para Market Leader, con proyectos Enterprise cotizados individualmente. Cada proyecto comienza con una Discovery Session de {discoverySessionPrice} que se acredita hacia su proyecto, y usted recibe una cotización fija por escrito antes de comenzar cualquier trabajo."
+      "a": "Los sitios web personalizados de Cozelos Data comienzan en {websiteStartingPrice}. Ese precio incluye SEO básico para todos los buscadores, indexación y envío del sitemap. Los sitios más grandes y las funciones adicionales se cotizan por proyecto, y usted recibe el precio por escrito antes de comenzar cualquier trabajo."
     },
     "build-duration": {
       "q": "¿Cuánto tiempo toma construir un sitio web?",
@@ -43,7 +43,7 @@
     },
     "hidden-fees": {
       "q": "¿Hay tarifas ocultas o facturas sorpresa?",
-      "a": "No. La cotización de su proyecto es fija y se aprueba por escrito antes de comenzar cualquier trabajo, así que el precio no cambia a mitad del proyecto. Los únicos costos recurrentes son opcionales: un plan mensual, cuya tarifa también queda fija, y la suscripción SEO independiente de Cozelos.com por {platformPrice} al mes. Sin notas de «desde» y sin sorpresas."
+      "a": "No. El precio de su proyecto se aprueba por escrito antes de comenzar cualquier trabajo, así que no cambia a mitad del proyecto. El único costo recurrente es opcional: {platformPrice} al mes por SEO continuo y actualizaciones del sitio web. El hospedaje en Cloudflare es gratuito."
     },
     "custom-vs-template-cost": {
       "q": "¿Por qué un sitio web personalizado cuesta más que una plantilla?",
@@ -51,7 +51,7 @@
     },
     "project-start-lead-time": {
       "q": "¿Qué tan rápido pueden comenzar mi proyecto?",
-      "a": "Normalmente podemos comenzar dentro de una a dos semanas después de su Discovery Session. Una vez que acordamos el alcance y usted aprueba la cotización fija, programamos un inicio y comenzamos de inmediato — la mayoría de los clientes pasan de la primera llamada al diseño activo en menos de dos semanas."
+      "a": "Por lo general podemos comenzar entre una y dos semanas después de nuestra primera conversación. Una vez que acordamos el alcance y usted aprueba el precio por escrito, programamos el inicio y comenzamos."
     },
     "switching-providers": {
       "q": "¿Qué pasa si quiero irme o cambiar de proveedor?",
@@ -67,23 +67,23 @@
     },
     "cozelos-platform": {
       "q": "¿Qué es Cozelos.com? ¿Es lo mismo que Cozelos Data?",
-      "a": "No. Cozelos Data crea sitios web personalizados, cotizados por proyecto. Cozelos.com es nuestra plataforma independiente de SEO y optimización de sitios web: una suscripción de {platformPrice} al mes para optimizar y actualizar un sitio web mes a mes. No incluye el hospedaje ni el desarrollo, y puede usarse con un sitio web creado u hospedado en otro lugar, siempre que cumpla los requisitos de integración de la plataforma."
+      "a": "No. Cozelos Data crea sitios web personalizados, desde {websiteStartingPrice}. Cozelos.com es nuestra plataforma de SEO independiente: lee sus datos de Google Search Console en modo de solo lectura y genera una lista priorizada de lo que conviene mejorar, con la evidencia detrás de cada punto. Por {platformPrice} al mes usted obtiene SEO continuo a través de la plataforma, con las actualizaciones de SEO hechas por Cozelos Data. El hospedaje no forma parte de la suscripción."
     },
     "hosting-provided": {
       "q": "¿Proveen hospedaje de sitios web?",
-      "a": "Sí, si usted lo desea. Puede hospedar su sitio web con su propio proveedor, o dejar que Cozelos Data lo hospede: el hospedaje, el SSL, las copias de seguridad diarias y el monitoreo de disponibilidad están incluidos en nuestros planes mensuales. El hospedaje no forma parte de la suscripción a Cozelos.com de {platformPrice} al mes, que es nuestra plataforma de SEO independiente."
+      "a": "Sí. Publicamos su sitio web en Cloudflare, donde hospedar un sitio como este no cuesta nada, así que no hay tarifa de hospedaje. Si lo prefiere, puede hospedarlo con su propio proveedor. El hospedaje es independiente de la suscripción de {platformPrice} al mes para SEO continuo."
     },
     "website-security": {
       "q": "¿Mi sitio web está seguro contra hackers?",
       "a": "Sí. Construimos sitios web estáticos y reforzados con una superficie de ataque muy pequeña — sin paneles de administración extensos ni plugins vulnerables que explotar. Cada sitio se entrega con cifrado SSL, monitoreo de seguridad y copias de seguridad diarias, para que permanezca seguro, en línea y protegido."
     },
     "maintenance-plan-needed": {
-      "q": "¿Necesito un plan de mantenimiento mensual?",
-      "a": "Un plan de mantenimiento es opcional pero muy recomendado. Por {maintenancePrice}/mes, Maintenance mantiene su sitio rápido, seguro y respaldado — con hospedaje, SSL, monitoreo, ajuste de rendimiento y ediciones menores manejadas por nosotros. Sin mantenimiento, cualquier sitio web gradualmente se vuelve más lento y se desliza fuera de las búsquedas."
+      "q": "¿Necesito un plan mensual después del lanzamiento?",
+      "a": "No se requiere ningún plan. Si quiere que su sitio web siga mejorando, el SEO continuo y las actualizaciones del sitio cuestan {platformPrice} al mes: Cozelos.com indica qué mejorar a partir de sus datos de Search Console, y Cozelos Data hace las actualizaciones de SEO. Puede cancelar en cualquier momento."
     },
     "maintenance-inclusions": {
-      "q": "¿Qué incluye el mantenimiento continuo del sitio web?",
-      "a": "El mantenimiento incluye hospedaje, SSL, monitoreo de seguridad, copias de seguridad diarias, monitoreo de disponibilidad, optimización del rendimiento, pequeñas ediciones de contenido y soporte prioritario. Los niveles superiores añaden SEO, contenido y marketing. El objetivo es simple: que su sitio se mantenga rápido, seguro y actualizado, en lugar de deteriorarse poco a poco."
+      "q": "¿Qué incluye la suscripción mensual?",
+      "a": "La suscripción de {platformPrice} al mes cubre el SEO continuo y las actualizaciones de SEO de su sitio web actual, a partir de sus propios datos de Search Console. Las páginas nuevas, los rediseños y las funciones nuevas se cotizan por separado. El hospedaje en Cloudflare es gratuito y no forma parte de la suscripción."
     },
     "ai-integration": {
       "q": "¿Pueden agregar IA a mi sitio web o negocio?",
@@ -115,11 +115,11 @@
     },
     "human-support": {
       "q": "¿Podré comunicarme con una persona real para soporte?",
-      "a": "Sí. Usted trabaja directamente con nuestro equipo — no una cola de tickets ni un centro de llamadas. Los clientes con un plan mensual reciben soporte prioritario, y de verdad contestamos el teléfono. La comunicación clara y la capacidad de respuesta real son parte de cómo trabajamos, antes y después del lanzamiento."
+      "a": "Sí. Usted trabaja directamente con nuestro equipo — no con una fila de tickets ni un centro de llamadas — y de verdad contestamos el teléfono. La comunicación clara y la capacidad de respuesta real son parte de cómo trabajamos, antes y después del lanzamiento."
     },
     "post-launch-support": {
       "q": "¿Qué pasa después de que se lanza mi sitio web?",
-      "a": "El lanzamiento es el comienzo, no el final. Configuramos analítica, enviamos su sitio para indexación y — con un plan mensual — lo mantenemos actualizado, seguro y en mejora. A medida que su negocio crece, evolucionamos el sitio con él, para que su activo digital siga mejorando con el tiempo."
+      "a": "El lanzamiento es el comienzo, no el final. Solicitamos la indexación de su sitio web y enviamos su sitemap. Después, el SEO continuo y las actualizaciones del sitio están disponibles por {platformPrice} al mes, y las páginas o funciones nuevas se cotizan cuando usted las necesite."
     },
     "government-contracting": {
       "q": "¿Trabajan con agencias gubernamentales?",

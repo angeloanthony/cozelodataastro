@@ -1,199 +1,85 @@
 {
   "meta": {
-    "title": "Pricing — Custom Websites, Hosting & Cozelos.com SEO",
-    "description": "Custom website projects from {websiteStartingPrice}, monthly plans from {maintenancePrice}, and the separate Cozelos.com SEO subscription at {platformPrice}/month. See how each is priced."
+    "title": "Pricing — Websites From {websiteStartingPrice}, SEO for {platformPrice} a Month",
+    "description": "Custom websites from {websiteStartingPrice}, including basic SEO, indexing and sitemap submission. Continued SEO and website updates for {platformPrice} a month. Hosting on Cloudflare is free."
   },
-  "breadcrumb": "Investment",
+  "breadcrumb": "Pricing",
   "hero": {
-    "eyebrow": "Investment",
-    "title": "Clear pricing for your website, your hosting and your SEO.",
-    "lead": "Website development is quoted for your project. Hosting is your choice: your own provider, or through Cozelos Data. Cozelos.com, our separate SEO platform, is a {platformPrice} monthly subscription. Here is how each one is priced.",
-    "summary": "Cozelos Data, a digital agency in Vernal, Utah, prices work as an investment, not a commodity. Custom website projects start at {websiteStartingPrice} (Essential Presence), $4,500 (Professional Growth), and $7,500 (Market Leader), with Enterprise builds scoped from $10,000. Ongoing monthly growth plans run from {maintenancePrice} (Maintenance) to $1,500+ (Full Marketing). Every project begins with a {discoverySessionPrice} Discovery Session, credited toward your build. Cozelos.com, our separate SEO and website optimization platform, is a {platformPrice} monthly subscription; it does not include hosting or development."
+    "eyebrow": "Pricing",
+    "title": "Two prices. A website from {websiteStartingPrice}, and SEO for {platformPrice} a month.",
+    "lead": "A custom website starts at {websiteStartingPrice} and includes basic SEO for all search engines, indexing and sitemap submission. After launch, continued SEO and website updates are {platformPrice} a month. Hosting on Cloudflare is free.",
+    "summary": "Cozelos Data, a web development company in Vernal, Utah, builds custom websites from {websiteStartingPrice}. That price includes basic SEO for all search engines, indexing and sitemap submission. Continued SEO and website updates cost {platformPrice} a month through Cozelos.com, our separate SEO platform, with the updates made by Cozelos Data. Websites are hosted on Cloudflare at no hosting cost. Larger websites and extra features are quoted for the project."
   },
   "overview": {
     "eyebrow": "How pricing works",
-    "title": "Six services, each priced on its own.",
-    "lead": "You only pay for what your business uses. Website development is quoted for your project, hosting is with your own provider or through us, and Cozelos.com, our SEO platform, is its own {platformPrice} monthly subscription.",
+    "title": "Simple pricing, stated up front.",
+    "lead": "You pay once for the website and, if you want it, a small monthly amount to keep improving it. Hosting costs nothing.",
     "items": [
-      { "icon": "code", "href": "/website-development/", "title": "Custom website development", "price": "Quoted for your project", "body": "Priced according to the pages, design and functionality you need. The project tiers further down this page show our published starting points." },
-      { "icon": "server", "href": "/website-development/#ownership", "title": "Website hosting", "price": "Your provider or ours", "body": "Host the website with your own hosting provider, or have Cozelos Data host it as part of a monthly plan further down this page. Hosting is not included in the Cozelos.com subscription." },
-      { "icon": "shield", "href": "/services/#ongoing-support", "title": "Website maintenance and support", "price": "Monthly plans from {maintenancePrice}", "body": "Updates, changes and ongoing help, with hosting included when we host the website. See the monthly plans further down this page." },
-      { "icon": "search", "href": "/cozelos-seo-subscription/", "title": "Cozelos.com SEO subscription", "price": "{platformPrice} a month", "body": "Our separate SEO and website optimization platform. Subscribe to optimize and update your website each month. It can be used with a website hosted elsewhere, provided the website meets the platform's integration requirements." },
-      { "icon": "tag", "href": "/website-monetization/", "title": "Affiliate marketing integration", "price": "Quoted for your requirements", "body": "Recommendation pages, comparison layouts, link structures and disclosures, scoped to what your website needs." },
-      { "icon": "bolt", "href": "/website-development/#features", "title": "Advanced custom functionality", "price": "Quoted separately", "body": "Booking, portals, calculators, integrations and other features are priced by project scope." }
+      {
+        "icon": "code",
+        "href": "/website-development/",
+        "title": "Custom website",
+        "price": "From {websiteStartingPrice}",
+        "body": "Designed and coded for your business, with basic SEO for all search engines, indexing and sitemap submission included."
+      },
+      {
+        "icon": "sparkle",
+        "href": "/cozelos-seo-subscription/",
+        "title": "Continued SEO and website updates",
+        "price": "{platformPrice} a month",
+        "body": "Ongoing SEO through Cozelos.com, with the SEO updates to your website made by Cozelos Data. Optional, and you can cancel at any time."
+      },
+      {
+        "icon": "server",
+        "href": "/website-development/#ownership",
+        "title": "Website hosting",
+        "price": "Free on Cloudflare",
+        "body": "We publish your website on Cloudflare, where hosting it costs nothing. You can also host it with your own provider."
+      },
+      {
+        "icon": "bolt",
+        "href": "/website-development/#features",
+        "title": "Larger websites and extra features",
+        "price": "Quoted for your project",
+        "body": "More pages, booking, portals, calculators, integrations, affiliate pages and other additions are priced by scope, in writing, before work begins."
+      }
     ],
-    "note": "The {platformPrice} monthly price is for the Cozelos.com SEO subscription only. It does not include website hosting, website development, or unlimited revisions, content, integrations or support."
+    "note": "The {platformPrice} monthly price covers continued SEO and SEO updates to your existing website. New pages, redesigns and new features are quoted separately."
   },
-  "philosophy": {
-    "headline": "The most expensive website is the cheap one that costs you customers.",
-    "bodyHtml": "A bargain template that loads slowly, ranks nowhere, and converts no one isn't cheap — it's a recurring loss. A well-built growth platform is the opposite: it pays for itself in new business, then keeps earning for years — which is <a href=\"/why-cozelos-data/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">why we build an asset rather than a website</a>. Below is what that investment looks like."
-  },
-  "discovery": {
-    "badge": "Start here",
-    "title": "Discovery Session",
-    "bodyHtml": "Every great build starts with strategy. In a focused working session we map your goals, your customers, and your competition — then hand you a clear plan and a fixed quote. It's the single highest-leverage hour you'll spend on your digital presence, and the fee is <strong class=\"text-[var(--text)]\">credited in full</strong> toward your project when you move forward.",
-    "priceLabel": "Strategy & roadmap",
-    "price": "{discoverySessionPrice}",
-    "priceNote": "Credited toward your build",
-    "cta": "Book a Session"
-  },
-  "tiersSection": {
-    "eyebrow": "Build the Asset",
-    "title": "One-time project investments.",
-    "lead": "Choose the scope that matches your ambition. Every tier is fully custom, hand-built, fast, secure, and yours to own — no templates, no lock-ins."
-  },
-  "tiers": [
-    {
-      "highlight": false,
-      "name": "Essential Presence",
+  "included": {
+    "eyebrow": "What is included",
+    "title": "What each price covers.",
+    "website": {
+      "title": "Custom website",
+      "prefix": "From",
       "price": "{websiteStartingPrice}",
-      "prefix": "Starting at",
       "suffix": "one-time",
-      "summary": "For businesses that need a professional, fast, credible presence — done right the first time.",
-      "features": [
-        "Fully custom design — never a template",
-        "Up to ~5 core pages",
-        "Mobile-first, sub-second load times",
-        "On-page SEO foundation",
-        "Contact forms & analytics setup",
-        "Google indexing & launch support"
+      "items": [
+        "Custom design and code, not a template",
+        "Responsive on phones, tablets and desktops",
+        "Basic SEO for all search engines",
+        "Indexing and sitemap submission",
+        "Published on Cloudflare, with no hosting fee",
+        "You own the website and can move it"
       ],
-      "outcome": "Look established, load instantly, and start getting found."
+      "note": "The final price depends on the pages and features you need and is confirmed in writing before work begins.",
+      "cta": "Request a Website Proposal"
     },
-    {
-      "highlight": true,
-      "name": "Professional Growth",
-      "price": "$4,500",
-      "prefix": "Starting at",
-      "suffix": "one-time",
-      "summary": "For growing businesses that want to actively win customers — not just exist online.",
-      "features": [
-        "Everything in Essential Presence",
-        "Expanded page architecture",
-        "Advanced & local SEO with schema markup",
-        "Conversion-focused copywriting",
-        "Performance tuning & Core Web Vitals",
-        "Content strategy & messaging"
+    "monthly": {
+      "title": "Continued SEO and website updates",
+      "price": "{platformPrice}",
+      "items": [
+        "Ongoing SEO through Cozelos.com, our separate SEO platform",
+        "Recommendations based on your own Google Search Console data",
+        "SEO updates to your website made by Cozelos Data",
+        "Changes tracked, so you can see what happened",
+        "No long-term contract; cancel anytime"
       ],
-      "outcome": "Turn traffic into qualified leads and out-rank your local competition."
-    },
-    {
-      "highlight": false,
-      "name": "Market Leader",
-      "price": "$7,500",
-      "prefix": "Starting at",
-      "suffix": "one-time",
-      "summary": "For businesses ready to dominate their market and become the obvious choice.",
-      "features": [
-        "Everything in Professional Growth",
-        "Large pillar-and-spoke architecture",
-        "Custom functionality & interactive tools",
-        "Video integration & cinematic motion",
-        "Advanced analytics & AI automation",
-        "Ongoing conversion strategy"
-      ],
-      "outcome": "Own the top of search and build a brand customers trust on sight."
-    },
-    {
-      "highlight": false,
-      "name": "Enterprise",
-      "price": "Custom",
-      "prefix": "$10,000–$30,000+",
-      "suffix": "scoped to fit",
-      "summary": "For government, multi-location, and complex builds with serious requirements.",
-      "features": [
-        "Bespoke scope & architecture",
-        "System & data integrations",
-        "Compliance & accessibility (WCAG, CMS)",
-        "Multi-site or multi-location builds",
-        "Dedicated project team",
-        "Priority support & SLAs"
-      ],
-      "outcome": "A digital platform engineered to your exact operational needs."
+      "note": "Covers SEO work on your existing website. New pages, redesigns and new features are quoted separately. Rankings and traffic are not guaranteed.",
+      "cta": "Ask About Continued SEO"
     }
-  ],
-  "tierBadge": "Most Popular",
-  "payoffLabel": "The payoff: ",
-  "tierCta": "Get Started",
-  "tierCtaEnterprise": "Request a Quote",
-  "tiersNote": "Every quote is fixed in writing before work begins. No \"starting from\" footnotes, no surprise invoices.",
-  "plansSection": {
-    "eyebrow": "Grow the Asset",
-    "title": "Monthly growth plans.",
-    "lead": "A website launched and forgotten quietly loses value. These plans keep yours fast, secure, and climbing — so the asset appreciates instead of decaying."
   },
-  "plans": [
-    {
-      "highlight": false,
-      "name": "Maintenance",
-      "price": "{maintenancePrice}",
-      "summary": "Keep your asset fast, secure, and online.",
-      "features": [
-        "Hosting, SSL & uptime monitoring",
-        "Security monitoring & daily backups",
-        "Performance optimization",
-        "Minor content edits",
-        "Priority technical support"
-      ]
-    },
-    {
-      "highlight": true,
-      "name": "SEO Growth",
-      "price": "$495",
-      "summary": "Everything in Maintenance, plus active search growth.",
-      "features": [
-        "Everything in Maintenance",
-        "Keyword tracking & technical SEO",
-        "Google Business Profile optimization",
-        "Monthly ranking reports",
-        "Content recommendations"
-      ]
-    },
-    {
-      "highlight": false,
-      "name": "Authority",
-      "price": "$795",
-      "summary": "Compounding content and links that build market authority.",
-      "features": [
-        "Everything in SEO Growth",
-        "New SEO articles each month",
-        "Internal linking & content architecture",
-        "Landing page creation",
-        "Competitor analysis"
-      ]
-    },
-    {
-      "highlight": false,
-      "name": "Full Marketing",
-      "price": "$1,500+",
-      "summary": "A complete, managed growth engine with paid acquisition.",
-      "features": [
-        "Everything in Authority",
-        "Google & Meta ad management",
-        "Creative production & A/B testing",
-        "Conversion-rate optimization",
-        "A dedicated growth partner"
-      ]
-    }
-  ],
   "perMonth": "month",
-  "planCta": "Choose {name}",
-  "math": {
-    "eyebrow": "The Real Math",
-    "title": "Why a custom asset costs more — and returns more.",
-    "p1": "A custom Cozelos Data build isn't a generic theme stacked with plugins. It's a hand-engineered system that loads in under a second, has a far smaller attack surface, and needs less maintenance from day one. Every page is optimized for performance and search from the start — because the goal was never \"a website.\" The goal is more customers.",
-    "p2": "That's why we price by outcome, not by page count. You're not paying for pixels — you're investing in an asset that generates visibility, credibility, and revenue long after launch day.",
-    "p3Html": "For a line-by-line look at what's actually being built, see <a href=\"/services/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">what each of the six services includes</a>. Questions about timelines, ownership, or what happens after launch are answered in the <a href=\"/faq/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">frequently asked questions</a>.",
-    "buysTitle": "What your investment buys",
-    "buys": [
-      "An asset you own outright — domain, code, and content",
-      "Speed that keeps visitors on the page and supports your search visibility",
-      "SEO and AI-search visibility that compounds over time",
-      "A secure, low-maintenance build that ages well",
-      "Fixed, transparent pricing with no surprise invoices",
-      "A partner invested in your results, not just your launch"
-    ]
-  },
   "guarantees": {
     "eyebrow": "Our Promise",
     "title": "Guarantees, in writing.",
@@ -207,7 +93,7 @@
       {
         "icon": "doc",
         "title": "Fixed quote, in writing",
-        "body": "Your price is approved in writing before any work begins. No surprise invoices, no 'starting from' footnotes."
+        "body": "Your price is approved in writing before any work begins. No surprise invoices."
       },
       {
         "icon": "bolt",
@@ -226,15 +112,15 @@
       },
       {
         "icon": "check",
-        "title": "Month-to-month plans",
-        "body": "Ongoing plans flex with you — scale up or down anytime. No long-term contracts holding you in place."
+        "title": "Cancel anytime",
+        "body": "The monthly subscription has no long-term contract."
       }
     ]
   },
   "cta": {
-    "title": "Let's scope your investment.",
-    "body": "Start with a Discovery Session. We'll map the opportunity, recommend the right tier, and give you a fixed quote — credited toward your build.",
-    "primaryLabel": "Book a Discovery Session",
+    "title": "Tell us what you need.",
+    "body": "Describe your business and the website you have in mind. We will reply with a written price before any work begins.",
+    "primaryLabel": "Request a Proposal",
     "secondaryLabel": "See the Work"
   }
 }

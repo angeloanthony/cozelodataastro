@@ -35,9 +35,9 @@
     "title": "Cose utili da sapere."
   },
   "faqs": [
-    { "q": "Quali metodi di pagamento accettate?", "a": "Le principali carte di credito e debito, bonifico bancario ACH e assegni aziendali. I piani di manutenzione ricorrenti possono essere impostati con pagamento automatico." },
+    { "q": "Quali metodi di pagamento accettate?", "a": "Le principali carte di credito e debito, bonifico bancario ACH e assegni aziendali. Gli abbonamenti mensili possono essere impostati con pagamento automatico." },
     { "q": "Il pagamento online è sicuro?", "a": "Sì. I pagamenti vengono elaborati tramite un processore di pagamento crittografato e conforme PCI. Non vediamo né conserviamo mai i dettagli completi della tua carta." },
-    { "q": "Quando è dovuto il pagamento?", "a": "La maggior parte dei progetti viene fatturata al 50% all'avvio e al 50% al lancio. I piani di manutenzione vengono fatturati mensilmente. I termini vengono sempre confermati per iscritto in anticipo." },
+    { "q": "Quando è dovuto il pagamento?", "a": "La maggior parte dei progetti viene fatturata al 50% all'avvio e al 50% al lancio. Gli abbonamenti mensili vengono fatturati mensilmente. I termini vengono sempre confermati per iscritto in anticipo." },
     { "q": "Posso ottenere una ricevuta o un W-9?", "a": "Assolutamente sì. Le ricevute sono automatiche, e siamo felici di fornire un modulo W-9 o qualsiasi documentazione necessaria alla tua contabilità." }
   ],
   "cta": {

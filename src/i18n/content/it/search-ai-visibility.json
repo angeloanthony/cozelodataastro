@@ -12,7 +12,7 @@
     "eyebrow": "Visibilità nella ricerca e nell'AI",
     "title": "Aiuta motori di ricerca, assistenti AI e ricerca vocale a capire la tua attività.",
     "lead": "Oggi le persone trovano le aziende in più modi rispetto a un tempo. Cercano, chiedono a un assistente AI, parlano a un telefono o a uno speaker. Prepariamo il tuo sito web per tutti e tre.",
-    "summary": "Cozelos Data offre ottimizzazione per i motori di ricerca, visibilità nella ricerca AI e ottimizzazione per la ricerca vocale. Miglioriamo la chiarezza con cui i sistemi di ricerca e di AI possono trovare, leggere e interpretare il sito web di un'attività. Non garantiamo posizionamenti, citazioni o raccomandazioni. L'ottimizzazione continuativa è disponibile tramite Cozelos.com, la nostra piattaforma SEO separata, a {platformPrice} al mese.",
+    "summary": "Cozelos Data offre ottimizzazione per i motori di ricerca, visibilità nella ricerca AI e ottimizzazione per la ricerca vocale. Miglioriamo la chiarezza con cui i sistemi di ricerca e di AI possono trovare, leggere e interpretare il sito web di un'attività. Non garantiamo posizionamenti, citazioni o raccomandazioni. Cozelos.com, la nostra piattaforma SEO separata, trasforma i dati di Google Search Console in raccomandazioni in ordine di priorità, a {platformPrice} al mese.",
     "artAlt": "Dashboard illustrativa della visibilità nella ricerca, con pannelli per impressioni nella ricerca, traffico organico, visibilità delle keyword, salute tecnica e contenuti. Non contiene dati reali.",
     "artLabels": {
       "impressions": "Impressioni nella ricerca",
@@ -72,12 +72,12 @@
   "callout": {
     "eyebrow": "La macchina SEO",
     "title": "Il tuo sito web non dovrebbe mai smettere di migliorare.",
-    "body": "Il lancio di un sito web è solo l'inizio. Cozelos.com è la nostra piattaforma separata di SEO e ottimizzazione dei siti web. Le aziende si abbonano per ottimizzare e aggiornare il proprio sito web mese dopo mese, puntando a una migliore visibilità sui motori di ricerca, negli strumenti di ricerca AI e nella ricerca vocale. Ciò che può fare per un determinato sito web dipende dalle effettive funzionalità della piattaforma.",
-    "note": "Cozelos Data realizza siti web. Cozelos.com è un prodotto in abbonamento separato, con condizioni proprie. Non include l'hosting né lo sviluppo del sito web, e non serve un sito realizzato da Cozelos Data per usarlo: anche un sito web realizzato o ospitato altrove può abbonarsi, purché soddisfi i requisiti di integrazione della piattaforma. Chiedici che cosa supporta oggi la piattaforma.",
-    "priceLabel": "Abbonamento Cozelos.com",
+    "body": "Il lancio di un sito web è solo l’inizio. Cozelos.com è la nostra piattaforma SEO separata. Legge i tuoi dati di Google Search Console in sola lettura, li trasforma in un elenco di opportunità SEO in ordine di priorità, con le evidenze alla base di ciascuna, e misura che cosa succede dopo i tuoi interventi.",
+    "note": "Cozelos Data realizza siti web. Cozelos.com è un prodotto separato, con condizioni proprie. La piattaforma è in sola lettura: analizza i tuoi dati di Search Console e indica che cosa migliorare. Con {platformPrice} al mese, Cozelos Data esegue gli aggiornamenti SEO del tuo sito web. Nuove pagine, restyling e nuove funzionalità vengono quotati a parte.",
+    "priceLabel": "SEO continuativa e aggiornamenti",
     "price": "{platformPrice}",
     "perMonth": "mese",
-    "priceNote": "Solo abbonamento SEO. Hosting e sviluppo sono a parte.",
+    "priceNote": "Facoltativo. Disdici quando vuoi. L'hosting è gratuito e a parte.",
     "cta": "Scopri l’abbonamento a Cozelos.com",
     "ctaLive": "Visita Cozelos.com"
   },
@@ -88,8 +88,8 @@
       { "q": "Potete garantire un posizionamento in prima pagina su Google?", "a": "No, e nessun fornitore onesto può farlo. I posizionamenti li decide il motore di ricerca. Noi facciamo il lavoro che li sostiene: salute tecnica, struttura chiara, metadati accurati e contenuti utili." },
       { "q": "Che cos'è la visibilità nella ricerca AI?", "a": "È la facilità con cui strumenti basati sull'AI come ChatGPT, Gemini, Copilot, Grok e Perplexity riescono a trovare e a capire correttamente la tua attività. Dipende da informazioni chiare, strutturate, coerenti e scansionabili sul tuo sito web." },
       { "q": "In cosa la ricerca vocale è diversa dalla ricerca tradizionale?", "a": "Le ricerche vocali sono di solito domande complete pronunciate a voce, spesso da un telefono e spesso su qualcosa che si trova nelle vicinanze. I siti web che rispondono direttamente a queste domande e mantengono accurati i dati dell'attività sono più facili da usare per i sistemi vocali." },
-      { "q": "Qual è la differenza tra Cozelos Data e Cozelos.com?", "a": "Cozelos Data progetta e sviluppa siti web, con un prezzo per progetto. Cozelos.com è la nostra piattaforma separata di SEO e ottimizzazione dei siti web, offerta in abbonamento a {platformPrice} al mese. Nessuno dei due include l'altro, e l'hosting non fa parte dell'abbonamento." },
-      { "q": "Posso usare Cozelos.com se il mio sito web è ospitato o è stato realizzato altrove?", "a": "Sì, purché il tuo sito web sia compatibile con i requisiti di integrazione della piattaforma. Non è necessario avere l'hosting con noi né un sito realizzato da Cozelos Data. Contattaci per verificare la compatibilità del tuo sito web." }
+      { "q": "Qual è la differenza tra Cozelos Data e Cozelos.com?", "a": "Cozelos Data progetta e sviluppa siti web, a partire da {websiteStartingPrice}. Cozelos.com è la nostra piattaforma SEO separata, che analizza i tuoi dati di Google Search Console e indica che cosa migliorare per primo. Con {platformPrice} al mese hai la SEO continuativa tramite la piattaforma, con gli aggiornamenti eseguiti da Cozelos Data." },
+      { "q": "Posso usare Cozelos.com se il mio sito web è ospitato o è stato realizzato altrove?", "a": "Sì. Cozelos.com funziona con qualsiasi sito web configurato in Google Search Console. Per un sito web che non abbiamo realizzato noi, ci serve l'accesso per eseguire gli aggiornamenti SEO." }
     ]
   },
   "related": {

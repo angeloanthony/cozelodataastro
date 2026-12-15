@@ -7,7 +7,7 @@
     "online-marketing": { "title": "Marketing en Línea", "short": "Tráfico pagado y contenido social que realmente convierte." },
     "seo": { "title": "Optimización SEO", "short": "Que lo encuentren los clientes que ya lo están buscando." },
     "business-automation": { "title": "Automatización Empresarial", "short": "IA y automatización que le devuelven horas cada semana." },
-    "ongoing-support": { "title": "Soporte y Mantenimiento Continuos", "short": "Mantenemos su sitio rápido, seguro y en mejora cada trimestre." }
+    "ongoing-support": { "title": "SEO continuo y actualizaciones del sitio", "short": "Su sitio web sigue mejorando después del lanzamiento, por {platformPrice} al mes." }
   },
   "business": {
     "hours": "Lun–Vie · {opens} – {closes} {timezone}"
@@ -27,7 +27,7 @@
     "webDev": "Desarrollo Web Personalizado",
     "searchAi": "Visibilidad en Búsquedas e IA",
     "monetization": "Monetización de Sitios Web",
-    "cozelos": "Suscripción SEO de Cozelos.com",
+    "cozelos": "SEO continuo y actualizaciones del sitio",
     "payment": "Pagar Factura",
     "privacy": "Privacidad",
     "terms": "Términos",

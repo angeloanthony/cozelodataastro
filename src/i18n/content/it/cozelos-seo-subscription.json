@@ -1,18 +1,18 @@
 {
   "meta": {
-    "title": "Abbonamento SEO Cozelos.com — {platformPrice} al mese",
-    "description": "Cozelos.com è la nostra piattaforma SEO separata: un abbonamento da {platformPrice}/mese per ottimizzare il sito web nel tempo. Non è hosting; funziona con siti compatibili."
+    "title": "SEO continuativa e aggiornamenti — {platformPrice} al mese",
+    "description": "SEO continuativa e aggiornamenti del sito a {platformPrice} al mese. Cozelos.com trova che cosa migliorare dai dati di Search Console; Cozelos Data esegue gli aggiornamenti."
   },
-  "breadcrumb": "Abbonamento SEO Cozelos.com",
+  "breadcrumb": "SEO continuativa e aggiornamenti del sito",
   "service": {
-    "name": "Abbonamento SEO Cozelos.com",
-    "summary": "Un abbonamento mensile a Cozelos.com, una piattaforma separata di SEO e ottimizzazione dei siti web, dallo stesso team di Cozelos Data."
+    "name": "SEO continuativa e aggiornamenti del sito",
+    "summary": "SEO continuativa e aggiornamenti del sito web in abbonamento mensile, tramite Cozelos.com, una piattaforma SEO separata che trasforma i dati di Google Search Console in raccomandazioni in ordine di priorità."
   },
   "hero": {
     "eyebrow": "La macchina SEO · Cozelos.com",
-    "title": "SEO continuativa per il tuo sito web, a {platformPrice} al mese.",
-    "lead": "Cozelos.com è la nostra piattaforma separata di SEO e ottimizzazione dei siti web. Ti abboni, e il tuo sito web continua a essere ottimizzato e aggiornato mese dopo mese, invece di essere lanciato e poi lasciato a sé stesso.",
-    "summary": "Cozelos.com è un prodotto separato da Cozelos Data. È un abbonamento da {platformPrice} al mese per l’ottimizzazione continua del sito web, con l’obiettivo di una migliore visibilità sui motori di ricerca, negli strumenti di ricerca AI e nella ricerca vocale. Non include l’hosting né lo sviluppo del sito web, e si può usare con un sito realizzato o ospitato altrove quando soddisfa i requisiti di integrazione della piattaforma. Posizionamenti, traffico e raccomandazioni AI non sono garantiti.",
+    "title": "SEO continuativa e aggiornamenti del sito web, a {platformPrice} al mese.",
+    "lead": "Cozelos.com è la nostra piattaforma SEO separata. Trasforma i tuoi dati di Google Search Console in un elenco in ordine di priorità di ciò che conviene migliorare, con le evidenze alla base di ogni voce. Cozelos Data esegue poi gli aggiornamenti SEO del tuo sito web.",
+    "summary": "Con {platformPrice} al mese hai SEO continuativa e aggiornamenti del sito web. Cozelos.com, un prodotto separato da Cozelos Data, legge i tuoi dati di Google Search Console in sola lettura e mette in ordine di priorità le tue opportunità SEO, con le evidenze alla base di ciascuna. Cozelos Data esegue gli aggiornamenti SEO del tuo sito web. Nuove pagine, restyling e nuove funzionalità vengono quotati a parte, e l’hosting su Cloudflare è gratuito. Posizionamenti e traffico non sono garantiti.",
     "artAlt": "Illustrazione di una pagina di risultati di ricerca con un risultato evidenziato."
   },
   "sections": [
@@ -37,62 +37,100 @@
           "body": "Titoli più chiari, risposte migliori, link funzionanti e dati corretti sono modifiche contenute. Fatte con regolarità, mantengono utile un sito web."
         }
       ],
-      "note": "È il lavoro per cui esiste Cozelos.com: ottimizzare e aggiornare un sito web ogni mese."
+      "note": "Cozelos.com nasce per questo: mostra quali di questi interventi sono sostenuti dalle evidenze, così sai da dove cominciare."
+    },
+    {
+      "eyebrow": "Che cosa ottieni",
+      "title": "Sei cose, un unico prezzo mensile.",
+      "lead": "È ciò che Cozelos.com descrive sul proprio sito web. Tutto si basa sui tuoi dati di Search Console.",
+      "items": [
+        {
+          "icon": "chart",
+          "title": "Prestazioni nella ricerca",
+          "body": "Clic, impressioni, posizione media e percentuale di clic per ogni pagina."
+        },
+        {
+          "icon": "search",
+          "title": "Opportunità di parole chiave",
+          "body": "Le ricerche in cui il tuo sito web compare già, e le pagine vicine a ottenere più clic."
+        },
+        {
+          "icon": "layers",
+          "title": "Raccomandazioni in ordine di priorità",
+          "body": "Un elenco ordinato di ciò che conviene guardare per primo, ciascuno con i dati e il ragionamento alla base."
+        },
+        {
+          "icon": "shield",
+          "title": "Onestà sulle evidenze",
+          "body": "Quando i dati sono troppo scarsi per sostenere una raccomandazione, lo dice invece di tirare a indovinare."
+        },
+        {
+          "icon": "clock",
+          "title": "Monitoraggio delle modifiche",
+          "body": "Ogni aggiornamento SEO viene registrato, e il rendimento della pagina viene confrontato con prima a 28, 60 e 90 giorni."
+        },
+        {
+          "icon": "doc",
+          "title": "Report sui progressi",
+          "body": "Un riepilogo periodico di come sta andando il tuo sito web e su che cosa lavorare dopo."
+        }
+      ],
+      "note": "La piattaforma è in sola lettura e non modifica mai il tuo sito web. Gli aggiornamenti SEO li esegue Cozelos Data, e sono compresi nei {platformPrice} al mese."
     },
     {
       "eyebrow": "Che cos’è e che cosa non è",
-      "title": "Tre cose distinte. Una di queste costa {platformPrice} al mese.",
-      "lead": "Cozelos Data realizza siti web. Cozelos.com li ottimizza. L’hosting è una terza decisione. Puoi scegliere una qualsiasi senza le altre.",
+      "title": "Tre cose, con prezzi chiari.",
+      "lead": "Un sito web, il suo hosting e la sua SEO continuativa sono tre cose distinte. Puoi avere una qualsiasi senza le altre.",
       "items": [
         {
           "icon": "code",
           "title": "Sviluppo del sito web",
-          "body": "Siti web su misura realizzati da Cozelos Data, quotati per ogni progetto. Non fa parte dell’abbonamento."
+          "body": "Siti web su misura realizzati da Cozelos Data, a partire da {websiteStartingPrice}. Non fa parte dell’abbonamento."
         },
         {
           "icon": "server",
           "title": "Hosting del sito web",
-          "body": "Presso il tuo provider di hosting, oppure con un piano mensile di Cozelos Data. Non fa parte dell’abbonamento."
+          "body": "Gratuito su Cloudflare, oppure presso il tuo provider. Non fa parte dell’abbonamento."
         },
         {
           "icon": "sparkle",
-          "title": "Abbonamento Cozelos.com",
-          "body": "{platformPrice} al mese per SEO e ottimizzazione continuativa del sito web. Questo è l’abbonamento."
+          "title": "SEO continuativa e aggiornamenti",
+          "body": "{platformPrice} al mese: Cozelos.com indica che cosa migliorare e Cozelos Data esegue gli aggiornamenti SEO. Questo è l’abbonamento."
         }
       ],
-      "note": "L’abbonamento non include sviluppo su misura, hosting, modifiche illimitate o consulenza. Questi servizi vengono definiti e quotati a parte."
+      "note": "L’abbonamento copre il lavoro SEO sul tuo sito web esistente. Nuove pagine, restyling, nuove funzionalità e consulenza vengono definiti e quotati a parte."
     },
     {
       "eyebrow": "A chi è rivolto",
       "title": "Il tuo sito web non deve essere realizzato né ospitato da noi.",
-      "lead": "Cozelos.com è aperto anche ai siti web che Cozelos Data non ha realizzato. Ciò che conta è che il tuo sito possa funzionare con la piattaforma.",
+      "lead": "Cozelos.com funziona con qualsiasi sito web configurato in Google Search Console. Non importa chi ha realizzato il sito web né dove è ospitato.",
       "points": [
         "Un sito web realizzato da Cozelos Data",
         "Un sito web realizzato da un altro sviluppatore",
         "Un sito web sul tuo provider di hosting",
         "Un’attività che vuole un miglioramento costante, non un progetto una tantum"
       ],
-      "note": "La compatibilità dipende dai requisiti di integrazione della piattaforma. Dicci dove è ospitato il tuo sito web e come è stato realizzato: ti confermeremo se può essere collegato prima che tu ti abboni."
+      "note": "Colleghi Search Console con il tuo account Google, in sola lettura, e puoi scollegarti in qualsiasi momento. Per un sito web che non abbiamo realizzato noi, ci serve anche l’accesso per eseguire gli aggiornamenti SEO. Un sito web nuovo può mostrare pochi dati all’inizio."
     },
     {
       "eyebrow": "Come iniziare",
-      "title": "Come abbonarsi.",
-      "lead": "Per ora l’iscrizione inizia con una breve conversazione.",
+      "title": "Tre passaggi.",
+      "lead": "L’iscrizione autonoma su Cozelos.com aprirà al lancio. Nel frattempo, inizia contattandoci.",
       "items": [
         {
           "icon": "chat",
-          "title": "Parlaci del tuo sito web",
-          "body": "Inviaci l’indirizzo, dove è ospitato e che cosa vuoi migliorare."
+          "title": "Aggiungi il tuo sito web",
+          "body": "Inserisci l’indirizzo del tuo sito web. Cozelos.com legge l’elenco delle pagine dalla tua sitemap, e tu indichi le pagine più importanti."
         },
         {
           "icon": "shield",
-          "title": "Verifichiamo la compatibilità",
-          "body": "Confermiamo se il tuo sito web soddisfa i requisiti di integrazione e che cosa supporta oggi la piattaforma."
+          "title": "Collega Search Console",
+          "body": "Accedi con il tuo account Google e consenti l’accesso in sola lettura."
         },
         {
           "icon": "rocket",
-          "title": "Ti abboni",
-          "body": "Se è adatto, ti abboni a {platformPrice} al mese."
+          "title": "Eseguiamo gli aggiornamenti SEO",
+          "body": "Vedi prima le opportunità migliori, ciascuna con le evidenze alla base; Cozelos Data esegue gli aggiornamenti SEO e ne segue i risultati."
         }
       ]
     }
@@ -100,13 +138,13 @@
   "callout": {
     "eyebrow": "La macchina SEO",
     "title": "Il tuo sito web non dovrebbe mai smettere di migliorare.",
-    "body": "Il lancio di un sito web è solo l’inizio. Cozelos.com è la nostra piattaforma separata di SEO e ottimizzazione dei siti web. Le aziende si abbonano per ottimizzare e aggiornare il proprio sito web mese dopo mese, puntando a una migliore visibilità sui motori di ricerca, negli strumenti di ricerca AI e nella ricerca vocale.",
-    "note": "Cozelos.com è un prodotto separato da Cozelos Data, con condizioni proprie. I risultati dipendono dal tuo mercato, dai tuoi contenuti e dal tempo; posizionamenti, traffico e raccomandazioni AI non sono garantiti.",
-    "priceLabel": "Abbonamento Cozelos.com",
+    "body": "Il lancio di un sito web è solo l’inizio. Cozelos.com è la nostra piattaforma SEO separata. Legge i tuoi dati di Google Search Console in sola lettura, li trasforma in un elenco di opportunità SEO in ordine di priorità, con le evidenze alla base di ciascuna, e misura che cosa succede dopo i tuoi interventi.",
+    "note": "Cozelos.com è un prodotto separato da Cozelos Data, con condizioni proprie. Puoi disdire in qualsiasi momento. I risultati dipendono dal tuo mercato e dai tuoi contenuti; posizionamenti e traffico non sono garantiti.",
+    "priceLabel": "SEO continuativa e aggiornamenti",
     "price": "{platformPrice}",
     "perMonth": "mese",
-    "priceNote": "Solo abbonamento SEO. Hosting e sviluppo sono a parte.",
-    "cta": "Chiedi dell’abbonamento a Cozelos.com",
+    "priceNote": "Facoltativo. Disdici quando vuoi. L'hosting è gratuito e a parte.",
+    "cta": "Chiedi informazioni su Cozelos.com",
     "ctaLive": "Visita Cozelos.com"
   },
   "qa": {
@@ -115,19 +153,23 @@
     "items": [
       {
         "q": "I {platformPrice} al mese sono per l’hosting?",
-        "a": "No. L’abbonamento riguarda Cozelos.com, la nostra piattaforma di SEO e ottimizzazione dei siti web. L’hosting è a parte: puoi usare il tuo provider o un piano mensile di Cozelos Data."
+        "a": "No. L’hosting su Cloudflare è gratuito ed è a parte. I {platformPrice} al mese pagano la SEO continuativa e gli aggiornamenti SEO del tuo sito web."
       },
       {
         "q": "Mi serve un sito web realizzato da Cozelos Data?",
-        "a": "No. Anche i siti web realizzati o ospitati altrove possono abbonarsi, purché soddisfino i requisiti di integrazione della piattaforma. Contattaci per verificare la compatibilità."
+        "a": "No. Qualsiasi sito web configurato in Google Search Console può usarlo, chiunque lo abbia realizzato e ovunque sia ospitato. Per un sito che non abbiamo realizzato noi, ci serve l’accesso per eseguire gli aggiornamenti."
       },
       {
-        "q": "Che cosa fa esattamente la piattaforma per il mio sito web?",
-        "a": "Serve a ottimizzare e aggiornare un sito web mese dopo mese, con l’obiettivo di una migliore visibilità sui motori di ricerca, negli strumenti di ricerca AI e nella ricerca vocale. Prima di abbonarti, chiedici l’elenco aggiornato delle funzionalità supportate: preferiamo mostrartelo piuttosto che promettere troppo."
+        "q": "Chi esegue le modifiche al mio sito web?",
+        "a": "Cozelos Data. La piattaforma Cozelos.com è in sola lettura: analizza i tuoi dati di Search Console e fornisce raccomandazioni. Gli aggiornamenti SEO che indica vengono eseguiti da Cozelos Data e sono compresi nei {platformPrice} al mese."
       },
       {
         "q": "I miei posizionamenti miglioreranno?",
-        "a": "Nessuno può prometterlo, perché sono i motori di ricerca e i sistemi AI a decidere che cosa mostrare. L’abbonamento paga un lavoro di ottimizzazione continuativo, non un risultato garantito."
+        "a": "Nessuno può prometterlo, perché sono i motori di ricerca a decidere che cosa mostrare. Cozelos.com mostra dove puntano le evidenze e misura che cosa succede dopo i tuoi interventi."
+      },
+      {
+        "q": "Che cosa non è incluso?",
+        "a": "Nuove pagine, restyling, nuove funzionalità e consulenza. Vengono definiti e quotati come qualsiasi altro lavoro di sviluppo."
       }
     ]
   },
@@ -147,14 +189,14 @@
       {
         "href": "/pricing/",
         "title": "Come funzionano i prezzi",
-        "body": "Sviluppo, hosting e abbonamento a Cozelos.com: tre prezzi distinti."
+        "body": "Un sito web da $1,000 e la SEO continuativa a $25 al mese. L’hosting è gratuito."
       }
     ]
   },
   "cta": {
-    "title": "Chiedici se Cozelos.com è adatto al tuo sito web.",
-    "body": "Inviaci l’indirizzo del tuo sito web e dove è ospitato. Ti diremo se può essere collegato e che cosa supporta oggi la piattaforma.",
-    "primaryLabel": "Chiedi dell’abbonamento",
+    "title": "Vuoi una SEO continuativa?",
+    "body": "Dicci l’indirizzo del tuo sito web. Ti confermeremo che può essere collegato e ti aiuteremo a iniziare.",
+    "primaryLabel": "Inizia con la SEO continuativa",
     "secondaryLabel": "Guarda i lavori"
   }
 }

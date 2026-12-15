@@ -107,7 +107,7 @@
   "bottomLine": {
     "heading": "The bottom line",
     "para1": "You can buy a website almost anywhere. What you can't buy on the cheap is a strategy-led, owner-controlled, lightning-fast, secure growth platform with a team that stays invested in its growth. That's what we build — and it's why our clients stop thinking of their website as a bill and start treating it as one of their most valuable assets.",
-    "para2Html": "The work itself is broken down across <a href=\"/services/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">six connected services</a>, what an asset like this costs to build and grow is set out on the <a href=\"/pricing/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">investment page</a>, and the enterprise background these standards come from is on the <a href=\"/company/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">company and founder story</a>.",
+    "para2Html": "The work itself is broken down across <a href=\"/services/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">six connected services</a>, what an asset like this costs to build and grow is set out on the <a href=\"/pricing/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">pricing page</a>, and the enterprise background these standards come from is on the <a href=\"/company/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">company and founder story</a>.",
     "ctaPrimary": "Start Your Project",
     "ctaSecondary": "See the Work"
   },

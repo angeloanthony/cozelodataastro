@@ -8,11 +8,11 @@
     "eyebrow": "Cosa facciamo",
     "title": "Sei discipline. Un unico sistema pensato per far crescere la tua attività.",
     "lead": "Un solo team, senza cuciture tra design, contenuti e marketing. Ogni servizio qui sotto risponde alle quattro domande che contano: il problema, la soluzione, il beneficio e il valore a lungo termine.",
-    "summary": "Cozelos Data offre sei servizi collegati con un unico team a Vernal, Utah — design di siti web, SEO, produzione video, marketing online, automazione aziendale e supporto continuo — così che design, contenuti e marketing si rafforzino a vicenda invece di competere tra loro. I progetti di sito web su misura partono da {websiteStartingPrice}, con piani di crescita mensili da {maintenancePrice}.",
+    "summary": "Cozelos Data offre sei servizi collegati con un unico team a Vernal, Utah — design di siti web, SEO, produzione video, marketing online, automazione aziendale e supporto continuo — così che design, contenuti e marketing si rafforzino a vicenda invece di competere tra loro. I siti web su misura partono da {websiteStartingPrice}, con SEO continuativa e aggiornamenti del sito a {platformPrice} al mese.",
     "videoTitle": "Come lavora Cozelos Data — una rapida panoramica",
     "videoCaption": "Guarda una panoramica di 90 secondi su come lavoriamo e cosa aspettarti."
   },
-  "orientationHtml": "Ogni servizio qui sotto si basa sugli stessi quattro livelli — design, prestazioni, ricerca e strategia — descritti nel <a href=\"/our-approach/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">nostro approccio alla costruzione di asset digitali</a>. Puoi vedere quanto costa ciascuno nella pagina <a href=\"/pricing/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">investimento e piani di crescita mensili</a>, oppure vederli lavorare insieme nelle <a href=\"/portfolio/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">vere realizzazioni per clienti in Utah</a>. Ognuno viene erogato dallo stesso piccolo team, guidato dalla <a href=\"/ellen-cozelos/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">fondatrice Ellen Cozelos</a>.",
+  "orientationHtml": "Ogni servizio qui sotto si basa sugli stessi quattro livelli — design, prestazioni, ricerca e strategia — descritti nel <a href=\"/our-approach/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">nostro approccio alla costruzione di asset digitali</a>. Puoi vedere quanto costa ciascuno nella pagina <a href=\"/pricing/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">prezzi</a>, oppure vederli lavorare insieme nelle <a href=\"/portfolio/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">vere realizzazioni per clienti in Utah</a>. Ognuno viene erogato dallo stesso piccolo team, guidato dalla <a href=\"/ellen-cozelos/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">fondatrice Ellen Cozelos</a>.",
   "growth": {
     "eyebrow": "Costruisci. Fatti trovare. Cresci.",
     "title": "Tre modi in cui aiutiamo il tuo sito web a rendere di più.",
@@ -57,7 +57,7 @@
         "Mobile-first, responsive su ogni schermo",
         "Tempi di caricamento sotto il secondo",
         "Testi e layout ottimizzati per la conversione",
-        "Hosting, dominio e supporto al lancio inclusi",
+        "Hosting gratuito su Cloudflare e supporto al lancio",
         "Accessibile secondo gli standard WCAG 2.1 AA"
       ],
       "process": [
@@ -188,32 +188,32 @@
       "cta": "Scopri l'automazione"
     },
     "ongoing-support": {
-      "problem": "La maggior parte dei siti web viene costruita una volta e non manutenuta da nessuno — si rompe lentamente, rallenta e scivola silenziosamente fuori dai posizionamenti Google finché non serve una costosa ricostruzione.",
-      "why": "Il nostro piano di manutenzione mantiene il tuo sito veloce, sicuro e in continuo miglioramento — monitoraggio della sicurezza, backup quotidiani, ottimizzazione delle prestazioni, aggiornamenti dei contenuti e monitoraggio dell'uptime gestiti per te, ogni mese.",
-      "results": "Uptime affidabile, una SEO che si accumula nel tempo e la tranquillità di sapere che il tuo asset digitale continua a migliorare — senza fatture a sorpresa né grattacapi tecnici.",
-      "value": "Un sito web curato mantiene il suo valore invece di deteriorarsi. Trimestre dopo trimestre resta veloce, sicuro e aggiornato, e dura più a lungo dei concorrenti che trascurano il proprio — proteggendo l’investimento che hai fatto.",
+      "problem": "La maggior parte dei siti web viene realizzata una volta e poi lasciata a sé stessa. Prezzi, servizi e dettagli invecchiano, e i piccoli problemi di ricerca non vengono mai risolti.",
+      "why": "Con {platformPrice} al mese, Cozelos.com legge i tuoi dati di Google Search Console e indica che cosa migliorare per primo, e Cozelos Data esegue gli aggiornamenti SEO del tuo sito web. Ogni modifica viene registrata, così puoi vedere che cosa è successo dopo.",
+      "results": "Un sito web che resta accurato e continua a essere migliorato, con ogni modifica basata sui tuoi dati di ricerca invece che su supposizioni.",
+      "value": "Un sito web curato mantiene il suo valore invece di restare indietro. Posizionamenti e traffico non sono mai garantiti: paghi un lavoro continuativo, basato sulle evidenze.",
       "benefits": [
-        "Aggiornamenti mensili dei contenuti",
-        "Monitoraggio della sicurezza",
-        "Backup quotidiani",
-        "Ottimizzazione delle prestazioni",
-        "Monitoraggio dell'uptime",
-        "Supporto tecnico prioritario"
+        "Raccomandazioni dai tuoi dati di Search Console",
+        "Aggiornamenti SEO eseguiti da Cozelos Data",
+        "Modifiche registrate e monitorate",
+        "Report periodici sui progressi",
+        "Nessun contratto a lungo termine",
+        "Disdici quando vuoi"
       ],
       "process": [
-        "Onboarding e accessi",
-        "Audit iniziale delle prestazioni",
-        "Cadenza mensile degli aggiornamenti",
-        "Ottimizzazione trimestrale",
-        "Supporto prioritario"
+        "Colleghi Search Console, in sola lettura",
+        "Esaminiamo le opportunità in ordine di priorità",
+        "Eseguiamo gli aggiornamenti SEO",
+        "Monitoriamo ogni modifica",
+        "Ripetiamo ogni mese"
       ],
       "deliverables": [
-        "Manutenzione mensile",
-        "Monitoraggio di backup e sicurezza",
-        "Report trimestrale sulle prestazioni",
-        "Canale di supporto prioritario"
+        "Aggiornamenti SEO mensili",
+        "Monitoraggio delle modifiche",
+        "Report sui progressi",
+        "Un team che puoi chiamare"
       ],
-      "cta": "Guarda il piano di manutenzione"
+      "cta": "Scopri l’abbonamento SEO da $25"
     }
   },
   "cta": {
