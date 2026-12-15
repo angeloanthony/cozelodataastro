@@ -93,7 +93,7 @@
           ]
         }
       ],
-      "note": "El hospedaje en Cloudflare es gratuito. Es independiente de la suscripción de {platformPrice} al mes para la suscripción SEO de Cozelos.com."
+      "note": "El hospedaje en Cloudflare es gratuito. Es independiente de la suscripción SEO de Cozelos.com de {platformPrice} al mes."
     }
   ],
   "qa": {

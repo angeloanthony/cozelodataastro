@@ -93,7 +93,7 @@
           ]
         }
       ],
-      "note": "L'hosting su Cloudflare è gratuito. È distinto dall'abbonamento da {platformPrice} al mese per l'abbonamento SEO Cozelos.com."
+      "note": "L'hosting su Cloudflare è gratuito. È distinto dall'abbonamento SEO Cozelos.com da {platformPrice} al mese."
     }
   ],
   "qa": {
