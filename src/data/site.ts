@@ -143,11 +143,6 @@ export const site = {
  * number without either copy retyping it.
  */
 export const commercialFacts = {
-  /**
-   * NOT PUBLISHED (owner, 2026-12-14): the $1,000 website offer is withdrawn
-   * until its scope and terms are final; no page renders this value.
-   */
-  websiteStartingPrice: "$1,000",
   /** Retired 2026-12-14 with the Discovery Session; no page renders it. */
   discoverySessionPrice: "$500",
   /** Retired 2026-12-14 with the monthly plans; no page renders it. */

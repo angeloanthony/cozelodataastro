@@ -29,8 +29,8 @@ import { getPageContent, localizeHref, interp } from "../../i18n/content";
 const lang = getLangFromUrl(Astro.url);
 
 /**
- * Resolve the {token} placeholders. The JSON stores tokens (websiteStartingPrice,
- * platformPrice), never the literal figure, so every locale shows the same price
+ * Resolve the {token} placeholders. The JSON stores tokens (platformPrice),
+ * never the literal figure, so every locale shows the same price
  * and src/data/site.ts stays the single place it changes.
  */
 const tk = (x: string) => interp(x, commercialFacts);
