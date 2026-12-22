@@ -243,6 +243,25 @@
           "label": "y recursos"
         }
       ]
+    },
+    "pacella-jewels": {
+      "category": "Joyería",
+      "tagline": "Catálogo de orfebrería en 11 idiomas",
+      "summary": "Sitio web con el catálogo de un taller de orfebrería de Sulmona, en Abruzos, publicado en 11 idiomas.",
+      "results": [
+        {
+          "metric": "825",
+          "label": "Páginas"
+        },
+        {
+          "metric": "11",
+          "label": "Idiomas"
+        },
+        {
+          "metric": "62",
+          "label": "Piezas"
+        }
+      ]
     }
   }
 }

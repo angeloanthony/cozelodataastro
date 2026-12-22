@@ -175,6 +175,14 @@
       "solution": "Un sitio programado a medida, con páginas que explican el Qigong y el Paida Lajin, un calendario de eventos, páginas para la práctica en línea, semanal, seminarios y retiros, un blog y recursos, en inglés, italiano, alemán, francés y croata.",
       "outcome": "Un camino paso a paso desde la primera curiosidad hasta unirse a una sesión, en cinco idiomas.",
       "businessImpact": "Los visitantes pueden saber en qué consiste la práctica, probar una sesión breve y encontrar el próximo evento sin tener que preguntar primero."
+    },
+    "pacella-jewels": {
+      "overview": "Un taller de orfebrería de Sulmona, en la región italiana de los Abruzos, cuyas piezas llevan los nombres de monumentos, fiestas y tradiciones de los Abruzos. El sitio web presenta el catálogo completo de 62 piezas, con acabados y precios, en italiano y en otros diez idiomas.",
+      "challenge": "Entre los compradores del taller hay visitantes y familias de emigrantes en el extranjero que a menudo no leen ni italiano ni inglés, y las joyas debían mostrarse con fidelidad, pieza por pieza, sin exagerar nada sobre ellas.",
+      "strategy": "Redactar un único catálogo en el italiano del propio taller, publicarlo con la misma estructura en diez idiomas más, incluido el árabe de derecha a izquierda, y dar a cada pieza su propia página que los buscadores puedan leer como un producto.",
+      "solution": "Un sitio estático en Astro sobre Cloudflare con una página para cada pieza en cada idioma, hreflang en los 11 idiomas, datos estructurados de Product y Breadcrumb, imágenes optimizadas, indicaciones de Apple Maps y Google Maps, y WhatsApp con un solo toque para los visitantes del extranjero. Cada fotografía de producto pasa un control de procedencia antes de poder publicarse.",
+      "outcome": "825 páginas publicadas en 11 idiomas, cada una con su propia dirección canónica y sus alternativas de idioma, y la primera pantalla de fotografías del catálogo reducida de 24 MB a 0,7 MB.",
+      "businessImpact": "Un comprador en cualquier parte puede recorrer todo el catálogo en su propio idioma y enviar un mensaje con un solo toque, sin que nadie tenga que traducir una palabra."
     }
   }
 }

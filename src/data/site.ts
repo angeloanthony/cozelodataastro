@@ -703,6 +703,33 @@ export const projects: Project[] = [
     accent: "#2F5D50",
     image: "portfolio/effectiveqigong.webp",
     liveUrl: "https://effectiveqigong.life/en/",
+  },  {
+    slug: "pacella-jewels",
+    name: "Pacella Jewels",
+    category: "Jewelry",
+    summary: "Catalogue website for a goldsmith's workshop in Sulmona, Abruzzo, published in 11 languages.",
+    tagline: "Goldsmith Catalogue in 11 Languages",
+    overview:
+      "A goldsmith's workshop in Sulmona, in Italy's Abruzzo region, whose pieces carry the names of Abruzzo's landmarks, festivals and traditions. The website presents the full 62-piece catalogue, with finishes and prices, in Italian and ten other languages.",
+    stack: ["11 Languages incl. Arabic", "Product Schema", "Image Provenance Checks"],
+    results: [
+      { metric: "825", label: "Pages" },
+      { metric: "11", label: "Languages" },
+      { metric: "62", label: "Pieces" },
+    ],
+    challenge:
+      "The workshop's buyers include visitors and emigrant families abroad who often read neither Italian nor English, and its jewelry had to be shown faithfully, piece by piece, without overstating anything about it.",
+    strategy:
+      "Write one catalogue in the workshop's own Italian, publish it with the same structure in ten more languages including right-to-left Arabic, and give every piece its own page that search engines can read as a product.",
+    solution:
+      "A static Astro site on Cloudflare with a page for each piece in every language, hreflang across all 11 languages, Product and Breadcrumb structured data, optimized images, Apple and Google Maps directions, and one-tap WhatsApp for visitors abroad. Every product photograph passes a provenance check before it can be published.",
+    outcome:
+      "825 pages live in 11 languages, each with its own canonical address and language alternates, and the catalogue's first screen of photographs reduced from 24 MB to 0.7 MB.",
+    businessImpact:
+      "A buyer anywhere can browse the whole catalogue in their own language and send a message in one tap, without anyone having to translate a word.",
+    accent: "#A5824A",
+    image: "portfolio/pacellajewels.webp",
+    liveUrl: "https://pacellajewels.com",
   },
 ];
 

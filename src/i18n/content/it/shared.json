@@ -243,6 +243,25 @@
           "label": "e risorse"
         }
       ]
+    },
+    "pacella-jewels": {
+      "category": "Gioielleria",
+      "tagline": "Catalogo orafo in 11 lingue",
+      "summary": "Sito web con il catalogo di una bottega orafa di Sulmona, in Abruzzo, pubblicato in 11 lingue.",
+      "results": [
+        {
+          "metric": "825",
+          "label": "Pagine"
+        },
+        {
+          "metric": "11",
+          "label": "Lingue"
+        },
+        {
+          "metric": "62",
+          "label": "Pezzi"
+        }
+      ]
     }
   }
 }

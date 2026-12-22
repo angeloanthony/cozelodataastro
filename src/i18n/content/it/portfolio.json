@@ -175,6 +175,14 @@
       "solution": "Un sito con codice su misura, con pagine che spiegano Qigong e Paida Lajin, un calendario degli eventi, pagine per pratica online, settimanale, seminari e ritiri, un blog e risorse, in inglese, italiano, tedesco, francese e croato.",
       "outcome": "Un percorso passo dopo passo dalla prima curiosità alla partecipazione a una sessione, in cinque lingue.",
       "businessImpact": "I visitatori possono capire in che cosa consiste la pratica, provare una breve sessione e trovare il prossimo evento senza dover prima chiedere."
+    },
+    "pacella-jewels": {
+      "overview": "Una bottega orafa di Sulmona, in Abruzzo, i cui pezzi portano i nomi di luoghi, feste e tradizioni abruzzesi. Il sito web presenta l'intero catalogo di 62 pezzi, con finiture e prezzi, in italiano e in altre dieci lingue.",
+      "challenge": "Tra gli acquirenti della bottega ci sono visitatori e famiglie di emigrati all'estero che spesso non leggono né l'italiano né l'inglese, e i gioielli andavano mostrati fedelmente, pezzo per pezzo, senza esagerare nulla.",
+      "strategy": "Scrivere un unico catalogo nell'italiano della bottega, pubblicarlo con la stessa struttura in altre dieci lingue, compreso l'arabo da destra a sinistra, e dare a ogni pezzo una pagina propria che i motori di ricerca possano leggere come prodotto.",
+      "solution": "Un sito statico in Astro su Cloudflare con una pagina per ogni pezzo in ogni lingua, hreflang su tutte le 11 lingue, dati strutturati Product e Breadcrumb, immagini ottimizzate, indicazioni stradali con Apple Maps e Google Maps e WhatsApp con un tocco per chi scrive dall'estero. Ogni fotografia di prodotto supera un controllo di provenienza prima di poter essere pubblicata.",
+      "outcome": "825 pagine online in 11 lingue, ognuna con il proprio indirizzo canonico e le alternative di lingua, e la prima schermata di fotografie del catalogo ridotta da 24 MB a 0,7 MB.",
+      "businessImpact": "Un acquirente ovunque nel mondo può sfogliare tutto il catalogo nella propria lingua e mandare un messaggio con un tocco, senza che nessuno debba tradurre una parola."
     }
   }
 }

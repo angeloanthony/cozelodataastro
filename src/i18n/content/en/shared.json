@@ -243,6 +243,25 @@
           "label": "& Resources"
         }
       ]
+    },
+    "pacella-jewels": {
+      "category": "Jewelry",
+      "tagline": "Goldsmith Catalogue in 11 Languages",
+      "summary": "Catalogue website for a goldsmith's workshop in Sulmona, Abruzzo, published in 11 languages.",
+      "results": [
+        {
+          "metric": "825",
+          "label": "Pages"
+        },
+        {
+          "metric": "11",
+          "label": "Languages"
+        },
+        {
+          "metric": "62",
+          "label": "Pieces"
+        }
+      ]
     }
   }
 }
