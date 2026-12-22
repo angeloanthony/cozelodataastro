@@ -272,6 +272,16 @@
         {"metric": "Galería", "label": "Una página por talla"},
         {"metric": "Avance", "label": "Antes del lanzamiento"}
       ]
+    },
+    "cozelos-data": {
+      "category": "Desarrollo web",
+      "tagline": "Nuestro propio sitio web",
+      "summary": "Nuestro propio sitio web: programado a medida, publicado en tres idiomas y alojado en Cloudflare.",
+      "results": [
+        {"metric": "52", "label": "Páginas"},
+        {"metric": "3", "label": "Idiomas"},
+        {"metric": "Astro", "label": "Código a medida"}
+      ]
     }
   }
 }

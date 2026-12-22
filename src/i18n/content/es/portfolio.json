@@ -220,6 +220,14 @@
       "solution": "Un sitio Astro programado a medida con una galería organizada por tema, una página para cada pieza, páginas para tallas por encargo, tallado de tocones y el proceso, una página sobre la artista y datos estructurados.",
       "outcome": "69 páginas construidas, la mayoría dedicadas a piezas individuales de la galería, listas para lanzarse en el dominio de la artista.",
       "businessImpact": "Los visitantes podrán recorrer el trabajo, ver qué implica un encargo y contactar a la artista desde cualquier página."
+    },
+    "cozelos-data": {
+      "overview": "El sitio web de Cozelos Data está hecho como construimos para los clientes: programado a medida en Astro, publicado en inglés, italiano y español y alojado en Cloudflare. Presenta nuestros servicios, precios, enfoque y este portafolio.",
+      "challenge": "A una empresa de desarrollo web se la juzga primero por su propio sitio, y el nuestro debe explicar servicios, precios y una plataforma de SEO independiente sin confundirlos.",
+      "strategy": "Usar la misma solución que recomendamos a los clientes, mantener precios y datos en un solo lugar para que cada página e idioma coincidan, y decir con claridad qué incluye cada precio.",
+      "solution": "Un sitio Astro estático en Cloudflare Pages con archivos de contenido compartidos para tres idiomas, datos estructurados, un sitemap, un archivo llms.txt y comprobaciones automáticas que mantienen alineadas las traducciones.",
+      "outcome": "52 páginas en tres idiomas, generadas a partir de un solo conjunto de archivos de contenido.",
+      "businessImpact": "Los visitantes pueden ver cómo trabajamos, cuánto cuesta y qué hemos construido, en su propio idioma, antes de contactarnos."
     }
   }
 }

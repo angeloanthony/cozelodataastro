@@ -761,6 +761,36 @@ export const projects: Project[] = [
     image: "portfolio/preview/liz-carving.webp",
     liveUrl: "https://lizcarving.roccordeluca.workers.dev/",
   },
+  {
+    // Cozelos Data's own website. `image` is the owner-supplied illustration;
+    // there is no screenshot of this site in src/assets.
+    slug: "cozelos-data",
+    name: "Cozelos Data",
+    category: "Web Development",
+    summary: "Our own website: custom-coded, published in three languages and hosted on Cloudflare.",
+    tagline: "Our Own Website",
+    overview:
+      "Cozelos Data's own website is built the way we build for clients: custom-coded in Astro, published in English, Italian and Spanish, and hosted on Cloudflare. It presents our services, pricing, approach and this portfolio.",
+    stack: ["Astro", "Cloudflare Pages", "3 Languages"],
+    results: [
+      { metric: "52", label: "Pages" },
+      { metric: "3", label: "Languages" },
+      { metric: "Astro", label: "Custom Code" },
+    ],
+    challenge:
+      "A web development company is judged by its own website first, and ours has to explain services, pricing and a separate SEO platform without confusing them.",
+    strategy:
+      "Use the same build we recommend to clients, keep prices and facts in one place so every page and language agrees, and say plainly what each price includes.",
+    solution:
+      "A static Astro site on Cloudflare Pages with shared content files for three languages, structured data, a sitemap, an llms.txt file and automated checks that keep the translations in step.",
+    outcome:
+      "52 pages across three languages, built from one set of content files.",
+    businessImpact:
+      "Visitors can see how we work, what it costs and what we have built, in their own language, before they contact us.",
+    accent: "#1D4ED8",
+    image: "portfolio/preview/cozelos-data.webp",
+    liveUrl: "https://cozelosdata.com",
+  },
 ];
 
 /**
@@ -790,6 +820,7 @@ export const projectGroups: Record<string, PortfolioGroup> = {
   "effective-qigong": "creative",
   "pacella-jewels": "creative",
   "liz-carving": "creative",
+  "cozelos-data": "professional",
 };
 
 /** The three projects shown large at the top of /portfolio/, in display order. */
@@ -810,6 +841,7 @@ export const projectPreviews: Record<string, string> = {
   "high-class-limousine": "portfolio/preview/highclass-limousine.webp",
   "parkingway-it": "portfolio/preview/parkingway.webp",
   "liz-carving": "portfolio/preview/liz-carving.webp",
+  "cozelos-data": "portfolio/preview/cozelos-data.webp",
 };
 
 

@@ -220,6 +220,14 @@
       "solution": "A custom-coded Astro site with a gallery organized by subject, a page for each piece, pages for custom carvings, stump carving and the process, an artist page and structured data.",
       "outcome": "69 pages built, most of them individual gallery pieces, ready to launch on the artist's own domain.",
       "businessImpact": "Visitors will be able to browse the work, see what a commission involves and contact the artist from any page."
+    },
+    "cozelos-data": {
+      "overview": "Cozelos Data's own website is built the way we build for clients: custom-coded in Astro, published in English, Italian and Spanish, and hosted on Cloudflare. It presents our services, pricing, approach and this portfolio.",
+      "challenge": "A web development company is judged by its own website first, and ours has to explain services, pricing and a separate SEO platform without confusing them.",
+      "strategy": "Use the same build we recommend to clients, keep prices and facts in one place so every page and language agrees, and say plainly what each price includes.",
+      "solution": "A static Astro site on Cloudflare Pages with shared content files for three languages, structured data, a sitemap, an llms.txt file and automated checks that keep the translations in step.",
+      "outcome": "52 pages across three languages, built from one set of content files.",
+      "businessImpact": "Visitors can see how we work, what it costs and what we have built, in their own language, before they contact us."
     }
   }
 }

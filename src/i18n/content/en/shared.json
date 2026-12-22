@@ -272,6 +272,16 @@
         {"metric": "Gallery", "label": "A Page per Carving"},
         {"metric": "Preview", "label": "Before Launch"}
       ]
+    },
+    "cozelos-data": {
+      "category": "Web Development",
+      "tagline": "Our Own Website",
+      "summary": "Our own website: custom-coded, published in three languages and hosted on Cloudflare.",
+      "results": [
+        {"metric": "52", "label": "Pages"},
+        {"metric": "3", "label": "Languages"},
+        {"metric": "Astro", "label": "Custom Code"}
+      ]
     }
   }
 }

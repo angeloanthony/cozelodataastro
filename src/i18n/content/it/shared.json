@@ -272,6 +272,16 @@
         {"metric": "Galleria", "label": "Una pagina per scultura"},
         {"metric": "Anteprima", "label": "Prima del lancio"}
       ]
+    },
+    "cozelos-data": {
+      "category": "Sviluppo web",
+      "tagline": "Il nostro sito web",
+      "summary": "Il nostro sito web: programmato su misura, pubblicato in tre lingue e ospitato su Cloudflare.",
+      "results": [
+        {"metric": "52", "label": "Pagine"},
+        {"metric": "3", "label": "Lingue"},
+        {"metric": "Astro", "label": "Codice su misura"}
+      ]
     }
   }
 }
