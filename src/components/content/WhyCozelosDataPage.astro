@@ -6,16 +6,19 @@
  * and the dynamic localized route (/it/why-cozelos-data/) both render it. All
  * copy comes from src/i18n/content/<locale>/why-cozelos-data.json — this file is
  * presentation only.
+ *
+ * Styles: the page shares the pricing page's design system. The wrapper
+ * carries `.pr` (tokens, hero, buttons, closing CTA from pricing.css) and
+ * `.wy` (why.css: reasons index, comparison, reason cards, bottom line).
  */
+import "../../styles/pricing.css";
+import "../../styles/why.css";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../PageHero.astro";
-import Section from "../Section.astro";
-import CTASection from "../CTASection.astro";
 import Icon from "../Icon.astro";
-import Button from "../Button.astro";
 import { getLangFromUrl, t } from "../../data/i18n";
 import { getPageContent, localizeHref, interp } from "../../i18n/content";
-import { commercialFacts } from "../../data/site";
+import { getShared } from "../../i18n/shared";
+import { site, commercialFacts } from "../../data/site";
 
 const lang = getLangFromUrl(Astro.url);
 const c = getPageContent<any>("why-cozelos-data", lang);
@@ -26,108 +29,159 @@ const breadcrumbs = [
   { name: t("nav.home", lang), href: localizeHref("/", lang) },
   { name: c.breadcrumb, href: localizeHref("/why-cozelos-data/", lang) },
 ];
+const contactHref = localizeHref("/contact/", lang);
+const portfolioHref = localizeHref("/portfolio/", lang);
+const cta = getShared(lang).cta;
+
+// "Call {phone} for a free quote." split on the number so it renders as a link.
+const [beforePhone, afterPhone = ""] = t("summary.quote", lang).split("{phone}");
 ---
 <BaseLayout
   title={c.meta.title}
   description={c.meta.description}
   breadcrumbs={breadcrumbs}
 >
-  <PageHero
-    eyebrow={c.hero.eyebrow}
-    title={c.hero.title}
-    lead={c.hero.lead}
-    summary={c.hero.summary}
-    breadcrumbs={breadcrumbs}
-  />
+ <div class="pr wy">
+  <!-- Hero -->
+  <section class="pr-hero">
+    <div class="container-x pr-hero__inner">
+      <div class="pr-hero__copy">
+        <nav aria-label={t("a11y.breadcrumb", lang)}>
+          <ol class="pr-crumbs">
+            {breadcrumbs.map((b, i) => (
+              <li class="flex items-center gap-1.5">
+                {i > 0 && <Icon name="arrow" size={14} />}
+                {i < breadcrumbs.length - 1 ? (
+                  <a href={b.href}>{b.name}</a>
+                ) : (
+                  <span aria-current="page">{b.name}</span>
+                )}
+              </li>
+            ))}
+          </ol>
+        </nav>
+        <h1 class="pr-hero__title">{c.hero.title}</h1>
+        <p class="pr-hero__lead">{c.hero.lead}</p>
+        <div class="pr-info">
+          <Icon name="doc" size={20} />
+          <p>
+            {c.hero.summary}{" "}
+            <span>{beforePhone}<a href={site.phoneHref}>{site.phone}</a>{afterPhone}</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- The six reasons, as jump links -->
+      <nav class="wy-index" aria-label={c.reasons.eyebrow}>
+        <p class="wy-index__title">{c.reasons.eyebrow}</p>
+        <ul>
+          {c.pillars.map((p: any) => (
+            <li>
+              <a href={`#reason-${p.n}`}>
+                <span class="wy-index__n">{p.n}</span>
+                <Icon name={p.icon} size={20} />
+                {p.title}
+                <Icon name="arrow" size={16} />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </div>
+  </section>
 
   <!-- The core argument: cost vs. asset -->
-  <Section
-    eyebrow={c.difference.eyebrow}
-    title={c.difference.title}
-    lead={c.difference.lead}
-  >
-    <div class="reveal grid gap-px overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--border)] md:grid-cols-2">
-      <!-- Commodity -->
-      <div class="bg-[var(--surface-2)] p-8 sm:p-10">
-        <h3 class="font-display text-lg font-bold tracking-tight text-[var(--text-muted)]">{c.difference.commodityHeading}</h3>
-        <ul class="mt-6 space-y-4">
-          {c.contrast.map((row: any) => (
-            <li class="flex items-start gap-3 text-sm leading-relaxed text-[var(--text-muted)]">
-              <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[var(--surface-3)] text-[var(--text-subtle)]"><Icon name="close" size={12} /></span>
-              {row.commodity}
-            </li>
-          ))}
-        </ul>
+  <section class="pr-section">
+    <div class="container-x">
+      <div class="pr-head">
+        <h2 class="reveal pr-h2">{c.difference.title}</h2>
+        <p class="reveal pr-sub" data-delay="60">{c.difference.lead}</p>
       </div>
-      <!-- Asset -->
-      <div class="relative bg-[var(--surface-2)] p-8 sm:p-10">
-        <span class="pointer-events-none absolute inset-0 bg-[var(--color-brand)]/[0.05]" aria-hidden="true"></span>
-        <h3 class="relative font-display text-lg font-bold tracking-tight">{c.difference.assetHeading}</h3>
-        <ul class="relative mt-6 space-y-4">
-          {c.contrast.map((row: any) => (
-            <li class="flex items-start gap-3 text-sm font-medium leading-relaxed text-[var(--text)]">
-              <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[var(--color-brand)]/15 text-[var(--color-brand)]"><Icon name="check" size={13} /></span>
-              {row.asset}
-            </li>
-          ))}
-        </ul>
-      </div>
-    </div>
-  </Section>
-
-  <!-- The six reasons -->
-  <Section
-    eyebrow={c.reasons.eyebrow}
-    title={c.reasons.title}
-    lead={c.reasons.lead}
-  >
-    <div class="space-y-6">
-      {c.pillars.map((p: any, i: number) => (
-        <div
-          data-delay={(i % 2) * 80}
-          class="reveal grid items-center gap-8 rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-8 sm:p-10 lg:grid-cols-12"
-        >
-          <!-- Narrative -->
-          <div class:list={["lg:col-span-8", i % 2 === 1 && "lg:order-last"]}>
-            <div class="flex items-center gap-4">
-              <span class="grid h-14 w-14 place-items-center rounded-2xl bg-[var(--color-brand)]/10 text-[var(--color-brand)]">
-                <Icon name={p.icon} size={26} />
-              </span>
-              <span class="font-mono text-sm font-semibold text-[var(--text-subtle)]">{p.n}</span>
-            </div>
-            <h3 class="mt-5 font-display text-2xl font-extrabold tracking-tight sm:text-3xl">{p.title}</h3>
-            <p class="mt-3 font-display text-lg font-semibold text-[var(--text)]">{p.lead}</p>
-            <p class="mt-3 leading-relaxed text-[var(--text-muted)]">{tk(p.body)}</p>
-          </div>
-          <!-- Proof callout -->
-          <div class="lg:col-span-4">
-            <div class="rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-7 text-center">
-              <p class="font-display text-3xl font-extrabold leading-none text-gradient sm:text-4xl">{p.stat}</p>
-              <p class="mt-3 text-sm leading-relaxed text-[var(--text-muted)]">{p.statLabel}</p>
-            </div>
+      <div class="wy-compare">
+        <div class="reveal">
+          <div class="wy-side wy-side--commodity">
+            <h3 class="wy-side__title">{c.difference.commodityHeading}</h3>
+            <ul class="pr-checks">
+              {c.contrast.map((row: any) => (
+                <li><Icon name="close" size={17} />{row.commodity}</li>
+              ))}
+            </ul>
           </div>
         </div>
-      ))}
-    </div>
-  </Section>
-
-  <!-- The bottom line -->
-  <Section class="!pt-4">
-    <div class="reveal mx-auto max-w-3xl rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-10 text-center sm:p-14">
-      <h2 class="font-display text-2xl font-extrabold tracking-tight sm:text-3xl">{c.bottomLine.heading}</h2>
-      <p class="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-[var(--text-muted)]">{c.bottomLine.para1}</p>
-      <p class="mx-auto mt-4 max-w-2xl leading-relaxed text-[var(--text-muted)]" set:html={c.bottomLine.para2Html} />
-      <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
-        <Button href={localizeHref("/contact/", lang)} size="lg" magnetic icon="arrow">{c.bottomLine.ctaPrimary}</Button>
-        <Button href={localizeHref("/portfolio/", lang)} size="lg" variant="secondary">{c.bottomLine.ctaSecondary}</Button>
+        <div class="reveal" data-delay="90">
+          <div class="wy-side wy-side--asset">
+            <h3 class="wy-side__title">{c.difference.assetHeading}</h3>
+            <ul class="pr-checks">
+              {c.contrast.map((row: any) => (
+                <li><Icon name="check" size={17} />{row.asset}</li>
+              ))}
+            </ul>
+          </div>
+        </div>
       </div>
     </div>
-  </Section>
+  </section>
 
-  <CTASection
-    title={c.cta.title}
-    body={c.cta.body}
-    primaryLabel={c.cta.primaryLabel}
-    secondaryLabel={c.cta.secondaryLabel}
-  />
+  <!-- The six reasons -->
+  <section class="pr-section">
+    <div class="container-x">
+      <div class="pr-head">
+        <h2 class="reveal pr-h2">{c.reasons.title}</h2>
+        <p class="reveal pr-sub" data-delay="60">{c.reasons.lead}</p>
+      </div>
+      <ul class="wy-reasons">
+        {c.pillars.map((p: any, i: number) => (
+          <li class="reveal" data-delay={(i % 2) * 80}>
+            <article id={`reason-${p.n}`} class="wy-reason">
+              <div class="wy-reason__top">
+                <span class="wy-reason__icon"><Icon name={p.icon} size={26} /></span>
+                <span class="wy-reason__n" aria-hidden="true">{p.n}</span>
+              </div>
+              <h3 class="wy-reason__title">{p.title}</h3>
+              <p class="wy-reason__lead">{p.lead}</p>
+              <p class="wy-reason__text">{tk(p.body)}</p>
+              <div class="wy-reason__proof">
+                <div>
+                  <p class="wy-reason__stat">{p.stat}</p>
+                  <p class="wy-reason__label">{p.statLabel}</p>
+                </div>
+              </div>
+            </article>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- The bottom line -->
+  <section class="pr-section">
+    <div class="container-x">
+      <div class="reveal wy-bottom">
+        <h2 class="wy-bottom__title">{c.bottomLine.heading}</h2>
+        <p>{c.bottomLine.para1}</p>
+        <p set:html={c.bottomLine.para2Html} />
+      </div>
+    </div>
+  </section>
+
+  <!-- Closing call to action -->
+  <section class="container-x pr-cta-wrap">
+    <div class="reveal pr-cta">
+      <svg class="pr-cta__peaks" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path d="M0 300 L0 210 L140 120 L230 180 L330 70 L450 190 L540 140 L660 230 L780 150 L900 220 L1040 110 L1200 200 L1200 300 Z" fill="#ffffff" fill-opacity="0.04" />
+        <path d="M0 300 L0 250 L180 170 L300 235 L420 150 L560 250 L700 200 L860 265 L1000 190 L1200 260 L1200 300 Z" fill="#ffffff" fill-opacity="0.05" />
+        <path d="M330 70 L372 113 L350 106 L330 124 L312 104 L296 108 Z" fill="#ffffff" fill-opacity="0.14" />
+      </svg>
+      <div>
+        <h2 class="pr-cta__title">{c.cta.title}</h2>
+        <p class="pr-cta__text">{c.cta.body}</p>
+        <p class="pr-cta__call">{cta.callNote} <a href={site.phoneHref}>{site.phone}</a></p>
+      </div>
+      <div class="pr-cta__actions">
+        <a href={contactHref} class="pr-btn pr-btn--red">{c.cta.primaryLabel}<Icon name="arrow" size={18} /></a>
+        <a href={portfolioHref} class="pr-cta__link">{c.cta.secondaryLabel}<Icon name="arrow" size={16} /></a>
+      </div>
+    </div>
+  </section>
+ </div>
 </BaseLayout>

@@ -1,0 +1,246 @@
+/*
+  Why Cozelos Data page (/why-cozelos-data/ and its localized routes).
+  Imported by WhyCozelosDataPage.astro together with pricing.css: the page
+  wrapper carries both `.pr` and `.wy`, so the design tokens (--pr-*), the
+  hero, heading, check-list, button and closing-CTA classes come from
+  pricing.css. This file adds only what this page needs.
+
+  Contents
+    1. Hero index of the six reasons
+    2. Commodity vs. asset comparison
+    3. The six reasons
+    4. Bottom line
+*/
+
+/* 1. Hero index ----------------------------------------------------------- */
+.wy-index {
+  border-radius: var(--pr-radius-lg);
+  padding: var(--pr-pad);
+  color: #fff;
+  background:
+    radial-gradient(70% 90% at 100% 0%, rgb(215 25 32 / 0.3), transparent 60%),
+    linear-gradient(160deg, var(--pr-navy), var(--pr-navy-deep));
+  box-shadow: var(--pr-shadow-2);
+  animation: pr-rise 1s var(--pr-ease) 200ms both;
+}
+.wy-index__title {
+  margin-bottom: 0.75rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #ff9d7a;
+}
+.wy-index a {
+  display: grid;
+  grid-template-columns: auto auto minmax(0, 1fr) auto;
+  gap: 0.9rem;
+  align-items: center;
+  min-height: 3.25rem;
+  border-top: 1px solid rgb(255 255 255 / 0.12);
+  padding: 0.6rem 0.25rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  transition: padding-left var(--pr-med) var(--pr-ease), color var(--pr-fast) var(--pr-ease);
+}
+.wy-index a:hover,
+.wy-index a:focus-visible {
+  padding-left: 0.6rem;
+  color: #ffb8a0;
+}
+.wy-index .wy-index__n {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: rgb(255 255 255 / 0.55);
+}
+.wy-index svg:last-child {
+  transform: rotate(90deg);
+  opacity: 0.6;
+}
+.wy-index :focus-visible {
+  outline-color: #fff;
+}
+
+/* 2. Comparison ----------------------------------------------------------- */
+.wy-compare {
+  display: grid;
+  gap: var(--pr-gap);
+}
+@media (min-width: 900px) {
+  .wy-compare {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.wy-side {
+  height: 100%;
+  border: 1.5px solid var(--pr-border);
+  border-radius: var(--pr-radius-lg);
+  padding: var(--pr-pad);
+  background: var(--pr-card);
+  box-shadow: var(--pr-shadow-1);
+}
+.wy-side__title {
+  margin-bottom: 1.25rem;
+  padding-bottom: 1rem;
+  border-bottom: 1px solid var(--pr-border);
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.wy-side--commodity .wy-side__title,
+.wy-side--commodity .pr-checks {
+  color: var(--pr-text-2);
+}
+.wy-side--commodity .pr-checks svg {
+  color: var(--pr-text-2);
+}
+.wy-side--asset {
+  border-color: var(--pr-navy);
+  color: #fff;
+  background:
+    radial-gradient(70% 90% at 100% 0%, rgb(215 25 32 / 0.28), transparent 60%),
+    linear-gradient(160deg, var(--pr-navy), var(--pr-navy-deep));
+  box-shadow: var(--pr-shadow-2);
+}
+.wy-side--asset .wy-side__title {
+  border-color: rgb(255 255 255 / 0.14);
+}
+.wy-side--asset .pr-checks {
+  font-weight: 500;
+}
+.wy-side--asset .pr-checks svg {
+  color: #ff8a8e;
+}
+
+/* 3. Reasons -------------------------------------------------------------- */
+.wy-reasons {
+  display: grid;
+  gap: var(--pr-gap);
+}
+@media (min-width: 900px) {
+  .wy-reasons {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.wy-reason {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  scroll-margin-top: calc(var(--header-h) + 1rem);
+  border: 1.5px solid var(--pr-border);
+  border-radius: var(--pr-radius-lg);
+  padding: var(--pr-pad);
+  background: var(--pr-card);
+  box-shadow: var(--pr-shadow-1);
+  transition:
+    transform var(--pr-med) var(--pr-ease),
+    box-shadow var(--pr-med) var(--pr-ease),
+    border-color var(--pr-med) var(--pr-ease);
+}
+.wy-reason:hover {
+  transform: translateY(-5px);
+  border-color: color-mix(in srgb, var(--pr-red) 50%, var(--pr-border));
+  box-shadow: var(--pr-shadow-2);
+}
+.wy-reason__top {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+}
+.wy-reason__icon {
+  display: grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: var(--pr-radius-sm);
+  color: var(--pr-accent-text);
+  background: var(--pr-red-soft);
+  transition: transform var(--pr-med) var(--pr-ease);
+}
+.wy-reason:hover .wy-reason__icon {
+  transform: translateY(-3px) scale(1.06);
+}
+/* Large outlined number in the corner */
+.wy-reason__n {
+  font-family: var(--font-display);
+  font-size: 3rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: color-mix(in srgb, var(--pr-red) 16%, transparent);
+}
+.wy-reason__title {
+  margin-top: 1.1rem;
+  font-size: clamp(1.3rem, 1.15rem + 0.6vw, 1.6rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+.wy-reason__lead {
+  margin-top: 0.6rem;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.4;
+}
+.wy-reason__text {
+  margin-top: 0.6rem;
+  line-height: 1.65;
+  color: var(--pr-text-2);
+}
+.wy-reason__proof {
+  display: grid;
+  gap: 0.25rem;
+  margin-top: auto;
+  padding-top: 1.25rem;
+}
+.wy-reason__proof > div {
+  border-left: 4px solid var(--pr-red);
+  border-radius: 0 var(--pr-radius-sm) var(--pr-radius-sm) 0;
+  padding: 0.85rem 1.1rem;
+  background: var(--pr-bg);
+}
+.wy-reason__stat {
+  font-family: var(--font-display);
+  font-size: 1.35rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--pr-accent-text);
+}
+.wy-reason__label {
+  margin-top: 0.15rem;
+  font-size: 0.9rem;
+  line-height: 1.5;
+  color: var(--pr-text-2);
+}
+
+/* 4. Bottom line ---------------------------------------------------------- */
+.wy-bottom {
+  max-width: 54rem;
+  margin-inline: auto;
+  border: 1.5px solid color-mix(in srgb, var(--pr-red) 45%, var(--pr-border));
+  border-radius: var(--pr-radius-lg);
+  padding: clamp(1.5rem, 1.1rem + 2.4vw, 3rem);
+  text-align: center;
+  background: linear-gradient(160deg, color-mix(in srgb, var(--pr-red) 5%, var(--pr-card)), var(--pr-card) 55%);
+  box-shadow: var(--pr-shadow-1);
+}
+.wy-bottom__title {
+  font-size: var(--pr-h2);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+.wy-bottom p {
+  margin-top: 1rem;
+  line-height: 1.7;
+  color: var(--pr-text-2);
+}
+.wy-bottom p:first-of-type {
+  font-size: var(--pr-lead);
+  color: var(--pr-text);
+}
