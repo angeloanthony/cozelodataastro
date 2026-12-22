@@ -1,0 +1,248 @@
+/*
+  Services page (/services/ and its localized routes).
+  Imported by ServicesPage.astro together with pricing.css: the page wrapper
+  carries both `.pr` and `.sv`, so the design tokens (--pr-*), the hero, the
+  heading, card, check-list, button and closing-CTA classes all come from
+  pricing.css. This file adds only what the services page needs.
+
+  Contents
+    1. Hero video frame and intro text
+    2. Service index (jump links)
+    3. Service sections (header, reel, four answers, three lists)
+*/
+
+/* 1. Hero video ----------------------------------------------------------- */
+.sv-video {
+  animation: pr-rise 1s var(--pr-ease) 200ms both;
+}
+.sv-video__frame {
+  overflow: hidden;
+  border: 1px solid var(--pr-border);
+  border-radius: var(--pr-radius-lg);
+  background: var(--pr-navy-deep);
+  box-shadow: var(--pr-shadow-2);
+  transition: transform var(--pr-med) var(--pr-ease);
+}
+.sv-video:hover .sv-video__frame {
+  transform: translateY(-4px);
+}
+.sv-video iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+.sv-video figcaption {
+  margin-top: 0.85rem;
+  font-size: 0.875rem;
+  color: var(--pr-text-2);
+}
+.sv-intro {
+  max-width: 52rem;
+  font-size: var(--pr-lead);
+  line-height: 1.7;
+  color: var(--pr-text-2);
+}
+
+/* 2. Service index -------------------------------------------------------- */
+.sv-index {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 15rem), 1fr));
+  gap: 0.75rem;
+}
+.sv-index a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 0.75rem;
+  align-items: center;
+  min-height: 3.25rem;
+  border: 1.5px solid var(--pr-border);
+  border-radius: var(--pr-radius-sm);
+  padding: 0.6rem 0.9rem;
+  font-weight: 700;
+  font-size: 0.95rem;
+  line-height: 1.25;
+  background: var(--pr-card);
+  transition:
+    transform var(--pr-fast) var(--pr-ease),
+    border-color var(--pr-fast) var(--pr-ease),
+    box-shadow var(--pr-med) var(--pr-ease);
+}
+.sv-index a:hover,
+.sv-index a:focus-visible {
+  transform: translateY(-2px);
+  border-color: color-mix(in srgb, var(--pr-red) 55%, var(--pr-border));
+  box-shadow: var(--pr-shadow-1);
+}
+.sv-index__n {
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  color: var(--pr-accent-text);
+}
+.sv-index svg {
+  color: var(--pr-accent-text);
+  transform: rotate(90deg);
+  transition: transform var(--pr-med) var(--pr-ease);
+}
+.sv-index a:hover svg {
+  transform: rotate(90deg) translateX(3px);
+}
+
+/* 3. Service sections ----------------------------------------------------- */
+.sv-service {
+  scroll-margin-top: calc(var(--header-h) + 0.5rem);
+  padding-block: var(--pr-section-y);
+}
+.sv-service:nth-of-type(even) {
+  background: var(--pr-card);
+}
+.sv-service__head {
+  display: grid;
+  gap: 1.5rem;
+  align-items: center;
+  margin-bottom: clamp(1.75rem, 1.3rem + 1.8vw, 2.75rem);
+}
+@media (min-width: 900px) {
+  .sv-service__head {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}
+.sv-service__tag {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  font-family: var(--font-mono);
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pr-accent-text);
+}
+.sv-service__icon {
+  display: grid;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: var(--pr-radius-sm);
+  color: var(--pr-accent-text);
+  background: var(--pr-red-soft);
+}
+.sv-service__title {
+  margin-top: 1rem;
+  font-size: var(--pr-h2);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+.sv-service__short {
+  max-width: 40rem;
+  margin-top: 0.6rem;
+  font-size: var(--pr-lead);
+  line-height: 1.55;
+  color: var(--pr-text-2);
+}
+.sv-reel {
+  max-width: 56rem;
+  margin: 0 auto calc(var(--pr-gap) * 1.5);
+}
+
+/* The four answers: problem, solution, benefit, long-term value */
+.sv-answers {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16rem), 1fr));
+  gap: var(--pr-gap);
+}
+.sv-answer {
+  height: 100%;
+  border: 1.5px solid var(--pr-border);
+  border-top: 3px solid var(--pr-red);
+  border-radius: var(--pr-radius);
+  padding: 1.35rem;
+  background: var(--pr-card);
+  box-shadow: var(--pr-shadow-1);
+  transition: transform var(--pr-med) var(--pr-ease), box-shadow var(--pr-med) var(--pr-ease);
+}
+.sv-service:nth-of-type(even) .sv-answer,
+.sv-service:nth-of-type(even) .sv-list {
+  background: var(--pr-bg);
+}
+.sv-answer:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--pr-shadow-2);
+}
+.sv-answer__label {
+  font-family: var(--font-sans);
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: var(--pr-accent-text);
+}
+.sv-answer__text {
+  margin-top: 0.6rem;
+  font-size: 0.925rem;
+  line-height: 1.6;
+  color: var(--pr-text-2);
+}
+/* Long-term value stands out in navy. */
+.sv-service .sv-answer.sv-answer--value {
+  border-color: var(--pr-navy);
+  border-top-color: var(--pr-orange);
+  color: #fff;
+  background: linear-gradient(160deg, var(--pr-navy), var(--pr-navy-deep));
+}
+.sv-answer--value .sv-answer__label {
+  color: #ff9d7a;
+}
+.sv-answer--value .sv-answer__text {
+  color: rgb(255 255 255 / 0.82);
+}
+
+/* Benefits, process, deliverables */
+.sv-lists {
+  display: grid;
+  gap: var(--pr-gap);
+  margin-top: var(--pr-gap);
+}
+@media (min-width: 900px) {
+  .sv-lists {
+    grid-template-columns: 1.3fr 1fr 1fr;
+  }
+}
+.sv-list {
+  height: 100%;
+  border: 1.5px solid var(--pr-border);
+  border-radius: var(--pr-radius);
+  padding: var(--pr-pad);
+  background: var(--pr-card);
+}
+.sv-list__title {
+  margin-bottom: 1rem;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.sv-steps {
+  display: grid;
+  gap: 0.7rem;
+}
+.sv-steps li {
+  display: grid;
+  grid-template-columns: 1.75rem minmax(0, 1fr);
+  gap: 0.7rem;
+  align-items: center;
+  font-size: 0.95rem;
+  line-height: 1.45;
+}
+.sv-steps span {
+  display: grid;
+  place-items: center;
+  width: 1.75rem;
+  height: 1.75rem;
+  border: 1.5px solid color-mix(in srgb, var(--pr-red) 45%, transparent);
+  border-radius: 50%;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--pr-accent-text);
+}

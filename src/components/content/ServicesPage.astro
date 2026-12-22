@@ -15,20 +15,23 @@
  *                          results/value/benefits/process/deliverables/cta),
  *                          keyed by the same slug
  *
+ * Styles: the page shares the pricing page's design system. The wrapper
+ * carries `.pr` (tokens, hero, cards, buttons, closing CTA from pricing.css)
+ * and `.sv` (services.css: video frame, service index, service sections).
+ *
  * serviceSchema reads from `services` (the getServices() result), so its
  * name/description are already in the rendering locale — /it/services/
  * describes itself in Italian, matching what CompanyPage/PricingPage already
  * do for locale-specific structured data.
  */
+import "../../styles/pricing.css";
+import "../../styles/services.css";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../PageHero.astro";
-import Section from "../Section.astro";
-import CTASection from "../CTASection.astro";
 import Icon from "../Icon.astro";
 import { getLangFromUrl, t as tNav } from "../../data/i18n";
 import { getPageContent, localizeHref, interp } from "../../i18n/content";
-import { getServices } from "../../i18n/shared";
-import { commercialFacts } from "../../data/site";
+import { getServices, getShared } from "../../i18n/shared";
+import { site, commercialFacts } from "../../data/site";
 
 const lang = getLangFromUrl(Astro.url);
 const c = getPageContent<any>("services", lang);
@@ -40,6 +43,12 @@ const breadcrumbs = [
 ];
 
 const contactHref = localizeHref("/contact/", lang);
+const faqHref = localizeHref("/faq/", lang);
+const subscriptionHref = localizeHref("/cozelos-seo-subscription/", lang);
+const cta = getShared(lang).cta;
+
+// "Call {phone} for a free quote." split on the number so it renders as a link.
+const [beforePhone, afterPhone = ""] = tNav("summary.quote", lang).split("{phone}");
 
 /** Resolve the {token} commercial-fact placeholders (Step 20). */
 const t = (s: string) => interp(s, commercialFacts);
@@ -80,189 +89,203 @@ const serviceSchema = services.map((s) => ({
   breadcrumbs={breadcrumbs}
   services={serviceSchema}
 >
-  <PageHero
-    eyebrow={c.hero.eyebrow}
-    title={c.hero.title}
-    lead={c.hero.lead}
-    summary={t(c.hero.summary)}
-    breadcrumbs={breadcrumbs}
-  >
-    <!-- Hero explainer video: floats gently, lifts toward you on hover -->
-    <figure class="group w-full">
-      <!-- Float layer (continuous bob; pauses while hovered) -->
-      <div class="animate-float group-hover:[animation-play-state:paused]">
-        <!-- Lift layer (interactive: rises + scales on hover) -->
-        <div class="relative transition-transform duration-500 ease-out will-change-transform group-hover:-translate-y-2.5 group-hover:scale-[1.015]">
-          <!-- Brand glow that blooms behind the frame on hover -->
-          <div
-            class="pointer-events-none absolute -inset-4 -z-10 rounded-[2rem] bg-[var(--color-brand)]/30 opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-100"
-            aria-hidden="true"
-          ></div>
-          <!-- The framed video -->
-          <div class="overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] shadow-xl shadow-black/10 transition-shadow duration-500 ease-out group-hover:shadow-2xl group-hover:shadow-[var(--color-brand)]/25">
-            <div class="aspect-video">
+ <div class="pr sv">
+  <!-- Hero -->
+  <section class="pr-hero">
+    <div class="container-x pr-hero__inner">
+      <div class="pr-hero__copy">
+        <nav aria-label={tNav("a11y.breadcrumb", lang)}>
+          <ol class="pr-crumbs">
+            {breadcrumbs.map((b, i) => (
+              <li class="flex items-center gap-1.5">
+                {i > 0 && <Icon name="arrow" size={14} />}
+                {i < breadcrumbs.length - 1 ? (
+                  <a href={b.href}>{b.name}</a>
+                ) : (
+                  <span aria-current="page">{b.name}</span>
+                )}
+              </li>
+            ))}
+          </ol>
+        </nav>
+        <h1 class="pr-hero__title">{c.hero.title}</h1>
+        <p class="pr-hero__lead">{c.hero.lead}</p>
+        <div class="pr-info">
+          <Icon name="doc" size={20} />
+          <p>
+            {t(c.hero.summary)}{" "}
+            <span>{beforePhone}<a href={site.phoneHref}>{site.phone}</a>{afterPhone}</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Hero explainer video -->
+      <figure class="sv-video">
+        <div class="sv-video__frame">
+          <iframe
+            src={`https://www.youtube-nocookie.com/embed/${heroVideoId}`}
+            title={c.hero.videoTitle}
+            loading="lazy"
+            referrerpolicy="strict-origin-when-cross-origin"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+            allowfullscreen
+          ></iframe>
+        </div>
+        <figcaption>{c.hero.videoCaption}</figcaption>
+      </figure>
+    </div>
+  </section>
+
+  <!-- The three growth-service pages, and where the six services sit -->
+  <section class="pr-section">
+    <div class="container-x">
+      <div class="pr-head">
+        <h2 class="reveal pr-h2">{c.growth.title}</h2>
+      </div>
+      <ul class="pr-cards">
+        {c.growth.items.map((g: any, i: number) => (
+          <li class="reveal" data-delay={i * 70}>
+            <a href={g.href} class="pr-card">
+              <span class="pr-card__icon"><Icon name={g.icon} size={22} /></span>
+              <h3 class="pr-card__title" style="align-self:center;grid-row:span 2">{g.title}</h3>
+              <p class="pr-card__text">{t(g.body)}</p>
+              <Icon name="arrow" size={18} class="pr-card__arrow" />
+            </a>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Jump links to the six services -->
+  <section class="pr-section" style="padding-bottom: var(--pr-section-y)">
+    <div class="container-x">
+      <p class="reveal sv-intro" set:html={c.orientationHtml} />
+      <nav class="reveal mt-8" aria-label={c.breadcrumb} data-delay="80">
+        <ul class="sv-index">
+          {services.map((s) => (
+            <li>
+              <a href={`#${s.slug}`}>
+                <span class="sv-index__n">{s.index}</span>
+                {s.title}
+                <Icon name="arrow" size={16} />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </div>
+  </section>
+
+  {services.map((s) => {
+    const body = bodyFor(s.slug);
+    const answers = [
+      { label: c.sectionLabels.problem, text: body.problem },
+      { label: c.sectionLabels.solution, text: body.why },
+      { label: c.sectionLabels.benefit, text: body.results },
+      { label: c.sectionLabels.value, text: body.value, value: true },
+    ];
+    return (
+    <section id={s.slug} class="sv-service">
+      <div class="container-x">
+        <div class="sv-service__head">
+          <div class="reveal">
+            <p class="sv-service__tag">
+              <span class="sv-service__icon"><Icon name={s.icon} size={26} /></span>
+              {s.index} / {s.title.split(" ")[0]}
+            </p>
+            <h2 class="sv-service__title">{s.title}</h2>
+            <p class="sv-service__short">{s.short}</p>
+          </div>
+          <a href={s.slug === "ongoing-support" ? subscriptionHref : contactHref} class="reveal pr-btn pr-btn--red" data-delay="80">
+            {body.cta}<Icon name="arrow" size={18} />
+          </a>
+        </div>
+
+        {s.reelVideoId && (
+          <!-- Video reel for this service; the copy below stays visible. -->
+          <figure class="reveal sv-video sv-reel">
+            <div class="sv-video__frame">
               <iframe
-                class="h-full w-full"
-                src={`https://www.youtube-nocookie.com/embed/${heroVideoId}`}
-                title={c.hero.videoTitle}
+                src={`https://www.youtube-nocookie.com/embed/${s.reelVideoId}?autoplay=1&mute=1&loop=1&playlist=${s.reelVideoId}&controls=1&modestbranding=1&rel=0&playsinline=1`}
+                title={s.title}
                 loading="lazy"
                 referrerpolicy="strict-origin-when-cross-origin"
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
                 allowfullscreen
               ></iframe>
             </div>
-          </div>
-        </div>
-      </div>
-      <figcaption class="mt-4 text-sm text-[var(--text-subtle)]">
-        {c.hero.videoCaption}
-      </figcaption>
-    </figure>
-  </PageHero>
+          </figure>
+        )}
 
-  <!-- Orientation: where the six services sit relative to the rest of the site -->
-  <Section class="!pt-12 !pb-0">
-    <p class="reveal mx-auto max-w-3xl text-center text-lg leading-relaxed text-[var(--text-muted)]" set:html={c.orientationHtml} />
-  </Section>
-
-  <!-- The three growth-service pages (2026-12 repositioning) -->
-  <Section eyebrow={c.growth.eyebrow} title={c.growth.title} class="!pb-4">
-    <div class="grid gap-5 md:grid-cols-3">
-      {c.growth.items.map((g: any, i: number) => (
-        <a href={g.href} class="reveal group rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7 transition-[border-color,transform] duration-300 hover:-translate-y-1 hover:border-[var(--color-brand)]/40" data-delay={i * 70}>
-          <span class="grid h-11 w-11 place-items-center rounded-xl bg-[var(--color-brand)]/10 text-[var(--color-brand)] dark:text-[var(--color-brand-400)]"><Icon name={g.icon} size={21} /></span>
-          <h3 class="mt-5 flex items-center justify-between gap-3 font-display text-lg font-bold tracking-tight">
-            {g.title}
-            <Icon name="arrow" size={18} class="shrink-0 text-[var(--color-brand)] transition-transform duration-300 group-hover:translate-x-1 dark:text-[var(--color-brand-400)]" />
-          </h3>
-          <p class="mt-2 text-sm leading-relaxed text-[var(--text-muted)]">{t(g.body)}</p>
-        </a>
-      ))}
-    </div>
-  </Section>
-
-  {services.map((s) => {
-    const body = bodyFor(s.slug);
-    return (
-    <Section id={s.slug} class="!py-16">
-      {s.reelVideoId && (
-        <!-- Full-width video reel, shown above the service copy. The copy below
-             stays visible: the reel leads the section, it does not replace it. -->
-        <figure class="group mb-12 w-full">
-          <div class="animate-float group-hover:[animation-play-state:paused]">
-            <div class="relative transition-transform duration-500 ease-out will-change-transform group-hover:-translate-y-2.5 group-hover:scale-[1.01]">
-              <div
-                class="pointer-events-none absolute -inset-4 -z-10 rounded-[2rem] bg-[var(--color-brand)]/30 opacity-0 blur-2xl transition-opacity duration-500 group-hover:opacity-100"
-                aria-hidden="true"
-              ></div>
-              <div class="overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] shadow-xl shadow-black/10 transition-shadow duration-500 ease-out group-hover:shadow-2xl group-hover:shadow-[var(--color-brand)]/25">
-                <div class="aspect-video">
-                  <iframe
-                    class="h-full w-full"
-                    src={`https://www.youtube-nocookie.com/embed/${s.reelVideoId}?autoplay=1&mute=1&loop=1&playlist=${s.reelVideoId}&controls=1&modestbranding=1&rel=0&playsinline=1`}
-                    title={s.title}
-                    loading="lazy"
-                    referrerpolicy="strict-origin-when-cross-origin"
-                    allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                    allowfullscreen
-                  ></iframe>
-                </div>
+        <div class="sv-answers">
+          {answers.map((a, i) => (
+            <div class="reveal" data-delay={i * 70}>
+              <div class:list={["sv-answer", a.value && "sv-answer--value"]}>
+                <h3 class="sv-answer__label">{a.label}</h3>
+                <p class="sv-answer__text">{a.text}</p>
               </div>
             </div>
-          </div>
-        </figure>
-      )}
-      <div class="grid gap-10 lg:grid-cols-12 lg:items-start">
-        <!-- Left: intro -->
-        <div class="reveal lg:col-span-5 lg:sticky lg:top-28">
-          <div class="flex items-center gap-4">
-            <span class="grid h-14 w-14 place-items-center rounded-2xl bg-[var(--color-brand)]/10 text-[var(--color-brand)]">
-              <Icon name={s.icon} size={26} />
-            </span>
-            <span class="font-mono text-sm text-[var(--text-subtle)]">{s.index} / {s.title.split(" ")[0].toUpperCase()}</span>
-          </div>
-          <h2 class="mt-5 font-display text-3xl font-extrabold tracking-tight">{s.title}</h2>
-          <p class="mt-3 text-lg text-[var(--text-muted)]">{s.short}</p>
-
-          <div class="mt-6 space-y-4">
-            <div class="rounded-2xl border border-[var(--border)] bg-[var(--surface-2)] p-5">
-              <h3 class="text-xs font-bold uppercase tracking-[0.16em] text-[var(--color-brand)]">{c.sectionLabels.problem}</h3>
-              <p class="mt-2 text-sm leading-relaxed text-[var(--text-muted)]">{body.problem}</p>
-            </div>
-            <div class="rounded-2xl border border-[var(--border)] bg-[var(--surface-2)] p-5">
-              <h3 class="text-xs font-bold uppercase tracking-[0.16em] text-[var(--color-brand)]">{c.sectionLabels.solution}</h3>
-              <p class="mt-2 text-sm leading-relaxed text-[var(--text-muted)]">{body.why}</p>
-            </div>
-            <div class="rounded-2xl border border-[var(--border)] bg-[var(--surface-2)] p-5">
-              <h3 class="text-xs font-bold uppercase tracking-[0.16em] text-[var(--color-brand)]">{c.sectionLabels.benefit}</h3>
-              <p class="mt-2 text-sm leading-relaxed text-[var(--text-muted)]">{body.results}</p>
-            </div>
-            <div class="rounded-2xl border border-[var(--color-brand)]/30 bg-[var(--color-brand)]/[0.06] p-5">
-              <h3 class="text-xs font-bold uppercase tracking-[0.16em] text-[var(--color-brand)]">{c.sectionLabels.value}</h3>
-              <p class="mt-2 text-sm leading-relaxed text-[var(--text-muted)]">{body.value}</p>
-            </div>
-          </div>
-
-          <a href={s.slug === "ongoing-support" ? localizeHref("/cozelos-seo-subscription/", lang) : contactHref} class="mt-6 inline-flex items-center gap-2 rounded-full bg-[var(--color-brand)] px-6 py-3 text-sm font-semibold text-white transition-transform hover:-translate-y-0.5">
-            {body.cta}<Icon name="arrow" size={16} />
-          </a>
+          ))}
         </div>
 
-        <!-- Right: benefits / process / deliverables -->
-        <div class="reveal space-y-6 lg:col-span-7" data-delay="120">
-          <div class="rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7">
-            <h3 class="font-display text-lg font-bold tracking-tight">{c.sectionLabels.benefits}</h3>
-            <ul class="mt-4 grid gap-3 sm:grid-cols-2">
-              {body.benefits.map((b) => (
-                <li class="flex items-start gap-2.5 text-sm text-[var(--text-muted)]">
-                  <span class="mt-0.5 grid h-5 w-5 shrink-0 place-items-center rounded-full bg-[var(--color-brand)]/15 text-[var(--color-brand)]"><Icon name="check" size={13} /></span>
-                  {b}
-                </li>
-              ))}
-            </ul>
+        <div class="sv-lists">
+          <div class="reveal">
+            <div class="sv-list">
+              <h3 class="sv-list__title">{c.sectionLabels.benefits}</h3>
+              <ul class="pr-checks">
+                {body.benefits.map((b) => (
+                  <li><Icon name="check" size={17} />{b}</li>
+                ))}
+              </ul>
+            </div>
           </div>
-
-          <div class="grid gap-6 sm:grid-cols-2">
-            <div class="rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7">
-              <h3 class="font-display text-lg font-bold tracking-tight">{c.sectionLabels.process}</h3>
-              <ol class="mt-4 space-y-3">
+          <div class="reveal" data-delay="80">
+            <div class="sv-list">
+              <h3 class="sv-list__title">{c.sectionLabels.process}</h3>
+              <ol class="sv-steps">
                 {body.process.map((step, n) => (
-                  <li class="flex items-center gap-3 text-sm text-[var(--text-muted)]">
-                    <span class="grid h-7 w-7 shrink-0 place-items-center rounded-full border border-[var(--color-brand)]/40 font-mono text-xs font-bold text-[var(--color-brand)]">{n + 1}</span>
-                    {step}
-                  </li>
+                  <li><span>{n + 1}</span>{step}</li>
                 ))}
               </ol>
             </div>
-            <div class="rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7">
-              <h3 class="font-display text-lg font-bold tracking-tight">{c.sectionLabels.deliverables}</h3>
-              <ul class="mt-4 space-y-3">
+          </div>
+          <div class="reveal" data-delay="160">
+            <div class="sv-list">
+              <h3 class="sv-list__title">{c.sectionLabels.deliverables}</h3>
+              <ul class="pr-checks">
                 {body.deliverables.map((d) => (
-                  <li class="flex items-center gap-2.5 text-sm text-[var(--text-muted)]">
-                    <Icon name="doc" size={16} class="shrink-0 text-[var(--color-brand)]" />{d}
-                  </li>
+                  <li><Icon name="doc" size={17} />{d}</li>
                 ))}
               </ul>
             </div>
           </div>
         </div>
       </div>
-    </Section>
+    </section>
     );
   })}
 
-  <!--
-    The secondary action points at /faq/ rather than /portfolio/. Two reasons:
-    /portfolio/ is already linked editorially in the orientation paragraph
-    above (the duplicate flagged in master-map F2), and /faq/ linked here
-    previously had no return link from this page — the guide asks internal
-    links to run in both directions. Objections about timeline, ownership, and
-    cost are the logical next step for someone still choosing a service.
-  -->
-  <CTASection
-    title={c.cta.title}
-    body={c.cta.body}
-    secondaryLabel={c.cta.secondaryLabel}
-    secondaryHref="/faq/"
-  />
+  <!-- Closing call to action. The secondary link goes to /faq/: /portfolio/
+       is already linked in the orientation paragraph, and questions about
+       timeline, ownership and cost are the next step for someone choosing. -->
+  <section class="container-x pr-cta-wrap">
+    <div class="reveal pr-cta">
+      <svg class="pr-cta__peaks" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path d="M0 300 L0 210 L140 120 L230 180 L330 70 L450 190 L540 140 L660 230 L780 150 L900 220 L1040 110 L1200 200 L1200 300 Z" fill="#ffffff" fill-opacity="0.04" />
+        <path d="M0 300 L0 250 L180 170 L300 235 L420 150 L560 250 L700 200 L860 265 L1000 190 L1200 260 L1200 300 Z" fill="#ffffff" fill-opacity="0.05" />
+        <path d="M330 70 L372 113 L350 106 L330 124 L312 104 L296 108 Z" fill="#ffffff" fill-opacity="0.14" />
+      </svg>
+      <div>
+        <h2 class="pr-cta__title">{c.cta.title}</h2>
+        <p class="pr-cta__text">{c.cta.body}</p>
+        <p class="pr-cta__call">{cta.callNote} <a href={site.phoneHref}>{site.phone}</a></p>
+      </div>
+      <div class="pr-cta__actions">
+        <a href={contactHref} class="pr-btn pr-btn--red">{cta.start}<Icon name="arrow" size={18} /></a>
+        <a href={faqHref} class="pr-cta__link">{c.cta.secondaryLabel}<Icon name="arrow" size={16} /></a>
+      </div>
+    </div>
+  </section>
+ </div>
 </BaseLayout>
