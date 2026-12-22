@@ -733,6 +733,53 @@ export const projects: Project[] = [
   },
 ];
 
+/**
+ * Portfolio filter groups (the /portfolio/ collection). Structure only: the
+ * display labels live in portfolio.json (`collection.groups`). Every project
+ * slug must appear in `projectGroups`; PortfolioPage.astro throws on a missing
+ * one, so a new project can never be silently left out of the filters.
+ */
+export const portfolioGroups = ["hospitality", "professional", "local", "creative"] as const;
+export type PortfolioGroup = (typeof portfolioGroups)[number];
+
+export const projectGroups: Record<string, PortfolioGroup> = {
+  "best-western-vernal-inn": "hospitality",
+  "adventure-tours-vernal": "hospitality",
+  "parkingway-it": "hospitality",
+  "parcheggio-a-fiumicino": "hospitality",
+  "forebear-find": "professional",
+  "italian-genealogist": "professional",
+  "vernal-medicare": "professional",
+  "alta-medicare": "professional",
+  "gamemender": "professional",
+  "wernex-pest-control": "local",
+  "high-class-limousine": "local",
+  "ek3-customs": "local",
+  "fort-knox-self-storage": "local",
+  "signature-stone-and-design": "local",
+  "effective-qigong": "creative",
+  "pacella-jewels": "creative",
+};
+
+/** The three projects shown large at the top of /portfolio/, in display order. */
+export const portfolioFeatured = ["vernal-medicare", "wernex-pest-control", "best-western-vernal-inn"];
+
+/**
+ * Preview artwork for the /portfolio/ hero, featured cards and collection
+ * cards (owner-supplied, 2026-12-22), as paths under src/assets. These are
+ * illustrations, not screenshots: each case study still shows the project's
+ * real screenshot (`image`). A project without an entry uses `image` everywhere.
+ */
+export const projectPreviews: Record<string, string> = {
+  "vernal-medicare": "portfolio/preview/vernal-medicare.webp",
+  "wernex-pest-control": "portfolio/preview/wernex-pest-control.webp",
+  "best-western-vernal-inn": "portfolio/preview/best-western.webp",
+  "forebear-find": "portfolio/preview/forebear-find.webp",
+  "adventure-tours-vernal": "portfolio/preview/adventure-tours.webp",
+  "high-class-limousine": "portfolio/preview/highclass-limousine.webp",
+  "parkingway-it": "portfolio/preview/parkingway.webp",
+};
+
 
 
 export type Testimonial = {

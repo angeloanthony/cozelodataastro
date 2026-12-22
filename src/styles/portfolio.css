@@ -1,0 +1,838 @@
+/*
+  Portfolio page (/portfolio/ and its localized routes).
+  Imported only by PortfolioPage.astro. Everything is scoped under `.pf`.
+
+  Contents
+    1. Design tokens
+    2. Shared section pieces (section, heading, eyebrow, arrow link, chips)
+    3. Hero
+    4. Featured projects
+    5. Collection: filter controls + grid + cards
+    6. Case studies
+    7. Services band
+    8. Process timeline
+    9. Responsive notes are kept next to each block
+
+  Motion: hover transitions run 200-400ms on transform/opacity only. The
+  global prefers-reduced-motion rule in global.css shortens every animation
+  and transition here; the page script also skips parallax in that case.
+*/
+
+/* 1. Design tokens ------------------------------------------------------- */
+.pf {
+  /* Color */
+  --pf-paper: #fbf8f3; /* warm off-white page background */
+  --pf-paper-2: #f6eee4; /* tinted bands and featured cards */
+  --pf-accent: #ea580c; /* Utah-sandstone orange: fills, lines, icons */
+  --pf-accent-strong: #c2410c; /* buttons, and orange small text (passes contrast) */
+  --pf-accent-text: var(--pf-accent-strong);
+  --pf-accent-soft: color-mix(in srgb, var(--pf-accent) 13%, transparent);
+
+  /* Typography */
+  --pf-h1: clamp(2.3rem, 1.5rem + 3vw, 3.75rem);
+  --pf-h2: clamp(1.85rem, 1.3rem + 2vw, 2.9rem);
+  --pf-h3: clamp(1.2rem, 1.05rem + 0.6vw, 1.6rem);
+  --pf-lead: clamp(1.05rem, 1rem + 0.35vw, 1.25rem);
+
+  /* Spacing */
+  --pf-section-y: clamp(4rem, 2.5rem + 6vw, 7.5rem);
+  --pf-gap: clamp(1rem, 0.6rem + 1.4vw, 1.75rem);
+  --pf-card-pad: clamp(1.15rem, 0.9rem + 0.9vw, 1.75rem);
+
+  /* Radius */
+  --pf-radius-sm: 0.5rem;
+  --pf-radius: 0.875rem;
+  --pf-radius-lg: 1.25rem;
+
+  /* Shadows */
+  --pf-shadow-1: 0 1px 2px rgb(var(--shadow-color) / 0.05), 0 6px 16px -8px rgb(var(--shadow-color) / 0.12);
+  --pf-shadow-2: 0 2px 4px rgb(var(--shadow-color) / 0.06), 0 22px 44px -18px rgb(var(--shadow-color) / 0.28);
+  --pf-shadow-shot: 0 28px 60px -22px rgb(var(--shadow-color) / 0.45), 0 0 0 1px rgb(var(--shadow-color) / 0.08);
+
+  /* Transitions */
+  --pf-fast: 200ms;
+  --pf-med: 320ms;
+  --pf-ease: var(--ease-out-quint);
+
+  /* Container */
+  --pf-container: 80rem;
+}
+.dark .pf {
+  --pf-paper: var(--surface);
+  --pf-paper-2: var(--surface-2);
+  --pf-accent-text: #fb923c;
+}
+.pf {
+  background: var(--pf-paper);
+}
+
+/* 2. Shared pieces -------------------------------------------------------- */
+.pf-section {
+  padding-block: var(--pf-section-y);
+}
+.pf-section--tint {
+  background: var(--pf-paper-2);
+}
+
+.pf-head {
+  display: grid;
+  gap: 0.9rem;
+  max-width: 44rem;
+  margin-bottom: clamp(2rem, 1.4rem + 2.5vw, 3.5rem);
+}
+.pf-eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.6rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--pf-accent-text);
+}
+.pf-eyebrow::before {
+  content: "";
+  width: 1.75rem;
+  height: 2px;
+  background: var(--pf-accent);
+}
+.pf-h2 {
+  font-size: var(--pf-h2);
+  font-weight: 800;
+  line-height: 1.08;
+  letter-spacing: -0.03em;
+}
+.pf-lead {
+  font-size: var(--pf-lead);
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+
+/* Text link with an arrow that nudges on hover */
+.pf-arrow-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.4rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--pf-accent-text);
+}
+.pf-arrow-link svg {
+  transition: transform var(--pf-med) var(--pf-ease);
+}
+.pf-arrow-link:hover svg,
+.pf-arrow-link:focus-visible svg {
+  transform: translateX(4px);
+}
+.pf-arrow-link--muted {
+  color: var(--text-muted);
+}
+.pf-arrow-link--muted:hover {
+  color: var(--text);
+}
+
+.pf-chip {
+  display: inline-block;
+  border-radius: var(--pf-radius-sm);
+  padding: 0.25rem 0.6rem;
+  font-size: 0.7rem;
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: var(--pf-accent-text);
+  background: var(--pf-accent-soft);
+}
+.pf-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+.pf-tags li {
+  border: 1px solid var(--border);
+  border-radius: var(--pf-radius-sm);
+  padding: 0.2rem 0.55rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: var(--text-muted);
+}
+
+/* 3. Hero ----------------------------------------------------------------- */
+.pf-hero {
+  position: relative;
+  overflow: hidden;
+  padding-top: calc(var(--header-h) + clamp(2.5rem, 1.5rem + 4vw, 4.5rem));
+  padding-bottom: clamp(2.5rem, 1.5rem + 4vw, 5rem);
+  background:
+    radial-gradient(60% 70% at 92% 0%, color-mix(in srgb, var(--pf-accent) 16%, transparent), transparent 62%),
+    linear-gradient(180deg, var(--pf-paper-2), var(--pf-paper));
+}
+.pf-hero__inner {
+  display: grid;
+  gap: clamp(2.5rem, 1.5rem + 4vw, 4rem);
+  align-items: center;
+}
+@media (min-width: 1024px) {
+  .pf-hero__inner {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 6fr);
+  }
+}
+.pf-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 1.75rem;
+  font-size: 0.875rem;
+  color: var(--text-subtle);
+}
+.pf-crumbs a:hover {
+  color: var(--text);
+}
+.pf-crumbs [aria-current] {
+  color: var(--text);
+  font-weight: 500;
+}
+.pf-hero__title {
+  margin-top: 1.25rem;
+  font-size: var(--pf-h1);
+  font-weight: 800;
+  line-height: 1.02;
+  letter-spacing: -0.035em;
+}
+.pf-hero__lead {
+  margin-top: 1.5rem;
+  max-width: 34rem;
+  font-size: var(--pf-lead);
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+.pf-hero__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.9rem 1.25rem;
+  margin-top: 2.25rem;
+}
+.pf-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border-radius: var(--pf-radius);
+  padding: 0.9rem 1.5rem;
+  font-weight: 700;
+  transition:
+    transform var(--pf-fast) var(--pf-ease),
+    background-color var(--pf-fast) var(--pf-ease),
+    border-color var(--pf-fast) var(--pf-ease);
+}
+.pf-btn svg {
+  transition: transform var(--pf-med) var(--pf-ease);
+}
+.pf-btn:hover svg {
+  transform: translateX(4px);
+}
+.pf-btn--solid {
+  background: var(--pf-accent-strong);
+  color: #fff;
+  box-shadow: 0 10px 24px -12px var(--pf-accent);
+}
+.pf-btn--solid:hover {
+  background: #9a3412;
+  transform: translateY(-2px);
+}
+.pf-btn--line {
+  border: 1px solid var(--border-strong);
+  color: var(--text);
+  background: var(--surface);
+}
+.pf-btn--line:hover {
+  border-color: var(--pf-accent);
+  transform: translateY(-2px);
+}
+
+/* Entrance: text block and each preview rise in, staggered. */
+@keyframes pf-rise {
+  from { opacity: 0; transform: translateY(26px); }
+  to { opacity: 1; transform: none; }
+}
+.pf-hero__copy > * {
+  animation: pf-rise 0.8s var(--pf-ease) both;
+}
+.pf-hero__copy > :nth-child(2) { animation-delay: 60ms; }
+.pf-hero__copy > :nth-child(3) { animation-delay: 120ms; }
+.pf-hero__copy > :nth-child(4) { animation-delay: 180ms; }
+.pf-hero__copy > :nth-child(5) { animation-delay: 240ms; }
+
+/* Layered previews. Each .pf-shot is positioned and takes the parallax
+   offset; its inner frame carries the entrance animation, so the two
+   transforms never fight. */
+.pf-collage {
+  --pf-shift: 0px;
+  position: relative;
+  aspect-ratio: 16 / 10;
+  width: 100%;
+}
+@media (min-width: 1024px) {
+  .pf-collage {
+    width: 112%; /* extends past the container toward the screen edge */
+  }
+}
+.pf-shot {
+  position: absolute;
+  will-change: transform;
+}
+.pf-shot--back {
+  top: 0;
+  right: 0;
+  width: 60%;
+  z-index: 1;
+  transform: translate3d(0, calc(var(--pf-shift) * -0.35), 0);
+}
+.pf-shot--mid {
+  bottom: 0;
+  right: 4%;
+  width: 52%;
+  z-index: 2;
+  transform: translate3d(0, calc(var(--pf-shift) * -0.9), 0);
+}
+.pf-shot--front {
+  top: 17%;
+  left: 0;
+  width: 64%;
+  z-index: 3;
+  transform: translate3d(0, calc(var(--pf-shift) * -0.6), 0);
+}
+.pf-shot__frame {
+  overflow: hidden;
+  border-radius: var(--pf-radius);
+  background: var(--surface-3);
+  box-shadow: var(--pf-shadow-shot);
+  animation: pf-rise 1s var(--pf-ease) both;
+}
+.pf-shot--back .pf-shot__frame { animation-delay: 150ms; }
+.pf-shot--front .pf-shot__frame { animation-delay: 300ms; }
+.pf-shot--mid .pf-shot__frame { animation-delay: 450ms; }
+.pf-shot__frame img {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Intro strip under the hero */
+.pf-intro {
+  padding-block: clamp(2.5rem, 2rem + 2vw, 4rem) 0;
+}
+.pf-intro__text {
+  max-width: 48rem;
+  margin-top: 1.75rem;
+  font-size: 1.05rem;
+  line-height: 1.7;
+  color: var(--text-muted);
+}
+
+/* 4. Featured projects ---------------------------------------------------- */
+/* One large card beside two stacked cards from 1024px; a single column below. */
+.pf-featured {
+  display: grid;
+  gap: var(--pf-gap);
+}
+@media (min-width: 1024px) {
+  .pf-featured {
+    grid-template-columns: minmax(0, 1.25fr) minmax(0, 1fr);
+    grid-template-rows: repeat(2, auto);
+  }
+  .pf-featured > :first-child {
+    grid-row: span 2;
+  }
+}
+.pf-feature {
+  display: flex;
+  flex-direction: column;
+  gap: var(--pf-card-pad);
+  height: 100%;
+  border: 1px solid color-mix(in srgb, var(--pf-accent) 14%, var(--border));
+  border-radius: var(--pf-radius-lg);
+  padding: var(--pf-card-pad);
+  background: var(--pf-paper-2);
+  transition:
+    transform var(--pf-med) var(--pf-ease),
+    box-shadow var(--pf-med) var(--pf-ease),
+    border-color var(--pf-med) var(--pf-ease);
+}
+.pf-feature:hover,
+.pf-feature:focus-within {
+  transform: translateY(-6px);
+  box-shadow: var(--pf-shadow-2);
+  border-color: color-mix(in srgb, var(--pf-accent) 50%, var(--border));
+}
+.pf-feature__media {
+  display: block;
+  overflow: hidden;
+  border-radius: var(--pf-radius);
+  box-shadow: var(--pf-shadow-1);
+  background: var(--surface-3);
+}
+.pf-feature__media img {
+  display: block;
+  width: 100%;
+  height: auto;
+  transition: transform 400ms var(--pf-ease);
+}
+.pf-feature:hover .pf-feature__media img,
+.pf-feature:focus-within .pf-feature__media img {
+  transform: scale(1.04);
+}
+.pf-feature__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.75rem;
+}
+.pf-feature__name {
+  font-size: var(--pf-h3);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  transition: color var(--pf-fast) var(--pf-ease);
+}
+.pf-feature:hover .pf-feature__name {
+  color: var(--pf-accent-text);
+}
+.pf-feature__text {
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+.pf-feature__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-top: auto;
+  padding-top: 0.5rem;
+}
+.pf-feature--lead .pf-feature__name {
+  font-size: clamp(1.5rem, 1.2rem + 1.2vw, 2.1rem);
+}
+/* Side cards: artwork beside the text from 640px up. */
+@media (min-width: 640px) {
+  .pf-feature--side {
+    flex-direction: row;
+    align-items: center;
+  }
+  .pf-feature--side .pf-feature__media {
+    flex: 0 0 52%;
+  }
+}
+
+/* 5. Collection ----------------------------------------------------------- */
+.pf-toolbar {
+  display: grid;
+  gap: 1rem;
+  margin-bottom: 1.25rem;
+}
+@media (min-width: 1024px) {
+  .pf-toolbar {
+    grid-template-columns: minmax(0, 1fr) minmax(14rem, 18rem);
+    align-items: start;
+  }
+}
+.pf-filters {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.pf-filter {
+  min-height: 2.75rem; /* touch target */
+  border: 1px solid var(--border-strong);
+  border-radius: var(--pf-radius-sm);
+  padding: 0.5rem 0.95rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--text-muted);
+  background: var(--surface);
+  cursor: pointer;
+  transition:
+    background-color var(--pf-fast) var(--pf-ease),
+    color var(--pf-fast) var(--pf-ease),
+    border-color var(--pf-fast) var(--pf-ease);
+}
+.pf-filter:hover {
+  border-color: var(--pf-accent);
+  color: var(--text);
+}
+.pf-filter[aria-pressed="true"] {
+  border-color: var(--pf-accent-strong);
+  background: var(--pf-accent-strong);
+  color: #fff;
+}
+.pf-filter__n {
+  margin-left: 0.35rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  opacity: 0.65;
+}
+.pf-search {
+  position: relative;
+}
+.pf-search svg {
+  position: absolute;
+  left: 0.85rem;
+  top: 50%;
+  transform: translateY(-50%);
+  color: var(--text-subtle);
+  pointer-events: none;
+}
+.pf-search input {
+  width: 100%;
+  min-height: 2.75rem;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--pf-radius-sm);
+  padding: 0.5rem 0.9rem 0.5rem 2.5rem;
+  font-size: 0.95rem;
+  color: var(--text);
+  background: var(--surface);
+}
+.pf-search input::placeholder {
+  color: var(--text-subtle);
+}
+.pf-status {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 1rem;
+  min-height: 2rem;
+  margin-bottom: 1.5rem;
+  font-size: 0.9rem;
+  color: var(--text-subtle);
+}
+.pf-reset {
+  border-radius: var(--pf-radius-sm);
+  padding: 0.25rem 0.5rem;
+  font-weight: 600;
+  color: var(--pf-accent-text);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+  cursor: pointer;
+}
+.pf-empty {
+  padding: 3rem 1rem;
+  text-align: center;
+  color: var(--text-muted);
+}
+
+.pf-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 19rem), 1fr));
+  gap: var(--pf-gap);
+  transition:
+    opacity var(--pf-fast) var(--pf-ease),
+    transform var(--pf-fast) var(--pf-ease);
+}
+/* Filter change: the grid dips out, cards are swapped, the grid returns. */
+.pf-grid[data-state="out"] {
+  opacity: 0;
+  transform: translateY(10px);
+}
+.pf-grid > li[hidden] {
+  display: none;
+}
+.pf-card {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  overflow: hidden;
+  border: 1px solid var(--border);
+  border-radius: var(--pf-radius);
+  background: var(--surface);
+  box-shadow: var(--pf-shadow-1);
+  transition:
+    transform var(--pf-med) var(--pf-ease),
+    box-shadow var(--pf-med) var(--pf-ease),
+    border-color var(--pf-med) var(--pf-ease);
+}
+.pf-card:hover,
+.pf-card:focus-within {
+  transform: translateY(-5px);
+  box-shadow: var(--pf-shadow-2);
+  border-color: color-mix(in srgb, var(--pf-accent) 45%, var(--border));
+}
+.pf-card__media {
+  display: block;
+  overflow: hidden;
+  background: var(--surface-3);
+}
+.pf-card__media img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 2.3 / 1; /* wide strip, like the artwork; screenshots crop from the top */
+  object-fit: cover;
+  object-position: top;
+  transition: transform 400ms var(--pf-ease);
+}
+.pf-card:hover .pf-card__media img,
+.pf-card:focus-within .pf-card__media img {
+  transform: scale(1.06);
+}
+.pf-card__body {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 0.6rem;
+  padding: 1.15rem 1.25rem 1.25rem;
+}
+.pf-card__name {
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  transition: color var(--pf-fast) var(--pf-ease);
+}
+.pf-card:hover .pf-card__name {
+  color: var(--pf-accent-text);
+}
+.pf-card__text {
+  font-size: 0.925rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+.pf-card__links {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1rem;
+  margin-top: auto;
+  padding-top: 0.75rem;
+  border-top: 1px solid var(--border);
+}
+
+/* 6. Case studies --------------------------------------------------------- */
+.pf-cases {
+  display: grid;
+  gap: 0.75rem;
+}
+.pf-case {
+  scroll-margin-top: calc(var(--header-h) + 1rem);
+  border: 1px solid var(--border);
+  border-radius: var(--pf-radius);
+  background: var(--surface);
+  transition: border-color var(--pf-fast) var(--pf-ease), box-shadow var(--pf-med) var(--pf-ease);
+}
+.pf-case[open] {
+  border-color: color-mix(in srgb, var(--accent) 40%, var(--border));
+  box-shadow: var(--pf-shadow-2);
+}
+.pf-case > summary {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  padding: 1.1rem var(--pf-card-pad);
+  cursor: pointer;
+  list-style: none;
+}
+.pf-case > summary::-webkit-details-marker {
+  display: none;
+}
+.pf-case__dot {
+  flex: none;
+  width: 0.6rem;
+  height: 0.6rem;
+  border-radius: 50%;
+  background: var(--accent);
+}
+.pf-case__name {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.pf-case__cat {
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--text-subtle);
+}
+.pf-case__toggle {
+  flex: none;
+  margin-left: auto;
+  color: var(--text-subtle);
+  transition: transform var(--pf-med) var(--pf-ease), color var(--pf-fast) var(--pf-ease);
+}
+.pf-case > summary:hover .pf-case__toggle {
+  color: var(--pf-accent-text);
+}
+.pf-case[open] .pf-case__toggle {
+  transform: rotate(90deg);
+}
+.pf-case__body {
+  padding: 0.5rem var(--pf-card-pad) var(--pf-card-pad);
+  animation: pf-rise 0.4s var(--pf-ease) both;
+}
+@media (max-width: 639px) {
+  .pf-case > summary {
+    flex-wrap: wrap;
+  }
+  .pf-case__cat {
+    order: 3;
+    width: 100%;
+    padding-left: 1.5rem;
+  }
+}
+
+/* 7. Services band -------------------------------------------------------- */
+.pf-services {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 17rem), 1fr));
+  gap: var(--pf-gap);
+}
+.pf-service {
+  display: flex;
+  flex-direction: column;
+  gap: 0.6rem;
+  height: 100%;
+  border: 1px solid var(--border);
+  border-radius: var(--pf-radius);
+  padding: var(--pf-card-pad);
+  background: var(--surface);
+  transition:
+    transform var(--pf-med) var(--pf-ease),
+    box-shadow var(--pf-med) var(--pf-ease),
+    border-color var(--pf-med) var(--pf-ease);
+}
+.pf-service:hover,
+.pf-service:focus-visible {
+  transform: translateY(-4px);
+  box-shadow: var(--pf-shadow-2);
+  border-color: color-mix(in srgb, var(--pf-accent) 50%, var(--border));
+}
+.pf-service__icon {
+  display: grid;
+  place-items: center;
+  width: 2.75rem;
+  height: 2.75rem;
+  margin-bottom: 0.4rem;
+  border-radius: var(--pf-radius-sm);
+  color: var(--pf-accent-text);
+  background: var(--pf-accent-soft);
+}
+.pf-service__title {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+}
+.pf-service__text {
+  font-size: 0.95rem;
+  line-height: 1.55;
+  color: var(--text-muted);
+}
+.pf-service__arrow {
+  margin-top: auto;
+  padding-top: 0.5rem;
+  color: var(--pf-accent-text);
+  transition: transform var(--pf-med) var(--pf-ease);
+}
+.pf-service:hover .pf-service__arrow {
+  transform: translateX(5px);
+}
+.pf-services-foot {
+  margin-top: 2rem;
+}
+
+/* 8. Process timeline ----------------------------------------------------- */
+/* Vertical on phones, horizontal from 900px. The rail fills with the accent
+   color when the list scrolls into view. Without JavaScript, or with reduced
+   motion, the rail is simply shown filled. */
+.pf-steps {
+  --pf-node: 2.75rem;
+  position: relative;
+  display: grid;
+  gap: 2rem;
+}
+.pf-steps::before,
+.pf-steps::after {
+  content: "";
+  position: absolute;
+  left: calc(var(--pf-node) / 2 - 1px);
+  top: calc(var(--pf-node) / 2);
+  bottom: calc(var(--pf-node) / 2);
+  width: 2px;
+  background: var(--border-strong);
+}
+.pf-steps::after {
+  background: var(--pf-accent);
+  transform-origin: top;
+  transition: transform 1.4s var(--pf-ease);
+}
+.pf-steps--armed::after {
+  transform: scaleY(0);
+}
+.pf-steps--armed.is-in::after {
+  transform: none;
+}
+.pf-step {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  grid-template-columns: var(--pf-node) minmax(0, 1fr);
+  gap: 0.25rem 1.25rem;
+  align-items: start;
+}
+.pf-step__n {
+  display: grid;
+  place-items: center;
+  width: var(--pf-node);
+  height: var(--pf-node);
+  border: 2px solid var(--pf-accent);
+  border-radius: 50%;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--pf-accent-text);
+  background: var(--pf-paper);
+}
+.pf-step__title {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.pf-step__text {
+  grid-column: 2;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+.pf-step__title {
+  align-self: center;
+}
+@media (min-width: 900px) {
+  .pf-steps {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: var(--pf-gap);
+  }
+  .pf-steps::before,
+  .pf-steps::after {
+    left: calc(var(--pf-node) / 2);
+    right: calc(25% - var(--pf-node) / 2);
+    top: calc(var(--pf-node) / 2 - 1px);
+    bottom: auto;
+    width: auto;
+    height: 2px;
+  }
+  .pf-steps::after {
+    transform-origin: left;
+  }
+  .pf-steps--armed::after {
+    transform: scaleX(0);
+  }
+  .pf-step {
+    grid-template-columns: 1fr;
+    gap: 0.6rem;
+    padding-right: 1rem;
+  }
+  .pf-step__title {
+    margin-top: 0.75rem;
+  }
+  .pf-step__text {
+    grid-column: 1;
+  }
+}
+.pf-process-foot {
+  margin-top: 2.5rem;
+}

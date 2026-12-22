@@ -1,284 +1,588 @@
 ---
 /**
- * PortfolioPage — THE template for /portfolio/ (playbook §6.5, Step 25 of the
- * FAQ/i18n effort). One shared component implements the page; the master
- * route (/portfolio/) and the dynamic localized route (/it/portfolio/) both
- * render it.
+ * PortfolioPage — THE template for /portfolio/ and its localized routes
+ * (/it/portfolio/, /es/portfolio/). Redesigned 2026-12-22.
  *
- * Three-tier content, the same separation Step 24 (Services) established:
- *   site.ts             -> project identity/structure (slug, name, accent,
- *                           image, liveUrl, featured, stack) — never translated
- *   shared.json          -> category + tagline + summary + results, via
- *                           getProjects() — multi-consumer (ProjectCard.astro,
- *                           rendered both by PortfolioGrid below AND by
- *                           FeaturedProjects.astro on the homepage), joined on
- *                           slug
- *   portfolio.json        -> single-consumer page body copy (hero, before/
- *                            after slider, section labels, stats labels, CTA,
- *                            and the per-project overview/challenge/strategy/
- *                            solution/outcome/businessImpact case-study prose)
+ * Page order: hero -> intro -> featured (3) -> collection (all projects,
+ * filter + search) -> case studies -> services -> process -> CTA.
  *
- * `stack` (technology/feature badges) is left untranslated in site.ts, same as
- * `slug`/`name`/`accent`/`image`/`liveUrl` — Step 25 deliberately did not
- * invent Italian labels for terms like "JSON-LD Schema" or "llms.txt" (playbook
- * caution against blindly translating technology identifiers).
+ * Three-tier content (unchanged):
+ *   site.ts         -> project identity/structure (slug, name, accent, image,
+ *                      liveUrl, stack), the filter group of each project
+ *                      (`projectGroups`) and the featured trio
+ *                      (`portfolioFeatured`) — never translated
+ *   shared.json     -> category + tagline + summary + results, via getProjects()
+ *   portfolio.json  -> this page's own copy, including every case study
+ *
+ * `stack` (technology/feature badges) stays untranslated in site.ts, like
+ * `slug`/`name`/`accent`/`image`/`liveUrl`.
+ *
+ * Styles: src/styles/portfolio.css (tokens + every `.pf-*` class).
+ * Scroll reveals reuse the site-wide `.reveal` observer in scripts/main.ts.
+ * The script at the bottom adds filtering, search, hero parallax, the
+ * timeline fill and opening a case study from its #anchor. All of it is
+ * progressive: without JavaScript every project and case study is still there.
  */
+import "../../styles/portfolio.css";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../PageHero.astro";
-import Section from "../Section.astro";
-import PortfolioGrid from "../PortfolioGrid.astro";
 import CTASection from "../CTASection.astro";
+import AiSummary from "../AiSummary.astro";
 import Icon from "../Icon.astro";
 import { Image } from "astro:assets";
 import { getImage } from "../../lib/images";
-import afterImage from "../../assets/portfolio/forebearfind.webp";
 import { getLangFromUrl, t as tChrome } from "../../data/i18n";
 import { getPageContent, localizeHref, interp } from "../../i18n/content";
-import { getProjects } from "../../i18n/shared";
-import { commercialFacts } from "../../data/site";
+import { getProjects, getShared } from "../../i18n/shared";
+import {
+  commercialFacts,
+  services,
+  portfolioGroups,
+  projectGroups,
+  portfolioFeatured,
+  projectPreviews,
+} from "../../data/site";
 
 const lang = getLangFromUrl(Astro.url);
 const c = getPageContent<any>("portfolio", lang);
 const projects = getProjects(lang);
+const shared = getShared(lang);
 
 const breadcrumbs = [
   { name: tChrome("nav.home", lang), href: localizeHref("/", lang) },
   { name: c.breadcrumb, href: localizeHref("/portfolio/", lang) },
 ];
 
-/** Resolve the {token} commercial-fact placeholders (Step 20). */
+/** Resolve the {token} commercial-fact placeholders. */
 const t = (s: string) => interp(s, commercialFacts);
+
+// Every project needs a filter group; fail the build rather than hide one.
+for (const p of projects) {
+  if (!projectGroups[p.slug]) {
+    throw new Error(`PortfolioPage.astro: project "${p.slug}" has no entry in projectGroups (site.ts)`);
+  }
+}
+const bySlug = Object.fromEntries(projects.map((p) => [p.slug, p]));
+const featured = portfolioFeatured.map((slug) => {
+  const p = bySlug[slug];
+  if (!p) throw new Error(`PortfolioPage.astro: featured project "${slug}" is not in projects (site.ts)`);
+  return p;
+});
+const groupCount = (g: string) => projects.filter((p) => projectGroups[p.slug] === g).length;
+
+const alt = (p: (typeof projects)[number]) =>
+  `${p.name} — ${p.category} ${tChrome("card.imageAltSuffix", lang)}`;
+
+/** Card artwork: the owner-supplied preview when there is one, else the screenshot. */
+const cardImage = (p: (typeof projects)[number]) =>
+  getImage(projectPreviews[p.slug] ?? "") ?? (p.image ? getImage(p.image) : undefined);
+/** Case studies always show the real screenshot. */
+const screenshot = (p: (typeof projects)[number]) => (p.image ? getImage(p.image) : undefined);
+
+// Hero collage: three project previews, back to front.
+const collage = [
+  { slug: "adventure-tours-vernal", cls: "pf-shot--back" },
+  { slug: "forebear-find", cls: "pf-shot--front" },
+  { slug: "high-class-limousine", cls: "pf-shot--mid" },
+].map((s) => ({ ...s, p: bySlug[s.slug], img: bySlug[s.slug] ? cardImage(bySlug[s.slug]) : undefined }))
+  .filter((s) => s.img);
+
+const serviceCards = services.map((s) => ({
+  ...s,
+  title: shared.services?.[s.slug]?.title ?? s.title,
+  short: t(shared.services?.[s.slug]?.short ?? s.short),
+  href: localizeHref(`/services/#${s.slug}`, lang),
+}));
+
+const contactHref = localizeHref("/contact/", lang);
+const countText = (shown: number) =>
+  c.collection.count.replace("{shown}", String(shown)).replace("{total}", String(projects.length));
 ---
 <BaseLayout
   title={c.meta.title}
   description={c.meta.description}
   breadcrumbs={breadcrumbs}
 >
-  <PageHero
-    eyebrow={c.hero.eyebrow}
-    title={c.hero.title}
-    lead={c.hero.lead}
-    summary={c.hero.summary}
-    breadcrumbs={breadcrumbs}
-  />
-
-  <!-- Orientation: what produced this work, and what it costs -->
-  <Section class="!pt-12 !pb-0">
-    <p class="reveal mx-auto max-w-3xl text-center text-lg leading-relaxed text-[var(--text-muted)]" set:html={t(c.orientationHtml)} />
-  </Section>
-
-  <!-- Before / After slider -->
-<Section
-  eyebrow={c.compareSection.eyebrow}
-  title={c.compareSection.title}
-  lead={c.compareSection.lead}
-  center
->
-  <div
-    id="ba-slider"
-    class="reveal relative mx-auto aspect-[16/9] max-w-3xl cursor-ew-resize select-none overflow-hidden rounded-3xl border border-[var(--border)]"
-  >
-    <!-- After (right side - your image) -->
-    <div
-      class="absolute inset-0 bg-cover bg-center"
-      style={`background-image: url(${afterImage.src});`}
-    >
-      <div class="absolute inset-0 bg-gradient-to-br from-black/40 via-black/50 to-black/70"></div>
-      <div class="relative h-full grid place-items-center text-center text-white">
-        <div>
-          <p class="font-mono text-xs uppercase tracking-[0.2em] text-white/70">{c.compareAfter.badge}</p>
-          <p class="mt-2 font-display text-3xl font-extrabold">{c.compareAfter.headline}</p>
-          <p class="mt-1 text-white/70">{c.compareAfter.sub}</p>
+ <div class="pf">
+  <!-- Hero -->
+  <section class="pf-hero">
+    <div class="container-x pf-hero__inner">
+      <div class="pf-hero__copy">
+        <nav aria-label={tChrome("a11y.breadcrumb", lang)}>
+          <ol class="pf-crumbs">
+            {breadcrumbs.map((b, i) => (
+              <li class="flex items-center gap-1.5">
+                {i > 0 && <Icon name="arrow" size={14} />}
+                {i < breadcrumbs.length - 1 ? (
+                  <a href={b.href} class="link-underline">{b.name}</a>
+                ) : (
+                  <span aria-current="page">{b.name}</span>
+                )}
+              </li>
+            ))}
+          </ol>
+        </nav>
+        <p class="pf-eyebrow">{c.hero.eyebrow}</p>
+        <h1 class="pf-hero__title">{c.hero.title}</h1>
+        <p class="pf-hero__lead">{c.hero.lead}</p>
+        <div class="pf-hero__actions">
+          <a href="#featured" class="pf-btn pf-btn--solid">{c.hero.ctaWork}<Icon name="arrow" size={18} /></a>
+          <a href={contactHref} class="pf-btn pf-btn--line">{shared.cta.start}</a>
         </div>
       </div>
-    </div>
 
-    <!-- Before (left side) -->
-    <div
-      id="ba-before"
-      class="absolute inset-0 bg-cover bg-center bg-[var(--surface-3)]"
-      style="clip-path: inset(0 50% 0 0);"
-    >
-      <div class="absolute inset-0 bg-gradient-to-br from-black/40 via-black/50 to-black/70"></div>
-      <div class="relative h-full grid place-items-center text-center text-white">
-        <div>
-          <p class="font-mono text-xs uppercase tracking-[0.2em]">{c.compareBefore.badge}</p>
-          <p class="mt-2 font-display text-3xl font-extrabold">{c.compareBefore.headline}</p>
-          <p class="mt-1">{c.compareBefore.sub}</p>
-        </div>
+      <div class="pf-collage" data-pf-parallax role="group" aria-label={c.hero.collageLabel}>
+        {collage.map((s, i) => (
+          <div class:list={["pf-shot", s.cls]}>
+            <div class="pf-shot__frame">
+              <Image
+                src={s.img!}
+                alt={s.p.name}
+                widths={[400, 640, 960]}
+                sizes="(min-width: 1024px) 34vw, 62vw"
+                loading={i === 1 ? "eager" : "lazy"}
+                fetchpriority={i === 1 ? "high" : "auto"}
+                decoding="async"
+                format="webp"
+              />
+            </div>
+          </div>
+        ))}
       </div>
     </div>
+  </section>
 
-    <!-- Handle -->
-    <div id="ba-handle" class="absolute inset-y-0 z-10 w-1 -translate-x-1/2 bg-white" style="left:50%;">
-      <span class="absolute top-1/2 left-1/2 grid h-10 w-10 -translate-x-1/2 -translate-y-1/2 place-items-center rounded-full bg-white text-[var(--color-ink)] shadow-lg">
-        <Icon name="arrow" size={16} class="rotate-180" />
-      </span>
-    </div>
-  </div>
-</Section>
+  <!-- Intro: answer-first summary, and where this work comes from -->
+  <section class="container-x pf-intro">
+    <AiSummary>{c.hero.summary}</AiSummary>
+    <p class="reveal pf-intro__text" set:html={t(c.orientationHtml)} />
+  </section>
 
-  <!-- Project grid -->
-  <Section
-    eyebrow={c.rosterSection.eyebrow}
-    title={c.rosterSection.title}
-    lead={c.rosterSection.lead}
-  >
-    <PortfolioGrid />
-  </Section>
-
-  <!-- Case studies — full business transformations -->
-  <Section
-    eyebrow={c.caseStudiesSection.eyebrow}
-    title={c.caseStudiesSection.title}
-    lead={c.caseStudiesSection.lead}
-  >
-    <div class="space-y-8">
-      {projects.map((p) => {
-        const body = c.projects[p.slug];
-        if (!body) throw new Error(`PortfolioPage.astro: no content for project "${p.slug}" in portfolio.json (${lang})`);
-        const img = p.image ? getImage(p.image) : undefined;
-        const phases = [
-          { label: c.sectionLabels.challenge, body: body.challenge },
-          { label: c.sectionLabels.strategy, body: body.strategy },
-          { label: c.sectionLabels.solution, body: body.solution },
-        ];
-        return (
-        <article id={p.slug} class="reveal grid gap-8 rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7 lg:grid-cols-12 lg:p-10" style={`--accent:${p.accent}`}>
-          <!-- Media + technologies + visit -->
-          <div class="lg:col-span-5">
-            {img ? (
-              <div class="aspect-video overflow-hidden rounded-2xl border border-[var(--border)]">
-                <Image
-                  src={img}
-                  alt={`${p.name} — ${p.category} ${tChrome("card.imageAltSuffix", lang)}`}
-                  widths={[400, 600, 800]}
-                  sizes="(min-width: 1024px) 38vw, 92vw"
-                  loading="lazy"
-                  decoding="async"
-                  format="webp"
-                  class="h-full w-full object-cover"
-                />
-              </div>
-            ) : (
-              <div class="aspect-video overflow-hidden rounded-2xl" style={`background: radial-gradient(120% 120% at 0% 0%, color-mix(in srgb, ${p.accent} 55%, #111827), #111827 60%);`}>
-                <div class="p-6">
-                  <div class="flex gap-1.5">
-                    <span class="h-2.5 w-2.5 rounded-full bg-white/30"></span>
-                    <span class="h-2.5 w-2.5 rounded-full bg-white/20"></span>
-                  </div>
-                  <div class="mt-6 space-y-2.5">
-                    <div class="h-3 w-2/3 rounded-full bg-white/25"></div>
-                    <div class="h-2 w-1/2 rounded-full bg-white/15"></div>
+  <!-- Featured projects -->
+  <section id="featured" class="pf-section">
+    <div class="container-x">
+      <div class="pf-head">
+        <p class="reveal pf-eyebrow">{c.featuredSection.eyebrow}</p>
+        <h2 class="reveal pf-h2" data-delay="60">{c.featuredSection.title}</h2>
+        <p class="reveal pf-lead" data-delay="120">{c.featuredSection.lead}</p>
+      </div>
+      <div class="pf-featured">
+        {featured.map((p, i) => {
+          const img = cardImage(p);
+          return (
+            <div class="reveal" data-delay={i * 100}>
+              <article class:list={["pf-feature", i === 0 ? "pf-feature--lead" : "pf-feature--side"]}>
+                <a href={`#${p.slug}`} class="pf-feature__media" data-case-link tabindex="-1" aria-hidden="true">
+                  {img && (
+                    <Image
+                      src={img}
+                      alt=""
+                      widths={[480, 800, 1200]}
+                      sizes={i === 0 ? "(min-width: 1024px) 50vw, 92vw" : "(min-width: 1024px) 22vw, (min-width: 640px) 46vw, 92vw"}
+                      loading="lazy"
+                      decoding="async"
+                      format="webp"
+                    />
+                  )}
+                </a>
+                <div class="pf-feature__body">
+                  <div><span class="pf-chip">{p.category}</span></div>
+                  <h3 class="pf-feature__name">{p.name}</h3>
+                  <p class="pf-feature__text">{i === 0 ? c.projects[p.slug].overview : p.summary}</p>
+                  {i === 0 && (
+                    <ul class="pf-tags" aria-label={c.sectionLabels.technologies}>
+                      {p.stack.map((s) => <li>{s}</li>)}
+                    </ul>
+                  )}
+                  <div class="pf-feature__links">
+                    <a href={`#${p.slug}`} class="pf-arrow-link" data-case-link>
+                      {tChrome("card.viewProject", lang)}<span class="sr-only">: {p.name}</span>
+                      <Icon name="arrow" size={16} />
+                    </a>
+                    {p.liveUrl && (
+                      <a href={p.liveUrl} target="_blank" rel="noopener noreferrer" class="pf-arrow-link pf-arrow-link--muted">
+                        {tChrome("card.visitWebsite", lang)}<span class="sr-only">: {p.name}</span>
+                        <Icon name="external" size={15} />
+                      </a>
+                    )}
                   </div>
                 </div>
-              </div>
-            )}
-
-            <!-- Technologies -->
-            <div class="mt-5">
-              <p class="text-xs font-bold uppercase tracking-[0.16em] text-[var(--text-subtle)]">{c.sectionLabels.technologies}</p>
-              <div class="mt-2.5 flex flex-wrap gap-2">
-                {p.stack.map((tc) => (
-                  <span class="rounded-full bg-[var(--surface-3)] px-3 py-1 text-xs font-semibold text-[var(--text-muted)]">{tc}</span>
-                ))}
-              </div>
+              </article>
             </div>
-
-            {p.liveUrl && (
-              <a
-                href={p.liveUrl}
-                target="_blank"
-                rel="noopener noreferrer"
-                class="mt-5 inline-flex items-center gap-2 rounded-full px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-transform hover:-translate-y-0.5"
-                style={`background:${p.accent}`}
-              >
-                {c.sectionLabels.visitLiveSite}
-                <Icon name="external" size={16} />
-              </a>
-            )}
-          </div>
-
-          <!-- Transformation narrative -->
-          <div class="lg:col-span-7">
-            <span class="text-xs font-bold uppercase tracking-[0.16em]" style={`color:${p.accent}`}>{p.category}</span>
-            <h3 class="mt-2 font-display text-2xl font-extrabold tracking-tight">{p.name}</h3>
-            <p class="mt-3 leading-relaxed text-[var(--text-muted)]">{body.overview}</p>
-
-            <!-- Challenge → Strategy → Solution -->
-            <div class="mt-6 space-y-4">
-              {phases.map((s) => (
-                <div class="border-l-2 pl-4" style={`border-color:${p.accent}`}>
-                  <p class="text-xs font-bold uppercase tracking-[0.16em]" style={`color:${p.accent}`}>{s.label}</p>
-                  <p class="mt-1.5 text-sm leading-relaxed text-[var(--text-muted)]">{s.body}</p>
-                </div>
-              ))}
-            </div>
-
-            <!-- Outcome metrics -->
-            <div class="mt-6 grid grid-cols-3 gap-4 border-t border-[var(--border)] pt-6">
-              {p.results.map((r) => (
-                <div>
-                  <div class="font-display text-2xl font-extrabold" style={`color:${p.accent}`}>{r.metric}</div>
-                  <div class="mt-0.5 text-xs font-semibold uppercase tracking-wide text-[var(--text-subtle)]">{r.label}</div>
-                </div>
-              ))}
-            </div>
-            <p class="mt-3 text-sm leading-relaxed text-[var(--text-muted)]"><span class="font-semibold text-[var(--text)]">{c.sectionLabels.outcomeLabel} </span>{body.outcome}</p>
-
-            <!-- Business impact -->
-            <div class="mt-5 rounded-2xl p-5" style={`background: color-mix(in srgb, ${p.accent} 8%, transparent); border: 1px solid color-mix(in srgb, ${p.accent} 28%, transparent);`}>
-              <p class="text-xs font-bold uppercase tracking-[0.16em]" style={`color:${p.accent}`}>{c.sectionLabels.businessImpact}</p>
-              <p class="mt-1.5 text-sm font-medium leading-relaxed text-[var(--text)]">{body.businessImpact}</p>
-            </div>
-          </div>
-        </article>
-        );
-      })}
+          );
+        })}
+      </div>
     </div>
-  </Section>
+  </section>
 
-  <!-- The aggregate counters (sites launched, views, leads, retention) were
-       removed 2026-12-09: none of the four figures could be traced to a record
-       (Master Guide v3.0, "every number you publish must come from real records").
-       Restore the block only with sourced numbers. -->
+  <!-- Complete collection: filter + search -->
+  <section id="collection" class="pf-section">
+    <div class="container-x">
+      <div class="pf-head">
+        <p class="reveal pf-eyebrow">{c.collection.eyebrow}</p>
+        <h2 class="reveal pf-h2" data-delay="60">{c.collection.title}</h2>
+        <p class="reveal pf-lead" data-delay="120">{c.collection.lead}</p>
+      </div>
+
+      <div class="pf-toolbar" data-pf-toolbar hidden>
+        <div class="pf-filters" role="group" aria-label={c.collection.filterLabel}>
+          <button type="button" class="pf-filter" data-filter="all" aria-pressed="true">
+            {c.collection.all}<span class="pf-filter__n">{projects.length}</span>
+          </button>
+          {portfolioGroups.map((g) => (
+            <button type="button" class="pf-filter" data-filter={g} aria-pressed="false">
+              {c.collection.groups[g]}<span class="pf-filter__n">{groupCount(g)}</span>
+            </button>
+          ))}
+        </div>
+        <label class="pf-search">
+          <span class="sr-only">{c.collection.searchLabel}</span>
+          <Icon name="search" size={18} />
+          <input type="search" data-pf-search placeholder={c.collection.searchPlaceholder} autocomplete="off" />
+        </label>
+      </div>
+      <p class="pf-status" data-pf-status hidden>
+        <span data-pf-count data-template={c.collection.count} data-total={projects.length} aria-live="polite">{countText(projects.length)}</span>
+        <button type="button" class="pf-reset" data-pf-reset hidden>{c.collection.reset}</button>
+      </p>
+
+      <ul class="pf-grid" data-pf-grid>
+        {projects.map((p) => {
+          const img = cardImage(p);
+          const group = projectGroups[p.slug];
+          return (
+            <li class="reveal" data-group={group} data-search={`${p.name} ${p.category} ${c.collection.groups[group]} ${p.summary}`.toLowerCase()}>
+              <article class="pf-card">
+                <a href={`#${p.slug}`} class="pf-card__media" data-case-link tabindex="-1" aria-hidden="true">
+                  {img ? (
+                    <Image
+                      src={img}
+                      alt=""
+                      widths={[400, 640, 960]}
+                      sizes="(min-width: 1024px) 30vw, (min-width: 640px) 46vw, 92vw"
+                      loading="lazy"
+                      decoding="async"
+                      format="webp"
+                    />
+                  ) : (
+                    <div class="aspect-[16/10]" style={`background: radial-gradient(130% 130% at 30% 20%, color-mix(in srgb, ${p.accent} 60%, #111827), #111827);`} />
+                  )}
+                </a>
+                <div class="pf-card__body">
+                  <div><span class="pf-chip">{p.category}</span></div>
+                  <h3 class="pf-card__name">{p.name}</h3>
+                  <p class="pf-card__text">{p.summary}</p>
+                  <ul class="pf-tags" aria-label={c.sectionLabels.technologies}>
+                    {p.stack.slice(0, 3).map((s) => <li>{s}</li>)}
+                  </ul>
+                  <div class="pf-card__links">
+                    <a href={`#${p.slug}`} class="pf-arrow-link" data-case-link>
+                      {c.collection.caseStudy}<span class="sr-only">: {p.name}</span>
+                      <Icon name="arrow" size={16} />
+                    </a>
+                    {p.liveUrl && (
+                      <a href={p.liveUrl} target="_blank" rel="noopener noreferrer" class="pf-arrow-link pf-arrow-link--muted">
+                        {tChrome("card.visitWebsite", lang)}<span class="sr-only">: {p.name}</span>
+                        <Icon name="external" size={15} />
+                      </a>
+                    )}
+                  </div>
+                </div>
+              </article>
+            </li>
+          );
+        })}
+      </ul>
+      <p class="pf-empty" data-pf-empty hidden>{c.collection.empty}</p>
+    </div>
+  </section>
+
+  <!-- Case studies: one expandable entry per project, opened from its #anchor -->
+  <section id="case-studies" class="pf-section">
+    <div class="container-x">
+      <div class="pf-head">
+        <p class="reveal pf-eyebrow">{c.caseStudiesSection.eyebrow}</p>
+        <h2 class="reveal pf-h2" data-delay="60">{c.caseStudiesSection.title}</h2>
+        <p class="reveal pf-lead" data-delay="120">{c.caseStudiesSection.lead}</p>
+      </div>
+      <div class="pf-cases">
+        {projects.map((p, i) => {
+          const body = c.projects[p.slug];
+          if (!body) throw new Error(`PortfolioPage.astro: no content for project "${p.slug}" in portfolio.json (${lang})`);
+          const img = screenshot(p);
+          const phases = [
+            { label: c.sectionLabels.challenge, body: body.challenge },
+            { label: c.sectionLabels.strategy, body: body.strategy },
+            { label: c.sectionLabels.solution, body: body.solution },
+          ];
+          return (
+            <details id={p.slug} class="pf-case" style={`--accent:${p.accent}`} open={i === 0}>
+              <summary>
+                <span class="pf-case__dot" aria-hidden="true"></span>
+                <h3 class="pf-case__name">{p.name}</h3>
+                <span class="pf-case__cat">{p.category}</span>
+                <Icon name="arrow" size={18} class="pf-case__toggle" />
+              </summary>
+              <div class="pf-case__body grid gap-8 lg:grid-cols-12">
+                <!-- Media + technologies + visit -->
+                <div class="lg:col-span-5">
+                  {img && (
+                    <div class="aspect-video overflow-hidden rounded-xl border border-[var(--border)]">
+                      <Image
+                        src={img}
+                        alt={alt(p)}
+                        widths={[400, 600, 800]}
+                        sizes="(min-width: 1024px) 38vw, 92vw"
+                        loading="lazy"
+                        decoding="async"
+                        format="webp"
+                        class="h-full w-full object-cover object-top"
+                      />
+                    </div>
+                  )}
+                  <div class="mt-5">
+                    <p class="text-xs font-bold uppercase tracking-[0.16em] text-[var(--text-subtle)]">{c.sectionLabels.technologies}</p>
+                    <ul class="pf-tags mt-2.5">
+                      {p.stack.map((tc) => <li>{tc}</li>)}
+                    </ul>
+                  </div>
+                  {p.liveUrl && (
+                    <a
+                      href={p.liveUrl}
+                      target="_blank"
+                      rel="noopener noreferrer"
+                      class="mt-5 inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-transform duration-300 hover:-translate-y-0.5"
+                      style={`background:${p.accent}`}
+                    >
+                      {c.sectionLabels.visitLiveSite}
+                      <Icon name="external" size={16} />
+                    </a>
+                  )}
+                </div>
+
+                <!-- Transformation narrative -->
+                <div class="lg:col-span-7">
+                  <p class="leading-relaxed text-[var(--text-muted)]">{body.overview}</p>
+                  <div class="mt-6 space-y-4">
+                    {phases.map((s) => (
+                      <div class="border-l-2 pl-4" style={`border-color:${p.accent}`}>
+                        <p class="text-xs font-bold uppercase tracking-[0.16em]" style={`color:${p.accent}`}>{s.label}</p>
+                        <p class="mt-1.5 text-sm leading-relaxed text-[var(--text-muted)]">{s.body}</p>
+                      </div>
+                    ))}
+                  </div>
+                  <div class="mt-6 grid grid-cols-3 gap-4 border-t border-[var(--border)] pt-6">
+                    {p.results.map((r) => (
+                      <div>
+                        <div class="font-display text-2xl font-extrabold" style={`color:${p.accent}`}>{r.metric}</div>
+                        <div class="mt-0.5 text-xs font-semibold uppercase tracking-wide text-[var(--text-subtle)]">{r.label}</div>
+                      </div>
+                    ))}
+                  </div>
+                  <p class="mt-3 text-sm leading-relaxed text-[var(--text-muted)]"><span class="font-semibold text-[var(--text)]">{c.sectionLabels.outcomeLabel} </span>{body.outcome}</p>
+                  <div class="mt-5 rounded-xl p-5" style={`background: color-mix(in srgb, ${p.accent} 8%, transparent); border: 1px solid color-mix(in srgb, ${p.accent} 28%, transparent);`}>
+                    <p class="text-xs font-bold uppercase tracking-[0.16em]" style={`color:${p.accent}`}>{c.sectionLabels.businessImpact}</p>
+                    <p class="mt-1.5 text-sm font-medium leading-relaxed text-[var(--text)]">{body.businessImpact}</p>
+                  </div>
+                </div>
+              </div>
+            </details>
+          );
+        })}
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="pf-section pf-section--tint">
+    <div class="container-x">
+      <div class="pf-head">
+        <p class="reveal pf-eyebrow">{c.servicesSection.eyebrow}</p>
+        <h2 class="reveal pf-h2" data-delay="60">{c.servicesSection.title}</h2>
+      </div>
+      <ul class="pf-services">
+        {serviceCards.map((s, i) => (
+          <li class="reveal" data-delay={(i % 3) * 80}>
+            <a href={s.href} class="pf-service">
+              <span class="pf-service__icon"><Icon name={s.icon} size={22} /></span>
+              <h3 class="pf-service__title">{s.title}</h3>
+              <p class="pf-service__text">{s.short}</p>
+              <Icon name="arrow" size={18} class="pf-service__arrow" />
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p class="pf-services-foot">
+        <a href={localizeHref("/services/", lang)} class="pf-arrow-link">{c.servicesSection.allServices}<Icon name="arrow" size={16} /></a>
+      </p>
+    </div>
+  </section>
+
+  <!-- Process -->
+  <section id="process" class="pf-section">
+    <div class="container-x">
+      <div class="pf-head">
+        <p class="reveal pf-eyebrow">{c.processSection.eyebrow}</p>
+        <h2 class="reveal pf-h2" data-delay="60">{c.processSection.title}</h2>
+        <p class="reveal pf-lead" data-delay="120">{c.processSection.lead}</p>
+      </div>
+      <ol class="pf-steps" data-pf-steps>
+        {c.processSection.steps.map((s: { title: string; body: string }, i: number) => (
+          <li class="reveal pf-step" data-delay={i * 180}>
+            <span class="pf-step__n" aria-hidden="true">{String(i + 1).padStart(2, "0")}</span>
+            <h3 class="pf-step__title">{s.title}</h3>
+            <p class="pf-step__text">{s.body}</p>
+          </li>
+        ))}
+      </ol>
+      <p class="pf-process-foot">
+        <a href={localizeHref("/our-approach/", lang)} class="pf-arrow-link">{c.processSection.link}<Icon name="arrow" size={16} /></a>
+      </p>
+    </div>
+  </section>
+ </div>
 
   <CTASection
     title={c.cta.title}
     body={c.cta.body}
+    secondaryHref="#collection"
   />
 
   <script>
-    function initBA() {
-      const slider = document.getElementById("ba-slider");
-      const before = document.getElementById("ba-before");
-      const handle = document.getElementById("ba-handle");
-      if (!slider || !before || !handle || slider.dataset.init) return;
-      slider.dataset.init = "true";
+    const reduced = () => window.matchMedia("(prefers-reduced-motion: reduce)").matches;
 
-      let dragging = false;
-      const set = (clientX: number) => {
-        const r = slider.getBoundingClientRect();
-        const pct = Math.min(Math.max((clientX - r.left) / r.width, 0), 1);
-        before.style.clipPath = `inset(0 ${100 - pct * 100}% 0 0)`;
-        handle.style.left = `${pct * 100}%`;
+    /* ---- Collection: category filter + search ---- */
+    function initCollection() {
+      const grid = document.querySelector<HTMLElement>("[data-pf-grid]");
+      const toolbar = document.querySelector<HTMLElement>("[data-pf-toolbar]");
+      if (!grid || !toolbar || grid.dataset.init) return;
+      grid.dataset.init = "true";
+
+      const items = Array.from(grid.querySelectorAll<HTMLElement>(":scope > li"));
+      const buttons = Array.from(toolbar.querySelectorAll<HTMLButtonElement>("[data-filter]"));
+      const search = toolbar.querySelector<HTMLInputElement>("[data-pf-search]");
+      const status = document.querySelector<HTMLElement>("[data-pf-status]");
+      const count = document.querySelector<HTMLElement>("[data-pf-count]");
+      const reset = document.querySelector<HTMLButtonElement>("[data-pf-reset]");
+      const empty = document.querySelector<HTMLElement>("[data-pf-empty]");
+
+      // The controls only make sense with JavaScript, so they start hidden.
+      toolbar.hidden = false;
+      if (status) status.hidden = false;
+
+      let group = "all";
+      let timer = 0;
+
+      const apply = () => {
+        const q = (search?.value ?? "").trim().toLowerCase();
+        let shown = 0;
+        items.forEach((li) => {
+          const ok =
+            (group === "all" || li.dataset.group === group) &&
+            (!q || (li.dataset.search ?? "").includes(q));
+          li.hidden = !ok;
+          if (ok) {
+            shown++;
+            li.classList.add("is-visible"); // never leave a filtered-in card unrevealed
+          }
+        });
+        if (count) {
+          count.textContent = (count.dataset.template ?? "")
+            .replace("{shown}", String(shown))
+            .replace("{total}", count.dataset.total ?? String(items.length));
+        }
+        if (empty) empty.hidden = shown > 0;
+        if (reset) reset.hidden = group === "all" && !q;
       };
-      const start = () => (dragging = true);
-      const end = () => (dragging = false);
-      const move = (e: MouseEvent | TouchEvent) => {
-        if (!dragging) return;
-        const x = "touches" in e ? e.touches[0].clientX : (e as MouseEvent).clientX;
-        set(x);
+
+      const update = (animate: boolean) => {
+        buttons.forEach((b) => b.setAttribute("aria-pressed", String(b.dataset.filter === group)));
+        window.clearTimeout(timer);
+        if (!animate || reduced()) {
+          grid.dataset.state = "in";
+          apply();
+          return;
+        }
+        grid.dataset.state = "out";
+        timer = window.setTimeout(() => {
+          apply();
+          grid.dataset.state = "in";
+        }, 200);
       };
-      slider.addEventListener("mousedown", start);
-      slider.addEventListener("touchstart", start, { passive: true });
-      window.addEventListener("mouseup", end);
-      window.addEventListener("touchend", end);
-      window.addEventListener("mousemove", move);
-      window.addEventListener("touchmove", move, { passive: true });
-      // Click-to-position.
-      slider.addEventListener("click", (e) => set((e as MouseEvent).clientX));
+
+      buttons.forEach((b) =>
+        b.addEventListener("click", () => {
+          group = b.dataset.filter ?? "all";
+          update(true);
+        })
+      );
+      search?.addEventListener("input", () => update(false));
+      reset?.addEventListener("click", () => {
+        group = "all";
+        if (search) search.value = "";
+        update(true);
+      });
     }
-    document.addEventListener("astro:page-load", initBA);
+
+    /* ---- Case studies: open the one named in the URL fragment ---- */
+    function openCase(id: string, scroll: boolean) {
+      const el = id ? document.getElementById(id) : null;
+      if (!(el instanceof HTMLDetailsElement) || !el.classList.contains("pf-case")) return;
+      el.open = true;
+      if (scroll) el.scrollIntoView({ behavior: reduced() ? "auto" : "smooth", block: "start" });
+    }
+    function initCases() {
+      document.querySelectorAll<HTMLAnchorElement>("a[data-case-link]:not([data-init])").forEach((a) => {
+        a.dataset.init = "true";
+        a.addEventListener("click", () => openCase(a.hash.slice(1), false));
+      });
+      openCase(decodeURIComponent(location.hash.slice(1)), true);
+    }
+    window.addEventListener("hashchange", () => openCase(decodeURIComponent(location.hash.slice(1)), false));
+
+    /* ---- Hero parallax: screenshots drift at different speeds ---- */
+    let parallaxRaf = 0;
+    function onScroll() {
+      if (parallaxRaf) return;
+      parallaxRaf = requestAnimationFrame(() => {
+        parallaxRaf = 0;
+        const el = document.querySelector<HTMLElement>("[data-pf-parallax]");
+        if (!el) return;
+        const y = Math.min(window.scrollY, 900);
+        el.style.setProperty("--pf-shift", `${(y * 0.12).toFixed(1)}px`);
+      });
+    }
+    function initParallax() {
+      window.removeEventListener("scroll", onScroll);
+      const el = document.querySelector<HTMLElement>("[data-pf-parallax]");
+      const fine = window.matchMedia("(min-width: 1024px) and (pointer: fine)").matches;
+      if (!el || reduced() || !fine) return;
+      window.addEventListener("scroll", onScroll, { passive: true });
+    }
+
+    /* ---- Process timeline: fill the rail when it scrolls into view ---- */
+    function initSteps() {
+      const ol = document.querySelector<HTMLElement>("[data-pf-steps]:not([data-init])");
+      if (!ol) return;
+      ol.dataset.init = "true";
+      if (reduced() || !("IntersectionObserver" in window)) return;
+      ol.classList.add("pf-steps--armed");
+      const io = new IntersectionObserver(
+        (entries) => {
+          if (entries.some((e) => e.isIntersecting)) {
+            ol.classList.add("is-in");
+            io.disconnect();
+          }
+        },
+        { rootMargin: "0px 0px -20% 0px" }
+      );
+      io.observe(ol);
+    }
+
+    document.addEventListener("astro:page-load", () => {
+      initCollection();
+      initCases();
+      initParallax();
+      initSteps();
+    });
   </script>
 </BaseLayout>

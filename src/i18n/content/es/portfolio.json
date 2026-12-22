@@ -5,31 +5,37 @@
   },
   "breadcrumb": "Portafolio",
   "hero": {
-    "eyebrow": "Trabajo Seleccionado",
-    "title": "Negocios reales. Transformaciones reales.",
-    "lead": "Negocios de Utah que llevamos de invisibles a muy solicitados — cada uno reconstruido como una presencia en línea rápida, personalizada y lista para la búsqueda.",
+    "eyebrow": "Diseño y desarrollo web en Utah",
+    "title": "Sitios web que hacen destacar a los negocios.",
+    "lead": "Cozelos Data diseña y desarrolla sitios web personalizados para negocios de Utah y de otros lugares, con el SEO y los servicios digitales que ayudan a los clientes a encontrarlos.",
+    "ctaWork": "Explore nuestro trabajo",
+    "collageLabel": "Sitios web creados por Cozelos Data",
     "summary": "Cozelos Data ha reconstruido más de 35 negocios en Utah — operadores de tours, hoteles, prácticas de salud, control de plagas e investigadores de genealogía — de plantillas genéricas a sistemas digitales rápidos y optimizados para la búsqueda. Cada proyecto combina diseño personalizado con SEO completo de pilares y ramificaciones, y los clientes son dueños de todo."
   },
   "orientationHtml": "Cada proyecto a continuación surgió de las mismas seis disciplinas — diseño, video, marketing, SEO, automatización y soporte — detalladas en nuestra <a href=\"/services/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">página de servicios</a>. Cada uno siguió <a href=\"/our-approach/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">el mismo proceso de construcción de cuatro etapas</a>. Si está considerando un proyecto propio, la <a href=\"/pricing/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">inversión para un proyecto como estos</a> se cotiza para cada proyecto.",
-  "compareSection": {
-    "eyebrow": "Arrastre para Comparar",
-    "title": "El mismo negocio. Presencia moderna.",
-    "lead": "Arrastre el control para ver una comparación ilustrativa de lo que reemplaza un proyecto de Cozelos."
+  "featuredSection": {
+    "eyebrow": "Trabajo destacado",
+    "title": "Tres proyectos recientes, vistos de cerca.",
+    "lead": "Tres proyectos de sectores distintos, cada uno diseñado y programado para el negocio que representa."
   },
-  "compareAfter": {
-    "badge": "Proyecto Cozelos",
-    "headline": "A medida",
-    "sub": "Motor de conversión"
-  },
-  "compareBefore": {
-    "badge": "Antes",
-    "headline": "Plantilla genérica",
-    "sub": "Folleto estático"
-  },
-  "rosterSection": {
-    "eyebrow": "La Lista",
-    "title": "Un portafolio en crecimiento.",
-    "lead": "Pase el cursor sobre cualquier proyecto para ver la tecnología, los resultados y un enlace al caso de éxito."
+  "collection": {
+    "eyebrow": "Portafolio de proyectos",
+    "title": "Explore la colección completa.",
+    "lead": "Filtre por sector o busque por nombre. Cada proyecto enlaza a su caso de éxito y a su sitio web en vivo.",
+    "filterLabel": "Filtrar proyectos por categoría",
+    "all": "Todos los proyectos",
+    "groups": {
+      "hospitality": "Hospitalidad y viajes",
+      "professional": "Servicios profesionales",
+      "local": "Servicios locales y para el hogar",
+      "creative": "Marcas creativas y personales"
+    },
+    "searchLabel": "Buscar proyectos",
+    "searchPlaceholder": "Busque por nombre o sector",
+    "reset": "Restablecer",
+    "count": "{shown} de {total} proyectos",
+    "empty": "Ningún proyecto coincide. Pruebe otra categoría o borre la búsqueda.",
+    "caseStudy": "Caso de éxito"
   },
   "caseStudiesSection": {
     "eyebrow": "Casos de Éxito",
@@ -45,15 +51,38 @@
     "outcomeLabel": "Resultado:",
     "businessImpact": "Impacto en el negocio"
   },
-  "statsLabels": {
-    "sitesLaunched": "Sitios Lanzados",
-    "viewsDelivered": "Vistas Entregadas",
-    "leadsCreated": "Leads Generados",
-    "clientRetention": "Retención de Clientes"
+  "servicesSection": {
+    "eyebrow": "Qué hacemos",
+    "title": "Seis servicios, un solo equipo.",
+    "allServices": "Ver todos los servicios"
+  },
+  "processSection": {
+    "eyebrow": "Nuestro enfoque",
+    "title": "De la primera conversación al lanzamiento.",
+    "lead": "Cada proyecto de esta página siguió los mismos cuatro pasos.",
+    "link": "Cómo abordamos cada proyecto",
+    "steps": [
+      {
+        "title": "Descubrir",
+        "body": "Entender el negocio, su público y sus objetivos."
+      },
+      {
+        "title": "Diseñar",
+        "body": "Crear una dirección visual y una experiencia de usuario."
+      },
+      {
+        "title": "Desarrollar",
+        "body": "Construir un sitio web adaptable, rápido y accesible."
+      },
+      {
+        "title": "Lanzar y mejorar",
+        "body": "Probar, lanzar y mejorar el sitio web con el tiempo."
+      }
+    ]
   },
   "cta": {
-    "title": "¿Quiere ser el siguiente?",
-    "body": "Cuéntenos sobre su negocio — le mostraremos exactamente lo que construiríamos."
+    "title": "¿Listo para construir algo mejor?",
+    "body": "Creemos un sitio web que represente su negocio, lo conecte con sus clientes y le ayude a crecer."
   },
   "projects": {
     "forebear-find": {

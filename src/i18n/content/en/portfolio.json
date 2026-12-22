@@ -5,31 +5,37 @@
   },
   "breadcrumb": "Portfolio",
   "hero": {
-    "eyebrow": "Selected Work",
-    "title": "Real businesses. Real transformations.",
-    "lead": "Utah businesses we've moved from invisible to in-demand — each one rebuilt as a fast, custom, search-ready online presence.",
+    "eyebrow": "Utah Web Design & Development",
+    "title": "Websites That Make Businesses Stand Out.",
+    "lead": "Cozelos Data designs and builds custom websites for businesses in Utah and beyond, with the SEO and digital services that help customers find them.",
+    "ctaWork": "Explore Our Work",
+    "collageLabel": "Websites built by Cozelos Data",
     "summary": "Cozelos Data has rebuilt 35+ Utah businesses — tour operators, hotels, healthcare practices, pest control, and genealogy researchers — from generic templates into fast, search-optimized digital systems. Every build pairs custom design with full pillar-and-spoke SEO, and clients own everything."
   },
   "orientationHtml": "Every build below came out of the same six disciplines — design, video, marketing, SEO, automation, and support — detailed on our <a href=\"/services/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">services page</a>. Each one followed <a href=\"/our-approach/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">the same four-stage build process</a>. If you're weighing a project of your own, the <a href=\"/pricing/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">investment for a build like these</a> is quoted for each project.",
-  "compareSection": {
-    "eyebrow": "Drag to Compare",
-    "title": "Same business. Modern presence.",
-    "lead": "Drag the slider for an illustrative comparison of what a Cozelos build replaces."
+  "featuredSection": {
+    "eyebrow": "Featured Work",
+    "title": "A closer look at three recent builds.",
+    "lead": "Three projects from different industries, each designed and coded for the business behind it."
   },
-  "compareAfter": {
-    "badge": "Cozelos Build",
-    "headline": "Custom-built",
-    "sub": "Conversion engine"
-  },
-  "compareBefore": {
-    "badge": "Before",
-    "headline": "Generic template",
-    "sub": "Static brochure"
-  },
-  "rosterSection": {
-    "eyebrow": "The Roster",
-    "title": "A growing portfolio.",
-    "lead": "Hover any project to see the stack, results, and a case-study link."
+  "collection": {
+    "eyebrow": "Project Portfolio",
+    "title": "Browse the full collection.",
+    "lead": "Filter by industry or search by name. Every project links to its case study and its live website.",
+    "filterLabel": "Filter projects by category",
+    "all": "All Projects",
+    "groups": {
+      "hospitality": "Hospitality & Travel",
+      "professional": "Professional Services",
+      "local": "Home & Local Services",
+      "creative": "Creative & Personal Brands"
+    },
+    "searchLabel": "Search projects",
+    "searchPlaceholder": "Search by name or industry",
+    "reset": "Reset",
+    "count": "Showing {shown} of {total} projects",
+    "empty": "No projects match. Try another category or clear the search.",
+    "caseStudy": "Case study"
   },
   "caseStudiesSection": {
     "eyebrow": "Case Studies",
@@ -45,15 +51,38 @@
     "outcomeLabel": "Outcome:",
     "businessImpact": "Business impact"
   },
-  "statsLabels": {
-    "sitesLaunched": "Sites Launched",
-    "viewsDelivered": "Views Delivered",
-    "leadsCreated": "Leads Created",
-    "clientRetention": "Client Retention"
+  "servicesSection": {
+    "eyebrow": "What We Do",
+    "title": "Six services, one team.",
+    "allServices": "See all services"
+  },
+  "processSection": {
+    "eyebrow": "Our Approach",
+    "title": "From first conversation to launch.",
+    "lead": "Every project on this page followed the same four steps.",
+    "link": "How we approach every build",
+    "steps": [
+      {
+        "title": "Discover",
+        "body": "Understand the business, its audience, and its goals."
+      },
+      {
+        "title": "Design",
+        "body": "Create a visual direction and user experience."
+      },
+      {
+        "title": "Develop",
+        "body": "Build a responsive, fast, accessible website."
+      },
+      {
+        "title": "Launch & Improve",
+        "body": "Test, launch, and improve the website over time."
+      }
+    ]
   },
   "cta": {
-    "title": "Want to be next?",
-    "body": "Tell us about your business — we'll show you exactly what we'd build."
+    "title": "Ready to build something better?",
+    "body": "Let's create a website that represents your business, connects with your customers, and helps you grow."
   },
   "projects": {
     "forebear-find": {

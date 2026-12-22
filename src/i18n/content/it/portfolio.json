@@ -5,31 +5,37 @@
   },
   "breadcrumb": "Portfolio",
   "hero": {
-    "eyebrow": "Lavori selezionati",
-    "title": "Aziende reali. Trasformazioni reali.",
-    "lead": "Aziende dello Utah che abbiamo portato dall'invisibilità alla richiesta — ognuna ricostruita come una presenza online veloce, su misura e pronta per la ricerca.",
+    "eyebrow": "Web design e sviluppo in Utah",
+    "title": "Siti web che fanno distinguere le aziende.",
+    "lead": "Cozelos Data progetta e realizza siti web su misura per aziende dello Utah e non solo, con la SEO e i servizi digitali che aiutano i clienti a trovarle.",
+    "ctaWork": "Esplora i nostri lavori",
+    "collageLabel": "Siti web realizzati da Cozelos Data",
     "summary": "Cozelos Data ha ricostruito oltre 35 aziende dello Utah — tour operator, hotel, studi sanitari, disinfestazione e ricercatori genealogici — trasformandole da template generici in sistemi digitali veloci e ottimizzati per la ricerca. Ogni realizzazione unisce un design su misura a una SEO pillar-and-spoke completa, e i clienti sono proprietari di tutto."
   },
   "orientationHtml": "Ogni realizzazione qui sotto nasce dalle stesse sei discipline — design, video, marketing, SEO, automazione e supporto — descritte nella nostra <a href=\"/services/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">pagina dei servizi</a>. Ognuna ha seguito <a href=\"/our-approach/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">lo stesso processo di realizzazione in quattro fasi</a>. Se stai valutando un progetto tuo, <a href=\"/pricing/\" class=\"font-semibold text-[var(--color-brand)] link-underline\">l'investimento per una realizzazione come queste</a> è definito con un preventivo per ogni progetto.",
-  "compareSection": {
-    "eyebrow": "Trascina per confrontare",
-    "title": "Stessa azienda. Presenza moderna.",
-    "lead": "Trascina il cursore per un confronto illustrativo di ciò che un progetto Cozelos sostituisce."
+  "featuredSection": {
+    "eyebrow": "Lavori in evidenza",
+    "title": "Tre realizzazioni recenti, viste da vicino.",
+    "lead": "Tre progetti di settori diversi, ognuno progettato e sviluppato per l'azienda che rappresenta."
   },
-  "compareAfter": {
-    "badge": "Realizzazione Cozelos",
-    "headline": "Su misura",
-    "sub": "Motore di conversione"
-  },
-  "compareBefore": {
-    "badge": "Prima",
-    "headline": "Template generico",
-    "sub": "Brochure statica"
-  },
-  "rosterSection": {
-    "eyebrow": "La rosa",
-    "title": "Un portfolio in crescita.",
-    "lead": "Passa il mouse su un progetto per vedere lo stack, i risultati e il link al case study."
+  "collection": {
+    "eyebrow": "Portfolio progetti",
+    "title": "Sfoglia tutta la raccolta.",
+    "lead": "Filtra per settore o cerca per nome. Ogni progetto rimanda al suo case study e al sito online.",
+    "filterLabel": "Filtra i progetti per categoria",
+    "all": "Tutti i progetti",
+    "groups": {
+      "hospitality": "Ospitalità e viaggi",
+      "professional": "Servizi professionali",
+      "local": "Servizi locali e per la casa",
+      "creative": "Brand creativi e personali"
+    },
+    "searchLabel": "Cerca tra i progetti",
+    "searchPlaceholder": "Cerca per nome o settore",
+    "reset": "Azzera",
+    "count": "{shown} progetti su {total}",
+    "empty": "Nessun progetto corrisponde. Prova un'altra categoria o cancella la ricerca.",
+    "caseStudy": "Case study"
   },
   "caseStudiesSection": {
     "eyebrow": "Case Study",
@@ -45,15 +51,38 @@
     "outcomeLabel": "Risultato:",
     "businessImpact": "Impatto aziendale"
   },
-  "statsLabels": {
-    "sitesLaunched": "Siti lanciati",
-    "viewsDelivered": "Visualizzazioni generate",
-    "leadsCreated": "Lead generati",
-    "clientRetention": "Fidelizzazione clienti"
+  "servicesSection": {
+    "eyebrow": "Cosa facciamo",
+    "title": "Sei servizi, un unico team.",
+    "allServices": "Vedi tutti i servizi"
+  },
+  "processSection": {
+    "eyebrow": "Il nostro approccio",
+    "title": "Dalla prima conversazione al lancio.",
+    "lead": "Ogni progetto in questa pagina ha seguito gli stessi quattro passaggi.",
+    "link": "Come affrontiamo ogni realizzazione",
+    "steps": [
+      {
+        "title": "Scoperta",
+        "body": "Capire l'azienda, il suo pubblico e i suoi obiettivi."
+      },
+      {
+        "title": "Design",
+        "body": "Definire una direzione visiva e l'esperienza utente."
+      },
+      {
+        "title": "Sviluppo",
+        "body": "Realizzare un sito web responsive, veloce e accessibile."
+      },
+      {
+        "title": "Lancio e miglioramento",
+        "body": "Testare, pubblicare e migliorare il sito web nel tempo."
+      }
+    ]
   },
   "cta": {
-    "title": "Vuoi essere il prossimo?",
-    "body": "Raccontaci della tua attività — ti mostreremo esattamente cosa costruiremmo."
+    "title": "Pronto a costruire qualcosa di meglio?",
+    "body": "Creiamo un sito web che rappresenti la tua attività, ti metta in contatto con i tuoi clienti e ti aiuti a crescere."
   },
   "projects": {
     "forebear-find": {
