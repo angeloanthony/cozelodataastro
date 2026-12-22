@@ -262,6 +262,16 @@
           "label": "Piezas"
         }
       ]
+    },
+    "liz-carving": {
+      "category": "Arte con motosierra",
+      "tagline": "Artista del tallado con motosierra",
+      "summary": "Sitio web con galería y encargos para una artista del tallado con motosierra de Vernal, Utah.",
+      "results": [
+        {"metric": "69", "label": "Páginas"},
+        {"metric": "Galería", "label": "Una página por talla"},
+        {"metric": "Avance", "label": "Antes del lanzamiento"}
+      ]
     }
   }
 }

@@ -262,6 +262,16 @@
           "label": "Pezzi"
         }
       ]
+    },
+    "liz-carving": {
+      "category": "Scultura con motosega",
+      "tagline": "Artista della scultura con motosega",
+      "summary": "Sito web con galleria e commissioni per un'artista della scultura con motosega di Vernal, Utah.",
+      "results": [
+        {"metric": "69", "label": "Pagine"},
+        {"metric": "Galleria", "label": "Una pagina per scultura"},
+        {"metric": "Anteprima", "label": "Prima del lancio"}
+      ]
     }
   }
 }

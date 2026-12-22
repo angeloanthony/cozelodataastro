@@ -731,6 +731,36 @@ export const projects: Project[] = [
     image: "portfolio/pacellajewels.webp",
     liveUrl: "https://pacellajewels.com",
   },
+  {
+    // In development (owner, 2026-12-22): liveUrl is the preview address.
+    // Change it to https://lizcarving.com when the site launches.
+    slug: "liz-carving",
+    name: "Liz Carving",
+    category: "Chainsaw Art",
+    summary: "Gallery and commission website for a chainsaw carving artist in Vernal, Utah.",
+    tagline: "Chainsaw Carving Artist",
+    overview:
+      "Elizabeth Hatch is a chainsaw carving artist in Vernal, Utah, who carves bears, Highland cows, gnomes, benches and custom pieces. Her website, now in its final stage before launch, gives each carving its own gallery page and explains commissions, stump carving and her process.",
+    stack: ["Astro", "Photo Gallery", "JSON-LD Schema"],
+    results: [
+      { metric: "69", label: "Pages" },
+      { metric: "Gallery", label: "A Page per Carving" },
+      { metric: "Preview", label: "Before Launch" },
+    ],
+    challenge:
+      "Carvings sell on sight, and buyers want to see finished pieces and understand how a commission works before they get in touch.",
+    strategy:
+      "Let the photographs lead, give every carving its own page, and explain commissions, stump carving and the carving process in plain steps.",
+    solution:
+      "A custom-coded Astro site with a gallery organized by subject, a page for each piece, pages for custom carvings, stump carving and the process, an artist page and structured data.",
+    outcome:
+      "69 pages built, most of them individual gallery pieces, ready to launch on the artist's own domain.",
+    businessImpact:
+      "Visitors will be able to browse the work, see what a commission involves and contact the artist from any page.",
+    accent: "#8A5A2B",
+    image: "portfolio/preview/liz-carving.webp",
+    liveUrl: "https://lizcarving.roccordeluca.workers.dev/",
+  },
 ];
 
 /**
@@ -759,10 +789,11 @@ export const projectGroups: Record<string, PortfolioGroup> = {
   "signature-stone-and-design": "local",
   "effective-qigong": "creative",
   "pacella-jewels": "creative",
+  "liz-carving": "creative",
 };
 
 /** The three projects shown large at the top of /portfolio/, in display order. */
-export const portfolioFeatured = ["vernal-medicare", "wernex-pest-control", "best-western-vernal-inn"];
+export const portfolioFeatured = ["vernal-medicare", "liz-carving", "wernex-pest-control"];
 
 /**
  * Preview artwork for the /portfolio/ hero, featured cards and collection
@@ -778,6 +809,7 @@ export const projectPreviews: Record<string, string> = {
   "adventure-tours-vernal": "portfolio/preview/adventure-tours.webp",
   "high-class-limousine": "portfolio/preview/highclass-limousine.webp",
   "parkingway-it": "portfolio/preview/parkingway.webp",
+  "liz-carving": "portfolio/preview/liz-carving.webp",
 };
 
 

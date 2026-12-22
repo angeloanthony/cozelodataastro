@@ -212,6 +212,14 @@
       "solution": "A static Astro site on Cloudflare with a page for each piece in every language, hreflang across all 11 languages, Product and Breadcrumb structured data, optimized images, Apple and Google Maps directions, and one-tap WhatsApp for visitors abroad. Every product photograph passes a provenance check before it can be published.",
       "outcome": "825 pages live in 11 languages, each with its own canonical address and language alternates, and the catalogue's first screen of photographs reduced from 24 MB to 0.7 MB.",
       "businessImpact": "A buyer anywhere can browse the whole catalogue in their own language and send a message in one tap, without anyone having to translate a word."
+    },
+    "liz-carving": {
+      "overview": "Elizabeth Hatch is a chainsaw carving artist in Vernal, Utah, who carves bears, Highland cows, gnomes, benches and custom pieces. Her website, now in its final stage before launch, gives each carving its own gallery page and explains commissions, stump carving and her process.",
+      "challenge": "Carvings sell on sight, and buyers want to see finished pieces and understand how a commission works before they get in touch.",
+      "strategy": "Let the photographs lead, give every carving its own page, and explain commissions, stump carving and the carving process in plain steps.",
+      "solution": "A custom-coded Astro site with a gallery organized by subject, a page for each piece, pages for custom carvings, stump carving and the process, an artist page and structured data.",
+      "outcome": "69 pages built, most of them individual gallery pieces, ready to launch on the artist's own domain.",
+      "businessImpact": "Visitors will be able to browse the work, see what a commission involves and contact the artist from any page."
     }
   }
 }

@@ -212,6 +212,14 @@
       "solution": "Un sito statico in Astro su Cloudflare con una pagina per ogni pezzo in ogni lingua, hreflang su tutte le 11 lingue, dati strutturati Product e Breadcrumb, immagini ottimizzate, indicazioni stradali con Apple Maps e Google Maps e WhatsApp con un tocco per chi scrive dall'estero. Ogni fotografia di prodotto supera un controllo di provenienza prima di poter essere pubblicata.",
       "outcome": "825 pagine online in 11 lingue, ognuna con il proprio indirizzo canonico e le alternative di lingua, e la prima schermata di fotografie del catalogo ridotta da 24 MB a 0,7 MB.",
       "businessImpact": "Un acquirente ovunque nel mondo può sfogliare tutto il catalogo nella propria lingua e mandare un messaggio con un tocco, senza che nessuno debba tradurre una parola."
+    },
+    "liz-carving": {
+      "overview": "Elizabeth Hatch è un'artista della scultura con motosega di Vernal, Utah: scolpisce orsi, mucche Highland, gnomi, panchine e pezzi su commissione. Il suo sito web, ora nella fase finale prima del lancio, dedica a ogni scultura una pagina della galleria e spiega le commissioni, la scultura su ceppo e il suo metodo di lavoro.",
+      "challenge": "Le sculture si vendono a colpo d'occhio, e chi compra vuole vedere i pezzi finiti e capire come funziona una commissione prima di mettersi in contatto.",
+      "strategy": "Lasciare che siano le fotografie a guidare, dare a ogni scultura la sua pagina e spiegare in passaggi semplici le commissioni, la scultura su ceppo e il processo di lavorazione.",
+      "solution": "Un sito Astro programmato su misura con una galleria organizzata per soggetto, una pagina per ogni pezzo, pagine per le sculture su commissione, la scultura su ceppo e il processo, una pagina sull'artista e dati strutturati.",
+      "outcome": "69 pagine realizzate, in gran parte dedicate ai singoli pezzi della galleria, pronte per il lancio sul dominio dell'artista.",
+      "businessImpact": "I visitatori potranno sfogliare i lavori, capire che cosa comporta una commissione e contattare l'artista da qualsiasi pagina."
     }
   }
 }
