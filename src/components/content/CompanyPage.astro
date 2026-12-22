@@ -8,14 +8,13 @@
  *
  * Ownership decisions made during the Step 17 audit, recorded here because they
  * are the non-obvious part:
- *   timeline    was `timeline` in src/data/site.ts, imported only by
- *               Timeline.astro, which only /company/ renders. Single-consumer
- *               prose, so it moved into this page's JSON.
- *   credentials Credentials.astro is likewise single-consumer, so its capability
- *               and table copy moved here — but site.credentials (DUNS, CAGE)
- *               is ALSO rendered by the footer on every page, and naicsTable
- *               holds official US classification titles. Both stay in site.ts
- *               as data and are interpolated by the component.
+ *   timeline    single-consumer prose, so it lives in this page's JSON and is
+ *               rendered inline below.
+ *   credentials the capability and table copy also lives in this page's JSON —
+ *               but site.credentials (DUNS, CAGE) is ALSO rendered by the
+ *               footer on every page, and naicsTable holds official US
+ *               classification codes and titles (identifiers, not prose).
+ *               Both stay in site.ts as data and are read from there.
  *   tagline     "Making Businesses Stronger and Life Better" already lives
  *               in shared.json as footer.tagline and renders in the footer of
  *               every page. It is read from there, never copied into
@@ -25,17 +24,17 @@
  *               from shared content. Only the page-specific primary label is
  *               page copy. Same for the government block's "Schedule a Call",
  *               which is shared cta.call.
+ *
+ * Styles: the page shares the pricing page's design system. The wrapper
+ * carries `.pr` (tokens, hero, cards, buttons, closing CTA from pricing.css)
+ * and `.co` (company.css: founder, bands, credentials, timeline).
  */
+import "../../styles/pricing.css";
+import "../../styles/company.css";
 import { Image } from "astro:assets";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../PageHero.astro";
-import Section from "../Section.astro";
-import Timeline from "../Timeline.astro";
-import Credentials from "../Credentials.astro";
-import CTASection from "../CTASection.astro";
-import Button from "../Button.astro";
 import Icon from "../Icon.astro";
-import { site, commercialFacts } from "../../data/site";
+import { site, commercialFacts, naicsTable } from "../../data/site";
 import { getImage } from "../../lib/images";
 import { getLangFromUrl, t } from "../../data/i18n";
 import { getPageContent, localizeHref, interp } from "../../i18n/content";
@@ -57,180 +56,299 @@ const officeImg = getImage("CozeloOffice.webp");
 // sentence boundary rather than storing a second, pre-broken copy of a string
 // the footer also renders); the current single-phrase motto is one line.
 const taglineLines = shared.footer.tagline.split(/(?<=\.)\s+/);
+const contactHref = localizeHref("/contact/", lang);
+const portfolioHref = localizeHref("/portfolio/", lang);
+
+// "Call {phone} for a free quote." split on the number so it renders as a link.
+const [beforePhone, afterPhone = ""] = t("summary.quote", lang).split("{phone}");
+
+// Only "Rapid Delivery" carries a {websiteTimelineWeeks} token; interp() is a
+// no-op on every other capability's body.
+const capabilities = c.government.credentials.capabilities.map((cap: any) => ({
+  ...cap,
+  body: interp(cap.body, commercialFacts),
+}));
+const idLabels = c.government.credentials.idLabels;
+const table = c.government.credentials.table;
+type Card = { icon: string; title: string; body: string };
 ---
 <BaseLayout
   title={c.meta.title}
   description={c.meta.description}
   breadcrumbs={breadcrumbs}
 >
-  <PageHero
-    eyebrow={c.hero.eyebrow}
-    title={c.hero.title}
-    lead={c.hero.lead}
-    summary={c.hero.summary}
-    breadcrumbs={breadcrumbs}
-  />
-
-  <!-- Founder story -->
-  <Section eyebrow={c.founder.eyebrow} title={c.founder.title}>
-    <div class="grid gap-10 lg:grid-cols-12 lg:items-start">
-      <!-- Narrative -->
-      <div class="reveal space-y-4 text-lg leading-relaxed text-[var(--text-muted)] lg:col-span-7">
-        {c.founder.paragraphsHtml.map((p: string) => <p set:html={p} />)}
-        <p class="border-l-2 border-[var(--color-brand)] pl-5 font-display text-xl font-semibold text-[var(--text)]">
-          {c.founder.pullQuote}
-        </p>
-        <div class="mt-7">
-          <Button href={localizeHref("/ellen-cozelos/", lang)} variant="secondary" icon="arrow">{c.founder.bioCta}</Button>
-        </div>
-      </div>
-
-      <!-- Founder card -->
-      <div class="reveal lg:col-span-5" data-delay="120">
-        <div class="rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7">
-          <div class="flex items-center gap-4">
-            <span class="grid h-16 w-16 place-items-center rounded-2xl bg-[var(--color-brand)] font-display text-xl font-extrabold text-white">{c.founder.card.initials}</span>
-            <div>
-              <p class="font-display text-lg font-bold tracking-tight">{c.founder.card.name}</p>
-              <p class="text-sm text-[var(--text-muted)]">{c.founder.card.role}</p>
-            </div>
-          </div>
-          <ul class="mt-6 space-y-3">
-            {c.founder.card.creds.map((cred: { icon: string; label: string }) => (
-              <li class="flex items-center gap-3 text-sm text-[var(--text-muted)]">
-                <span class="grid h-9 w-9 shrink-0 place-items-center rounded-xl bg-[var(--color-brand)]/10 text-[var(--color-brand)]"><Icon name={cred.icon} size={18} /></span>
-                {cred.label}
+ <div class="pr co">
+  <!-- Hero -->
+  <section class="pr-hero">
+    <div class="container-x pr-hero__inner">
+      <div class="pr-hero__copy">
+        <nav aria-label={t("a11y.breadcrumb", lang)}>
+          <ol class="pr-crumbs">
+            {breadcrumbs.map((b, i) => (
+              <li class="flex items-center gap-1.5">
+                {i > 0 && <Icon name="arrow" size={14} />}
+                {i < breadcrumbs.length - 1 ? (
+                  <a href={b.href}>{b.name}</a>
+                ) : (
+                  <span aria-current="page">{b.name}</span>
+                )}
               </li>
             ))}
-          </ul>
-          {officeImg && (
-            <div class="mt-6 overflow-hidden rounded-2xl border border-[var(--border)]">
-              <Image
-                src={officeImg}
-                alt={c.founder.card.imageAlt}
-                widths={[400, 700]}
-                sizes="(min-width: 1024px) 38vw, 92vw"
-                loading="lazy"
-                decoding="async"
-                format="webp"
-                class="w-full object-cover"
-              />
+          </ol>
+        </nav>
+        <h1 class="pr-hero__title">{c.hero.title}</h1>
+        <p class="pr-hero__lead">{c.hero.lead}</p>
+        <div class="pr-info">
+          <Icon name="doc" size={20} />
+          <p>
+            {c.hero.summary}{" "}
+            <span>{beforePhone}<a href={site.phoneHref}>{site.phone}</a>{afterPhone}</span>
+          </p>
+        </div>
+      </div>
+
+      {officeImg && (
+        <div class="co-photo">
+          <Image
+            src={officeImg}
+            alt={c.founder.card.imageAlt}
+            widths={[480, 720, 1080]}
+            sizes="(min-width: 1024px) 42vw, 92vw"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+            format="webp"
+          />
+        </div>
+      )}
+    </div>
+  </section>
+
+  <!-- Founder story -->
+  <section class="pr-section">
+    <div class="container-x">
+      <div class="pr-head">
+        <h2 class="reveal pr-h2">{c.founder.title}</h2>
+      </div>
+      <div class="co-founder">
+        <div class="reveal co-prose">
+          {c.founder.paragraphsHtml.map((p: string) => <p set:html={p} />)}
+          <p class="co-quote">{c.founder.pullQuote}</p>
+          <div>
+            <a href={localizeHref("/ellen-cozelos/", lang)} class="pr-btn pr-btn--line">{c.founder.bioCta}<Icon name="arrow" size={18} /></a>
+          </div>
+        </div>
+        <div class="reveal" data-delay="120">
+          <div class="co-person">
+            <div class="co-person__top">
+              <span class="co-person__initials" aria-hidden="true">{c.founder.card.initials}</span>
+              <div>
+                <p class="co-person__name">{c.founder.card.name}</p>
+                <p class="co-person__role">{c.founder.card.role}</p>
+              </div>
             </div>
-          )}
-          <div class="mt-5 flex items-center gap-3 rounded-2xl bg-[var(--surface-3)] p-4">
-            <span class="grid h-10 w-10 place-items-center rounded-xl bg-[var(--color-brand)] text-white"><Icon name="pin" size={18} /></span>
-            <div class="text-sm">
-              <p class="font-semibold text-[var(--text)]">{c.founder.card.locationTitle}</p>
-              <p class="text-[var(--text-subtle)]">{c.founder.card.locationBody}</p>
+            <ul class="co-person__creds">
+              {c.founder.card.creds.map((cred: { icon: string; label: string }) => (
+                <li><span><Icon name={cred.icon} size={18} /></span>{cred.label}</li>
+              ))}
+            </ul>
+            <div class="co-person__place">
+              <Icon name="pin" size={20} />
+              <p>{c.founder.card.locationTitle}<span>{c.founder.card.locationBody}</span></p>
             </div>
           </div>
         </div>
       </div>
     </div>
-  </Section>
+  </section>
 
-  <!-- Mission & Vision -->
-  <Section eyebrow={c.mission.eyebrow} title={c.mission.title}>
-    <div class="grid gap-6 lg:grid-cols-2">
-      {c.mission.cards.map((card: { icon: string; title: string; body: string }, i: number) => (
-        <div class="reveal rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-8" data-delay={i === 0 ? undefined : 120}>
-          <span class="grid h-12 w-12 place-items-center rounded-2xl bg-[var(--color-brand)]/10 text-[var(--color-brand)]"><Icon name={card.icon} size={24} /></span>
-          <h3 class="mt-5 font-display text-xl font-bold tracking-tight">{card.title}</h3>
-          <p class="mt-3 leading-relaxed text-[var(--text-muted)]">{card.body}</p>
-        </div>
-      ))}
+  <!-- Mission & vision -->
+  <section class="pr-section">
+    <div class="container-x">
+      <div class="pr-head">
+        <h2 class="reveal pr-h2">{c.mission.title}</h2>
+      </div>
+      <ul class="co-cards" style="--co-min: 22rem">
+        {c.mission.cards.map((card: Card, i: number) => (
+          <li class="reveal" data-delay={i * 100}>
+            <div class="co-card">
+              <span class="co-card__icon"><Icon name={card.icon} size={24} /></span>
+              <h3 class="co-card__title">{card.title}</h3>
+              <p class="co-card__text">{card.body}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
+      <p class="reveal co-note" set:html={c.mission.noteHtml} />
     </div>
-
-    <p class="reveal mx-auto mt-10 max-w-2xl text-center leading-relaxed text-[var(--text-muted)]" set:html={c.mission.noteHtml} />
-  </Section>
+  </section>
 
   <!-- Philosophy -->
-  <Section class="!pb-10">
-    <div class="reveal mx-auto max-w-3xl rounded-3xl border border-[var(--color-brand)]/30 bg-[var(--surface-2)] p-10 text-center sm:p-14">
-      <span class="text-xs font-bold uppercase tracking-[0.18em] text-[var(--color-brand)]">{c.philosophy.eyebrow}</span>
-      <p class="mt-4 font-display text-3xl font-extrabold leading-[1.15] tracking-tight sm:text-4xl">
-        {taglineLines.map((line: string, i: number) => (
-          <Fragment>{i > 0 && <br />}{line}</Fragment>
-        ))}
-      </p>
-      <p class="mx-auto mt-6 max-w-2xl text-lg leading-relaxed text-[var(--text-muted)]">
-        {c.philosophy.body}
-      </p>
+  <section class="pr-section">
+    <div class="container-x">
+      <div class="reveal co-band">
+        <p class="co-band__eyebrow">{c.philosophy.eyebrow}</p>
+        <p class="co-band__motto">
+          {taglineLines.map((line: string, i: number) => (
+            <Fragment>{i > 0 && <br />}{line}</Fragment>
+          ))}
+        </p>
+        <p class="co-band__text">{c.philosophy.body}</p>
+      </div>
     </div>
-  </Section>
+  </section>
 
   <!-- Community -->
-  <Section eyebrow={c.community.eyebrow} title={c.community.title}>
-    <div class="grid gap-10 lg:grid-cols-2 lg:items-center">
-      <div class="reveal space-y-4 text-lg leading-relaxed text-[var(--text-muted)]">
-        {c.community.paragraphs.map((p: string) => <p>{p}</p>)}
+  <section class="pr-section">
+    <div class="container-x">
+      <div class="pr-head">
+        <h2 class="reveal pr-h2">{c.community.title}</h2>
       </div>
-      <div class="reveal" data-delay="120">
-        <div class="grid gap-4 sm:grid-cols-2">
-          {c.community.cards.map((card: { icon: string; title: string; body: string }) => (
-            <div class="rounded-2xl border border-[var(--border)] bg-[var(--surface-2)] p-5">
-              <span class="grid h-10 w-10 place-items-center rounded-xl bg-[var(--color-brand)]/10 text-[var(--color-brand)]"><Icon name={card.icon} size={20} /></span>
-              <h3 class="mt-3 font-display text-base font-bold tracking-tight">{card.title}</h3>
-              <p class="mt-1 text-sm leading-relaxed text-[var(--text-muted)]">{card.body}</p>
-            </div>
-          ))}
+      <div class="co-split">
+        <div class="reveal co-prose">
+          {c.community.paragraphs.map((p: string) => <p>{p}</p>)}
         </div>
+        <ul class="co-cards" style="--co-min: 13rem">
+          {c.community.cards.map((card: Card, i: number) => (
+            <li class="reveal" data-delay={i * 60}>
+              <div class="co-card">
+                <span class="co-card__icon"><Icon name={card.icon} size={22} /></span>
+                <h3 class="co-card__title">{card.title}</h3>
+                <p class="co-card__text">{card.body}</p>
+              </div>
+            </li>
+          ))}
+        </ul>
       </div>
     </div>
-  </Section>
+  </section>
 
   <!-- Woman-Owned Small Business / Government -->
-  <Section
-    id="government"
-    eyebrow={c.government.eyebrow}
-    title={c.government.title}
-    lead={c.government.lead}
-  >
-    <Credentials
-      capabilities={c.government.credentials.capabilities.map((cap: any) => ({
-        ...cap,
-        // Only "Rapid Delivery" carries a {websiteTimelineWeeks} token (Step
-        // 20); interp() is a no-op on every other capability's body.
-        body: interp(cap.body, commercialFacts),
-      }))}
-      sourcesHtml={c.government.credentials.sourcesHtml}
-      idLabels={c.government.credentials.idLabels}
-      table={c.government.credentials.table}
-    />
-
-    <div class="reveal mt-8 grid gap-6 rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-8 lg:grid-cols-2 lg:items-center">
-      <div>
-        <h3 class="font-display text-xl font-bold tracking-tight">{c.government.statement.title}</h3>
-        <p class="mt-2 text-[var(--text-muted)]">{c.government.statement.body}</p>
+  <section id="government" class="pr-section co-gov">
+    <div class="container-x">
+      <div class="pr-head">
+        <h2 class="reveal pr-h2">{c.government.title}</h2>
+        <p class="reveal pr-sub" data-delay="60">{c.government.lead}</p>
       </div>
-      <div class="flex flex-col gap-3 sm:flex-row lg:justify-end">
-        <Button href={site.emailHref} icon="mail">{c.government.statement.requestCta}</Button>
-        <Button href={localizeHref("/contact/", lang)} variant="secondary">{shared.cta.call}</Button>
+      <ul class="pr-guarantees">
+        {capabilities.map((cap: Card, i: number) => (
+          <li class="reveal" data-delay={(i % 3) * 70}>
+            <div class="pr-guarantee">
+              <span class="pr-guarantee__icon"><Icon name={cap.icon} size={22} /></span>
+              <div>
+                <h3 class="pr-guarantee__title">{cap.title}</h3>
+                <p class="pr-guarantee__text">{cap.body}</p>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ul>
+
+      <!-- Sources for the claims above that have a published standard behind
+           them, so a contracting officer can verify them from this page. -->
+      <p class="reveal co-sources" set:html={c.government.credentials.sourcesHtml} />
+
+      <!-- Identifiers: DUNS and CAGE are data from site.ts, never retyped. -->
+      <dl class="reveal co-ids">
+        <div class="co-id"><dt>{idLabels.duns}</dt><dd>{site.credentials.duns}</dd></div>
+        <div class="co-id"><dt>{idLabels.cage}</dt><dd>{site.credentials.cage}</dd></div>
+        <div class="co-id co-id--status"><dt>{idLabels.status}</dt><dd>WOSB</dd></div>
+      </dl>
+
+      <div class="reveal co-table">
+        <table>
+          <caption class="sr-only">{table.caption}</caption>
+          <thead>
+            <tr>
+              <th scope="col">{table.code}</th>
+              <th scope="col">{table.description}</th>
+              <th scope="col">{table.tier}</th>
+            </tr>
+          </thead>
+          <tbody>
+            {naicsTable.map((row) => (
+              <tr>
+                <td>{row.code}</td>
+                <td>{row.desc}</td>
+                <td>
+                  <span class:list={["co-tier", row.primary && "co-tier--primary"]}>{row.primary ? table.primary : table.secondary}</span>
+                </td>
+              </tr>
+            ))}
+          </tbody>
+        </table>
+      </div>
+
+      <div class="reveal co-statement">
+        <div>
+          <h3>{c.government.statement.title}</h3>
+          <p>{c.government.statement.body}</p>
+        </div>
+        <div class="co-actions">
+          <a href={site.emailHref} class="pr-btn pr-btn--red"><Icon name="mail" size={18} />{c.government.statement.requestCta}</a>
+          <a href={contactHref} class="pr-btn pr-btn--line">{shared.cta.call}</a>
+        </div>
       </div>
     </div>
-  </Section>
+  </section>
 
   <!-- Commitment to clients -->
-  <Section eyebrow={c.commitment.eyebrow} title={c.commitment.title}>
-    <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
-      {c.commitment.cards.map((card: { icon: string; title: string; body: string }, i: number) => (
-        <div data-delay={i * 50} class="reveal rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7 transition-colors hover:border-[var(--color-brand)]/40">
-          <span class="grid h-12 w-12 place-items-center rounded-2xl bg-[var(--color-brand)]/10 text-[var(--color-brand)]"><Icon name={card.icon} size={22} /></span>
-          <h3 class="mt-5 font-display text-lg font-bold tracking-tight">{card.title}</h3>
-          <p class="mt-2 text-sm leading-relaxed text-[var(--text-muted)]">{card.body}</p>
-        </div>
-      ))}
+  <section class="pr-section">
+    <div class="container-x">
+      <div class="pr-head">
+        <h2 class="reveal pr-h2">{c.commitment.title}</h2>
+      </div>
+      <ul class="co-cards">
+        {c.commitment.cards.map((card: Card, i: number) => (
+          <li class="reveal" data-delay={(i % 3) * 70}>
+            <div class="co-card">
+              <span class="co-card__icon"><Icon name={card.icon} size={22} /></span>
+              <h3 class="co-card__title">{card.title}</h3>
+              <p class="co-card__text">{card.body}</p>
+            </div>
+          </li>
+        ))}
+      </ul>
     </div>
-  </Section>
+  </section>
 
   <!-- Timeline -->
-  <Section eyebrow={c.timeline.eyebrow} title={c.timeline.title} center>
-    <Timeline events={c.timeline.events} />
-  </Section>
+  <section class="pr-section">
+    <div class="container-x">
+      <div class="pr-head">
+        <h2 class="reveal pr-h2">{c.timeline.title}</h2>
+      </div>
+      <ol class="co-timeline">
+        {c.timeline.events.map((e: { year: string; title: string; body: string }, i: number) => (
+          <li class="reveal co-event" data-delay={i * 100}>
+            <span class="co-event__n" aria-hidden="true">{i + 1}</span>
+            <p class="co-event__year">{e.year}</p>
+            <h3 class="co-card__title" style="margin-top:0.35rem">{e.title}</h3>
+            <p class="co-card__text">{e.body}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
 
-  <CTASection
-    title={c.cta.title}
-    body={c.cta.body}
-    primaryLabel={c.cta.primaryLabel}
-  />
+  <!-- Closing call to action -->
+  <section class="container-x pr-cta-wrap">
+    <div class="reveal pr-cta">
+      <svg class="pr-cta__peaks" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path d="M0 300 L0 210 L140 120 L230 180 L330 70 L450 190 L540 140 L660 230 L780 150 L900 220 L1040 110 L1200 200 L1200 300 Z" fill="#ffffff" fill-opacity="0.04" />
+        <path d="M0 300 L0 250 L180 170 L300 235 L420 150 L560 250 L700 200 L860 265 L1000 190 L1200 260 L1200 300 Z" fill="#ffffff" fill-opacity="0.05" />
+        <path d="M330 70 L372 113 L350 106 L330 124 L312 104 L296 108 Z" fill="#ffffff" fill-opacity="0.14" />
+      </svg>
+      <div>
+        <h2 class="pr-cta__title">{c.cta.title}</h2>
+        <p class="pr-cta__text">{c.cta.body}</p>
+        <p class="pr-cta__call">{shared.cta.callNote} <a href={site.phoneHref}>{site.phone}</a></p>
+      </div>
+      <div class="pr-cta__actions">
+        <a href={contactHref} class="pr-btn pr-btn--red">{c.cta.primaryLabel}<Icon name="arrow" size={18} /></a>
+        <a href={portfolioHref} class="pr-cta__link">{shared.cta.work}<Icon name="arrow" size={16} /></a>
+      </div>
+    </div>
+  </section>
+ </div>
 </BaseLayout>

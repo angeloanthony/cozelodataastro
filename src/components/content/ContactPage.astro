@@ -9,10 +9,15 @@
  * NAP data (phone, email, address, hours) is NOT copy: it stays in
  * src/data/site.ts and reaches the page either directly or through {placeholder}
  * tokens (playbook §6.8 — never translate a number).
+ *
+ * Styles: the page shares the pricing page's design system. The wrapper
+ * carries `.pr` (tokens, hero, cards from pricing.css) and `.ct` (contact.css:
+ * quick-contact panel, form and details panels). The two form components are
+ * unchanged.
  */
+import "../../styles/pricing.css";
+import "../../styles/contact.css";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../PageHero.astro";
-import Section from "../Section.astro";
 import ContactForm from "../ContactForm.astro";
 import ProjectInquiryForm from "../ProjectInquiryForm.astro";
 import Icon from "../Icon.astro";
@@ -35,50 +40,102 @@ const breadcrumbs = [
 const mapQuery = encodeURIComponent(
   `${site.address.street}, ${site.address.city}, ${site.address.region} ${site.address.postal}`
 );
+// "Call {phone} for a free quote." split on the number so it renders as a link.
+const [beforePhone, afterPhone = ""] = t("summary.quote", lang).split("{phone}");
 ---
 <BaseLayout
   title={c.meta.title}
   description={interp(c.meta.description, vars)}
   breadcrumbs={breadcrumbs}
 >
-  <PageHero
-    eyebrow={c.hero.eyebrow}
-    title={c.hero.title}
-    lead={c.hero.lead}
-    summary={interp(c.hero.summary, vars)}
-    breadcrumbs={breadcrumbs}
-  />
+ <div class="pr ct">
+  <!-- Hero -->
+  <section class="pr-hero">
+    <div class="container-x pr-hero__inner">
+      <div class="pr-hero__copy">
+        <nav aria-label={t("a11y.breadcrumb", lang)}>
+          <ol class="pr-crumbs">
+            {breadcrumbs.map((b, i) => (
+              <li class="flex items-center gap-1.5">
+                {i > 0 && <Icon name="arrow" size={14} />}
+                {i < breadcrumbs.length - 1 ? (
+                  <a href={b.href}>{b.name}</a>
+                ) : (
+                  <span aria-current="page">{b.name}</span>
+                )}
+              </li>
+            ))}
+          </ol>
+        </nav>
+        <h1 class="pr-hero__title">{c.hero.title}</h1>
+        <p class="pr-hero__lead">{c.hero.lead}</p>
+        <div class="pr-info">
+          <Icon name="doc" size={20} />
+          <p>
+            {interp(c.hero.summary, vars)}{" "}
+            <span>{beforePhone}<a href={site.phoneHref}>{site.phone}</a>{afterPhone}</span>
+          </p>
+        </div>
+      </div>
+
+      <!-- Quick actions: call, text, email -->
+      <div class="ct-quick">
+        <h2 class="ct-quick__title">{c.quick.title}</h2>
+        <p class="ct-quick__text">{c.quick.body}</p>
+        <div class="ct-quick__actions">
+          <a href={site.phoneHref}>
+            <span class="ct-quick__icon"><Icon name="phone" size={18} /></span>
+            <span class="ct-quick__label">{c.quick.callLabel}<span class="ct-quick__value">{site.phone}</span></span>
+            <Icon name="arrow" size={16} />
+          </a>
+          <a href={site.smsHref} data-message-link data-whatsapp-href={site.whatsappHref} data-whatsapp-label="WhatsApp">
+            <span class="ct-quick__icon"><Icon name="chat" size={18} /></span>
+            <span class="ct-quick__label"><span data-message-label>{c.quick.textLabel}</span><span class="ct-quick__value">{site.phone}</span></span>
+            <Icon name="arrow" size={16} />
+          </a>
+          <a href={site.emailHref}>
+            <span class="ct-quick__icon"><Icon name="mail" size={18} /></span>
+            <span class="ct-quick__label">{c.quick.emailLabel}<span class="ct-quick__value">{site.email}</span></span>
+            <Icon name="arrow" size={16} />
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
 
   <!-- What to expect — consultative, no-pressure framing -->
-  <Section
-    eyebrow={c.expect.eyebrow}
-    title={c.expect.title}
-    lead={c.expect.lead}
-  >
-    <div class="grid gap-6 sm:grid-cols-3">
-      {c.steps.map((e: any, i: number) => (
-        <div data-delay={i * 70} class="reveal rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7">
-          <span class="grid h-12 w-12 place-items-center rounded-2xl bg-[var(--color-brand)]/10 text-[var(--color-brand)]"><Icon name={e.icon} size={22} /></span>
-          <h3 class="mt-5 font-display text-lg font-bold tracking-tight">{e.title}</h3>
-          <p class="mt-2 text-sm leading-relaxed text-[var(--text-muted)]">{e.body}</p>
-        </div>
-      ))}
+  <section class="pr-section">
+    <div class="container-x">
+      <div class="pr-head">
+        <h2 class="reveal pr-h2">{c.expect.title}</h2>
+        <p class="reveal pr-sub" data-delay="60">{c.expect.lead}</p>
+      </div>
+      <ol class="pr-guarantees">
+        {c.steps.map((e: any, i: number) => (
+          <li class="reveal" data-delay={i * 70}>
+            <div class="pr-guarantee">
+              <span class="pr-guarantee__icon"><Icon name={e.icon} size={22} /></span>
+              <div>
+                <h3 class="pr-guarantee__title">{e.title}</h3>
+                <p class="pr-guarantee__text">{e.body}</p>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ol>
+      <!-- HTML-bearing copy: its hrefs are rewritten for the active locale by
+           deepLocalizeHrefs(), which treats any *Html key as markup. -->
+      <p class="reveal ct-note" set:html={c.expect.linkNoteHtml} />
     </div>
+  </section>
 
-    <!-- HTML-bearing copy (playbook §3, type 1). Its hrefs are rewritten for the
-         active locale by deepLocalizeHrefs(), which treats any *Html key as markup.
-         set:html output carries no data-astro-cid, so this copy must never depend
-         on page-scoped CSS (playbook §7) — these classes are global utilities. -->
-    <p class="reveal mx-auto mt-10 max-w-2xl text-center leading-relaxed text-[var(--text-muted)]" set:html={c.expect.linkNoteHtml} />
-  </Section>
-
-  <Section class="!pt-4">
-    <div class="grid gap-10 lg:grid-cols-12">
-      <!-- Form -->
-      <div class="reveal lg:col-span-7">
-        <div id="contact-form" class="scroll-mt-28 rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7 sm:p-9">
-          <h2 class="font-display text-2xl font-extrabold tracking-tight">{c.form.title}</h2>
-          <p class="mt-2 text-[var(--text-muted)]">{c.form.body}</p>
+  <!-- Form and details -->
+  <section class="pr-section">
+    <div class="container-x ct-main">
+      <div class="reveal">
+        <div id="contact-form" class="ct-panel ct-panel--form">
+          <h2 class="ct-panel__title">{c.form.title}</h2>
+          <p class="ct-panel__text">{c.form.body}</p>
           <div class="mt-7">
             <ContactForm
               intro={c.form.intro}
@@ -86,73 +143,47 @@ const mapQuery = encodeURIComponent(
               callLabel={c.form.callLabel}
               emailNote={c.form.emailNote}
             />
-            {/* Additive fourth path: chat / call / email stay exactly as they
-                were above; this adds the asynchronous written inquiry beneath
-                them. Rendered only once a Turnstile site key is configured —
-                see the note on site.turnstileSiteKey in src/data/site.ts. */}
+            {/* The written inquiry sits beneath the chat / call / email paths.
+                Rendered only once a Turnstile site key is configured — see the
+                note on site.turnstileSiteKey in src/data/site.ts. */}
             {site.turnstileSiteKey && <ProjectInquiryForm lang={lang} copy={c.inquiry} />}
           </div>
         </div>
       </div>
 
-      <!-- Details -->
-      <div class="reveal space-y-5 lg:col-span-5" data-delay="120">
-        <!-- Quick actions -->
-        <div class="rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7">
-          <h2 class="font-display text-xl font-bold tracking-tight">{c.quick.title}</h2>
-          <p class="mt-2 text-sm text-[var(--text-muted)]">{c.quick.body}</p>
-          <div class="mt-5 grid gap-3 sm:grid-cols-3">
-            <a href={site.phoneHref} class="flex flex-col items-center gap-2 rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-3 py-4 text-center transition-colors hover:border-[var(--color-brand)]">
-              <span class="grid h-10 w-10 place-items-center rounded-xl bg-[var(--color-brand)]/10 text-[var(--color-brand)]"><Icon name="phone" size={18} /></span>
-              <span class="text-sm font-semibold text-[var(--text)]">{c.quick.callLabel}</span>
-            </a>
-            <a href={site.smsHref} data-message-link data-whatsapp-href={site.whatsappHref} data-whatsapp-label="WhatsApp" class="flex flex-col items-center gap-2 rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-3 py-4 text-center transition-colors hover:border-[var(--color-brand)]">
-              <span class="grid h-10 w-10 place-items-center rounded-xl bg-[var(--color-brand)]/10 text-[var(--color-brand)]"><Icon name="chat" size={18} /></span>
-              <span data-message-label class="text-sm font-semibold text-[var(--text)]">{c.quick.textLabel}</span>
-            </a>
-            <a href={site.emailHref} class="flex flex-col items-center gap-2 rounded-2xl border border-[var(--border)] bg-[var(--surface)] px-3 py-4 text-center transition-colors hover:border-[var(--color-brand)]">
-              <span class="grid h-10 w-10 place-items-center rounded-xl bg-[var(--color-brand)]/10 text-[var(--color-brand)]"><Icon name="mail" size={18} /></span>
-              <span class="text-sm font-semibold text-[var(--text)]">{c.quick.emailLabel}</span>
-            </a>
-          </div>
-        </div>
-
-        <!-- Reach us directly -->
-        <div class="rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7">
-          <h2 class="font-display text-xl font-bold tracking-tight">{c.direct.title}</h2>
-          <ul class="mt-5 space-y-4 text-sm">
-            <li class="flex items-start gap-3">
-              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-[var(--color-brand)]/10 text-[var(--color-brand)]"><Icon name="phone" size={18} /></span>
-              <span><span class="block text-[var(--text-subtle)]">{c.direct.phoneLabel}</span><a href={site.phoneHref} class="font-semibold text-[var(--text)] hover:text-[var(--color-brand)]">{site.phone}</a></span>
+      <div class="reveal ct-side" data-delay="120">
+        <div class="ct-panel">
+          <h2 class="ct-panel__title">{c.direct.title}</h2>
+          <ul class="ct-details">
+            <li>
+              <span><Icon name="phone" size={18} /></span>
+              <div><small>{c.direct.phoneLabel}</small><strong><a href={site.phoneHref}>{site.phone}</a></strong></div>
             </li>
-            <li class="flex items-start gap-3">
-              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-[var(--color-brand)]/10 text-[var(--color-brand)]"><Icon name="mail" size={18} /></span>
-              <span><span class="block text-[var(--text-subtle)]">{c.direct.emailLabel}</span><a href={site.emailHref} class="font-semibold text-[var(--text)] hover:text-[var(--color-brand)]">{site.email}</a></span>
+            <li>
+              <span><Icon name="mail" size={18} /></span>
+              <div><small>{c.direct.emailLabel}</small><strong><a href={site.emailHref}>{site.email}</a></strong></div>
             </li>
-            <li class="flex items-start gap-3">
-              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-[var(--color-brand)]/10 text-[var(--color-brand)]"><Icon name="pin" size={18} /></span>
-              <span><span class="block text-[var(--text-subtle)]">{c.direct.officeLabel}</span><span class="font-semibold text-[var(--text)]">{site.address.street}<br />{site.address.city}, {site.address.region} {site.address.postal}</span></span>
+            <li>
+              <span><Icon name="pin" size={18} /></span>
+              <div><small>{c.direct.officeLabel}</small><strong>{site.address.street}<br />{site.address.city}, {site.address.region} {site.address.postal}</strong></div>
             </li>
-            <li class="flex items-start gap-3">
-              <span class="grid h-10 w-10 shrink-0 place-items-center rounded-xl bg-[var(--color-brand)]/10 text-[var(--color-brand)]"><Icon name="clock" size={18} /></span>
-              <span><span class="block text-[var(--text-subtle)]">{c.direct.hoursLabel}</span><span class="font-semibold text-[var(--text)]">{interp(getShared(lang).business.hours, site.hours)}</span></span>
+            <li>
+              <span><Icon name="clock" size={18} /></span>
+              <div><small>{c.direct.hoursLabel}</small><strong>{interp(getShared(lang).business.hours, site.hours)}</strong></div>
             </li>
           </ul>
         </div>
 
-        <!-- Map -->
-        <div class="reveal overflow-hidden rounded-3xl border border-[var(--border)]" data-delay="180">
+        <div class="ct-map">
           <iframe
             title={c.map.title}
-            width="100%"
-            height="260"
             loading="lazy"
             referrerpolicy="no-referrer-when-downgrade"
-            style="border:0; display:block;"
             src={`https://www.google.com/maps?q=${mapQuery}&output=embed`}
           ></iframe>
         </div>
       </div>
     </div>
-  </Section>
+  </section>
+ </div>
 </BaseLayout>

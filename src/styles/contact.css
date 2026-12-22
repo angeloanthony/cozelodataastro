@@ -1,0 +1,183 @@
+/*
+  Contact page (/contact/ and its localized routes).
+  Imported by ContactPage.astro together with pricing.css: the page wrapper
+  carries both `.pr` and `.ct`, so the design tokens (--pr-*), the hero,
+  heading, guarantee-card and button classes come from pricing.css. This file
+  adds only what this page needs. The two forms keep their own markup and
+  behavior (ContactForm.astro, ProjectInquiryForm.astro).
+
+  Contents
+    1. Hero quick-contact panel
+    2. Form and details layout
+    3. Direct details list and map
+*/
+
+/* 1. Quick contact -------------------------------------------------------- */
+.ct-quick {
+  border-radius: var(--pr-radius-lg);
+  padding: var(--pr-pad);
+  color: #fff;
+  background:
+    radial-gradient(70% 90% at 100% 0%, rgb(215 25 32 / 0.3), transparent 60%),
+    linear-gradient(160deg, var(--pr-navy), var(--pr-navy-deep));
+  box-shadow: var(--pr-shadow-2);
+  animation: pr-rise 1s var(--pr-ease) 200ms both;
+}
+.ct-quick__title {
+  font-family: var(--font-display);
+  font-size: clamp(1.3rem, 1.15rem + 0.7vw, 1.7rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.ct-quick__text {
+  margin-top: 0.5rem;
+  line-height: 1.6;
+  color: rgb(255 255 255 / 0.78);
+}
+.ct-quick__actions {
+  display: grid;
+  gap: 0.75rem;
+  margin-top: 1.5rem;
+}
+.ct-quick__actions a {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr) auto;
+  gap: 1rem;
+  align-items: center;
+  min-height: 3.75rem;
+  border: 1px solid rgb(255 255 255 / 0.16);
+  border-radius: var(--pr-radius-sm);
+  padding: 0.7rem 1rem;
+  background: rgb(255 255 255 / 0.06);
+  transition:
+    transform var(--pr-fast) var(--pr-ease),
+    background-color var(--pr-fast) var(--pr-ease),
+    border-color var(--pr-fast) var(--pr-ease);
+}
+.ct-quick__actions a:hover,
+.ct-quick__actions a:focus-visible {
+  transform: translateY(-2px);
+  border-color: rgb(255 255 255 / 0.5);
+  background: rgb(255 255 255 / 0.12);
+}
+.ct-quick__icon {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.6rem;
+  background: linear-gradient(135deg, var(--pr-red), var(--pr-red-dark));
+}
+.ct-quick__label {
+  font-family: var(--font-display);
+  font-weight: 700;
+}
+.ct-quick__value {
+  display: block;
+  font-family: var(--font-sans);
+  font-size: 0.875rem;
+  font-weight: 400;
+  color: rgb(255 255 255 / 0.7);
+  overflow-wrap: anywhere;
+}
+.ct-quick__actions svg:last-child {
+  opacity: 0.6;
+  transition: transform var(--pr-med) var(--pr-ease);
+}
+.ct-quick__actions a:hover svg:last-child {
+  transform: translateX(4px);
+}
+.ct-quick :focus-visible {
+  outline-color: #fff;
+}
+.ct-note {
+  max-width: 46rem;
+  margin: 1.75rem auto 0;
+  text-align: center;
+  line-height: 1.7;
+  color: var(--pr-text-2);
+}
+
+/* 2. Form + details ------------------------------------------------------- */
+.ct-main {
+  display: grid;
+  gap: var(--pr-gap);
+  align-items: start;
+  padding-bottom: var(--pr-section-y);
+}
+@media (min-width: 1024px) {
+  .ct-main {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  }
+}
+.ct-panel {
+  border: 1.5px solid var(--pr-border);
+  border-radius: var(--pr-radius-lg);
+  padding: var(--pr-pad);
+  background: var(--pr-card);
+  box-shadow: var(--pr-shadow-1);
+}
+.ct-panel--form {
+  scroll-margin-top: calc(var(--header-h) + 1rem);
+  border-top: 4px solid var(--pr-red);
+}
+.ct-panel__title {
+  font-size: clamp(1.3rem, 1.15rem + 0.7vw, 1.7rem);
+  font-weight: 800;
+  letter-spacing: -0.025em;
+}
+.ct-panel__text {
+  margin-top: 0.5rem;
+  line-height: 1.6;
+  color: var(--pr-text-2);
+}
+.ct-side {
+  display: grid;
+  gap: var(--pr-gap);
+}
+
+/* 3. Details and map ------------------------------------------------------ */
+.ct-details {
+  display: grid;
+  gap: 1.1rem;
+  margin-top: 1.25rem;
+}
+.ct-details li {
+  display: grid;
+  grid-template-columns: 2.6rem minmax(0, 1fr);
+  gap: 0.9rem;
+  align-items: start;
+}
+.ct-details li > span:first-child {
+  display: grid;
+  place-items: center;
+  width: 2.6rem;
+  height: 2.6rem;
+  border-radius: var(--pr-radius-sm);
+  color: var(--pr-accent-text);
+  background: var(--pr-red-soft);
+}
+.ct-details small {
+  display: block;
+  font-size: 0.8rem;
+  color: var(--pr-text-2);
+}
+.ct-details strong {
+  font-weight: 700;
+  overflow-wrap: anywhere;
+}
+.ct-details a:hover {
+  color: var(--pr-accent-text);
+}
+.ct-map {
+  overflow: hidden;
+  border: 1.5px solid var(--pr-border);
+  border-radius: var(--pr-radius-lg);
+  box-shadow: var(--pr-shadow-1);
+}
+.ct-map iframe {
+  display: block;
+  width: 100%;
+  height: 17rem;
+  border: 0;
+}

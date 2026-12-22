@@ -1,0 +1,430 @@
+/*
+  Company page (/company/ and its localized routes).
+  Imported by CompanyPage.astro together with pricing.css: the page wrapper
+  carries both `.pr` and `.co`, so the design tokens (--pr-*), the hero,
+  heading, guarantee-card, check-list, button and closing-CTA classes come
+  from pricing.css. This file adds only what this page needs.
+
+  Contents
+    1. Hero photo
+    2. Founder story and card
+    3. Generic icon cards (mission, community, commitment)
+    4. Philosophy band
+    5. Government credentials (identifiers, NAICS table, statement)
+    6. Timeline
+*/
+
+/* 1. Hero photo ----------------------------------------------------------- */
+.co-photo {
+  animation: pr-rise 1s var(--pr-ease) 200ms both;
+}
+.co-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+  border-radius: var(--pr-radius-lg);
+  box-shadow: var(--pr-shadow-2);
+}
+
+/* 2. Founder -------------------------------------------------------------- */
+.co-founder {
+  display: grid;
+  gap: clamp(1.5rem, 1rem + 2.5vw, 3rem);
+  align-items: start;
+}
+@media (min-width: 1024px) {
+  .co-founder {
+    grid-template-columns: minmax(0, 7fr) minmax(0, 5fr);
+  }
+}
+.co-prose {
+  display: grid;
+  gap: 1rem;
+  font-size: var(--pr-lead);
+  line-height: 1.7;
+  color: var(--pr-text-2);
+}
+.co-prose strong {
+  color: var(--pr-text) !important;
+}
+.co-quote {
+  border-left: 4px solid var(--pr-red);
+  padding: 0.25rem 0 0.25rem 1.25rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 1.05rem + 0.5vw, 1.4rem);
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--pr-text);
+}
+.co-person {
+  border-radius: var(--pr-radius-lg);
+  padding: var(--pr-pad);
+  color: #fff;
+  background:
+    radial-gradient(70% 90% at 100% 0%, rgb(215 25 32 / 0.3), transparent 60%),
+    linear-gradient(160deg, var(--pr-navy), var(--pr-navy-deep));
+  box-shadow: var(--pr-shadow-2);
+}
+.co-person__top {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+  padding-bottom: 1.25rem;
+  border-bottom: 1px solid rgb(255 255 255 / 0.14);
+}
+.co-person__initials {
+  display: grid;
+  place-items: center;
+  width: 4rem;
+  height: 4rem;
+  border-radius: var(--pr-radius-sm);
+  font-family: var(--font-display);
+  font-size: 1.3rem;
+  font-weight: 800;
+  background: linear-gradient(135deg, var(--pr-red), var(--pr-red-dark));
+}
+.co-person__name {
+  font-family: var(--font-display);
+  font-size: 1.2rem;
+  font-weight: 800;
+}
+.co-person__role,
+.co-person__place span {
+  font-size: 0.9rem;
+  color: rgb(255 255 255 / 0.7);
+}
+.co-person__creds {
+  display: grid;
+  gap: 0.75rem;
+  margin-block: 1.25rem;
+}
+.co-person__creds li {
+  display: grid;
+  grid-template-columns: 2.25rem minmax(0, 1fr);
+  gap: 0.8rem;
+  align-items: center;
+  font-size: 0.95rem;
+}
+.co-person__creds li > span {
+  display: grid;
+  place-items: center;
+  width: 2.25rem;
+  height: 2.25rem;
+  border-radius: 0.6rem;
+  color: #ff9d7a;
+  background: rgb(255 255 255 / 0.08);
+}
+.co-person__place {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.8rem;
+  align-items: center;
+  border-radius: var(--pr-radius-sm);
+  padding: 0.9rem 1rem;
+  background: rgb(255 255 255 / 0.07);
+}
+.co-person__place p {
+  font-weight: 700;
+}
+.co-person__place span {
+  display: block;
+  font-weight: 400;
+}
+
+/* 3. Icon cards ----------------------------------------------------------- */
+.co-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, var(--co-min, 18rem)), 1fr));
+  gap: var(--pr-gap);
+}
+.co-card {
+  height: 100%;
+  border: 1.5px solid var(--pr-border);
+  border-radius: var(--pr-radius);
+  padding: var(--pr-pad);
+  background: var(--pr-card);
+  box-shadow: var(--pr-shadow-1);
+  transition:
+    transform var(--pr-med) var(--pr-ease),
+    box-shadow var(--pr-med) var(--pr-ease),
+    border-color var(--pr-med) var(--pr-ease);
+}
+.co-card:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--pr-red) 45%, var(--pr-border));
+  box-shadow: var(--pr-shadow-2);
+}
+.co-card__icon {
+  display: grid;
+  place-items: center;
+  width: 2.9rem;
+  height: 2.9rem;
+  border-radius: var(--pr-radius-sm);
+  color: var(--pr-accent-text);
+  background: var(--pr-red-soft);
+  transition: transform var(--pr-med) var(--pr-ease);
+}
+.co-card:hover .co-card__icon {
+  transform: translateY(-3px) scale(1.06);
+}
+.co-card__title {
+  margin-top: 1rem;
+  font-size: 1.15rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.co-card__text {
+  margin-top: 0.5rem;
+  line-height: 1.6;
+  color: var(--pr-text-2);
+}
+.co-note {
+  max-width: 46rem;
+  margin: 1.75rem auto 0;
+  text-align: center;
+  line-height: 1.7;
+  color: var(--pr-text-2);
+}
+.co-split {
+  display: grid;
+  gap: clamp(1.5rem, 1rem + 2.5vw, 3rem);
+  align-items: center;
+}
+@media (min-width: 1024px) {
+  .co-split {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+/* 4. Philosophy band ------------------------------------------------------ */
+.co-band {
+  position: relative;
+  overflow: hidden;
+  border-radius: var(--pr-radius-lg);
+  padding: clamp(2rem, 1.4rem + 3.5vw, 4rem);
+  text-align: center;
+  color: #fff;
+  background:
+    radial-gradient(50% 120% at 8% 100%, rgb(215 25 32 / 0.38), transparent 60%),
+    radial-gradient(40% 90% at 100% 0%, rgb(241 90 36 / 0.22), transparent 60%),
+    linear-gradient(135deg, var(--pr-navy), var(--pr-navy-deep));
+  box-shadow: var(--pr-shadow-2);
+}
+.co-band__eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: #ff9d7a;
+}
+.co-band__motto {
+  margin-top: 1rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.7rem, 1.2rem + 2.4vw, 3rem);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.03em;
+}
+.co-band__text {
+  max-width: 44rem;
+  margin: 1.25rem auto 0;
+  font-size: var(--pr-lead);
+  line-height: 1.7;
+  color: rgb(255 255 255 / 0.8);
+}
+
+/* 5. Government ----------------------------------------------------------- */
+.co-gov {
+  scroll-margin-top: calc(var(--header-h) + 0.5rem);
+}
+.co-sources {
+  margin-top: 1.25rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--pr-text-2);
+}
+.co-ids {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 12rem), 1fr));
+  gap: var(--pr-gap);
+  margin-top: var(--pr-gap);
+}
+.co-id {
+  border: 1.5px solid var(--pr-border);
+  border-top: 3px solid var(--pr-red);
+  border-radius: var(--pr-radius);
+  padding: 1.1rem;
+  text-align: center;
+  background: var(--pr-card);
+}
+.co-id dt {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--pr-text-2);
+}
+.co-id dd {
+  margin-top: 0.3rem;
+  font-family: var(--font-mono);
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+.co-id--status dd {
+  font-family: var(--font-display);
+  color: var(--pr-accent-text);
+}
+/* The table scrolls inside its own box on very narrow phones. */
+.co-table {
+  margin-top: var(--pr-gap);
+  overflow-x: auto;
+  border: 1.5px solid var(--pr-border);
+  border-radius: var(--pr-radius);
+  background: var(--pr-card);
+}
+.co-table table {
+  width: 100%;
+  min-width: 22rem;
+  text-align: left;
+  font-size: 0.925rem;
+  border-collapse: collapse;
+}
+.co-table thead {
+  color: #fff;
+  background: var(--pr-navy);
+}
+.co-table th {
+  padding: 0.85rem 1.25rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+.co-table td {
+  padding: 0.85rem 1.25rem;
+  border-top: 1px solid var(--pr-border);
+  color: var(--pr-text-2);
+}
+.co-table td:first-child {
+  font-family: var(--font-mono);
+  font-weight: 700;
+  color: var(--pr-text);
+}
+.co-table th:last-child,
+.co-table td:last-child {
+  text-align: right;
+}
+.co-table tbody tr {
+  transition: background-color var(--pr-fast) var(--pr-ease);
+}
+.co-table tbody tr:hover {
+  background: var(--pr-bg);
+}
+.co-tier {
+  display: inline-block;
+  border-radius: 999px;
+  padding: 0.15rem 0.65rem;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: var(--pr-text-2);
+  background: var(--pr-bg);
+}
+.co-tier--primary {
+  color: #fff;
+  background: var(--pr-red);
+}
+.co-statement {
+  display: grid;
+  gap: 1.25rem;
+  align-items: center;
+  margin-top: var(--pr-gap);
+  border: 1.5px solid color-mix(in srgb, var(--pr-red) 45%, var(--pr-border));
+  border-radius: var(--pr-radius-lg);
+  padding: var(--pr-pad);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--pr-red) 5%, var(--pr-card)), var(--pr-card) 55%);
+}
+@media (min-width: 1024px) {
+  .co-statement {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}
+.co-statement h3 {
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.co-statement p {
+  margin-top: 0.4rem;
+  line-height: 1.6;
+  color: var(--pr-text-2);
+}
+.co-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+}
+
+/* 6. Timeline ------------------------------------------------------------- */
+/* A numbered rail: vertical on phones, across the page from 900px. */
+.co-timeline {
+  --co-node: 2.5rem;
+  position: relative;
+  display: grid;
+  gap: var(--pr-gap);
+}
+.co-timeline::before {
+  content: "";
+  position: absolute;
+  left: calc(var(--co-node) / 2 - 1px);
+  top: 0;
+  bottom: 0;
+  width: 2px;
+  background: linear-gradient(180deg, var(--pr-red), var(--pr-border));
+}
+.co-event {
+  position: relative;
+  padding-left: calc(var(--co-node) + 1rem);
+}
+.co-event__n {
+  position: absolute;
+  left: 0;
+  top: 0;
+  display: grid;
+  place-items: center;
+  width: var(--co-node);
+  height: var(--co-node);
+  border: 2px solid var(--pr-red);
+  border-radius: 50%;
+  font-family: var(--font-mono);
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: var(--pr-accent-text);
+  background: var(--pr-bg);
+}
+.co-event__year {
+  font-size: 0.75rem;
+  font-weight: 800;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  color: var(--pr-accent-text);
+}
+@media (min-width: 900px) {
+  .co-timeline {
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+  }
+  .co-timeline::before {
+    left: 0;
+    right: 0;
+    top: calc(var(--co-node) / 2 - 1px);
+    bottom: auto;
+    width: auto;
+    height: 2px;
+    background: linear-gradient(90deg, var(--pr-red), var(--pr-border));
+  }
+  .co-event {
+    padding: calc(var(--co-node) + 1rem) 0 0;
+  }
+}
