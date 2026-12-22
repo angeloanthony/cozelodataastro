@@ -1,0 +1,639 @@
+/*
+  Pricing page (/pricing/ and its localized routes).
+  Imported only by PricingPage.astro. Everything is scoped under `.pr`.
+
+  Contents
+    1. Design tokens
+    2. Shared pieces (section, heading, check list, buttons)
+    3. Hero (copy and artwork)
+    4. Overview cards
+    5. "What each price covers" panels
+    6. Guarantees
+    7. Closing call to action
+
+  Motion: hover transitions run 200-350ms on transform, opacity, color and
+  shadow. Scroll reveals reuse the site-wide `.reveal` observer. The global
+  prefers-reduced-motion rule in global.css shortens every animation here.
+*/
+
+/* 1. Design tokens ------------------------------------------------------- */
+.pr {
+  /* Color */
+  --pr-navy: #101b35;
+  --pr-navy-deep: #091326;
+  --pr-red: #d71920;
+  --pr-red-dark: #b3141a;
+  --pr-orange: #f15a24;
+  --pr-bg: #f7f8fc;
+  --pr-card: #ffffff;
+  --pr-text: #182238;
+  --pr-text-2: #667085;
+  --pr-border: #e4e8f0;
+  --pr-red-soft: color-mix(in srgb, var(--pr-red) 9%, transparent);
+  --pr-accent-text: var(--pr-red); /* red used as text */
+
+  /* Typography */
+  --pr-h1: clamp(2.1rem, 1.4rem + 2.6vw, 3.4rem);
+  --pr-h2: clamp(1.6rem, 1.25rem + 1.4vw, 2.3rem);
+  --pr-price: clamp(2.4rem, 1.8rem + 2.2vw, 3.5rem);
+  --pr-lead: clamp(1rem, 0.96rem + 0.3vw, 1.15rem);
+
+  /* Spacing */
+  --pr-section-y: clamp(3rem, 2rem + 4vw, 5.5rem);
+  --pr-gap: clamp(1rem, 0.7rem + 1vw, 1.5rem);
+  --pr-pad: clamp(1.25rem, 1rem + 1vw, 2rem);
+
+  /* Radius */
+  --pr-radius-sm: 0.75rem;
+  --pr-radius: 1.125rem; /* 18px cards */
+  --pr-radius-lg: 1.375rem; /* 22px panels and CTA */
+
+  /* Shadows */
+  --pr-shadow-1: 0 1px 2px rgb(16 27 53 / 0.05), 0 8px 20px -12px rgb(16 27 53 / 0.14);
+  --pr-shadow-2: 0 2px 6px rgb(16 27 53 / 0.06), 0 24px 44px -20px rgb(16 27 53 / 0.28);
+
+  /* Transitions */
+  --pr-fast: 200ms;
+  --pr-med: 320ms;
+  --pr-ease: var(--ease-out-quint);
+
+  color: var(--pr-text);
+  background: var(--pr-bg);
+}
+.dark .pr {
+  --pr-bg: var(--surface);
+  --pr-card: var(--surface-2);
+  --pr-text: var(--text);
+  --pr-text-2: var(--text-muted);
+  --pr-border: var(--border-strong);
+  --pr-accent-text: #ff6b70;
+  --pr-shadow-1: 0 1px 2px rgb(0 0 0 / 0.3);
+  --pr-shadow-2: 0 24px 44px -20px rgb(0 0 0 / 0.7);
+}
+
+/* 2. Shared pieces -------------------------------------------------------- */
+.pr-section {
+  padding-block: var(--pr-section-y) 0;
+}
+.pr-section:last-of-type {
+  padding-bottom: var(--pr-section-y);
+}
+.pr-head {
+  display: grid;
+  gap: 0.5rem;
+  margin-bottom: clamp(1.5rem, 1.2rem + 1.2vw, 2.25rem);
+}
+.pr-h2 {
+  display: flex;
+  align-items: center;
+  gap: 0.9rem;
+  font-size: var(--pr-h2);
+  font-weight: 800;
+  line-height: 1.12;
+  letter-spacing: -0.025em;
+}
+.pr-h2::before {
+  content: "";
+  flex: none;
+  width: 2rem;
+  height: 4px;
+  border-radius: 2px;
+  background: var(--pr-red);
+}
+.pr-sub {
+  max-width: 46rem;
+  padding-left: 2.9rem;
+  font-size: var(--pr-lead);
+  line-height: 1.6;
+  color: var(--pr-text-2);
+}
+.pr-note {
+  max-width: 48rem;
+  margin-top: 1.25rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--pr-text-2);
+}
+@media (max-width: 639px) {
+  .pr-sub {
+    padding-left: 0;
+  }
+}
+
+.pr-checks {
+  display: grid;
+  gap: 0.6rem;
+}
+.pr-checks li {
+  display: grid;
+  grid-template-columns: 1.1rem minmax(0, 1fr);
+  gap: 0.65rem;
+  align-items: start;
+  font-size: 0.95rem;
+  line-height: 1.5;
+}
+.pr-checks svg {
+  margin-top: 0.2rem;
+  color: var(--pr-accent-text);
+}
+
+.pr-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.55rem;
+  min-height: 3rem;
+  border: 1.5px solid transparent;
+  border-radius: 999px;
+  padding: 0.7rem 1.6rem;
+  font-weight: 700;
+  transition:
+    transform var(--pr-fast) var(--pr-ease),
+    background-color var(--pr-fast) var(--pr-ease),
+    border-color var(--pr-fast) var(--pr-ease),
+    color var(--pr-fast) var(--pr-ease),
+    box-shadow var(--pr-med) var(--pr-ease);
+}
+.pr-btn svg {
+  transition: transform var(--pr-med) var(--pr-ease);
+}
+.pr-btn:hover svg,
+.pr-btn:focus-visible svg {
+  transform: translateX(4px);
+}
+.pr-btn:hover {
+  transform: translateY(-2px);
+}
+.pr-btn--red {
+  color: #fff;
+  background: linear-gradient(135deg, var(--pr-red), var(--pr-red-dark));
+  box-shadow: 0 12px 24px -12px var(--pr-red);
+}
+.pr-btn--red:hover {
+  box-shadow: 0 16px 30px -12px var(--pr-red);
+}
+.pr-btn--line {
+  border-color: var(--pr-text);
+  color: var(--pr-text);
+  background: transparent;
+}
+.pr-btn--line:hover {
+  border-color: var(--pr-red);
+  color: var(--pr-accent-text);
+}
+.pr :focus-visible {
+  outline: 2px solid var(--pr-red);
+  outline-offset: 3px;
+}
+
+/* 3. Hero ----------------------------------------------------------------- */
+.pr-hero {
+  position: relative;
+  overflow: hidden;
+  padding-top: calc(var(--header-h) + clamp(2rem, 1.2rem + 3vw, 3.5rem));
+  padding-bottom: clamp(1.5rem, 1rem + 2vw, 3rem);
+  background: linear-gradient(180deg, var(--pr-card), var(--pr-bg));
+}
+.pr-hero__inner {
+  position: relative;
+  display: grid;
+  gap: clamp(2rem, 1.5rem + 3vw, 3.5rem);
+  align-items: center;
+}
+@media (min-width: 1024px) {
+  .pr-hero__inner {
+    grid-template-columns: minmax(0, 1.15fr) minmax(0, 1fr);
+  }
+}
+.pr-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.4rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.875rem;
+  color: var(--pr-text-2);
+}
+.pr-crumbs a:hover {
+  color: var(--pr-accent-text);
+}
+.pr-crumbs [aria-current] {
+  font-weight: 600;
+  color: var(--pr-text);
+}
+.pr-hero__title {
+  font-size: var(--pr-h1);
+  font-weight: 800;
+  line-height: 1.06;
+  letter-spacing: -0.03em;
+}
+.pr-hero__title mark {
+  color: var(--pr-accent-text);
+  background: none;
+}
+.pr-hero__lead {
+  max-width: 38rem;
+  margin-top: 1.1rem;
+  font-size: var(--pr-lead);
+  line-height: 1.6;
+  color: var(--pr-text-2);
+}
+.pr-info {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.9rem;
+  max-width: 40rem;
+  margin-top: 1.5rem;
+  border: 1px solid var(--pr-border);
+  border-left: 4px solid var(--pr-red);
+  border-radius: var(--pr-radius-sm);
+  padding: 1rem 1.15rem;
+  font-size: 0.925rem;
+  line-height: 1.6;
+  color: var(--pr-text-2);
+  background: var(--pr-card);
+  box-shadow: var(--pr-shadow-1);
+}
+.pr-info > svg {
+  margin-top: 0.15rem;
+  color: var(--pr-accent-text);
+}
+.pr-info a {
+  font-weight: 700;
+  white-space: nowrap;
+  color: var(--pr-accent-text);
+}
+
+@keyframes pr-rise {
+  from { opacity: 0; transform: translateY(24px); }
+  to { opacity: 1; transform: none; }
+}
+.pr-hero__copy > * {
+  animation: pr-rise 0.8s var(--pr-ease) both;
+}
+.pr-hero__copy > :nth-child(2) { animation-delay: 70ms; }
+.pr-hero__copy > :nth-child(3) { animation-delay: 140ms; }
+.pr-hero__copy > :nth-child(4) { animation-delay: 210ms; }
+
+/* Hero artwork. The edges fade out so the picture sits in the page
+   background instead of in a box. From 1024px it runs past the container. */
+.pr-visual {
+  animation: pr-rise 1s var(--pr-ease) 200ms both;
+}
+.pr-visual img {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: var(--pr-radius-lg);
+  -webkit-mask-image: radial-gradient(120% 110% at 55% 45%, #000 62%, transparent 100%);
+  mask-image: radial-gradient(120% 110% at 55% 45%, #000 62%, transparent 100%);
+}
+@media (min-width: 1024px) {
+  .pr-visual {
+    width: 110%;
+  }
+}
+
+/* 4. Overview cards ------------------------------------------------------- */
+.pr-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 16.5rem), 1fr));
+  gap: var(--pr-gap);
+}
+.pr-card {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 0.35rem 1rem;
+  align-content: start;
+  height: 100%;
+  overflow: hidden;
+  border: 1.5px solid var(--pr-border);
+  border-radius: var(--pr-radius);
+  padding: var(--pr-pad);
+  background: var(--pr-card);
+  box-shadow: var(--pr-shadow-1);
+  transition:
+    transform var(--pr-med) var(--pr-ease),
+    box-shadow var(--pr-med) var(--pr-ease),
+    border-color var(--pr-med) var(--pr-ease);
+}
+/* Soft light that fades in behind the icon on hover */
+.pr-card::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(60% 60% at 0% 0%, var(--pr-red-soft), transparent 70%);
+  opacity: 0;
+  transition: opacity var(--pr-med) var(--pr-ease);
+}
+.pr-card > * {
+  position: relative;
+}
+.pr-card:hover,
+.pr-card:focus-visible {
+  transform: translateY(-5px);
+  border-color: color-mix(in srgb, var(--pr-red) 55%, var(--pr-border));
+  box-shadow: var(--pr-shadow-2);
+}
+.pr-card:hover::before,
+.pr-card:focus-visible::before {
+  opacity: 1;
+}
+/* The one published price gets a standing accent border. */
+.pr-card--price {
+  border-color: color-mix(in srgb, var(--pr-red) 60%, var(--pr-border));
+  box-shadow: 0 18px 36px -22px var(--pr-red);
+}
+.pr-card__icon {
+  grid-row: span 2;
+  display: grid;
+  place-items: center;
+  width: 2.9rem;
+  height: 2.9rem;
+  border-radius: var(--pr-radius-sm);
+  color: var(--pr-accent-text);
+  background: var(--pr-red-soft);
+  transition: transform var(--pr-med) var(--pr-ease);
+}
+.pr-card:hover .pr-card__icon {
+  transform: translateY(-3px) scale(1.06);
+}
+.pr-card__title {
+  padding-right: 1.75rem;
+  font-size: 1.1rem;
+  font-weight: 800;
+  line-height: 1.25;
+  letter-spacing: -0.02em;
+}
+.pr-card__price {
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--pr-accent-text);
+}
+.pr-card__text {
+  grid-column: 1 / -1;
+  margin-top: 0.6rem;
+  font-size: 0.925rem;
+  line-height: 1.55;
+  color: var(--pr-text-2);
+}
+.pr-card__arrow {
+  position: absolute;
+  top: var(--pr-pad);
+  right: var(--pr-pad);
+  color: var(--pr-accent-text);
+  transition: transform var(--pr-med) var(--pr-ease);
+}
+.pr-card:hover .pr-card__arrow,
+.pr-card:focus-visible .pr-card__arrow {
+  transform: translateX(5px);
+}
+
+/* 5. Price panels --------------------------------------------------------- */
+.pr-panels {
+  display: grid;
+  gap: var(--pr-gap);
+}
+@media (min-width: 1024px) {
+  .pr-panels {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.pr-panel {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  height: 100%;
+  border: 1.5px solid var(--pr-border);
+  border-radius: var(--pr-radius-lg);
+  padding: var(--pr-pad);
+  background: var(--pr-card);
+  box-shadow: var(--pr-shadow-1);
+  transition: transform var(--pr-med) var(--pr-ease), box-shadow var(--pr-med) var(--pr-ease);
+}
+.pr-panel:hover {
+  transform: translateY(-4px);
+  box-shadow: var(--pr-shadow-2);
+}
+.pr-panel--website {
+  border-color: color-mix(in srgb, var(--pr-red) 65%, var(--pr-border));
+  background: linear-gradient(160deg, color-mix(in srgb, var(--pr-red) 5%, var(--pr-card)), var(--pr-card) 55%);
+}
+.pr-panel--seo {
+  border-color: var(--pr-navy);
+  color: #fff;
+  background:
+    radial-gradient(70% 90% at 100% 0%, rgb(215 25 32 / 0.28), transparent 60%),
+    linear-gradient(160deg, var(--pr-navy), var(--pr-navy-deep));
+}
+.pr-panel__top {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1.1rem;
+  align-items: center;
+  padding-bottom: 1.4rem;
+  border-bottom: 1px solid var(--pr-border);
+}
+.pr-panel--seo .pr-panel__top {
+  border-color: rgb(255 255 255 / 0.14);
+}
+.pr-panel__icon {
+  display: grid;
+  place-items: center;
+  width: 3.5rem;
+  height: 3.5rem;
+  border-radius: var(--pr-radius-sm);
+  color: var(--pr-accent-text);
+  background: var(--pr-red-soft);
+}
+.pr-panel--seo .pr-panel__icon {
+  color: #fff;
+  background: rgb(255 255 255 / 0.1);
+}
+.pr-panel__title {
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.pr-panel__price {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0.15rem 0.6rem;
+  font-family: var(--font-display);
+  font-size: var(--pr-price);
+  font-weight: 800;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+}
+.pr-panel__unit {
+  font-family: var(--font-sans);
+  font-size: 1.05rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: var(--pr-text-2);
+}
+.pr-panel--seo .pr-panel__unit,
+.pr-panel--seo .pr-panel__note {
+  color: rgb(255 255 255 / 0.72);
+}
+.pr-panel--seo .pr-checks svg {
+  color: #ff8a8e;
+}
+.pr-panel__note {
+  font-size: 0.85rem;
+  line-height: 1.6;
+  color: var(--pr-text-2);
+}
+.pr-panel__foot {
+  display: grid;
+  gap: 1.25rem;
+  margin-top: auto;
+}
+.pr-panel--seo .pr-btn--line {
+  border-color: rgb(255 255 255 / 0.6);
+  color: #fff;
+}
+.pr-panel--seo .pr-btn--line:hover {
+  border-color: #fff;
+  background: #fff;
+  color: var(--pr-navy);
+}
+
+/* 6. Guarantees ----------------------------------------------------------- */
+.pr-guarantees {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 19rem), 1fr));
+  gap: var(--pr-gap);
+}
+.pr-guarantee {
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  gap: 1rem;
+  height: 100%;
+  border: 1.5px solid var(--pr-border);
+  border-radius: var(--pr-radius);
+  padding: 1.35rem;
+  background: var(--pr-card);
+  box-shadow: var(--pr-shadow-1);
+  transition:
+    transform var(--pr-med) var(--pr-ease),
+    box-shadow var(--pr-med) var(--pr-ease),
+    border-color var(--pr-med) var(--pr-ease);
+}
+.pr-guarantee:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--pr-red) 45%, var(--pr-border));
+  box-shadow: var(--pr-shadow-2);
+}
+.pr-guarantee__icon {
+  display: grid;
+  place-items: center;
+  width: 2.9rem;
+  height: 2.9rem;
+  border-radius: 50%;
+  color: var(--pr-accent-text);
+  background: var(--pr-red-soft);
+  transition: transform var(--pr-med) var(--pr-ease);
+}
+.pr-guarantee:hover .pr-guarantee__icon {
+  transform: rotate(-8deg) scale(1.06);
+}
+.pr-guarantee__title {
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.pr-guarantee__text {
+  margin-top: 0.3rem;
+  font-size: 0.925rem;
+  line-height: 1.55;
+  color: var(--pr-text-2);
+}
+
+/* 7. Closing call to action ----------------------------------------------- */
+.pr-cta-wrap {
+  padding-block: var(--pr-section-y);
+}
+.pr-cta {
+  position: relative;
+  display: grid;
+  gap: 1.75rem;
+  align-items: center;
+  overflow: hidden;
+  border-radius: var(--pr-radius-lg);
+  padding: clamp(1.75rem, 1.2rem + 3vw, 3.25rem);
+  color: #fff;
+  background:
+    radial-gradient(50% 120% at 8% 100%, rgb(215 25 32 / 0.4), transparent 60%),
+    radial-gradient(40% 90% at 100% 0%, rgb(241 90 36 / 0.22), transparent 60%),
+    linear-gradient(135deg, var(--pr-navy), var(--pr-navy-deep));
+  box-shadow: var(--pr-shadow-2);
+}
+@media (min-width: 1024px) {
+  .pr-cta {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}
+.pr-cta__peaks {
+  position: absolute;
+  left: 0;
+  bottom: 0;
+  width: 100%;
+  height: 70%;
+  pointer-events: none;
+}
+.pr-cta > :not(.pr-cta__peaks) {
+  position: relative;
+}
+.pr-cta__title {
+  font-size: clamp(1.7rem, 1.3rem + 1.8vw, 2.6rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+.pr-cta__text {
+  max-width: 38rem;
+  margin-top: 0.75rem;
+  font-size: var(--pr-lead);
+  line-height: 1.6;
+  color: rgb(255 255 255 / 0.8);
+}
+.pr-cta__call {
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  color: rgb(255 255 255 / 0.65);
+}
+.pr-cta__call a {
+  font-weight: 700;
+  color: #fff;
+}
+.pr-cta__actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem 1.75rem;
+}
+.pr-cta__link {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  min-height: 2.75rem;
+  font-weight: 700;
+  color: #fff;
+}
+.pr-cta__link svg {
+  transition: transform var(--pr-med) var(--pr-ease);
+}
+.pr-cta__link:hover svg {
+  transform: translateX(4px);
+}
+.pr-cta :focus-visible {
+  outline-color: #fff;
+}
+@media (max-width: 639px) {
+  .pr-btn {
+    width: 100%;
+  }
+}

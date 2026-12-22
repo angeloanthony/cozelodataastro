@@ -15,16 +15,15 @@
  * the same principle that keeps canonical entities English in the Person schema
  * on /ellen-cozelos/. The visible page still renders the localized copy.
  */
+import "../../styles/pricing.css";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../PageHero.astro";
-import Section from "../Section.astro";
-import CTASection from "../CTASection.astro";
-import Guarantees from "../Guarantees.astro";
 import Icon from "../Icon.astro";
-import Button from "../Button.astro";
+import { Image } from "astro:assets";
+import { getImage } from "../../lib/images";
 import { site, commercialFacts } from "../../data/site";
 import { getLangFromUrl, DEFAULT_LOCALE, t as tNav } from "../../data/i18n";
 import { getPageContent, localizeHref, interp } from "../../i18n/content";
+import { getShared } from "../../i18n/shared";
 
 const lang = getLangFromUrl(Astro.url);
 
@@ -42,6 +41,24 @@ const breadcrumbs = [
 ];
 
 const contactHref = localizeHref("/contact/", lang);
+const portfolioHref = localizeHref("/portfolio/", lang);
+const subscriptionHref = localizeHref("/cozelos-seo-subscription/", lang);
+const cta = getShared(lang).cta;
+
+// Headline: the words listed in hero.titleMarks are shown in the accent color.
+const title = tk(c.hero.title);
+const marks: string[] = c.hero.titleMarks ?? [];
+const esc = (x: string) => x.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+const titleParts = marks.length ? title.split(new RegExp(`(${marks.map(esc).join("|")})`)) : [title];
+
+// "Call {phone} for a free quote." split on the number so it renders as a link.
+const [beforePhone, afterPhone = ""] = tNav("summary.quote", lang).split("{phone}");
+
+// Hero artwork: owner-supplied illustration of a laptop on a desk (2026-12-22).
+const heroImage = getImage("hero/pricing-laptop.webp");
+
+// The overview card with this href carries the one published price.
+const SUBSCRIPTION_HREF = "/cozelos-seo-subscription/";
 
 // --- Offer structured data -------------------------------------------------
 // Two offers, built from the same commercialFacts the page displays (guide v3.0:
@@ -81,86 +98,177 @@ const offerSchema = {
 >
   <script type="application/ld+json" set:html={JSON.stringify(offerSchema)} is:inline />
 
-  <PageHero
-    eyebrow={c.hero.eyebrow}
-    title={tk(c.hero.title)}
-    lead={tk(c.hero.lead)}
-    summary={tk(c.hero.summary)}
-    breadcrumbs={breadcrumbs}
-  />
+ <div class="pr">
+  <!-- Hero -->
+  <section class="pr-hero">
+    <div class="container-x pr-hero__inner">
+      <div class="pr-hero__copy">
+        <nav aria-label={tNav("a11y.breadcrumb", lang)}>
+          <ol class="pr-crumbs">
+            {breadcrumbs.map((b, i) => (
+              <li class="flex items-center gap-1.5">
+                {i > 0 && <Icon name="arrow" size={14} />}
+                {i < breadcrumbs.length - 1 ? (
+                  <a href={b.href}>{b.name}</a>
+                ) : (
+                  <span aria-current="page">{b.name}</span>
+                )}
+              </li>
+            ))}
+          </ol>
+        </nav>
+        <h1 class="pr-hero__title">{titleParts.map((part) => (marks.includes(part) ? <mark>{part}</mark> : part))}</h1>
+        <p class="pr-hero__lead">{tk(c.hero.lead)}</p>
+        <div class="pr-info">
+          <Icon name="doc" size={20} />
+          <p>
+            {tk(c.hero.summary)}{" "}
+            <span>{beforePhone}<a href={site.phoneHref}>{site.phone}</a>{afterPhone}</span>
+          </p>
+        </div>
+      </div>
 
-  <!-- Pricing philosophy -->
-  <!-- How pricing works: the six offerings, each priced on its own (2026-12).
-       The only figure here is commercialFacts.platformPrice, the Cozelos.com
-       subscription. Hosting carries no price. -->
-  <Section eyebrow={c.overview.eyebrow} title={c.overview.title} lead={interp(c.overview.lead, commercialFacts)} class="!pb-6">
-    <ul class="grid gap-5 sm:grid-cols-2 lg:grid-cols-4">
-      {c.overview.items.map((o: any, i: number) => (
-        <li class="reveal" data-delay={(i % 3) * 60}>
-          <a href={o.href} class="group flex h-full flex-col rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7 transition-[border-color,transform] duration-300 hover:-translate-y-1 hover:border-[var(--color-brand)]/40">
-            <span class="grid h-11 w-11 place-items-center rounded-xl bg-[var(--color-brand)]/10 text-[var(--color-brand)] dark:text-[var(--color-brand-400)]"><Icon name={o.icon} size={21} /></span>
-            <h3 class="mt-5 font-display text-lg font-bold tracking-tight">{o.title}</h3>
-            <p class="mt-1 text-sm font-semibold text-[var(--color-brand)] dark:text-[var(--color-brand-400)]">{interp(o.price, commercialFacts)}</p>
-            <p class="mt-3 text-sm leading-relaxed text-[var(--text-muted)]">{interp(o.body, commercialFacts)}</p>
-          </a>
-        </li>
-      ))}
-    </ul>
-    <p class="reveal mt-6 max-w-3xl text-sm leading-relaxed text-[var(--text-subtle)]">{interp(c.overview.note, commercialFacts)}</p>
-  </Section>
-
-  <!-- What each price covers. The old tiers, monthly plans, Discovery Session
-       and value-reframe sections were retired 2026-12-14 (owner pricing decision). -->
-  <Section eyebrow={c.included.eyebrow} title={c.included.title}>
-    <div class="grid gap-6 lg:grid-cols-2">
-      <article class="reveal flex flex-col rounded-3xl border border-[var(--color-brand)] bg-[var(--surface-2)] p-8 shadow-xl shadow-[var(--color-brand)]/10">
-        <h3 class="font-display text-xl font-bold tracking-tight">{c.included.website.title}</h3>
-        <p class="mt-4 text-xs font-semibold uppercase tracking-wide text-[var(--text-subtle)]">{c.included.website.prefix}</p>
-        <p class="font-display text-5xl font-extrabold tracking-tight">{tk(c.included.website.price)}</p>
-        <p class="mt-2 text-xs text-[var(--text-subtle)]">{c.included.website.suffix}</p>
-        <ul class="mt-6 flex-1 space-y-2.5">
-          {c.included.website.items.map((f: string) => (
-            <li class="flex items-start gap-2 text-sm text-[var(--text-muted)]">
-              <span class="mt-0.5 grid h-4 w-4 shrink-0 place-items-center rounded-full bg-[var(--color-brand)]/15 text-[var(--color-brand)]"><Icon name="check" size={11} /></span>
-              {f}
-            </li>
-          ))}
-        </ul>
-        <p class="mt-5 text-xs leading-relaxed text-[var(--text-subtle)]">{c.included.website.note}</p>
-        <Button href={contactHref} size="md" icon="arrow" class="mt-6 w-full justify-center">{c.included.website.cta}</Button>
-      </article>
-      <article class="reveal flex flex-col rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-8" data-delay="90">
-        <h3 class="font-display text-xl font-bold tracking-tight">{c.included.monthly.title}</h3>
-        <p class="mt-4 flex items-baseline gap-1">
-          <span class="font-display text-5xl font-extrabold tracking-tight">{tk(c.included.monthly.price)}</span>
-          <span class="text-sm text-[var(--text-subtle)]">/{c.perMonth}</span>
-        </p>
-        <ul class="mt-6 flex-1 space-y-2.5">
-          {c.included.monthly.items.map((f: string) => (
-            <li class="flex items-start gap-2 text-sm text-[var(--text-muted)]">
-              <span class="mt-0.5 grid h-4 w-4 shrink-0 place-items-center rounded-full bg-[var(--color-brand)]/15 text-[var(--color-brand)]"><Icon name="check" size={11} /></span>
-              {f}
-            </li>
-          ))}
-        </ul>
-        <p class="mt-5 text-xs leading-relaxed text-[var(--text-subtle)]">{c.included.monthly.note}</p>
-        <Button href={localizeHref("/cozelos-seo-subscription/", lang)} size="md" variant="secondary" icon="arrow" class="mt-6 w-full justify-center">{c.included.monthly.cta}</Button>
-      </article>
+      {heroImage && (
+        <div class="pr-visual" aria-hidden="true">
+          <Image
+            src={heroImage}
+            alt=""
+            widths={[640, 960, 1280, 1672]}
+            sizes="(min-width: 1024px) 56vw, 96vw"
+            loading="eager"
+            fetchpriority="high"
+            decoding="async"
+            format="webp"
+          />
+        </div>
+      )}
     </div>
-  </Section>
+  </section>
 
-  <!-- De-risk the price: concrete guarantees right before the close -->
-  <Guarantees
-    eyebrow={c.guarantees.eyebrow}
-    title={c.guarantees.title}
-    lead={c.guarantees.lead}
-    items={c.guarantees.items}
-  />
+  <!-- How pricing works: four offerings, each priced on its own. The only
+       figure is commercialFacts.platformPrice, the Cozelos.com subscription.
+       Hosting carries no price. -->
+  <section class="pr-section">
+    <div class="container-x">
+      <div class="pr-head">
+        <h2 class="reveal pr-h2">{c.overview.title}</h2>
+        <p class="reveal pr-sub" data-delay="60">{tk(c.overview.lead)}</p>
+      </div>
+      <ul class="pr-cards">
+        {c.overview.items.map((o: any, i: number) => (
+          <li class="reveal" data-delay={i * 70}>
+            <a href={o.href} class:list={["pr-card", o.href === SUBSCRIPTION_HREF && "pr-card--price"]}>
+              <span class="pr-card__icon"><Icon name={o.icon} size={22} /></span>
+              <h3 class="pr-card__title">{o.title}</h3>
+              <p class="pr-card__price">{tk(o.price)}</p>
+              <p class="pr-card__text">{tk(o.body)}</p>
+              <Icon name="arrow" size={18} class="pr-card__arrow" />
+            </a>
+          </li>
+        ))}
+      </ul>
+      <p class="reveal pr-note">{tk(c.overview.note)}</p>
+    </div>
+  </section>
 
-  <CTASection
-    title={c.cta.title}
-    body={c.cta.body}
-    primaryLabel={c.cta.primaryLabel}
-    secondaryLabel={c.cta.secondaryLabel}
-  />
+  <!-- What each price covers -->
+  <section class="pr-section">
+    <div class="container-x">
+      <div class="pr-head">
+        <h2 class="reveal pr-h2">{c.included.title}</h2>
+      </div>
+      <div class="pr-panels">
+        <div class="reveal">
+          <article class="pr-panel pr-panel--website">
+            <div class="pr-panel__top">
+              <span class="pr-panel__icon"><Icon name="code" size={28} /></span>
+              <div>
+                <h3 class="pr-panel__title">{c.included.website.title}</h3>
+                <p class="pr-panel__price">
+                  {tk(c.included.website.price)}
+                  <span class="pr-panel__unit">{c.included.website.suffix}</span>
+                </p>
+              </div>
+            </div>
+            <ul class="pr-checks">
+              {c.included.website.items.map((f: string) => (
+                <li><Icon name="check" size={17} />{f}</li>
+              ))}
+            </ul>
+            <div class="pr-panel__foot">
+              <p class="pr-panel__note">{c.included.website.note}</p>
+              <a href={contactHref} class="pr-btn pr-btn--red">{c.included.website.cta}<Icon name="arrow" size={18} /></a>
+            </div>
+          </article>
+        </div>
+        <div class="reveal" data-delay="90">
+          <article class="pr-panel pr-panel--seo">
+            <div class="pr-panel__top">
+              <span class="pr-panel__icon"><Icon name="search" size={28} /></span>
+              <div>
+                <h3 class="pr-panel__title">{c.included.monthly.title}</h3>
+                <p class="pr-panel__price">
+                  {tk(c.included.monthly.price)}
+                  <span class="pr-panel__unit">/ {c.perMonth}</span>
+                </p>
+              </div>
+            </div>
+            <ul class="pr-checks">
+              {c.included.monthly.items.map((f: string) => (
+                <li><Icon name="check" size={17} />{f}</li>
+              ))}
+            </ul>
+            <div class="pr-panel__foot">
+              <p class="pr-panel__note">{c.included.monthly.note}</p>
+              <a href={subscriptionHref} class="pr-btn pr-btn--line">{c.included.monthly.cta}<Icon name="arrow" size={18} /></a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Guarantees: commitments already made across the site -->
+  <section class="pr-section">
+    <div class="container-x">
+      <div class="pr-head">
+        <h2 class="reveal pr-h2">{c.guarantees.title}</h2>
+        <p class="reveal pr-sub" data-delay="60">{c.guarantees.lead}</p>
+      </div>
+      <ul class="pr-guarantees">
+        {c.guarantees.items.map((g: any, i: number) => (
+          <li class="reveal" data-delay={(i % 3) * 80}>
+            <div class="pr-guarantee">
+              <span class="pr-guarantee__icon"><Icon name={g.icon} size={22} /></span>
+              <div>
+                <h3 class="pr-guarantee__title">{g.title}</h3>
+                <p class="pr-guarantee__text">{g.body}</p>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ul>
+    </div>
+  </section>
+
+  <!-- Closing call to action -->
+  <section class="container-x pr-cta-wrap">
+    <div class="reveal pr-cta">
+      <svg class="pr-cta__peaks" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path d="M0 300 L0 210 L140 120 L230 180 L330 70 L450 190 L540 140 L660 230 L780 150 L900 220 L1040 110 L1200 200 L1200 300 Z" fill="#ffffff" fill-opacity="0.04" />
+        <path d="M0 300 L0 250 L180 170 L300 235 L420 150 L560 250 L700 200 L860 265 L1000 190 L1200 260 L1200 300 Z" fill="#ffffff" fill-opacity="0.05" />
+        <path d="M330 70 L372 113 L350 106 L330 124 L312 104 L296 108 Z" fill="#ffffff" fill-opacity="0.14" />
+      </svg>
+      <div>
+        <h2 class="pr-cta__title">{c.cta.title}</h2>
+        <p class="pr-cta__text">{c.cta.body}</p>
+        <p class="pr-cta__call">{cta.callNote} <a href={site.phoneHref}>{site.phone}</a></p>
+      </div>
+      <div class="pr-cta__actions">
+        <a href={contactHref} class="pr-btn pr-btn--red">{c.cta.primaryLabel}<Icon name="arrow" size={18} /></a>
+        <a href={portfolioHref} class="pr-cta__link">{c.cta.secondaryLabel}<Icon name="arrow" size={16} /></a>
+      </div>
+    </div>
+  </section>
+ </div>
 </BaseLayout>

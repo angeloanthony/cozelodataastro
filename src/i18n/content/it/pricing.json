@@ -7,6 +7,7 @@
   "hero": {
     "eyebrow": "Prezzi",
     "title": "Prezzi chiari per il tuo sito web, il tuo hosting e la tua SEO.",
+    "titleMarks": ["sito web", "hosting", "SEO"],
     "lead": "Per un sito web su misura ricevi un preventivo personalizzato. L’hosting su Cloudflare è gratuito. Dopo il lancio, l’abbonamento SEO Cozelos.com costa {platformPrice} al mese.",
     "summary": "Cozelos Data, azienda di sviluppo web a Vernal, Utah, realizza siti web su misura, con un preventivo per ogni progetto. L’abbonamento SEO Cozelos.com costa {platformPrice} al mese: Cozelos.com, la nostra piattaforma SEO separata, indica che cosa migliorare, e per le modifiche Cozelos Data prepara un preventivo a parte. I siti sono ospitati su Cloudflare senza costi di hosting."
   },

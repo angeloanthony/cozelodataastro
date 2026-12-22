@@ -7,6 +7,7 @@
   "hero": {
     "eyebrow": "Pricing",
     "title": "Clear pricing for your website, your hosting and your SEO.",
+    "titleMarks": ["website", "hosting", "SEO"],
     "lead": "A custom website is quoted for your project. Hosting on Cloudflare is free. After launch, the Cozelos.com SEO subscription is {platformPrice} a month.",
     "summary": "Cozelos Data, a web development company in Vernal, Utah, builds custom websites, quoted for each project. The Cozelos.com SEO subscription costs {platformPrice} a month: Cozelos.com, our separate SEO platform, shows what to improve, and changes are quoted separately by Cozelos Data. Websites are hosted on Cloudflare at no hosting cost."
   },

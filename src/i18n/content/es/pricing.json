@@ -7,6 +7,7 @@
   "hero": {
     "eyebrow": "Precios",
     "title": "Precios claros para su sitio web, su hospedaje y su SEO.",
+    "titleMarks": ["sitio web", "hospedaje", "SEO"],
     "lead": "Un sitio web personalizado se cotiza para su proyecto. El hospedaje en Cloudflare es gratuito. Después del lanzamiento, la suscripción SEO de Cozelos.com cuesta {platformPrice} al mes.",
     "summary": "Cozelos Data, una empresa de desarrollo web en Vernal, Utah, crea sitios web personalizados, cotizados para cada proyecto. La suscripción SEO de Cozelos.com cuesta {platformPrice} al mes: Cozelos.com, nuestra plataforma de SEO independiente, indica qué mejorar, y los cambios los cotiza por separado Cozelos Data. Los sitios se hospedan en Cloudflare sin tarifa de hospedaje."
   },
