@@ -14,14 +14,19 @@
  * Anchors and accordion group names are built from `FaqCategory.id`
  * (`#pricing`, `name="faq-pricing"`, etc.), exactly as before Step 21 — moving
  * the prose to JSON did not touch how the page is addressed.
+ *
+ * Styles: the page shares the pricing page's design system. The wrapper
+ * carries `.pr` (tokens, hero, buttons, closing CTA from pricing.css) and
+ * `.fq` (faq.css: category index, category rows, accordion).
  */
+import "../../styles/pricing.css";
+import "../../styles/faq.css";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../PageHero.astro";
-import Section from "../Section.astro";
-import CTASection from "../CTASection.astro";
-import { faqs, faqCategories, commercialFacts } from "../../data/site";
+import Icon from "../Icon.astro";
+import { faqs, faqCategories, commercialFacts, site } from "../../data/site";
 import { getLangFromUrl, t as tNav } from "../../data/i18n";
 import { getPageContent, localizeHref, interp } from "../../i18n/content";
+import { getShared } from "../../i18n/shared";
 
 const lang = getLangFromUrl(Astro.url);
 const c = getPageContent<any>("faq", lang);
@@ -33,6 +38,13 @@ const breadcrumbs = [
   { name: tNav("nav.home", lang), href: localizeHref("/", lang) },
   { name: c.breadcrumb, href: localizeHref("/faq/", lang) },
 ];
+
+const contactHref = localizeHref("/contact/", lang);
+const pricingHref = localizeHref("/pricing/", lang);
+const cta = getShared(lang).cta;
+
+// "Call {phone} for a free quote." split on the number so it renders as a link.
+const [beforePhone, afterPhone = ""] = tNav("summary.quote", lang).split("{phone}");
 
 // Join site.ts identity/order onto the localized text by `id` — never by
 // array position or English wording. A translated file missing an id would
@@ -72,43 +84,72 @@ const faqSchema = {
 >
   <script type="application/ld+json" set:html={JSON.stringify(faqSchema)} is:inline />
 
-  <PageHero
-    eyebrow={c.hero.eyebrow}
-    title={c.hero.title}
-    lead={c.hero.lead}
-    summary={t(c.hero.summary)}
-    breadcrumbs={breadcrumbs}
-  />
+ <div class="pr fq">
+  <!-- Hero -->
+  <section class="pr-hero">
+    <div class="container-x pr-hero__inner">
+      <div class="pr-hero__copy">
+        <nav aria-label={tNav("a11y.breadcrumb", lang)}>
+          <ol class="pr-crumbs">
+            {breadcrumbs.map((b, i) => (
+              <li class="flex items-center gap-1.5">
+                {i > 0 && <Icon name="arrow" size={14} />}
+                {i < breadcrumbs.length - 1 ? (
+                  <a href={b.href}>{b.name}</a>
+                ) : (
+                  <span aria-current="page">{b.name}</span>
+                )}
+              </li>
+            ))}
+          </ol>
+        </nav>
+        <h1 class="pr-hero__title">{c.hero.title}</h1>
+        <p class="pr-hero__lead">{c.hero.lead}</p>
+        <div class="pr-info">
+          <Icon name="doc" size={20} />
+          <p>
+            {t(c.hero.summary)}{" "}
+            <span>{beforePhone}<a href={site.phoneHref}>{site.phone}</a>{afterPhone}</span>
+          </p>
+        </div>
+      </div>
 
-  <Section class="!pt-4">
-    <!-- Category quick-jump -->
-    <nav aria-label={c.categoriesNavLabel} class="reveal mb-12 flex flex-wrap gap-2.5">
-      {grouped.map((g) => (
-        <a
-          href={`#${g.category.id}`}
-          class="rounded-full border border-[var(--border-strong)] bg-[var(--surface-2)] px-4 py-2 text-sm font-semibold text-[var(--text-muted)] transition-colors hover:border-[var(--color-brand)] hover:text-[var(--color-brand)]"
-        >
-          {g.category.label}
-        </a>
-      ))}
-    </nav>
+      <!-- Category quick-jump -->
+      <nav class="fq-index" aria-label={c.categoriesNavLabel}>
+        <p class="fq-index__title">{c.hero.eyebrow}</p>
+        <ul>
+          {grouped.map((g) => (
+            <li>
+              <a href={`#${g.category.id}`}>
+                {g.category.label}
+                <span class="fq-index__n">{g.items.length}</span>
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
+    </div>
+  </section>
 
-    <div class="space-y-14">
-      {grouped.map((g) => (
-        <div id={g.category.id} class="scroll-mt-28">
-          <h2 class="reveal font-display text-2xl font-extrabold tracking-tight">{g.category.label}</h2>
-          <div class="reveal mt-5 divide-y divide-[var(--border)] overflow-hidden rounded-3xl border border-[var(--border)] bg-[var(--surface-2)]">
-            {g.items.map((f, i) => (
-              <details class="group" data-delay={i * 30} name={`faq-${g.category.id}`}>
-                <summary class="flex cursor-pointer list-none items-center justify-between gap-4 px-6 py-5 font-display text-base font-semibold tracking-tight transition-colors hover:text-[var(--color-brand)] [&::-webkit-details-marker]:hidden">
+  <!-- Questions, grouped by category -->
+  <section class="pr-section">
+    <div class="container-x fq-groups">
+      {grouped.map((g, gi) => (
+        <div id={g.category.id} class="fq-group">
+          <div class="reveal fq-group__head">
+            <span class="fq-group__n" aria-hidden="true">{String(gi + 1).padStart(2, "0")}</span>
+            <h2 class="fq-group__title">{g.category.label}</h2>
+          </div>
+          <div class="reveal fq-list" data-delay="60">
+            {g.items.map((f) => (
+              <details class="fq-item" name={`faq-${g.category.id}`}>
+                <summary>
                   {f.q}
-                  <span class="grid h-8 w-8 shrink-0 place-items-center rounded-full border border-[var(--border)] text-[var(--text-muted)] transition-all duration-300 group-open:rotate-45 group-open:border-[var(--color-brand)] group-open:text-[var(--color-brand)]">
-                    <span class="text-xl leading-none">+</span>
-                  </span>
+                  <span class="fq-item__mark" aria-hidden="true">+</span>
                 </summary>
-                <div class="grid grid-rows-[0fr] transition-[grid-template-rows] duration-300 ease-[var(--ease-out-quint)] group-open:grid-rows-[1fr]">
-                  <div class="overflow-hidden">
-                    <p class="px-6 pb-6 text-[15px] leading-relaxed text-[var(--text-muted)]">{f.a}</p>
+                <div class="fq-item__body">
+                  <div>
+                    <p>{f.a}</p>
                   </div>
                 </div>
               </details>
@@ -116,16 +157,29 @@ const faqSchema = {
           </div>
         </div>
       ))}
+
+      <p class="reveal fq-note" set:html={c.noteHtml} />
     </div>
+  </section>
 
-    <p class="reveal mx-auto mt-12 max-w-2xl text-center leading-relaxed text-[var(--text-muted)]" set:html={c.noteHtml} />
-  </Section>
-
-  <CTASection
-    title={c.cta.title}
-    body={c.cta.body}
-    primaryLabel={c.cta.primaryLabel}
-    secondaryLabel={c.cta.secondaryLabel}
-    secondaryHref="/pricing/"
-  />
+  <!-- Closing call to action -->
+  <section class="container-x pr-cta-wrap">
+    <div class="reveal pr-cta">
+      <svg class="pr-cta__peaks" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path d="M0 300 L0 210 L140 120 L230 180 L330 70 L450 190 L540 140 L660 230 L780 150 L900 220 L1040 110 L1200 200 L1200 300 Z" fill="#ffffff" fill-opacity="0.04" />
+        <path d="M0 300 L0 250 L180 170 L300 235 L420 150 L560 250 L700 200 L860 265 L1000 190 L1200 260 L1200 300 Z" fill="#ffffff" fill-opacity="0.05" />
+        <path d="M330 70 L372 113 L350 106 L330 124 L312 104 L296 108 Z" fill="#ffffff" fill-opacity="0.14" />
+      </svg>
+      <div>
+        <h2 class="pr-cta__title">{c.cta.title}</h2>
+        <p class="pr-cta__text">{c.cta.body}</p>
+        <p class="pr-cta__call">{cta.callNote} <a href={site.phoneHref}>{site.phone}</a></p>
+      </div>
+      <div class="pr-cta__actions">
+        <a href={contactHref} class="pr-btn pr-btn--red">{c.cta.primaryLabel}<Icon name="arrow" size={18} /></a>
+        <a href={pricingHref} class="pr-cta__link">{c.cta.secondaryLabel}<Icon name="arrow" size={16} /></a>
+      </div>
+    </div>
+  </section>
+ </div>
 </BaseLayout>

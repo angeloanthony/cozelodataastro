@@ -1,0 +1,226 @@
+/*
+  FAQ page (/faq/ and its localized routes).
+  Imported by FaqPage.astro together with pricing.css: the page wrapper
+  carries both `.pr` and `.fq`, so the design tokens (--pr-*), the hero,
+  button and closing-CTA classes come from pricing.css. This file adds only
+  what this page needs.
+
+  Contents
+    1. Hero index of the categories
+    2. Category rows
+    3. Accordion
+    4. Closing note
+*/
+
+/* 1. Hero index ----------------------------------------------------------- */
+.fq-index {
+  border-radius: var(--pr-radius-lg);
+  padding: var(--pr-pad);
+  color: #fff;
+  background:
+    radial-gradient(70% 90% at 100% 0%, rgb(215 25 32 / 0.3), transparent 60%),
+    linear-gradient(160deg, var(--pr-navy), var(--pr-navy-deep));
+  box-shadow: var(--pr-shadow-2);
+  animation: pr-rise 1s var(--pr-ease) 200ms both;
+}
+.fq-index__title {
+  margin-bottom: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #ff9d7a;
+}
+.fq-index ul {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.6rem;
+}
+.fq-index a {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.6rem;
+  min-height: 3rem;
+  border: 1px solid rgb(255 255 255 / 0.14);
+  border-radius: var(--pr-radius-sm);
+  padding: 0.5rem 0.85rem;
+  font-family: var(--font-display);
+  font-weight: 700;
+  background: rgb(255 255 255 / 0.04);
+  transition:
+    transform var(--pr-med) var(--pr-ease),
+    border-color var(--pr-fast) var(--pr-ease),
+    background-color var(--pr-fast) var(--pr-ease);
+}
+.fq-index a:hover,
+.fq-index a:focus-visible {
+  transform: translateY(-2px);
+  border-color: rgb(255 255 255 / 0.4);
+  background: rgb(255 255 255 / 0.1);
+}
+.fq-index__n {
+  display: grid;
+  place-items: center;
+  min-width: 1.6rem;
+  height: 1.6rem;
+  border-radius: 999px;
+  padding-inline: 0.4rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #fff;
+  background: var(--pr-red);
+}
+.fq-index :focus-visible {
+  outline-color: #fff;
+}
+
+/* 2. Category rows -------------------------------------------------------- */
+.fq-groups {
+  display: grid;
+  gap: clamp(2rem, 1.5rem + 2vw, 3.5rem);
+}
+.fq-group {
+  display: grid;
+  gap: 1rem;
+  scroll-margin-top: calc(var(--header-h) + 1rem);
+}
+@media (min-width: 900px) {
+  .fq-group {
+    grid-template-columns: 15rem minmax(0, 1fr);
+    gap: var(--pr-gap);
+    align-items: start;
+  }
+  .fq-group__head {
+    position: sticky;
+    top: calc(var(--header-h) + 1.5rem);
+  }
+}
+.fq-group__n {
+  display: block;
+  font-family: var(--font-display);
+  font-size: 2.5rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: color-mix(in srgb, var(--pr-red) 22%, transparent);
+}
+.fq-group__title {
+  margin-top: 0.35rem;
+  font-size: clamp(1.4rem, 1.2rem + 0.8vw, 1.85rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+.fq-group__title::after {
+  content: "";
+  display: block;
+  width: 2.5rem;
+  height: 4px;
+  margin-top: 0.75rem;
+  border-radius: 999px;
+  background: var(--pr-red);
+}
+
+/* 3. Accordion ------------------------------------------------------------ */
+.fq-list {
+  overflow: hidden;
+  border: 1.5px solid var(--pr-border);
+  border-radius: var(--pr-radius-lg);
+  background: var(--pr-card);
+  box-shadow: var(--pr-shadow-1);
+}
+.fq-item + .fq-item {
+  border-top: 1px solid var(--pr-border);
+}
+.fq-item summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  min-height: 3.75rem;
+  padding: 1.1rem clamp(1.1rem, 0.9rem + 1vw, 1.75rem);
+  cursor: pointer;
+  list-style: none;
+  font-family: var(--font-display);
+  font-size: 1.05rem;
+  font-weight: 700;
+  line-height: 1.35;
+  letter-spacing: -0.01em;
+  transition: color var(--pr-fast) var(--pr-ease);
+}
+.fq-item summary::-webkit-details-marker {
+  display: none;
+}
+.fq-item summary:hover,
+.fq-item[open] summary {
+  color: var(--pr-accent-text);
+}
+.fq-item summary:focus-visible {
+  outline-offset: -3px;
+}
+.fq-item__mark {
+  display: grid;
+  flex-shrink: 0;
+  place-items: center;
+  width: 2rem;
+  height: 2rem;
+  border-radius: 999px;
+  font-size: 1.3rem;
+  font-weight: 500;
+  line-height: 1;
+  color: var(--pr-accent-text);
+  background: var(--pr-red-soft);
+  transition:
+    transform var(--pr-med) var(--pr-ease),
+    color var(--pr-fast) var(--pr-ease),
+    background-color var(--pr-fast) var(--pr-ease);
+}
+.fq-item[open] .fq-item__mark {
+  transform: rotate(45deg);
+  color: #fff;
+  background: var(--pr-red);
+}
+/* Height animates through the grid row, so no fixed max-height is needed */
+.fq-item__body {
+  display: grid;
+  grid-template-rows: 0fr;
+  transition: grid-template-rows var(--pr-med) var(--pr-ease);
+}
+.fq-item[open] .fq-item__body {
+  grid-template-rows: 1fr;
+}
+.fq-item__body > div {
+  overflow: hidden;
+}
+.fq-item__body p {
+  max-width: 46rem;
+  padding: 0 clamp(1.1rem, 0.9rem + 1vw, 1.75rem) 1.35rem;
+  line-height: 1.7;
+  color: var(--pr-text-2);
+}
+@media (prefers-reduced-motion: reduce) {
+  .fq-item__body,
+  .fq-item__mark,
+  .fq-index a {
+    transition: none;
+  }
+}
+
+/* 4. Closing note --------------------------------------------------------- */
+.fq-note {
+  max-width: 46rem;
+  margin-inline: auto;
+  border-left: 4px solid var(--pr-red);
+  border-radius: 0 var(--pr-radius-sm) var(--pr-radius-sm) 0;
+  padding: 1.1rem 1.4rem;
+  line-height: 1.7;
+  color: var(--pr-text-2);
+  background: var(--pr-card);
+  box-shadow: var(--pr-shadow-1);
+}
+.fq-note a {
+  color: var(--pr-accent-text);
+}
