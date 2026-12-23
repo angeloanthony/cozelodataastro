@@ -1,0 +1,578 @@
+/*
+  Home page (/ and its localized routes).
+  Imported by HomePage.astro together with pricing.css: the page wrapper
+  carries both `.pr` and `.hm`, so the design tokens (--pr-*), heading,
+  card, guarantee-card, check-list, panel, button and closing-CTA classes
+  come from pricing.css. This file adds only what the home page needs.
+
+  BACKGROUND: the home page keeps its fixed backdrop photo (rendered by
+  HomePage.astro behind everything). `.hm` is therefore transparent, and only
+  the sections marked `.hm-band` paint an opaque background over the photo —
+  the same alternation the page had before.
+
+  Contents
+    1. Wrapper, section rhythm, eyebrow
+    2. Hero
+    3. Connected path
+    4. Split layouts, quote, concept grid
+    5. Hosting
+    6. Cozelos.com platform panel
+    7. Process rail
+    8. Technology list, credibility card
+*/
+
+/* 1. Wrapper -------------------------------------------------------------- */
+.pr.hm {
+  background: transparent;
+}
+.hm-section {
+  padding-block: var(--pr-section-y);
+}
+.hm-band {
+  border-block: 1px solid var(--pr-border);
+  background: var(--pr-bg);
+}
+.hm-eyebrow {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  letter-spacing: 0.2em;
+  text-transform: uppercase;
+  color: var(--pr-accent-text);
+}
+.hm-head {
+  display: grid;
+  gap: 0.6rem;
+  max-width: 48rem;
+  margin-bottom: clamp(1.5rem, 1.2rem + 1.4vw, 2.5rem);
+}
+.hm-lead {
+  font-size: var(--pr-lead);
+  line-height: 1.65;
+  color: var(--pr-text-2);
+}
+.hm-small {
+  max-width: 48rem;
+  margin-top: 1.25rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: var(--pr-text-2);
+}
+.hm-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.75rem 1.5rem;
+  margin-top: 1.75rem;
+}
+.hm-link {
+  font-size: 0.925rem;
+  font-weight: 700;
+  color: var(--pr-accent-text);
+  text-decoration: underline;
+  text-underline-offset: 4px;
+}
+
+/* 2. Hero ----------------------------------------------------------------- */
+.hm-hero {
+  position: relative;
+  padding-top: calc(var(--header-h) + clamp(2.5rem, 1.5rem + 4vw, 5rem));
+  padding-bottom: clamp(2.5rem, 2rem + 3vw, 4.5rem);
+}
+.hm-hero__inner {
+  display: grid;
+  gap: clamp(2rem, 1.5rem + 3vw, 3.5rem);
+  align-items: center;
+}
+@media (min-width: 1024px) {
+  .hm-hero__inner {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.hm-hero__copy > * {
+  animation: pr-rise 0.8s var(--pr-ease) both;
+}
+.hm-hero__copy > :nth-child(2) { animation-delay: 60ms; }
+.hm-hero__copy > :nth-child(3) { animation-delay: 110ms; }
+.hm-hero__copy > :nth-child(4) { animation-delay: 160ms; }
+.hm-hero__copy > :nth-child(5) { animation-delay: 210ms; }
+.hm-hero__copy > :nth-child(6) { animation-delay: 260ms; }
+.hm-hero__copy > :nth-child(7) { animation-delay: 310ms; }
+.hm-hero__art {
+  animation: pr-rise 1s var(--pr-ease) 200ms both;
+}
+.hm-badge {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.5rem;
+  border: 1px solid color-mix(in srgb, var(--pr-red) 30%, var(--pr-border));
+  border-radius: 999px;
+  padding: 0.35rem 0.9rem;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--pr-accent-text);
+  background: var(--pr-card);
+}
+.hm-hero__title {
+  margin-top: 1.25rem;
+  font-size: clamp(2.75rem, 1.6rem + 6vw, 5.25rem);
+  font-weight: 800;
+  line-height: 0.98;
+  letter-spacing: -0.04em;
+}
+.hm-hero__title span {
+  display: block;
+}
+.hm-hero__title span:last-child {
+  color: var(--pr-accent-text);
+}
+.hm-hero__motto {
+  margin-top: 1.1rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 1rem + 0.7vw, 1.5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--pr-accent-text);
+}
+.hm-hero__kicker {
+  margin-top: 1.1rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.15rem, 1rem + 0.7vw, 1.5rem);
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.hm-hero__lead {
+  max-width: 36rem;
+  margin-top: 0.75rem;
+  font-size: var(--pr-lead);
+  line-height: 1.65;
+  color: var(--pr-text-2);
+}
+.hm-trust {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+  margin-top: 1.75rem;
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--pr-text-2);
+}
+.hm-trust li {
+  display: flex;
+  align-items: center;
+  gap: 0.45rem;
+}
+.hm-trust svg {
+  color: var(--pr-accent-text);
+}
+.hm-hero .pr-info {
+  max-width: 52rem;
+  margin-top: clamp(2rem, 1.5rem + 2vw, 3rem);
+}
+
+/* 3. Connected path ------------------------------------------------------- */
+.hm-flow {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(8.5rem, 1fr));
+  gap: 0.75rem;
+}
+.hm-flow li {
+  position: relative;
+  display: grid;
+  gap: 0.7rem;
+  align-content: start;
+  height: 100%;
+  border: 1.5px solid var(--pr-border);
+  border-radius: var(--pr-radius-sm);
+  padding: 1rem;
+  background: var(--pr-card);
+  transition: transform var(--pr-med) var(--pr-ease), border-color var(--pr-med) var(--pr-ease);
+}
+.hm-flow li:hover {
+  transform: translateY(-3px);
+  border-color: color-mix(in srgb, var(--pr-red) 50%, var(--pr-border));
+}
+.hm-flow__icon {
+  display: grid;
+  place-items: center;
+  width: 2.5rem;
+  height: 2.5rem;
+  border-radius: 0.6rem;
+  color: var(--pr-accent-text);
+  background: var(--pr-red-soft);
+}
+.hm-flow li:last-child .hm-flow__icon {
+  color: #fff;
+  background: linear-gradient(135deg, var(--pr-red), var(--pr-red-dark));
+}
+.hm-flow__label {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 700;
+  line-height: 1.25;
+}
+.hm-flow__arrow {
+  position: absolute;
+  top: 0.6rem;
+  right: 0.6rem;
+  color: var(--pr-text-2);
+}
+
+/* 4. Splits, quote, concepts ---------------------------------------------- */
+.hm-split {
+  display: grid;
+  gap: clamp(2rem, 1.5rem + 3vw, 3.5rem);
+  align-items: center;
+}
+@media (min-width: 1024px) {
+  .hm-split {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .hm-split--5-7 {
+    grid-template-columns: minmax(0, 5fr) minmax(0, 7fr);
+  }
+}
+.hm-title {
+  font-size: var(--pr-h2);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.025em;
+}
+.hm-quote {
+  margin-top: 1.5rem;
+  border-left: 4px solid var(--pr-red);
+  padding-left: 1.25rem;
+  font-family: var(--font-display);
+  font-size: clamp(1.1rem, 1rem + 0.5vw, 1.35rem);
+  font-weight: 700;
+  line-height: 1.4;
+}
+.hm-concepts {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 14rem), 1fr));
+  gap: var(--pr-gap);
+}
+@media (max-width: 479px) {
+  .hm-concepts {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+.hm-concept__title {
+  margin-top: 0.9rem;
+  font-size: 1.05rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.hm-concept__text {
+  margin-top: 0.25rem;
+  font-size: 0.9rem;
+  line-height: 1.55;
+  color: var(--pr-text-2);
+}
+
+/* 5. Hosting -------------------------------------------------------------- */
+.hm-three {
+  margin-top: 1.75rem;
+  border: 1.5px solid color-mix(in srgb, var(--pr-red) 55%, var(--pr-border));
+  border-radius: var(--pr-radius-lg);
+  padding: var(--pr-pad);
+  background: linear-gradient(160deg, color-mix(in srgb, var(--pr-red) 5%, var(--pr-card)), var(--pr-card) 55%);
+  box-shadow: var(--pr-shadow-1);
+}
+.hm-three dl > div {
+  padding-block: 0.75rem;
+  border-top: 1px solid var(--pr-border);
+}
+.hm-three dl > div:first-child {
+  border-top: 0;
+}
+.hm-three dt {
+  font-family: var(--font-display);
+  font-weight: 800;
+}
+.hm-three dd {
+  margin-top: 0.15rem;
+  font-size: 0.925rem;
+  line-height: 1.55;
+  color: var(--pr-text-2);
+}
+.hm-three__note {
+  margin-top: 0.5rem;
+  font-size: 0.925rem;
+  font-weight: 700;
+}
+.hm-options {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 17rem), 1fr));
+  gap: var(--pr-gap);
+}
+.hm-option {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  border: 1.5px solid var(--pr-border);
+  border-radius: var(--pr-radius-lg);
+  padding: var(--pr-pad);
+  background: var(--pr-card);
+  box-shadow: var(--pr-shadow-1);
+  transition:
+    transform var(--pr-med) var(--pr-ease),
+    box-shadow var(--pr-med) var(--pr-ease),
+    border-color var(--pr-med) var(--pr-ease);
+}
+.hm-option:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--pr-red) 45%, var(--pr-border));
+  box-shadow: var(--pr-shadow-2);
+}
+.hm-option__icon {
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: var(--pr-radius-sm);
+  color: var(--pr-accent-text);
+  background: var(--pr-red-soft);
+}
+.hm-option__title {
+  margin-top: 1.1rem;
+  font-size: 1.25rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.hm-option__text {
+  flex: 1;
+  margin-top: 0.5rem;
+  line-height: 1.6;
+  color: var(--pr-text-2);
+}
+.hm-option .pr-checks {
+  margin-top: 1.25rem;
+  padding-top: 1.25rem;
+  border-top: 1px solid var(--pr-border);
+}
+
+/* Channel cards (search, AI, voice) */
+.hm-channel {
+  height: 100%;
+  border: 1.5px solid var(--pr-border);
+  border-radius: var(--pr-radius-lg);
+  padding: 1.25rem;
+  background: var(--pr-card);
+  box-shadow: var(--pr-shadow-1);
+  transition:
+    transform var(--pr-med) var(--pr-ease),
+    box-shadow var(--pr-med) var(--pr-ease),
+    border-color var(--pr-med) var(--pr-ease);
+}
+.hm-channel:hover {
+  transform: translateY(-4px);
+  border-color: color-mix(in srgb, var(--pr-red) 45%, var(--pr-border));
+  box-shadow: var(--pr-shadow-2);
+}
+.hm-channel__title {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  margin-top: 1.1rem;
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.hm-channel__title svg {
+  color: var(--pr-accent-text);
+}
+
+/* 6. Platform panel ------------------------------------------------------- */
+.hm-platform {
+  position: relative;
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+  overflow: hidden;
+  margin-top: var(--pr-gap);
+  border-radius: var(--pr-radius-lg);
+  padding: clamp(1.75rem, 1.2rem + 3vw, 3.25rem);
+  color: #fff;
+  background:
+    radial-gradient(50% 120% at 0% 0%, rgb(215 25 32 / 0.4), transparent 60%),
+    radial-gradient(40% 90% at 100% 100%, rgb(241 90 36 / 0.2), transparent 60%),
+    linear-gradient(135deg, var(--pr-navy), var(--pr-navy-deep));
+  box-shadow: var(--pr-shadow-2);
+}
+@media (min-width: 1024px) {
+  .hm-platform {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 1fr);
+  }
+}
+.hm-platform__eyebrow,
+.hm-platform__label {
+  font-size: 0.75rem;
+  font-weight: 700;
+  letter-spacing: 0.17em;
+  text-transform: uppercase;
+  color: rgb(255 255 255 / 0.62);
+}
+.hm-platform__title {
+  margin-top: 0.75rem;
+  font-size: clamp(1.5rem, 1.2rem + 1.6vw, 2.4rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+}
+.hm-platform__text {
+  max-width: 42rem;
+  margin-top: 1rem;
+  line-height: 1.65;
+  color: rgb(255 255 255 / 0.78);
+}
+.hm-platform__note,
+.hm-platform__pricenote {
+  max-width: 42rem;
+  margin-top: 0.9rem;
+  font-size: 0.875rem;
+  line-height: 1.6;
+  color: rgb(255 255 255 / 0.58);
+}
+.hm-platform__price {
+  display: flex;
+  align-items: baseline;
+  gap: 0.35rem;
+  margin-top: 0.25rem;
+  font-family: var(--font-display);
+  font-size: clamp(3rem, 2.4rem + 2.5vw, 4rem);
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.03em;
+}
+.hm-platform__price span {
+  font-size: 1.2rem;
+  font-weight: 500;
+  letter-spacing: 0;
+  color: rgb(255 255 255 / 0.7);
+}
+.hm-platform__pricenote {
+  margin-bottom: 1.5rem;
+}
+.hm-platform :focus-visible {
+  outline-color: #fff;
+}
+
+/* 7. Process rail --------------------------------------------------------- */
+.hm-steps {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 11rem), 1fr));
+  gap: 2rem var(--pr-gap);
+}
+.hm-step {
+  position: relative;
+}
+.hm-step__icon {
+  position: relative;
+  display: grid;
+  place-items: center;
+  width: 3rem;
+  height: 3rem;
+  border-radius: var(--pr-radius-sm);
+  color: #fff;
+  background: linear-gradient(135deg, var(--pr-red), var(--pr-red-dark));
+  box-shadow: 0 12px 22px -12px var(--pr-red);
+}
+/* Connector to the next step, on wide screens only */
+@media (min-width: 1200px) {
+  .hm-step:not(:last-child)::before {
+    content: "";
+    position: absolute;
+    left: 3.5rem;
+    right: calc(var(--pr-gap) * -1 + 0.5rem);
+    top: 1.5rem;
+    height: 2px;
+    background: var(--pr-border);
+  }
+}
+.hm-step__n {
+  margin-top: 1rem;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: var(--pr-accent-text);
+}
+.hm-step__title {
+  font-size: 1.2rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+}
+.hm-step__text {
+  margin-top: 0.35rem;
+  font-size: 0.925rem;
+  line-height: 1.55;
+  color: var(--pr-text-2);
+}
+
+/* 8. Technology and credibility ------------------------------------------- */
+.hm-tech {
+  border: 1.5px solid var(--pr-border);
+  border-radius: var(--pr-radius-lg);
+  background: var(--pr-card);
+  box-shadow: var(--pr-shadow-1);
+}
+.hm-tech > div {
+  display: grid;
+  gap: 0.25rem 1.5rem;
+  padding: 1.15rem var(--pr-pad);
+  border-top: 1px solid var(--pr-border);
+}
+.hm-tech > div:first-child {
+  border-top: 0;
+}
+@media (min-width: 640px) {
+  .hm-tech > div {
+    grid-template-columns: 9rem minmax(0, 1fr);
+  }
+}
+.hm-tech dt {
+  font-family: var(--font-mono);
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--pr-accent-text);
+}
+.hm-tech dd {
+  font-size: 0.925rem;
+  line-height: 1.6;
+  color: var(--pr-text-2);
+}
+.hm-cred {
+  display: grid;
+  gap: 1.25rem;
+  align-items: center;
+  margin-top: 3rem;
+  border: 1.5px solid var(--pr-border);
+  border-left: 4px solid var(--pr-red);
+  border-radius: var(--pr-radius);
+  padding: var(--pr-pad);
+  background: var(--pr-card);
+  box-shadow: var(--pr-shadow-1);
+}
+@media (min-width: 900px) {
+  .hm-cred {
+    grid-template-columns: minmax(0, 1fr) auto;
+  }
+}
+.hm-cred p {
+  line-height: 1.65;
+  color: var(--pr-text-2);
+}
+.hm-cred div {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1.5rem;
+}
+.hm-center {
+  display: grid;
+  justify-items: center;
+  gap: 0.75rem;
+  margin-top: 2.5rem;
+  text-align: center;
+  font-size: 0.9rem;
+  color: var(--pr-text-2);
+}

@@ -32,17 +32,19 @@
  * WhoWeWorkWith, ProcessSteps, Results, Testimonials, OurPromise, FAQ teaser,
  * AnimatedCounter) are no longer rendered here. They were left in place, not
  * deleted, so nothing else is disturbed.
+ *
+ * Styles (2026-12-22 redesign): the page shares the pricing page's design
+ * system. The wrapper carries `.pr` (tokens, cards, buttons, closing CTA from
+ * pricing.css) and `.hm` (home.css). The fixed backdrop photo is unchanged:
+ * `.hm` is transparent and only the `.hm-band` sections cover the photo.
  */
+import "../../styles/pricing.css";
+import "../../styles/home.css";
 import { Image } from "astro:assets";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import Section from "../Section.astro";
-import SectionLabel from "../SectionLabel.astro";
-import AiSummary from "../AiSummary.astro";
-import Button from "../Button.astro";
 import Icon from "../Icon.astro";
 import FeaturedProjects from "../FeaturedProjects.astro";
 import GoogleReviewButton from "../GoogleReviewButton.astro";
-import CTASection from "../CTASection.astro";
 import EcosystemArt from "../art/EcosystemArt.astro";
 import TemplateVsCustomArt from "../art/TemplateVsCustomArt.astro";
 import SiteSketch from "../art/SiteSketch.astro";
@@ -51,7 +53,7 @@ import AffiliateArt from "../art/AffiliateArt.astro";
 import SpeedArt from "../art/SpeedArt.astro";
 import { site, commercialFacts } from "../../data/site";
 import { getImage } from "../../lib/images";
-import { getLangFromUrl } from "../../data/i18n";
+import { getLangFromUrl, t as tChrome } from "../../data/i18n";
 import { getPageContent, localizeHref, interp } from "../../i18n/content";
 import { getShared } from "../../i18n/shared";
 
@@ -78,9 +80,9 @@ const sketchVariants = [
   "professional", "contractor", "restaurant", "hotel",
   "retail", "local", "publisher", "specialized",
 ] as const;
-const card =
-  "rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] transition-[border-color,transform] duration-300 hover:border-[var(--color-brand)]/40";
-const accent = "text-[var(--color-brand)] dark:text-[var(--color-brand-400)]";
+const shared = getShared(lang);
+// "Call {phone} for a free quote." split on the number so it renders as a link.
+const [beforePhone, afterPhone = ""] = tChrome("summary.quote", lang).split("{phone}");
 ---
 <BaseLayout title={c.meta.title} description={t(c.meta.description)}>
   {heroImage && (
@@ -101,199 +103,207 @@ const accent = "text-[var(--color-brand)] dark:text-[var(--color-brand-400)]";
     </div>
   )}
 
+ <div class="pr hm">
   <!-- 1 · HERO ------------------------------------------------------------- -->
-  <section class="relative overflow-hidden pt-32 pb-14 sm:pt-40 sm:pb-20">
-    <div class="bg-grid pointer-events-none absolute inset-0 -z-10 opacity-50" aria-hidden="true"></div>
-    <div class="container-x grid items-center gap-12 lg:grid-cols-12 lg:gap-10">
-      <div class="lg:col-span-6">
-        <div class="reveal"><SectionLabel>{c.hero.badge}</SectionLabel></div>
-        <h1 class="reveal mt-6 font-display text-[clamp(2.75rem,9vw,5.25rem)] font-extrabold leading-[0.98] tracking-tight" data-delay="60">
-          {c.hero.h1Words.map((w: string, i: number) => (
-            <span class:list={["block", i === c.hero.h1Words.length - 1 && "text-gradient"]}>{w}</span>
-          ))}
-        </h1>
-        <p class="reveal mt-5 font-display text-xl font-bold tracking-tight text-[var(--color-brand)] sm:text-2xl dark:text-[var(--color-brand-400)]" data-delay="100">{motto}</p>
-        <p class="reveal mt-5 font-display text-xl font-bold tracking-tight sm:text-2xl" data-delay="120">{c.hero.kicker}</p>
-        <p class="reveal mt-3 max-w-xl text-lg leading-relaxed text-[var(--text-muted)]" data-delay="160">{c.hero.lead}</p>
-
-        <div class="reveal mt-8 flex flex-wrap items-center gap-3" data-delay="200">
-          <Button href={contactHref} size="lg" magnetic icon="arrow">{c.hero.primaryCta}</Button>
-          <Button href="#growth" size="lg" variant="secondary">{c.hero.secondaryCta}</Button>
-        </div>
-
-        <ul class="reveal mt-8 flex flex-wrap gap-x-6 gap-y-2 text-sm font-medium text-[var(--text-muted)]" data-delay="240">
-          {c.hero.trust.map((item: string) => (
-            <li class="flex items-center gap-2">
-              <Icon name="check" size={16} class={accent} />{t(item)}
-            </li>
-          ))}
-        </ul>
-      </div>
-
-      <div class="reveal lg:col-span-6" data-delay="180">
-        <EcosystemArt alt={c.hero.art.alt} labels={c.hero.art.labels} />
-      </div>
-    </div>
-
+  <section class="hm-hero">
     <div class="container-x">
-      <AiSummary class="mt-12"><Fragment set:html={t(c.hero.summaryHtml)} /></AiSummary>
+      <div class="hm-hero__inner">
+        <div class="hm-hero__copy">
+          <p><span class="hm-badge"><Icon name="award" size={15} />{c.hero.badge}</span></p>
+          <h1 class="hm-hero__title">
+            {c.hero.h1Words.map((w: string) => <span>{w}</span>)}
+          </h1>
+          <p class="hm-hero__motto">{motto}</p>
+          <p class="hm-hero__kicker">{c.hero.kicker}</p>
+          <p class="hm-hero__lead">{c.hero.lead}</p>
+          <div class="hm-actions">
+            <a href={contactHref} class="pr-btn pr-btn--red">{c.hero.primaryCta}<Icon name="arrow" size={18} /></a>
+            <a href="#growth" class="pr-btn pr-btn--line">{c.hero.secondaryCta}</a>
+          </div>
+          <ul class="hm-trust">
+            {c.hero.trust.map((item: string) => (
+              <li><Icon name="check" size={16} />{t(item)}</li>
+            ))}
+          </ul>
+        </div>
+        <div class="hm-hero__art">
+          <EcosystemArt alt={c.hero.art.alt} labels={c.hero.art.labels} />
+        </div>
+      </div>
+
+      <div class="reveal pr-info">
+        <Icon name="doc" size={20} />
+        <p>
+          <Fragment set:html={t(c.hero.summaryHtml)} />{" "}
+          <span>{beforePhone}<a href={site.phoneHref}>{site.phone}</a>{afterPhone}</span>
+        </p>
+      </div>
     </div>
   </section>
 
   <!-- The connected path (growth ecosystem at a glance) --------------------- -->
-  <section id="growth" class="scroll-mt-28 border-y border-[var(--border)] bg-[var(--surface-2)]">
-    <div class="container-x py-14">
-      <div class="reveal max-w-2xl">
-        <SectionLabel>{c.flow.eyebrow}</SectionLabel>
-        <h2 class="mt-4 font-display text-2xl font-extrabold tracking-tight sm:text-3xl">{c.flow.title}</h2>
+  <section id="growth" class="hm-section hm-band scroll-mt-28">
+    <div class="container-x">
+      <div class="hm-head">
+        <p class="reveal hm-eyebrow">{c.flow.eyebrow}</p>
+        <h2 class="reveal pr-h2" data-delay="60">{c.flow.title}</h2>
       </div>
-      <ol class="mt-8 grid grid-cols-2 gap-3 sm:grid-cols-4 lg:grid-cols-8">
+      <ol class="hm-flow">
         {c.flow.steps.map((s: any, i: number) => (
-          <li class="reveal relative flex flex-col items-start gap-3 rounded-2xl border border-[var(--border)] bg-[var(--surface)] p-4" data-delay={i * 50}>
-            <span class:list={["grid h-10 w-10 place-items-center rounded-xl", i === c.flow.steps.length - 1 ? "bg-[var(--color-brand)] text-white" : `bg-[var(--color-brand)]/10 ${accent}`]}>
-              <Icon name={s.icon} size={20} />
-            </span>
-            <span class="font-display text-sm font-bold leading-tight tracking-tight">{s.label}</span>
-            {i < c.flow.steps.length - 1 && (
-              <Icon name="arrow" size={14} class="absolute right-2 top-2 text-[var(--text-subtle)]" />
-            )}
+          <li class="reveal" data-delay={i * 50}>
+            <span class="hm-flow__icon"><Icon name={s.icon} size={20} /></span>
+            <span class="hm-flow__label">{s.label}</span>
+            {i < c.flow.steps.length - 1 && <Icon name="arrow" size={14} class="hm-flow__arrow" />}
           </li>
         ))}
       </ol>
-      <p class="reveal mt-6 max-w-3xl text-sm leading-relaxed text-[var(--text-subtle)]">{c.flow.caption}</p>
+      <p class="reveal hm-small">{c.flow.caption}</p>
     </div>
   </section>
 
   <!-- 2 · WHAT MAKES US DIFFERENT ----------------------------------------- -->
-  <Section class="!pb-10">
-    <div class="grid items-center gap-12 lg:grid-cols-2">
-      <div>
-        <div class="reveal"><SectionLabel>{c.different.eyebrow}</SectionLabel></div>
-        <h2 class="reveal mt-4 font-display text-3xl font-extrabold tracking-tight sm:text-5xl" data-delay="60">{c.different.title}</h2>
-        <p class="reveal mt-5 text-lg leading-relaxed text-[var(--text-muted)]" data-delay="120">{c.different.lead}</p>
-        <blockquote class="reveal mt-7 border-l-4 border-[var(--color-brand)] pl-5 font-display text-xl font-bold leading-snug tracking-tight" data-delay="160">
-          {c.different.quote}
-        </blockquote>
+  <section class="hm-section">
+    <div class="container-x">
+      <div class="hm-split">
+        <div>
+          <p class="reveal hm-eyebrow">{c.different.eyebrow}</p>
+          <h2 class="reveal hm-title mt-3" data-delay="60">{c.different.title}</h2>
+          <p class="reveal hm-lead mt-4" data-delay="120">{c.different.lead}</p>
+          <blockquote class="reveal hm-quote" data-delay="160">{c.different.quote}</blockquote>
+        </div>
+        <TemplateVsCustomArt class="reveal" templateLabel={c.different.templateLabel} customLabel={c.different.customLabel} />
       </div>
-      <TemplateVsCustomArt class="reveal" templateLabel={c.different.templateLabel} customLabel={c.different.customLabel} />
+      <ul class="pr-guarantees mt-12">
+        {c.different.points.map((p: any, i: number) => (
+          <li class="reveal" data-delay={(i % 3) * 70}>
+            <div class="pr-guarantee">
+              <span class="pr-guarantee__icon"><Icon name={p.icon} size={22} /></span>
+              <div>
+                <h3 class="pr-guarantee__title">{p.title}</h3>
+                <p class="pr-guarantee__text">{p.body}</p>
+              </div>
+            </div>
+          </li>
+        ))}
+      </ul>
     </div>
-    <ul class="mt-14 grid gap-x-10 gap-y-8 sm:grid-cols-2 lg:grid-cols-3">
-      {c.different.points.map((p: any, i: number) => (
-        <li class="reveal flex gap-4" data-delay={i * 50}>
-          <span class={`grid h-11 w-11 shrink-0 place-items-center rounded-xl bg-[var(--color-brand)]/10 ${accent}`}><Icon name={p.icon} size={21} /></span>
-          <div>
-            <h3 class="font-display text-lg font-bold tracking-tight">{p.title}</h3>
-            <p class="mt-1 text-sm leading-relaxed text-[var(--text-muted)]">{p.body}</p>
-          </div>
-        </li>
-      ))}
-    </ul>
-  </Section>
+  </section>
 
   <!-- 3 · CUSTOM WEBSITE DEVELOPMENT -------------------------------------- -->
-  <Section eyebrow={c.build.eyebrow} title={c.build.title} lead={c.build.lead}>
-    <ul class="grid grid-cols-2 gap-x-5 gap-y-8 lg:grid-cols-4">
-      {c.build.types.map((ty: any, i: number) => (
-        <li class="reveal" data-delay={(i % 4) * 60}>
-          <SiteSketch variant={sketchVariants[i] ?? "professional"} />
-          <h3 class="mt-4 font-display text-base font-bold tracking-tight sm:text-lg">{ty.label}</h3>
-          <p class="mt-1 text-sm leading-relaxed text-[var(--text-muted)]">{ty.body}</p>
-        </li>
-      ))}
-    </ul>
-    <p class="reveal mt-8 text-sm text-[var(--text-subtle)]">{c.build.conceptNote}</p>
-    <div class="reveal mt-8">
-      <Button href={L("/website-development/")} variant="secondary" size="lg" icon="arrow">{c.build.cta}</Button>
+  <section class="hm-section hm-band">
+    <div class="container-x">
+      <div class="hm-head">
+        <p class="reveal hm-eyebrow">{c.build.eyebrow}</p>
+        <h2 class="reveal pr-h2" data-delay="60">{c.build.title}</h2>
+        <p class="reveal hm-lead" data-delay="120">{c.build.lead}</p>
+      </div>
+      <ul class="hm-concepts">
+        {c.build.types.map((ty: any, i: number) => (
+          <li class="reveal" data-delay={(i % 4) * 60}>
+            <SiteSketch variant={sketchVariants[i] ?? "professional"} />
+            <h3 class="hm-concept__title">{ty.label}</h3>
+            <p class="hm-concept__text">{ty.body}</p>
+          </li>
+        ))}
+      </ul>
+      <p class="reveal hm-small">{c.build.conceptNote}</p>
+      <div class="reveal hm-actions">
+        <a href={L("/website-development/")} class="pr-btn pr-btn--line">{c.build.cta}<Icon name="arrow" size={18} /></a>
+      </div>
     </div>
-  </Section>
+  </section>
 
   <!-- 4 · HOSTING & OWNERSHIP (no price) ---------------------------------- -->
-  <section class="bg-[var(--surface-2)]">
-    <div class="container-x py-20">
-      <div class="grid gap-12 lg:grid-cols-12">
-        <div class="lg:col-span-5">
-          <div class="reveal"><SectionLabel>{c.hosting.eyebrow}</SectionLabel></div>
-          <h2 class="reveal mt-4 font-display text-3xl font-extrabold tracking-tight sm:text-4xl" data-delay="60">{t(c.hosting.title)}</h2>
-          <p class="reveal mt-4 text-lg leading-relaxed text-[var(--text-muted)]" data-delay="120">{c.hosting.lead}</p>
+  <section class="hm-section">
+    <div class="container-x hm-split hm-split--5-7">
+      <div>
+        <p class="reveal hm-eyebrow">{c.hosting.eyebrow}</p>
+        <h2 class="reveal hm-title mt-3" data-delay="60">{t(c.hosting.title)}</h2>
+        <p class="reveal hm-lead mt-4" data-delay="120">{c.hosting.lead}</p>
 
-          <div class="reveal mt-8 rounded-3xl border border-[var(--color-brand)]/30 bg-[var(--surface)] p-7" data-delay="160">
-            <p class="text-sm font-semibold uppercase tracking-[0.14em] text-[var(--text-subtle)]">{c.hosting.separateTitle}</p>
-            <dl class="mt-4 divide-y divide-[var(--border)]">
-              {c.hosting.separate.map((s: any) => (
-                <div class="py-3">
-                  <dt class="font-display text-base font-bold tracking-tight">{s.title}</dt>
-                  <dd class="mt-0.5 text-sm leading-relaxed text-[var(--text-muted)]">{t(s.body)}</dd>
-                </div>
-              ))}
-            </dl>
-            <p class="mt-3 text-sm font-semibold leading-relaxed">{c.hosting.separateNote}</p>
-            <div class="mt-6 flex flex-wrap items-center gap-x-5 gap-y-3">
-              <Button href={contactHref} size="lg" icon="arrow">{c.hosting.cta}</Button>
-              <a href={L("/pricing/")} class={`link-underline text-sm font-semibold ${accent}`}>{c.hosting.pricingLink}</a>
-            </div>
+        <div class="reveal hm-three" data-delay="160">
+          <p class="hm-eyebrow">{c.hosting.separateTitle}</p>
+          <dl class="mt-3">
+            {c.hosting.separate.map((s: any) => (
+              <div>
+                <dt>{s.title}</dt>
+                <dd>{t(s.body)}</dd>
+              </div>
+            ))}
+          </dl>
+          <p class="hm-three__note">{c.hosting.separateNote}</p>
+          <div class="hm-actions">
+            <a href={contactHref} class="pr-btn pr-btn--red">{c.hosting.cta}<Icon name="arrow" size={18} /></a>
+            <a href={L("/pricing/")} class="hm-link">{c.hosting.pricingLink}</a>
           </div>
         </div>
+      </div>
 
-        <div class="grid gap-5 sm:grid-cols-2 lg:col-span-7 lg:self-center">
-          {c.hosting.options.map((o: any, i: number) => (
-            <article class="reveal flex flex-col rounded-3xl border border-[var(--border)] bg-[var(--surface)] p-7" data-delay={i * 90}>
-              <span class={`grid h-12 w-12 place-items-center rounded-2xl bg-[var(--color-brand)]/10 ${accent}`}><Icon name={o.icon} size={24} /></span>
-              <h3 class="mt-5 font-display text-xl font-bold tracking-tight">{o.title}</h3>
-              <p class="mt-2 flex-1 text-sm leading-relaxed text-[var(--text-muted)]">{o.body}</p>
-              <ul class="mt-5 space-y-2.5 border-t border-[var(--border)] pt-5 text-sm">
+      <div class="hm-options">
+        {c.hosting.options.map((o: any, i: number) => (
+          <div class="reveal" data-delay={i * 90}>
+            <article class="hm-option">
+              <span class="hm-option__icon"><Icon name={o.icon} size={24} /></span>
+              <h3 class="hm-option__title">{o.title}</h3>
+              <p class="hm-option__text">{o.body}</p>
+              <ul class="pr-checks">
                 {o.points.map((pt: string) => (
-                  <li class="flex gap-2.5"><Icon name="check" size={16} class={`mt-0.5 shrink-0 ${accent}`} /><span>{t(pt)}</span></li>
+                  <li><Icon name="check" size={17} /><span>{t(pt)}</span></li>
                 ))}
               </ul>
             </article>
-          ))}
-        </div>
+          </div>
+        ))}
       </div>
     </div>
   </section>
 
   <!-- 5 · SEARCH AND AI VISIBILITY ---------------------------------------- -->
-  <Section eyebrow={c.discover.eyebrow} title={c.discover.title} lead={c.discover.lead}>
-    <div class="grid gap-6 md:grid-cols-3">
-      {c.discover.channels.map((ch: any, i: number) => (
-        <article class={`reveal p-5 ${card}`} data-delay={i * 80}>
-          <ChannelArt variant={channelVariants[i] ?? "search"} />
-          <h3 class="mt-5 flex items-center gap-2.5 font-display text-xl font-bold tracking-tight">
-            <Icon name={ch.icon} size={20} class={accent} />{ch.title}
-          </h3>
-          <p class="mt-2 text-sm leading-relaxed text-[var(--text-muted)]">{ch.body}</p>
-        </article>
-      ))}
-    </div>
+  <section class="hm-section hm-band">
+    <div class="container-x">
+      <div class="hm-head">
+        <p class="reveal hm-eyebrow">{c.discover.eyebrow}</p>
+        <h2 class="reveal pr-h2" data-delay="60">{c.discover.title}</h2>
+        <p class="reveal hm-lead" data-delay="120">{c.discover.lead}</p>
+      </div>
+      <div class="pr-cards">
+        {c.discover.channels.map((ch: any, i: number) => (
+          <div class="reveal" data-delay={i * 80}>
+            <article class="hm-channel">
+              <ChannelArt variant={channelVariants[i] ?? "search"} />
+              <h3 class="hm-channel__title"><Icon name={ch.icon} size={20} />{ch.title}</h3>
+              <p class="hm-concept__text mt-2">{ch.body}</p>
+            </article>
+          </div>
+        ))}
+      </div>
 
-    <!-- Cozelos.com — a related product, introduced as such -->
-    <div class="reveal relative mt-8 overflow-hidden rounded-[var(--radius-xl2)] bg-[var(--color-ink)] p-8 sm:p-12">
-      <div class="pointer-events-none absolute inset-0 opacity-70" aria-hidden="true"
-        style="background: radial-gradient(50% 90% at 0% 0%, color-mix(in srgb, var(--color-brand) 45%, transparent), transparent 60%);"></div>
-      <div class="relative grid items-center gap-8 lg:grid-cols-12">
-        <div class="lg:col-span-8">
-          <p class="text-xs font-bold uppercase tracking-[0.18em] text-white/60">{c.discover.platform.eyebrow} · {site.platform.name}</p>
-          <h3 class="mt-3 font-display text-2xl font-extrabold tracking-tight text-white sm:text-4xl">{c.discover.platform.title}</h3>
-          <p class="mt-4 max-w-2xl text-base leading-relaxed text-white/75">{c.discover.platform.body}</p>
-          <p class="mt-4 max-w-2xl text-sm leading-relaxed text-white/50">{t(c.discover.platform.note)}</p>
+      <!-- Cozelos.com — a related product, introduced as such -->
+      <div class="reveal hm-platform">
+        <div>
+          <p class="hm-platform__eyebrow">{c.discover.platform.eyebrow} · {site.platform.name}</p>
+          <h3 class="hm-platform__title">{c.discover.platform.title}</h3>
+          <p class="hm-platform__text">{c.discover.platform.body}</p>
+          <p class="hm-platform__note">{t(c.discover.platform.note)}</p>
         </div>
-        <div class="lg:col-span-4 lg:justify-self-end">
-          <p class="text-xs font-bold uppercase tracking-[0.16em] text-white/60">{c.discover.platform.priceLabel}</p>
-          <p class="mt-1 flex items-baseline gap-1 font-display font-extrabold tracking-tight text-white">
-            <span class="text-6xl">{t(c.discover.platform.price)}</span>
-            <span class="text-xl text-white/70">/{c.discover.platform.perMonth}</span>
-          </p>
-          <p class="mb-6 mt-2 max-w-xs text-sm leading-relaxed text-white/60">{c.discover.platform.priceNote}</p>
-          <Button href={platformHref} size="lg" icon="arrow" external={site.platform.live}>{c.discover.cta}</Button>
+        <div>
+          <p class="hm-platform__label">{c.discover.platform.priceLabel}</p>
+          <p class="hm-platform__price">{t(c.discover.platform.price)}<span>/{c.discover.platform.perMonth}</span></p>
+          <p class="hm-platform__pricenote">{c.discover.platform.priceNote}</p>
+          <a
+            href={platformHref}
+            class="pr-btn pr-btn--red"
+            {...(site.platform.live ? { target: "_blank", rel: "noopener noreferrer" } : {})}
+          >{c.discover.cta}<Icon name="arrow" size={18} /></a>
         </div>
       </div>
+      <p class="reveal hm-small">{c.discover.disclaimer}</p>
     </div>
-    <p class="reveal mt-6 max-w-3xl text-sm leading-relaxed text-[var(--text-subtle)]">{c.discover.disclaimer}</p>
-  </Section>
+  </section>
 
   <!-- 6 · AFFILIATE MONETIZATION ------------------------------------------ -->
-  <section class="bg-[var(--surface-2)]">
-    <div class="container-x grid items-center gap-12 py-20 lg:grid-cols-2">
+  <section class="hm-section">
+    <div class="container-x hm-split">
       <AffiliateArt
         class="reveal order-last lg:order-first"
         alt={c.monetize.art.alt}
@@ -303,91 +313,113 @@ const accent = "text-[var(--color-brand)] dark:text-[var(--color-brand-400)]";
         disclosure={c.monetize.disclosure}
       />
       <div>
-        <div class="reveal"><SectionLabel>{c.monetize.eyebrow}</SectionLabel></div>
-        <h2 class="reveal mt-4 font-display text-3xl font-extrabold tracking-tight sm:text-4xl" data-delay="60">{c.monetize.title}</h2>
-        <p class="reveal mt-4 text-lg leading-relaxed text-[var(--text-muted)]" data-delay="120">{c.monetize.lead}</p>
-        <ul class="reveal mt-6 space-y-3" data-delay="160">
+        <p class="reveal hm-eyebrow">{c.monetize.eyebrow}</p>
+        <h2 class="reveal hm-title mt-3" data-delay="60">{c.monetize.title}</h2>
+        <p class="reveal hm-lead mt-4" data-delay="120">{c.monetize.lead}</p>
+        <ul class="reveal pr-checks mt-6" data-delay="160">
           {c.monetize.points.map((pt: string) => (
-            <li class="flex gap-3"><Icon name="check" size={18} class={`mt-0.5 shrink-0 ${accent}`} /><span>{pt}</span></li>
+            <li><Icon name="check" size={17} /><span>{pt}</span></li>
           ))}
         </ul>
-        <p class="reveal mt-6 text-sm leading-relaxed text-[var(--text-muted)]" data-delay="200">{c.monetize.examplesNote}</p>
-        <p class="reveal mt-3 text-sm leading-relaxed text-[var(--text-subtle)]" data-delay="220">{c.monetize.caution}</p>
-        <div class="reveal mt-8" data-delay="260">
-          <Button href={L("/website-monetization/")} size="lg" variant="secondary" icon="arrow">{c.monetize.cta}</Button>
+        <p class="reveal hm-small" data-delay="200">{c.monetize.examplesNote}</p>
+        <p class="reveal hm-small" style="margin-top:0.6rem" data-delay="220">{c.monetize.caution}</p>
+        <div class="reveal hm-actions" data-delay="260">
+          <a href={L("/website-monetization/")} class="pr-btn pr-btn--line">{c.monetize.cta}<Icon name="arrow" size={18} /></a>
         </div>
       </div>
     </div>
   </section>
 
   <!-- 7 · HOW IT WORKS ----------------------------------------------------- -->
-  <Section eyebrow={c.process.eyebrow} title={c.process.title}>
-    <ol class="grid gap-x-6 gap-y-10 sm:grid-cols-2 lg:grid-cols-6">
-      {c.process.steps.map((s: any, i: number) => (
-        <li class="reveal relative" data-delay={i * 70}>
-          {i < c.process.steps.length - 1 && (
-            <span class="absolute left-14 right-0 top-6 hidden h-px bg-[var(--border-strong)] lg:block" aria-hidden="true"></span>
-          )}
-          <span class="relative grid h-12 w-12 place-items-center rounded-2xl bg-[var(--color-brand)] text-white shadow-lg shadow-[var(--color-brand)]/25"><Icon name={s.icon} size={22} /></span>
-          <p class="mt-4 font-mono text-xs font-medium text-[var(--text-subtle)]">{s.n}</p>
-          <h3 class="font-display text-xl font-bold tracking-tight">{s.title}</h3>
-          <p class="mt-1.5 text-sm leading-relaxed text-[var(--text-muted)]">{s.body}</p>
-        </li>
-      ))}
-    </ol>
-  </Section>
+  <section class="hm-section hm-band">
+    <div class="container-x">
+      <div class="hm-head">
+        <p class="reveal hm-eyebrow">{c.process.eyebrow}</p>
+        <h2 class="reveal pr-h2" data-delay="60">{c.process.title}</h2>
+      </div>
+      <ol class="hm-steps">
+        {c.process.steps.map((s: any, i: number) => (
+          <li class="reveal hm-step" data-delay={i * 70}>
+            <span class="hm-step__icon"><Icon name={s.icon} size={22} /></span>
+            <p class="hm-step__n">{s.n}</p>
+            <h3 class="hm-step__title">{s.title}</h3>
+            <p class="hm-step__text">{s.body}</p>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
 
   <!-- 8 · OUR TECHNOLOGY --------------------------------------------------- -->
-  <section class="bg-[var(--surface-2)]">
-    <div class="container-x grid items-center gap-12 py-20 lg:grid-cols-12">
-      <div class="lg:col-span-5">
-        <div class="reveal"><SectionLabel>{c.tech.eyebrow}</SectionLabel></div>
-        <h2 class="reveal mt-4 font-display text-3xl font-extrabold tracking-tight sm:text-4xl" data-delay="60">{c.tech.title}</h2>
-        <p class="reveal mt-4 text-lg leading-relaxed text-[var(--text-muted)]" data-delay="120">{c.tech.lead}</p>
+  <section class="hm-section">
+    <div class="container-x hm-split hm-split--5-7">
+      <div>
+        <p class="reveal hm-eyebrow">{c.tech.eyebrow}</p>
+        <h2 class="reveal hm-title mt-3" data-delay="60">{c.tech.title}</h2>
+        <p class="reveal hm-lead mt-4" data-delay="120">{c.tech.lead}</p>
         <SpeedArt class="reveal mt-8" alt={c.tech.art.alt} />
       </div>
-      <div class="lg:col-span-7">
-        <dl class="divide-y divide-[var(--border)] rounded-3xl border border-[var(--border)] bg-[var(--surface)]">
-          {c.tech.items.map((it: any, i: number) => (
-            <div class="reveal grid gap-1 p-5 sm:grid-cols-4 sm:gap-6 sm:p-6" data-delay={i * 60}>
-              <dt class="font-mono text-sm font-semibold tracking-tight">{it.name}</dt>
-              <dd class="text-sm leading-relaxed text-[var(--text-muted)] sm:col-span-3">{it.body}</dd>
+      <div>
+        <dl class="reveal hm-tech">
+          {c.tech.items.map((it: any) => (
+            <div>
+              <dt>{it.name}</dt>
+              <dd>{it.body}</dd>
             </div>
           ))}
         </dl>
-        <p class="reveal mt-5 text-sm leading-relaxed text-[var(--text-muted)]">{c.tech.note}</p>
+        <p class="reveal hm-small">{c.tech.note}</p>
       </div>
     </div>
   </section>
 
   <!-- 9 · PORTFOLIO (real projects only) ---------------------------------- -->
-  <Section eyebrow={c.portfolio.eyebrow} title={c.portfolio.title} lead={c.portfolio.lead}>
-    <FeaturedProjects />
-    <div class="mt-10 flex justify-center">
-      <Button href={L("/portfolio/")} variant="ghost" icon="arrow">{c.portfolio.cta}</Button>
-    </div>
+  <section class="hm-section hm-band">
+    <div class="container-x">
+      <div class="hm-head">
+        <p class="reveal hm-eyebrow">{c.portfolio.eyebrow}</p>
+        <h2 class="reveal pr-h2" data-delay="60">{c.portfolio.title}</h2>
+        <p class="reveal hm-lead" data-delay="120">{c.portfolio.lead}</p>
+      </div>
+      <FeaturedProjects />
+      <div class="hm-center">
+        <a href={L("/portfolio/")} class="pr-btn pr-btn--line">{c.portfolio.cta}<Icon name="arrow" size={18} /></a>
+      </div>
 
-    <!-- Who is behind the work — keeps the founder and company pages linked -->
-    <div class="reveal mt-12 flex flex-col items-start gap-5 rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-7 sm:flex-row sm:items-center sm:justify-between">
-      <p class="max-w-2xl text-base leading-relaxed text-[var(--text-muted)]">{c.credibility.body}</p>
-      <div class="flex shrink-0 flex-wrap gap-x-6 gap-y-2 text-sm font-semibold">
-        <a href={L("/ellen-cozelos/")} class={`link-underline ${accent}`}>{c.credibility.founderCta}</a>
-        <a href={L("/company/")} class={`link-underline ${accent}`}>{c.credibility.companyCta}</a>
+      <!-- Who is behind the work — keeps the founder and company pages linked -->
+      <div class="reveal hm-cred">
+        <p>{c.credibility.body}</p>
+        <div>
+          <a href={L("/ellen-cozelos/")} class="hm-link">{c.credibility.founderCta}</a>
+          <a href={L("/company/")} class="hm-link">{c.credibility.companyCta}</a>
+        </div>
+      </div>
+
+      <div class="reveal hm-center">
+        <p>{c.portfolio.reviewPrompt}</p>
+        <GoogleReviewButton label={c.portfolio.reviewCta} ariaLabel={c.portfolio.reviewAria} />
       </div>
     </div>
-
-    <div class="reveal mt-10 flex flex-col items-center gap-3">
-      <p class="text-sm text-[var(--text-muted)]">{c.portfolio.reviewPrompt}</p>
-      <GoogleReviewButton label={c.portfolio.reviewCta} ariaLabel={c.portfolio.reviewAria} />
-    </div>
-  </Section>
+  </section>
 
   <!-- 10 · FINAL CALL TO ACTION ------------------------------------------- -->
-  <CTASection
-    title={c.finalCta.title}
-    body={c.finalCta.body}
-    primaryLabel={c.finalCta.primaryLabel}
-    secondaryLabel={c.finalCta.secondaryLabel}
-    secondaryHref="/contact/#contact-form"
-  />
+  <section class="container-x pr-cta-wrap">
+    <div class="reveal pr-cta">
+      <svg class="pr-cta__peaks" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path d="M0 300 L0 210 L140 120 L230 180 L330 70 L450 190 L540 140 L660 230 L780 150 L900 220 L1040 110 L1200 200 L1200 300 Z" fill="#ffffff" fill-opacity="0.04" />
+        <path d="M0 300 L0 250 L180 170 L300 235 L420 150 L560 250 L700 200 L860 265 L1000 190 L1200 260 L1200 300 Z" fill="#ffffff" fill-opacity="0.05" />
+        <path d="M330 70 L372 113 L350 106 L330 124 L312 104 L296 108 Z" fill="#ffffff" fill-opacity="0.14" />
+      </svg>
+      <div>
+        <h2 class="pr-cta__title">{c.finalCta.title}</h2>
+        <p class="pr-cta__text">{c.finalCta.body}</p>
+        <p class="pr-cta__call">{shared.cta.callNote} <a href={site.phoneHref}>{site.phone}</a></p>
+      </div>
+      <div class="pr-cta__actions">
+        <a href={contactHref} class="pr-btn pr-btn--red">{c.finalCta.primaryLabel}<Icon name="arrow" size={18} /></a>
+        <a href={L("/contact/#contact-form")} class="pr-cta__link">{c.finalCta.secondaryLabel}<Icon name="arrow" size={16} /></a>
+      </div>
+    </div>
+  </section>
+ </div>
 </BaseLayout>
