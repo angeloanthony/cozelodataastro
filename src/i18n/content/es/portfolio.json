@@ -214,12 +214,12 @@
       "businessImpact": "Un comprador en cualquier parte puede recorrer todo el catálogo en su propio idioma y enviar un mensaje con un solo toque, sin que nadie tenga que traducir una palabra."
     },
     "liz-carving": {
-      "overview": "Elizabeth Hatch es una artista del tallado con motosierra de Vernal, Utah, que talla osos, vacas Highland, gnomos, bancos y piezas por encargo. Su sitio web, ahora en la etapa final antes del lanzamiento, dedica a cada talla una página de la galería y explica los encargos, el tallado de tocones y su proceso.",
+      "overview": "Elizabeth Hatch es una artista del tallado con motosierra de Vernal, Utah, que talla osos, vacas Highland, gnomos, bancos y piezas por encargo. Su sitio web dedica a cada talla una página de la galería y explica los encargos, el tallado de tocones y su proceso.",
       "challenge": "Las tallas se venden a primera vista, y los compradores quieren ver piezas terminadas y entender cómo funciona un encargo antes de ponerse en contacto.",
       "strategy": "Dejar que las fotografías guíen, dar a cada talla su propia página y explicar en pasos sencillos los encargos, el tallado de tocones y el proceso de tallado.",
       "solution": "Un sitio Astro programado a medida con una galería organizada por tema, una página para cada pieza, páginas para tallas por encargo, tallado de tocones y el proceso, una página sobre la artista y datos estructurados.",
-      "outcome": "69 páginas construidas, la mayoría dedicadas a piezas individuales de la galería, listas para lanzarse en el dominio de la artista.",
-      "businessImpact": "Los visitantes podrán recorrer el trabajo, ver qué implica un encargo y contactar a la artista desde cualquier página."
+      "outcome": "69 páginas en línea en el dominio de la artista, la mayoría dedicadas a piezas individuales de la galería.",
+      "businessImpact": "Los visitantes pueden recorrer el trabajo, ver qué implica un encargo y contactar a la artista desde cualquier página."
     },
     "cozelos-data": {
       "overview": "El sitio web de Cozelos Data está hecho como construimos para los clientes: programado a medida en Astro, publicado en inglés, italiano y español y alojado en Cloudflare. Presenta nuestros servicios, precios, enfoque y este portafolio.",

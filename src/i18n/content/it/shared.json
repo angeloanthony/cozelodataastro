@@ -270,7 +270,7 @@
       "results": [
         {"metric": "69", "label": "Pagine"},
         {"metric": "Galleria", "label": "Una pagina per scultura"},
-        {"metric": "Anteprima", "label": "Prima del lancio"}
+        {"metric": "Online", "label": "Sul suo dominio"}
       ]
     },
     "cozelos-data": {
