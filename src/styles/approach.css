@@ -1,0 +1,153 @@
+/*
+  Our Approach page (/our-approach/ and its localized routes).
+  Imported by OurApproachPage.astro together with pricing.css and why.css:
+  the page wrapper carries `.pr`, `.wy` and `.ap`, so the design tokens
+  (--pr-*), hero, buttons and closing CTA come from pricing.css, and the navy
+  hero index (.wy-index) and bordered summary card (.wy-bottom) from why.css.
+  This file adds only what this page needs.
+
+  Contents
+    1. Hero index labels
+    2. The four stage cards
+    3. Summary card buttons
+*/
+
+/* 1. Hero index labels ---------------------------------------------------- */
+.ap-index__label {
+  display: grid;
+  gap: 0.1rem;
+}
+.ap-index__label small {
+  font-family: var(--font-sans, inherit);
+  font-size: 0.8rem;
+  font-weight: 500;
+  color: rgb(255 255 255 / 0.6);
+}
+
+/* 2. Stage cards ---------------------------------------------------------- */
+.ap-stages {
+  display: grid;
+  gap: var(--pr-gap);
+}
+.ap-stage {
+  display: grid;
+  overflow: hidden;
+  scroll-margin-top: calc(var(--header-h) + 1rem);
+  border: 1.5px solid var(--pr-border);
+  border-radius: var(--pr-radius-lg);
+  background: var(--pr-card);
+  box-shadow: var(--pr-shadow-1);
+  transition:
+    box-shadow var(--pr-med) var(--pr-ease),
+    border-color var(--pr-med) var(--pr-ease);
+}
+.ap-stage:hover {
+  border-color: color-mix(in srgb, var(--pr-red) 50%, var(--pr-border));
+  box-shadow: var(--pr-shadow-2);
+}
+@media (min-width: 900px) {
+  .ap-stage {
+    grid-template-columns: 17rem minmax(0, 1fr);
+  }
+}
+/* Navy rail: number, icon, stage name */
+.ap-stage__rail {
+  position: relative;
+  display: grid;
+  grid-template-columns: auto minmax(0, 1fr);
+  column-gap: 1rem;
+  align-items: center;
+  align-content: start;
+  padding: var(--pr-pad);
+  color: #fff;
+  background:
+    radial-gradient(90% 70% at 100% 0%, rgb(215 25 32 / 0.3), transparent 60%),
+    linear-gradient(160deg, var(--pr-navy), var(--pr-navy-deep));
+}
+.ap-stage__n {
+  position: absolute;
+  top: 0.9rem;
+  right: 1.1rem;
+  font-family: var(--font-display);
+  font-size: 3.25rem;
+  font-weight: 800;
+  line-height: 1;
+  letter-spacing: -0.04em;
+  color: rgb(255 255 255 / 0.14);
+}
+.ap-stage__icon {
+  display: grid;
+  grid-row: span 2;
+  place-items: center;
+  width: 3.25rem;
+  height: 3.25rem;
+  border-radius: var(--pr-radius-sm);
+  color: #fff;
+  background: var(--pr-red);
+  transition: transform var(--pr-med) var(--pr-ease);
+}
+.ap-stage:hover .ap-stage__icon {
+  transform: translateY(-3px) scale(1.06);
+}
+.ap-stage__name {
+  font-family: var(--font-display);
+  font-size: 1.6rem;
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+  text-transform: uppercase;
+}
+.ap-stage__kicker {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #ff9d7a;
+}
+@media (min-width: 900px) {
+  .ap-stage__rail {
+    grid-template-columns: minmax(0, 1fr);
+    row-gap: 0.35rem;
+  }
+  .ap-stage__icon {
+    grid-row: auto;
+    margin-bottom: 0.9rem;
+  }
+}
+.ap-stage__body {
+  padding: var(--pr-pad);
+}
+.ap-stage__title {
+  font-size: clamp(1.4rem, 1.2rem + 0.9vw, 1.9rem);
+  font-weight: 800;
+  line-height: 1.15;
+  letter-spacing: -0.025em;
+}
+.ap-stage__body > p {
+  max-width: 48rem;
+  margin-top: 1rem;
+  line-height: 1.7;
+  color: var(--pr-text-2);
+}
+.ap-stage__body > .ap-stage__takeaway {
+  margin-top: 1.5rem;
+  border-left: 4px solid var(--pr-red);
+  border-radius: 0 var(--pr-radius-sm) var(--pr-radius-sm) 0;
+  padding: 0.85rem 1.1rem;
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 700;
+  line-height: 1.4;
+  color: var(--pr-text);
+  background: var(--pr-bg);
+}
+
+/* 3. Summary card buttons ------------------------------------------------- */
+.ap-actions {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.85rem;
+  margin-top: 1.75rem;
+}

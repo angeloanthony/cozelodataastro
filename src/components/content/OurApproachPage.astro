@@ -12,15 +12,21 @@
  * covers. The stage names were the only content unique to /the-cozelos-method/;
  * they are consolidated here under F1 so one URL carries both the philosophy and
  * the framework. See docs/seo/f1-redirect-audit.md.
+ *
+ * Styles: the page shares the pricing page's design system. The wrapper
+ * carries `.pr` (tokens, hero, buttons, closing CTA from pricing.css), `.wy`
+ * (why.css: the navy hero index and the bordered summary card) and `.ap`
+ * (approach.css: the four stage cards).
  */
+import "../../styles/pricing.css";
+import "../../styles/why.css";
+import "../../styles/approach.css";
 import BaseLayout from "../../layouts/BaseLayout.astro";
-import PageHero from "../PageHero.astro";
-import Section from "../Section.astro";
-import CTASection from "../CTASection.astro";
 import Icon from "../Icon.astro";
-import Button from "../Button.astro";
 import { getLangFromUrl, t } from "../../data/i18n";
 import { getPageContent, localizeHref } from "../../i18n/content";
+import { getShared } from "../../i18n/shared";
+import { site } from "../../data/site";
 
 const lang = getLangFromUrl(Astro.url);
 const c = getPageContent<any>("our-approach", lang);
@@ -29,74 +35,135 @@ const breadcrumbs = [
   { name: t("nav.home", lang), href: localizeHref("/", lang) },
   { name: c.breadcrumb, href: localizeHref("/our-approach/", lang) },
 ];
+const contactHref = localizeHref("/contact/", lang);
+const servicesHref = localizeHref("/services/", lang);
+const portfolioHref = localizeHref("/portfolio/", lang);
+const cta = getShared(lang).cta;
+
+// "Call {phone} for a free quote." split on the number so it renders as a link.
+const [beforePhone, afterPhone = ""] = t("summary.quote", lang).split("{phone}");
 ---
 <BaseLayout
   title={c.meta.title}
   description={c.meta.description}
   breadcrumbs={breadcrumbs}
 >
-  <PageHero
-    eyebrow={c.hero.eyebrow}
-    title={c.hero.title}
-    lead={c.hero.lead}
-    summary={c.hero.summary}
-    breadcrumbs={breadcrumbs}
-  />
+ <div class="pr wy ap">
+  <!-- Hero -->
+  <section class="pr-hero">
+    <div class="container-x pr-hero__inner">
+      <div class="pr-hero__copy">
+        <nav aria-label={t("a11y.breadcrumb", lang)}>
+          <ol class="pr-crumbs">
+            {breadcrumbs.map((b, i) => (
+              <li class="flex items-center gap-1.5">
+                {i > 0 && <Icon name="arrow" size={14} />}
+                {i < breadcrumbs.length - 1 ? (
+                  <a href={b.href}>{b.name}</a>
+                ) : (
+                  <span aria-current="page">{b.name}</span>
+                )}
+              </li>
+            ))}
+          </ol>
+        </nav>
+        <h1 class="pr-hero__title">{c.hero.title}</h1>
+        <p class="pr-hero__lead">{c.hero.lead}</p>
+        <div class="pr-info">
+          <Icon name="doc" size={20} />
+          <p>
+            {c.hero.summary}{" "}
+            <span>{beforePhone}<a href={site.phoneHref}>{site.phone}</a>{afterPhone}</span>
+          </p>
+        </div>
+      </div>
 
-  <!-- The four chapters -->
-  <Section
-    eyebrow={c.method.eyebrow}
-    title={c.method.title}
-    lead={c.method.lead}
-  >
-    <div class="space-y-6">
-      {c.chapters.map((ch: any, i: number) => (
-        <article
-          data-delay={(i % 2) * 80}
-          class="reveal grid gap-8 rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-8 sm:p-10 lg:grid-cols-12 lg:items-start"
-        >
-          <!-- Index + icon rail -->
-          <div class="flex items-center gap-4 lg:col-span-3 lg:flex-col lg:items-start lg:gap-5">
-            <span class="font-display text-5xl font-extrabold leading-none text-[var(--color-brand)]/25 sm:text-6xl">{ch.n}</span>
-            <span class="grid h-14 w-14 place-items-center rounded-2xl bg-[var(--color-brand)]/10 text-[var(--color-brand)]">
-              <Icon name={ch.icon} size={26} />
-            </span>
-            <!-- The named framework step (the Cozelos Method) -->
-            <span class="font-display text-xl font-extrabold uppercase tracking-tight sm:text-2xl">{ch.stage}</span>
-          </div>
-
-          <!-- Narrative -->
-          <div class="lg:col-span-9">
-            <span class="text-xs font-bold uppercase tracking-[0.18em] text-[var(--text-subtle)]">{ch.kicker}</span>
-            <h3 class="mt-3 font-display text-2xl font-extrabold tracking-tight sm:text-3xl">{ch.headline}</h3>
-            <div class="mt-4 space-y-4 leading-relaxed text-[var(--text-muted)]">
-              {ch.paragraphs.map((p: string) => <p>{p}</p>)}
-            </div>
-            <p class="mt-6 border-l-2 border-[var(--color-brand)] pl-4 font-display text-lg font-semibold text-[var(--text)]">
-              {ch.takeaway}
-            </p>
-          </div>
-        </article>
-      ))}
+      <!-- The four stages, as jump links -->
+      <nav class="wy-index" aria-label={c.method.eyebrow}>
+        <p class="wy-index__title">{c.method.eyebrow}</p>
+        <ul>
+          {c.chapters.map((ch: any) => (
+            <li>
+              <a href={`#stage-${ch.n}`}>
+                <span class="wy-index__n">{ch.n}</span>
+                <Icon name={ch.icon} size={20} />
+                <span class="ap-index__label">
+                  {ch.stage}
+                  <small>{ch.kicker}</small>
+                </span>
+                <Icon name="arrow" size={16} />
+              </a>
+            </li>
+          ))}
+        </ul>
+      </nav>
     </div>
-  </Section>
+  </section>
+
+  <!-- The four stages -->
+  <section class="pr-section">
+    <div class="container-x">
+      <div class="pr-head">
+        <h2 class="reveal pr-h2">{c.method.title}</h2>
+        <p class="reveal pr-sub" data-delay="60">{c.method.lead}</p>
+      </div>
+      <ol class="ap-stages">
+        {c.chapters.map((ch: any) => (
+          <li class="reveal">
+            <article id={`stage-${ch.n}`} class="ap-stage">
+              <!-- Number, icon and the named framework step (the Cozelos Method) -->
+              <div class="ap-stage__rail">
+                <span class="ap-stage__n" aria-hidden="true">{ch.n}</span>
+                <span class="ap-stage__icon"><Icon name={ch.icon} size={26} /></span>
+                <p class="ap-stage__name">{ch.stage}</p>
+                <p class="ap-stage__kicker">{ch.kicker}</p>
+              </div>
+
+              <!-- Narrative -->
+              <div class="ap-stage__body">
+                <h3 class="ap-stage__title">{ch.headline}</h3>
+                {ch.paragraphs.map((p: string) => <p>{p}</p>)}
+                <p class="ap-stage__takeaway">{ch.takeaway}</p>
+              </div>
+            </article>
+          </li>
+        ))}
+      </ol>
+    </div>
+  </section>
 
   <!-- Synthesis -->
-  <Section class="!pt-4">
-    <div class="reveal mx-auto max-w-3xl rounded-3xl border border-[var(--border)] bg-[var(--surface-2)] p-10 text-center sm:p-14">
-      <h2 class="font-display text-2xl font-extrabold tracking-tight sm:text-3xl">{c.synthesis.title}</h2>
-      <p class="mx-auto mt-4 max-w-2xl text-lg leading-relaxed text-[var(--text-muted)]">{c.synthesis.body}</p>
-      <div class="mt-8 flex flex-wrap items-center justify-center gap-4">
-        <Button href={localizeHref("/services/", lang)} size="lg" variant="secondary" icon="arrow">{c.synthesis.ctaServices}</Button>
-        <Button href={localizeHref("/contact/", lang)} size="lg" magnetic icon="arrow">{c.synthesis.ctaPrimary}</Button>
+  <section class="pr-section">
+    <div class="container-x">
+      <div class="reveal wy-bottom">
+        <h2 class="wy-bottom__title">{c.synthesis.title}</h2>
+        <p>{c.synthesis.body}</p>
+        <div class="ap-actions">
+          <a href={servicesHref} class="pr-btn pr-btn--line">{c.synthesis.ctaServices}<Icon name="arrow" size={18} /></a>
+          <a href={contactHref} class="pr-btn pr-btn--red">{c.synthesis.ctaPrimary}<Icon name="arrow" size={18} /></a>
+        </div>
       </div>
     </div>
-  </Section>
+  </section>
 
-  <CTASection
-    title={c.cta.title}
-    body={c.cta.body}
-    primaryLabel={c.cta.primaryLabel}
-    secondaryLabel={c.cta.secondaryLabel}
-  />
+  <!-- Closing call to action -->
+  <section class="container-x pr-cta-wrap">
+    <div class="reveal pr-cta">
+      <svg class="pr-cta__peaks" viewBox="0 0 1200 300" preserveAspectRatio="xMidYMax slice" aria-hidden="true">
+        <path d="M0 300 L0 210 L140 120 L230 180 L330 70 L450 190 L540 140 L660 230 L780 150 L900 220 L1040 110 L1200 200 L1200 300 Z" fill="#ffffff" fill-opacity="0.04" />
+        <path d="M0 300 L0 250 L180 170 L300 235 L420 150 L560 250 L700 200 L860 265 L1000 190 L1200 260 L1200 300 Z" fill="#ffffff" fill-opacity="0.05" />
+        <path d="M330 70 L372 113 L350 106 L330 124 L312 104 L296 108 Z" fill="#ffffff" fill-opacity="0.14" />
+      </svg>
+      <div>
+        <h2 class="pr-cta__title">{c.cta.title}</h2>
+        <p class="pr-cta__text">{c.cta.body}</p>
+        <p class="pr-cta__call">{cta.callNote} <a href={site.phoneHref}>{site.phone}</a></p>
+      </div>
+      <div class="pr-cta__actions">
+        <a href={contactHref} class="pr-btn pr-btn--red">{c.cta.primaryLabel}<Icon name="arrow" size={18} /></a>
+        <a href={portfolioHref} class="pr-cta__link">{c.cta.secondaryLabel}<Icon name="arrow" size={16} /></a>
+      </div>
+    </div>
+  </section>
+ </div>
 </BaseLayout>
