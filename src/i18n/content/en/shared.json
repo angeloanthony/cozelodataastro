@@ -273,6 +273,16 @@
         {"metric": "Live", "label": "On Her Own Domain"}
       ]
     },
+    "psykodog": {
+      "category": "Dog Behavior",
+      "tagline": "Dog Behaviorist in Padova, Italy",
+      "summary": "Bilingual website for a dog behaviorist in Padova, Italy, with a guided questionnaire for owners.",
+      "results": [
+        {"metric": "42", "label": "Pages"},
+        {"metric": "2", "label": "Languages"},
+        {"metric": "Interactive", "label": "Guided Questionnaire"}
+      ]
+    },
     "cozelos-data": {
       "category": "Web Development",
       "tagline": "Our Own Website",

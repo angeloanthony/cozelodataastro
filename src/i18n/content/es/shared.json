@@ -273,6 +273,16 @@
         {"metric": "En línea", "label": "En su propio dominio"}
       ]
     },
+    "psykodog": {
+      "category": "Comportamiento canino",
+      "tagline": "Especialista en comportamiento canino en Padua, Italia",
+      "summary": "Sitio web bilingüe para un especialista en comportamiento canino de Padua, Italia, con un cuestionario guiado para los dueños.",
+      "results": [
+        {"metric": "42", "label": "Páginas"},
+        {"metric": "2", "label": "Idiomas"},
+        {"metric": "Interactivo", "label": "Cuestionario guiado"}
+      ]
+    },
     "cozelos-data": {
       "category": "Desarrollo web",
       "tagline": "Nuestro propio sitio web",

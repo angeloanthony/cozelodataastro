@@ -273,6 +273,16 @@
         {"metric": "Online", "label": "Sul suo dominio"}
       ]
     },
+    "psykodog": {
+      "category": "Comportamento canino",
+      "tagline": "Comportamentalista per cani a Padova",
+      "summary": "Sito web bilingue per un comportamentalista per cani di Padova, con un questionario guidato per i proprietari.",
+      "results": [
+        {"metric": "42", "label": "Pagine"},
+        {"metric": "2", "label": "Lingue"},
+        {"metric": "Interattivo", "label": "Questionario guidato"}
+      ]
+    },
     "cozelos-data": {
       "category": "Sviluppo web",
       "tagline": "Il nostro sito web",

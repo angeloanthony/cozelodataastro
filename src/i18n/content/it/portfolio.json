@@ -221,6 +221,14 @@
       "outcome": "69 pagine online sul dominio dell'artista, in gran parte dedicate ai singoli pezzi della galleria.",
       "businessImpact": "I visitatori possono sfogliare i lavori, capire che cosa comporta una commissione e contattare l'artista da qualsiasi pagina."
     },
+    "psykodog": {
+      "overview": "PsykoDog lavora con cani aggressivi, ansiosi e paurosi a Padova e in Veneto. Il sito web, in italiano e in inglese, dedica una pagina a ogni problema comune e offre un blog e un questionario guidato che aiuta i proprietari a descrivere il proprio cane.",
+      "challenge": "Chi ha un cane difficile è spesso preoccupato e non sa da dove cominciare, e il precedente sito di tre pagine dava poche risposte.",
+      "strategy": "Partire da ciò che i proprietari dicono davvero del loro cane, dedicare una pagina a ogni problema e rendere semplice il primo contatto.",
+      "solution": "Un sito Astro programmato su misura in due lingue, con pagine per ogni problema, un blog, dati strutturati e un questionario che trasforma le risposte del proprietario in un messaggio pronto da inviare.",
+      "outcome": "42 pagine in italiano e in inglese, online sul dominio dell'attività.",
+      "businessImpact": "I proprietari possono leggere del problema del loro cane con parole semplici e inviarne una descrizione chiara, o telefonare, da qualsiasi pagina."
+    },
     "cozelos-data": {
       "overview": "Il sito web di Cozelos Data è costruito come costruiamo per i clienti: programmato su misura in Astro, pubblicato in inglese, italiano e spagnolo e ospitato su Cloudflare. Presenta i nostri servizi, i prezzi, il nostro approccio e questo portfolio.",
       "challenge": "Un'azienda di sviluppo web viene giudicata prima di tutto dal proprio sito, e il nostro deve spiegare servizi, prezzi e una piattaforma SEO separata senza confonderli.",

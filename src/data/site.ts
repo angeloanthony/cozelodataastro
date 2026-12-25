@@ -760,6 +760,34 @@ export const projects: Project[] = [
     liveUrl: "https://lizcarving.com",
   },
   {
+    slug: "psykodog",
+    name: "PsykoDog",
+    category: "Dog Behavior",
+    summary: "Bilingual website for a dog behaviorist in Padova, Italy, with a guided questionnaire for owners.",
+    tagline: "Dog Behaviorist in Padova, Italy",
+    overview:
+      "PsykoDog works with aggressive, anxious and fearful dogs in Padova and the Veneto region of Italy. The website, in Italian and English, has a page for each common problem, a blog and a guided questionnaire that helps owners describe their dog.",
+    stack: ["Astro", "Cloudflare Workers", "2 Languages"],
+    results: [
+      { metric: "42", label: "Pages" },
+      { metric: "2", label: "Languages" },
+      { metric: "Interactive", label: "Guided Questionnaire" },
+    ],
+    challenge:
+      "Owners of a difficult dog are often worried and don't know where to start, and the previous three-page website gave them little to go on.",
+    strategy:
+      "Start from what owners actually say about their dog, give each problem its own page, and make the first contact easy.",
+    solution:
+      "A custom-coded Astro site in two languages with problem pages, a blog, structured data and a questionnaire that turns the owner's answers into a ready-to-send message.",
+    outcome:
+      "42 pages in Italian and English, live on the business's own domain.",
+    businessImpact:
+      "Owners can read about their dog's problem in plain language and send a clear description of it, or call, from any page.",
+    accent: "#15466E",
+    image: "portfolio/psykodog.webp",
+    liveUrl: "https://www.canibuoni.com",
+  },
+  {
     // Cozelos Data's own website. `image` is the owner-supplied illustration;
     // there is no screenshot of this site in src/assets.
     slug: "cozelos-data",
@@ -818,6 +846,7 @@ export const projectGroups: Record<string, PortfolioGroup> = {
   "effective-qigong": "creative",
   "pacella-jewels": "creative",
   "liz-carving": "creative",
+  "psykodog": "local",
   "cozelos-data": "professional",
 };
 
