@@ -283,6 +283,16 @@
         {"metric": "Interactive", "label": "Guided Questionnaire"}
       ]
     },
+    "natural-puppy-care": {
+      "category": "Puppy Care",
+      "tagline": "Puppy Care Guides & Tools",
+      "summary": "Educational website for new puppy owners, with care guides, articles and interactive planners.",
+      "results": [
+        {"metric": "57", "label": "Pages"},
+        {"metric": "30", "label": "Articles"},
+        {"metric": "8", "label": "Interactive Tools"}
+      ]
+    },
     "cozelos-data": {
       "category": "Web Development",
       "tagline": "Our Own Website",

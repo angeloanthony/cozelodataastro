@@ -283,6 +283,16 @@
         {"metric": "Interactivo", "label": "Cuestionario guiado"}
       ]
     },
+    "natural-puppy-care": {
+      "category": "Cuidado de cachorros",
+      "tagline": "Guías y herramientas para el cuidado de cachorros",
+      "summary": "Sitio web educativo para quienes acaban de recibir un cachorro, con guías, artículos y herramientas interactivas.",
+      "results": [
+        {"metric": "57", "label": "Páginas"},
+        {"metric": "30", "label": "Artículos"},
+        {"metric": "8", "label": "Herramientas interactivas"}
+      ]
+    },
     "cozelos-data": {
       "category": "Desarrollo web",
       "tagline": "Nuestro propio sitio web",

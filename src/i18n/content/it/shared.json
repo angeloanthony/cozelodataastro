@@ -283,6 +283,16 @@
         {"metric": "Interattivo", "label": "Questionario guidato"}
       ]
     },
+    "natural-puppy-care": {
+      "category": "Cura dei cuccioli",
+      "tagline": "Guide e strumenti per la cura dei cuccioli",
+      "summary": "Sito web informativo per chi ha appena preso un cucciolo, con guide, articoli e strumenti interattivi.",
+      "results": [
+        {"metric": "57", "label": "Pagine"},
+        {"metric": "30", "label": "Articoli"},
+        {"metric": "8", "label": "Strumenti interattivi"}
+      ]
+    },
     "cozelos-data": {
       "category": "Sviluppo web",
       "tagline": "Il nostro sito web",

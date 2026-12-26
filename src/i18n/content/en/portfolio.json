@@ -229,6 +229,14 @@
       "outcome": "42 pages in Italian and English, live on the business's own domain.",
       "businessImpact": "Owners can read about their dog's problem in plain language and send a clear description of it, or call, from any page."
     },
+    "natural-puppy-care": {
+      "overview": "Natural Puppy Care is an educational website for people raising a puppy. It covers feeding, grooming, training, sleep, safety and health in 12 guides and 30 articles, alongside interactive tools such as a feeding planner and a training tracker.",
+      "challenge": "New puppy owners have a lot of questions at once, and general advice online is hard to sort through or put into practice.",
+      "strategy": "Organize everything around 12 care topics, link each guide to its related articles, and turn advice into tools people can use at home.",
+      "solution": "A custom-coded Astro site with topic guides, articles, a puppy care quiz, planners and checklists that save in the visitor's own browser, site search and structured data.",
+      "outcome": "57 pages live on the site's own domain, with 42 veterinary references cited across the content.",
+      "businessImpact": "Visitors can find an answer by topic or search, then plan meals, routines and training without creating an account."
+    },
     "cozelos-data": {
       "overview": "Cozelos Data's own website is built the way we build for clients: custom-coded in Astro, published in English, Italian and Spanish, and hosted on Cloudflare. It presents our services, pricing, approach and this portfolio.",
       "challenge": "A web development company is judged by its own website first, and ours has to explain services, pricing and a separate SEO platform without confusing them.",

@@ -229,6 +229,14 @@
       "outcome": "42 pagine in italiano e in inglese, online sul dominio dell'attività.",
       "businessImpact": "I proprietari possono leggere del problema del loro cane con parole semplici e inviarne una descrizione chiara, o telefonare, da qualsiasi pagina."
     },
+    "natural-puppy-care": {
+      "overview": "Natural Puppy Care è un sito informativo in inglese per chi cresce un cucciolo. Tratta alimentazione, toelettatura, educazione, sonno, sicurezza e salute in 12 guide e 30 articoli, insieme a strumenti interattivi come un pianificatore dei pasti e un diario dell'addestramento.",
+      "challenge": "Chi ha appena preso un cucciolo ha molte domande tutte insieme, e tra i consigli generici online è difficile orientarsi e capire che cosa mettere in pratica.",
+      "strategy": "Organizzare tutto intorno a 12 temi, collegare ogni guida ai suoi articoli e trasformare i consigli in strumenti da usare a casa.",
+      "solution": "Un sito Astro programmato su misura con guide tematiche, articoli, un quiz sulla cura del cucciolo, pianificatori e liste di controllo che si salvano nel browser del visitatore, ricerca interna e dati strutturati.",
+      "outcome": "57 pagine online sul dominio del sito, con 42 fonti veterinarie citate nei contenuti.",
+      "businessImpact": "I visitatori possono trovare una risposta per argomento o con la ricerca, e poi pianificare pasti, routine e addestramento senza creare un account."
+    },
     "cozelos-data": {
       "overview": "Il sito web di Cozelos Data è costruito come costruiamo per i clienti: programmato su misura in Astro, pubblicato in inglese, italiano e spagnolo e ospitato su Cloudflare. Presenta i nostri servizi, i prezzi, il nostro approccio e questo portfolio.",
       "challenge": "Un'azienda di sviluppo web viene giudicata prima di tutto dal proprio sito, e il nostro deve spiegare servizi, prezzi e una piattaforma SEO separata senza confonderli.",

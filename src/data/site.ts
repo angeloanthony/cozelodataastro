@@ -788,6 +788,34 @@ export const projects: Project[] = [
     liveUrl: "https://www.canibuoni.com",
   },
   {
+    slug: "natural-puppy-care",
+    name: "Natural Puppy Care",
+    category: "Puppy Care",
+    summary: "Educational website for new puppy owners, with care guides, articles and interactive planners.",
+    tagline: "Puppy Care Guides & Tools",
+    overview:
+      "Natural Puppy Care is an educational website for people raising a puppy. It covers feeding, grooming, training, sleep, safety and health in 12 guides and 30 articles, alongside interactive tools such as a feeding planner and a training tracker.",
+    stack: ["Astro", "Cloudflare Pages", "Interactive Tools"],
+    results: [
+      { metric: "57", label: "Pages" },
+      { metric: "30", label: "Articles" },
+      { metric: "8", label: "Interactive Tools" },
+    ],
+    challenge:
+      "New puppy owners have a lot of questions at once, and general advice online is hard to sort through or put into practice.",
+    strategy:
+      "Organize everything around 12 care topics, link each guide to its related articles, and turn advice into tools people can use at home.",
+    solution:
+      "A custom-coded Astro site with topic guides, articles, a puppy care quiz, planners and checklists that save in the visitor's own browser, site search and structured data.",
+    outcome:
+      "57 pages live on the site's own domain, with 42 veterinary references cited across the content.",
+    businessImpact:
+      "Visitors can find an answer by topic or search, then plan meals, routines and training without creating an account.",
+    accent: "#667B66",
+    image: "portfolio/natural-puppy-care.webp",
+    liveUrl: "https://naturalpuppycare.com",
+  },
+  {
     // Cozelos Data's own website. `image` is the owner-supplied illustration;
     // there is no screenshot of this site in src/assets.
     slug: "cozelos-data",
@@ -847,6 +875,7 @@ export const projectGroups: Record<string, PortfolioGroup> = {
   "pacella-jewels": "creative",
   "liz-carving": "creative",
   "psykodog": "local",
+  "natural-puppy-care": "creative",
   "cozelos-data": "professional",
 };
 
