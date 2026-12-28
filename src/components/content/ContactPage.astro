@@ -17,6 +17,7 @@
  */
 import "../../styles/pricing.css";
 import "../../styles/contact.css";
+import ClickToLoad from "../ClickToLoad.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import ContactForm from "../ContactForm.astro";
 import ProjectInquiryForm from "../ProjectInquiryForm.astro";
@@ -175,12 +176,16 @@ const [beforePhone, afterPhone = ""] = t("summary.quote", lang).split("{phone}")
         </div>
 
         <div class="ct-map">
-          <iframe
-            title={c.map.title}
-            loading="lazy"
-            referrerpolicy="no-referrer-when-downgrade"
+          <ClickToLoad
+            class="ct-embed"
             src={`https://www.google.com/maps?q=${mapQuery}&output=embed`}
-          ></iframe>
+            title={c.map.title}
+            action={t("embed.loadMap", lang)}
+            note={t("embed.mapNote", lang)}
+            href={`https://www.google.com/maps/search/?api=1&query=${mapQuery}`}
+            linkLabel={t("embed.openMaps", lang)}
+            referrerpolicy="no-referrer-when-downgrade"
+          />
         </div>
       </div>
     </div>

@@ -26,6 +26,7 @@
  */
 import "../../styles/pricing.css";
 import "../../styles/services.css";
+import ClickToLoad from "../ClickToLoad.astro";
 import BaseLayout from "../../layouts/BaseLayout.astro";
 import Icon from "../Icon.astro";
 import { getLangFromUrl, t as tNav } from "../../data/i18n";
@@ -122,14 +123,16 @@ const serviceSchema = services.map((s) => ({
       <!-- Hero explainer video -->
       <figure class="sv-video">
         <div class="sv-video__frame">
-          <iframe
-            src={`https://www.youtube-nocookie.com/embed/${heroVideoId}`}
+          <ClickToLoad
+            class="sv-embed"
+            src={`https://www.youtube-nocookie.com/embed/${heroVideoId}?autoplay=1&rel=0&playsinline=1`}
             title={c.hero.videoTitle}
-            loading="lazy"
-            referrerpolicy="strict-origin-when-cross-origin"
+            action={tNav("embed.playVideo", lang)}
+            note={tNav("embed.videoNote", lang)}
+            href={`https://www.youtube.com/watch?v=${heroVideoId}`}
+            linkLabel={tNav("embed.openYouTube", lang)}
             allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-            allowfullscreen
-          ></iframe>
+          />
         </div>
         <figcaption>{c.hero.videoCaption}</figcaption>
       </figure>
@@ -206,14 +209,16 @@ const serviceSchema = services.map((s) => ({
           <!-- Video reel for this service; the copy below stays visible. -->
           <figure class="reveal sv-video sv-reel">
             <div class="sv-video__frame">
-              <iframe
+              <ClickToLoad
+                class="sv-embed"
                 src={`https://www.youtube-nocookie.com/embed/${s.reelVideoId}?autoplay=1&mute=1&loop=1&playlist=${s.reelVideoId}&controls=1&modestbranding=1&rel=0&playsinline=1`}
                 title={s.title}
-                loading="lazy"
-                referrerpolicy="strict-origin-when-cross-origin"
+                action={tNav("embed.playVideo", lang)}
+                note={tNav("embed.videoNote", lang)}
+                href={`https://www.youtube.com/watch?v=${s.reelVideoId}`}
+                linkLabel={tNav("embed.openYouTube", lang)}
                 allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
-                allowfullscreen
-              ></iframe>
+              />
             </div>
           </figure>
         )}

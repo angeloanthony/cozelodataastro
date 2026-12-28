@@ -1,0 +1,112 @@
+---
+/**
+ * ClickToLoad — a third-party iframe (YouTube, Google Maps) that is created
+ * only after the visitor asks for it. Until then the page makes no request to
+ * the provider, so it sets no cookies and sees no visitor.
+ *
+ * The link beside the button opens the same content on the provider's own
+ * site; it is also the fallback when JavaScript is off.
+ */
+import Icon from "./Icon.astro";
+
+interface Props {
+  src: string; // iframe URL, requested only after the click
+  title: string; // iframe title
+  action: string; // button label
+  note: string; // what happens on click
+  href: string; // provider page for the same content
+  linkLabel: string;
+  allow?: string;
+  referrerpolicy?: string;
+  class?: string; // sizing class; applied to the placeholder and the iframe
+}
+
+const { src, title, action, note, href, linkLabel, allow, referrerpolicy = "strict-origin-when-cross-origin", class: cls } = Astro.props;
+---
+<div
+  class:list={["ctl", cls]}
+  data-ctl
+  data-src={src}
+  data-title={title}
+  data-allow={allow}
+  data-referrerpolicy={referrerpolicy}
+>
+  <button type="button" class="ctl__btn" data-ctl-load>
+    <Icon name="arrow" size={18} />
+    {action}<span class="sr-only">: {title}</span>
+  </button>
+  <p class="ctl__note">{note}</p>
+  <a class="ctl__link" href={href} target="_blank" rel="noopener noreferrer">
+    {linkLabel}<span class="sr-only">: {title}</span>
+    <Icon name="external" size={14} />
+  </a>
+</div>
+
+<script>
+  document.querySelectorAll<HTMLElement>("[data-ctl]").forEach((box) => {
+    box.querySelector("[data-ctl-load]")?.addEventListener("click", () => {
+      const frame = document.createElement("iframe");
+      frame.title = box.dataset.title ?? "";
+      if (box.dataset.allow) frame.allow = box.dataset.allow;
+      frame.referrerPolicy = (box.dataset.referrerpolicy ?? "") as ReferrerPolicy;
+      frame.allowFullscreen = true;
+      frame.src = box.dataset.src ?? "";
+      // Keep the sizing classes so the page does not shift.
+      frame.className = box.className.replace(/\bctl\b/, "ctl-frame");
+      box.replaceWith(frame);
+      frame.focus();
+    });
+  });
+</script>
+
+<style is:global>
+  .ctl {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.75rem;
+    width: 100%;
+    padding: 1.25rem;
+    text-align: center;
+    color: #fff;
+    background:
+      radial-gradient(70% 90% at 100% 0%, rgb(215 25 32 / 0.28), transparent 60%),
+      linear-gradient(160deg, #101b35, #091326);
+  }
+  .ctl__btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.5rem;
+    min-height: 2.75rem;
+    border-radius: 999px;
+    padding: 0.6rem 1.4rem;
+    font-weight: 700;
+    color: #fff;
+    background: #d71920;
+    cursor: pointer;
+  }
+  .ctl__btn:hover {
+    background: #b3141a;
+  }
+  .ctl__note {
+    max-width: 26rem;
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: rgb(255 255 255 / 0.75);
+  }
+  .ctl__link {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.35rem;
+    min-height: 1.5rem;
+    font-size: 0.8rem;
+    font-weight: 600;
+    text-decoration: underline;
+    color: #fff;
+  }
+  .ctl :focus-visible {
+    outline: 2px solid #fff;
+    outline-offset: 3px;
+  }
+</style>

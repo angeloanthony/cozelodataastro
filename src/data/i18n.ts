@@ -85,6 +85,13 @@ export const strings = {
     // {phone} is data: the component splits the sentence on it and renders the
     // number as a tel: link, so a locale can put it anywhere in the sentence.
     "summary.quote": "Call {phone} for a free quote.",
+    // ClickToLoad: third-party video and map embeds.
+    "embed.playVideo": "Play video",
+    "embed.loadMap": "Show map",
+    "embed.videoNote": "Playing loads the video from YouTube (Google), which may set cookies.",
+    "embed.mapNote": "Showing the map loads it from Google Maps, which may set cookies.",
+    "embed.openYouTube": "Watch on YouTube",
+    "embed.openMaps": "Open in Google Maps",
     // ServicesGrid's card link label — reused across every card, on the
     // homepage and wherever else the grid renders. Chrome, not page content.
     "cta.learnMore": "Learn more",
@@ -140,6 +147,13 @@ export const strings = {
     "a11y.menuClose": "Chiudi il menu",
     "a11y.home": "Home di {brand}",
     "summary.quote": "Chiamaci al {phone} per un preventivo gratuito.",
+    // ClickToLoad: third-party video and map embeds.
+    "embed.playVideo": "Riproduci il video",
+    "embed.loadMap": "Mostra la mappa",
+    "embed.videoNote": "La riproduzione carica il video da YouTube (Google), che può impostare cookie.",
+    "embed.mapNote": "La mappa viene caricata da Google Maps, che può impostare cookie.",
+    "embed.openYouTube": "Guarda su YouTube",
+    "embed.openMaps": "Apri in Google Maps",
     "cta.learnMore": "Scopri di più",
     "card.viewProject": "Vedi il progetto",
     "card.visitWebsite": "Visita il sito",
@@ -179,6 +193,13 @@ export const strings = {
     "a11y.menuClose": "Cerrar menú",
     "a11y.home": "Inicio de {brand}",
     "summary.quote": "Llame al {phone} para una cotización gratuita.",
+    // ClickToLoad: third-party video and map embeds.
+    "embed.playVideo": "Reproducir el video",
+    "embed.loadMap": "Mostrar el mapa",
+    "embed.videoNote": "Al reproducir, el video se carga desde YouTube (Google), que puede instalar cookies.",
+    "embed.mapNote": "El mapa se carga desde Google Maps, que puede instalar cookies.",
+    "embed.openYouTube": "Ver en YouTube",
+    "embed.openMaps": "Abrir en Google Maps",
     "cta.learnMore": "Más información",
     "card.viewProject": "Ver Proyecto",
     "card.visitWebsite": "Visitar Sitio Web",

@@ -175,9 +175,10 @@
   border-radius: var(--pr-radius-lg);
   box-shadow: var(--pr-shadow-1);
 }
-.ct-map iframe {
-  display: block;
+.ct-map iframe,
+.ct-map .ctl {
   width: 100%;
+  min-height: 17rem;
   height: 17rem;
   border: 0;
 }

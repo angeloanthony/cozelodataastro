@@ -26,8 +26,9 @@
 .sv-video:hover .sv-video__frame {
   transform: translateY(-4px);
 }
-.sv-video iframe {
-  display: block;
+.sv-video iframe,
+.sv-video .ctl {
+  display: flex;
   width: 100%;
   aspect-ratio: 16 / 9;
   border: 0;
