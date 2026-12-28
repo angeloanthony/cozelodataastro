@@ -22,7 +22,7 @@
     { "commodity": "Lento, appesantito e pieno di plugin", "asset": "Scritto a mano, veloce e sicuro" },
     { "commodity": "Lo affitti — hosting e builder bloccati", "asset": "Possiedi dominio, codice e contenuti" },
     { "commodity": "SEO aggiunta alla fine, quando va bene", "asset": "SEO e ricerca AI progettate dal primo giorno" },
-    { "commodity": "Costruito una volta e poi abbandonato", "asset": "Mantenuto e migliorato ogni trimestre" },
+    { "commodity": "Costruito una volta e poi abbandonato", "asset": "Costruito pensando al miglioramento continuo" },
     { "commodity": "Misurato in “like” e visualizzazioni", "asset": "Misurato in lead e fatturato" }
   ],
   "reasons": {
@@ -82,8 +82,8 @@
       "title": "Una partnership a lungo termine",
       "lead": "Non costruiamo e spariamo. Restiamo coinvolti.",
       "body": "Dopo il lancio, l’abbonamento a Cozelos.com ({platformPrice} al mese) può indicarti che cosa migliorare, e Cozelos Data può fare le modifiche su preventivo, a parte. Quando la tua attività cresce, la tua presenza digitale cresce con lei. Hai un partner coinvolto nei tuoi risultati, non un fornitore che sparisce appena la fattura è pagata.",
-      "stat": "Trimestre dopo trimestre",
-      "statLabel": "Il tuo sito resta veloce, sicuro e aggiornato — non più lento."
+      "stat": "Nel lungo periodo",
+      "statLabel": "Progettato per sostenere prestazioni, sicurezza e aggiornamenti continui man mano che le tue esigenze cambiano."
     }
   ],
   "bottomLine": {

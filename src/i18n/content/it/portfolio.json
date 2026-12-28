@@ -35,7 +35,9 @@
     "reset": "Azzera",
     "count": "{shown} progetti su {total}",
     "empty": "Nessun progetto corrisponde. Prova un'altra categoria o cancella la ricerca.",
-    "caseStudy": "Case study"
+    "caseStudy": "Case study",
+    "illustration": "Illustrazione concettuale",
+    "illustrationNote": "Le anteprime contrassegnate come «illustrazione concettuale» sono illustrazioni, non screenshot di siti di clienti."
   },
   "caseStudiesSection": {
     "eyebrow": "Case Study",

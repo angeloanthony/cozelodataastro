@@ -35,7 +35,9 @@
     "reset": "Reset",
     "count": "Showing {shown} of {total} projects",
     "empty": "No projects match. Try another category or clear the search.",
-    "caseStudy": "Case study"
+    "caseStudy": "Case study",
+    "illustration": "Concept illustration",
+    "illustrationNote": "Previews marked “concept illustration” are illustrations, not screenshots of client sites."
   },
   "caseStudiesSection": {
     "eyebrow": "Case Studies",

@@ -337,3 +337,11 @@
 .animate-attention {
   animation: attention-flash 2.4s ease-in-out infinite;
 }
+
+/* Brand red as TEXT is too dark on dark surfaces (about 2.7:1). Lighten it in
+   dark mode only; backgrounds and borders that use --color-brand are unchanged. */
+.dark [class~="text-[var(--color-brand)]"],
+.dark [class~="hover:text-[var(--color-brand)]"]:hover,
+.dark .group:hover [class~="group-hover:text-[var(--color-brand)]"] {
+  color: #ff6b70;
+}

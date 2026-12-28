@@ -35,7 +35,9 @@
     "reset": "Restablecer",
     "count": "{shown} de {total} proyectos",
     "empty": "Ningún proyecto coincide. Pruebe otra categoría o borre la búsqueda.",
-    "caseStudy": "Caso de éxito"
+    "caseStudy": "Caso de éxito",
+    "illustration": "Ilustración conceptual",
+    "illustrationNote": "Las vistas previas marcadas como «ilustración conceptual» son ilustraciones, no capturas de sitios de clientes."
   },
   "caseStudiesSection": {
     "eyebrow": "Casos de Éxito",

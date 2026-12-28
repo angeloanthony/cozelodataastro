@@ -75,7 +75,18 @@ const alt = (p: (typeof projects)[number]) =>
 /** Card artwork: the owner-supplied preview when there is one, else the screenshot. */
 const cardImage = (p: (typeof projects)[number]) =>
   getImage(projectPreviews[p.slug] ?? "") ?? (p.image ? getImage(p.image) : undefined);
-/** Case studies always show the real screenshot. */
+/** Mix a project accent toward black (to = 0) or white (to = 255), keeping `keep` of the accent. */
+const mix = (hex: string, keep: number, to: number) =>
+  "#" + [1, 3, 5].map((i) => Math.round(parseInt(hex.slice(i, i + 2), 16) * keep + to * (1 - keep)).toString(16).padStart(2, "0")).join("");
+/** Accent darkened so white button text keeps a readable contrast on every accent. */
+const shade = (hex: string) => mix(hex, 0.78, 0);
+/** Accent as text: darker on light surfaces, lighter on dark ones (see .pf-accent-text). */
+const inkVars = (hex: string) => `--accent:${hex};--accent-ink:${mix(hex, 0.72, 0)};--accent-ink-dark:${mix(hex, 0.45, 255)}`;
+/** True when the card artwork is an owner-supplied illustration, not a screenshot. */
+const isArt = (p: (typeof projects)[number]) => Boolean(projectPreviews[p.slug]);
+/** True when the case-study image itself is an illustration (no screenshot on file). */
+const isArtCase = (p: (typeof projects)[number]) => Boolean(p.image?.startsWith("portfolio/preview/"));
+/** Case studies show the project's own image: a real screenshot where one exists. */
 const screenshot = (p: (typeof projects)[number]) => (p.image ? getImage(p.image) : undefined);
 
 // Hero collage: three project previews, back to front.
@@ -147,6 +158,7 @@ const countText = (shown: number) =>
             </div>
           </div>
         ))}
+        {collage.some((s) => isArt(s.p)) && <p class="pf-illus pf-illus--collage">{c.collection.illustration}</p>}
       </div>
     </div>
   </section>
@@ -155,6 +167,7 @@ const countText = (shown: number) =>
   <section class="container-x pf-intro">
     <AiSummary>{c.hero.summary}</AiSummary>
     <p class="reveal pf-intro__text" set:html={t(c.orientationHtml)} />
+    <p class="reveal pf-intro__note">{c.collection.illustrationNote}</p>
   </section>
 
   <!-- Featured projects -->
@@ -185,6 +198,7 @@ const countText = (shown: number) =>
                   )}
                 </a>
                 <div class="pf-feature__body">
+                  {isArt(p) && <p class="pf-illus pf-illus--feature">{c.collection.illustration}</p>}
                   <div><span class="pf-chip">{p.category}</span></div>
                   <h3 class="pf-feature__name">{p.name}</h3>
                   <p class="pf-feature__text">{i === 0 ? c.projects[p.slug].overview : p.summary}</p>
@@ -267,6 +281,7 @@ const countText = (shown: number) =>
                     <div class="aspect-[16/10]" style={`background: radial-gradient(130% 130% at 30% 20%, color-mix(in srgb, ${p.accent} 60%, #111827), #111827);`} />
                   )}
                 </a>
+                {isArt(p) && <p class="pf-illus pf-illus--card">{c.collection.illustration}</p>}
                 <div class="pf-card__body">
                   <div><span class="pf-chip">{p.category}</span></div>
                   <h3 class="pf-card__name">{p.name}</h3>
@@ -315,7 +330,7 @@ const countText = (shown: number) =>
             { label: c.sectionLabels.solution, body: body.solution },
           ];
           return (
-            <details id={p.slug} class="pf-case" style={`--accent:${p.accent}`} open={i === 0}>
+            <details id={p.slug} class="pf-case" style={inkVars(p.accent)} open={i === 0}>
               <summary>
                 <span class="pf-case__dot" aria-hidden="true"></span>
                 <h3 class="pf-case__name">{p.name}</h3>
@@ -339,6 +354,7 @@ const countText = (shown: number) =>
                       />
                     </div>
                   )}
+                  {img && isArtCase(p) && <p class="pf-illus">{c.collection.illustration}</p>}
                   <div class="mt-5">
                     <p class="text-xs font-bold uppercase tracking-[0.16em] text-[var(--text-subtle)]">{c.sectionLabels.technologies}</p>
                     <ul class="pf-tags mt-2.5">
@@ -351,7 +367,7 @@ const countText = (shown: number) =>
                       target="_blank"
                       rel="noopener noreferrer"
                       class="mt-5 inline-flex items-center gap-2 rounded-lg px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-transform duration-300 hover:-translate-y-0.5"
-                      style={`background:${p.accent}`}
+                      style={`background:${shade(p.accent)}`}
                     >
                       {c.sectionLabels.visitLiveSite}
                       <Icon name="external" size={16} />
@@ -365,7 +381,7 @@ const countText = (shown: number) =>
                   <div class="mt-6 space-y-4">
                     {phases.map((s) => (
                       <div class="border-l-2 pl-4" style={`border-color:${p.accent}`}>
-                        <p class="text-xs font-bold uppercase tracking-[0.16em]" style={`color:${p.accent}`}>{s.label}</p>
+                        <p class="pf-accent-text text-xs font-bold uppercase tracking-[0.16em]">{s.label}</p>
                         <p class="mt-1.5 text-sm leading-relaxed text-[var(--text-muted)]">{s.body}</p>
                       </div>
                     ))}
@@ -373,14 +389,14 @@ const countText = (shown: number) =>
                   <div class="mt-6 grid grid-cols-3 gap-4 border-t border-[var(--border)] pt-6">
                     {p.results.map((r) => (
                       <div>
-                        <div class="font-display text-2xl font-extrabold" style={`color:${p.accent}`}>{r.metric}</div>
+                        <div class="pf-accent-text font-display text-2xl font-extrabold">{r.metric}</div>
                         <div class="mt-0.5 text-xs font-semibold uppercase tracking-wide text-[var(--text-subtle)]">{r.label}</div>
                       </div>
                     ))}
                   </div>
                   <p class="mt-3 text-sm leading-relaxed text-[var(--text-muted)]"><span class="font-semibold text-[var(--text)]">{c.sectionLabels.outcomeLabel} </span>{body.outcome}</p>
                   <div class="mt-5 rounded-xl p-5" style={`background: color-mix(in srgb, ${p.accent} 8%, transparent); border: 1px solid color-mix(in srgb, ${p.accent} 28%, transparent);`}>
-                    <p class="text-xs font-bold uppercase tracking-[0.16em]" style={`color:${p.accent}`}>{c.sectionLabels.businessImpact}</p>
+                    <p class="pf-accent-text text-xs font-bold uppercase tracking-[0.16em]">{c.sectionLabels.businessImpact}</p>
                     <p class="mt-1.5 text-sm font-medium leading-relaxed text-[var(--text)]">{body.businessImpact}</p>
                   </div>
                 </div>

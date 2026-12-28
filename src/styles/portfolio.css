@@ -184,7 +184,7 @@
   gap: 0.4rem;
   margin-bottom: 1.75rem;
   font-size: 0.875rem;
-  color: var(--text-subtle);
+  color: var(--text-muted); /* --text-subtle is too light on the warm paper */
 }
 .pf-crumbs a:hover {
   color: var(--text);
@@ -835,4 +835,47 @@
 }
 .pf-process-foot {
   margin-top: 2.5rem;
+}
+
+/* Label under owner-supplied illustrations, so they are not read as screenshots */
+.pf-intro__note {
+  max-width: 48rem;
+  margin-top: 1rem;
+  font-size: 0.9rem;
+  line-height: 1.6;
+  color: var(--text-muted);
+}
+.pf-illus {
+  margin-top: 0.5rem;
+  font-size: 0.8rem;
+  font-weight: 600;
+  line-height: 1.4;
+  letter-spacing: 0.02em;
+  color: var(--text-muted);
+}
+.pf-illus--feature {
+  margin-top: 0;
+}
+.pf-illus--card {
+  margin-top: 0;
+  border-bottom: 1px solid var(--border);
+  padding: 0.45rem 1.25rem;
+  background: var(--surface-2);
+}
+.pf-illus--collage {
+  position: absolute;
+  top: 100%;
+  right: 0;
+  left: 0;
+  margin-top: 0.75rem;
+  text-align: right;
+}
+
+/* Per-project accent used as text: darkened on light surfaces and lightened on
+   dark ones, so every accent colour keeps a readable contrast. */
+.pf-case .pf-accent-text {
+  color: var(--accent-ink);
+}
+.dark .pf-case .pf-accent-text {
+  color: var(--accent-ink-dark);
 }

@@ -103,11 +103,11 @@
     },
     "paid-ads-management": {
       "q": "Do you manage Google and Facebook ads?",
-      "a": "Yes. We build and manage Google Ads and Meta (Facebook & Instagram) campaigns end to end — creative, conversion-focused landing pages, pixel tracking, and A/B testing. We tune until cost-per-lead drops, then scale only the campaigns that produce measurable results."
+      "a": "Yes. We build and manage Google Ads and Meta (Facebook & Instagram) campaigns end to end — creative, conversion-focused landing pages, pixel tracking, and A/B testing. We review campaign performance and recommend adjustments based on available results and your business objectives."
     },
     "marketing-measurement": {
       "q": "How do you measure marketing results?",
-      "a": "We measure the metrics that matter to your business: leads, bookings, cost per lead, and revenue — not vanity numbers like impressions. With proper conversion tracking in place, you get monthly reports showing exactly what your marketing spend produced and where it can improve."
+      "a": "We measure the metrics that matter to your business: leads, bookings, cost per lead, and revenue — not vanity numbers like impressions. With proper conversion tracking in place, reporting and performance updates are provided according to the scope of your marketing engagement."
     },
     "seo-vs-paid-ads": {
       "q": "What's the difference between SEO and paid ads?",
