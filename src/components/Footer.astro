@@ -152,9 +152,10 @@ const f = sh.footer;
 
     <div class="mt-8 flex flex-col items-center justify-between gap-3 border-t border-[var(--border)] pt-6 text-xs text-[var(--text-subtle)] sm:flex-row">
       <p>{interp(f.copyright, { year, brand: site.name })}</p>
-      <div class="flex gap-5">
+      <div class="flex flex-wrap justify-center gap-x-5 gap-y-2">
         <a href={L("/privacy/")} class="hover:text-[var(--text)]">{f.privacy}</a>
         <a href={L("/terms/")} class="hover:text-[var(--text)]">{f.terms}</a>
+        <button type="button" data-consent-open-settings class="cursor-pointer hover:text-[var(--text)]">{t("consent.settings", lang)}</button>
         <a href="/sitemap-index.xml" class="hover:text-[var(--text)]">{f.sitemap}</a>
       </div>
     </div>

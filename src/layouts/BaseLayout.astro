@@ -7,7 +7,11 @@ import { ClientRouter } from "astro:transitions";
 import Seo from "../components/Seo.astro";
 import Header from "../components/Header.astro";
 import Footer from "../components/Footer.astro";
+import "../styles/fonts.css";
 import "../styles/global.css";
+import interUrl from "../assets/fonts/inter-latin.woff2?url";
+import manropeUrl from "../assets/fonts/manrope-latin.woff2?url";
+import ConsentBanner from "../components/ConsentBanner.astro";
 import LanguageSwitcher from "../components/LanguageSwitcher.astro";
 import Icon from "../components/Icon.astro";
 import { site } from "../data/site";
@@ -53,30 +57,6 @@ const isMultilingual = alternates.length > 2;
 <!doctype html>
 <html lang={lang} dir={dir}>
   <head>
-    <!-- Google tag (gtag.js) -->
-    <script is:inline async src="https://www.googletagmanager.com/gtag/js?id=G-QJQ93FD0MZ"></script>
-    <script is:inline>
-      window.dataLayer = window.dataLayer || [];
-      function gtag(){dataLayer.push(arguments);}
-      gtag('js', new Date());
-
-      gtag('config', 'G-QJQ93FD0MZ');
-
-      // Contact-intent clicks (call, email, text, WhatsApp). Only the method and
-      // the page path are sent; the number or address itself never is.
-      if (!window.__czContactClicks) {
-        window.__czContactClicks = true;
-        document.addEventListener('click', function (e) {
-          var a = e.target && e.target.closest ? e.target.closest('a[href]') : null;
-          if (!a) return;
-          var h = a.getAttribute('href') || '';
-          var method = h.indexOf('tel:') === 0 ? 'phone' : h.indexOf('mailto:') === 0 ? 'email'
-            : h.indexOf('sms:') === 0 ? 'sms' : h.indexOf('wa.me') > -1 ? 'whatsapp' : null;
-          if (method) gtag('event', 'contact_click', { method: method, page_path: location.pathname });
-        });
-      }
-    </script>
-
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="generator" content={Astro.generator} />
@@ -94,13 +74,9 @@ const isMultilingual = alternates.length > 2;
       <style>.reveal { opacity: 1 !important; transform: none !important; }</style>
     </noscript>
 
-    <!-- Preconnect to font host for faster first paint -->
-    <link rel="preconnect" href="https://fonts.googleapis.com" />
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-    <link
-      rel="stylesheet"
-      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Manrope:wght@600;700;800&family=Geist+Mono:wght@400;500&display=swap"
-    />
+    <!-- Self-hosted fonts (styles/fonts.css): the two used above the fold -->
+    <link rel="preload" href={interUrl} as="font" type="font/woff2" crossorigin />
+    <link rel="preload" href={manropeUrl} as="font" type="font/woff2" crossorigin />
 
     <!-- Prevent dark-mode flash: apply stored / system preference before paint -->
     <script is:inline>
@@ -136,6 +112,8 @@ const isMultilingual = alternates.length > 2;
       href="#main"
       class="sr-only focus:not-sr-only focus:fixed focus:left-4 focus:top-4 focus:z-[100] focus:rounded-lg focus:bg-[var(--color-brand)] focus:px-4 focus:py-2 focus:text-sm focus:font-semibold focus:text-white"
     >{t("skip.main", lang)}</a>
+
+    <ConsentBanner />
 
     <Header />
     {isMultilingual && (

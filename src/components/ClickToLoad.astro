@@ -43,19 +43,22 @@ const { src, title, action, note, href, linkLabel, allow, referrerpolicy = "stri
 </div>
 
 <script>
-  document.querySelectorAll<HTMLElement>("[data-ctl]").forEach((box) => {
-    box.querySelector("[data-ctl-load]")?.addEventListener("click", () => {
-      const frame = document.createElement("iframe");
-      frame.title = box.dataset.title ?? "";
-      if (box.dataset.allow) frame.allow = box.dataset.allow;
-      frame.referrerPolicy = (box.dataset.referrerpolicy ?? "") as ReferrerPolicy;
-      frame.allowFullscreen = true;
-      frame.src = box.dataset.src ?? "";
-      // Keep the sizing classes so the page does not shift.
-      frame.className = box.className.replace(/\bctl\b/, "ctl-frame");
-      box.replaceWith(frame);
-      frame.focus();
-    });
+  // One listener on the document: this module runs once, but view transitions
+  // replace the page body, so listeners on the boxes themselves would be lost.
+  document.addEventListener("click", (e) => {
+    const button = e.target instanceof Element ? e.target.closest("[data-ctl-load]") : null;
+    const box = button?.closest<HTMLElement>("[data-ctl]");
+    if (!box) return;
+    const frame = document.createElement("iframe");
+    frame.title = box.dataset.title ?? "";
+    if (box.dataset.allow) frame.allow = box.dataset.allow;
+    frame.referrerPolicy = (box.dataset.referrerpolicy ?? "") as ReferrerPolicy;
+    frame.allowFullscreen = true;
+    frame.src = box.dataset.src ?? "";
+    // Keep the sizing classes so the page does not shift.
+    frame.className = box.className.replace(/\bctl\b/, "ctl-frame");
+    box.replaceWith(frame);
+    frame.focus();
   });
 </script>
 
