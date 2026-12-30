@@ -17,6 +17,7 @@ import PageHero from "../PageHero.astro";
 import Section from "../Section.astro";
 import CTASection from "../CTASection.astro";
 import Icon from "../Icon.astro";
+import PaymentForm from "../PaymentForm.astro";
 import { site } from "../../data/site";
 import { getLangFromUrl, t } from "../../data/i18n";
 import { getPageContent, localizeHref } from "../../i18n/content";
@@ -52,9 +53,10 @@ const hasStripeLink = site.stripePaymentLink.length > 0;
       <span class="mx-auto grid h-16 w-16 place-items-center rounded-2xl bg-[var(--color-brand)]/10 text-[var(--color-brand)]"><Icon name="lock" size={30} /></span>
       <h2 class="mt-6 font-display text-2xl font-extrabold tracking-tight">{c.payment.title}</h2>
       <p class="mx-auto mt-3 max-w-md text-[var(--text-muted)]">{hasStripeLink ? c.payment.bodyStripe : c.payment.bodyRequest}</p>
+      <PaymentForm copy={c.payment.form} lang={lang} hostedHref={site.stripePaymentLink} />
       <div class="mt-7 flex flex-col items-center justify-center gap-3 sm:flex-row">
         {hasStripeLink ? (
-          <a href={site.stripePaymentLink} target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--color-brand)] px-7 py-3.5 font-semibold text-white transition-transform hover:-translate-y-0.5"><Icon name="card" size={18} />{c.payment.payNow}</a>
+          <a data-pay-hosted href={site.stripePaymentLink} target="_blank" rel="noopener noreferrer" class="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--color-brand)] px-7 py-3.5 font-semibold text-white transition-transform hover:-translate-y-0.5"><Icon name="card" size={18} />{c.payment.payNow}</a>
         ) : (
           <a href={`${site.emailHref}?subject=Invoice%20Payment`} class="inline-flex items-center justify-center gap-2 rounded-full bg-[var(--color-brand)] px-7 py-3.5 font-semibold text-white transition-transform hover:-translate-y-0.5"><Icon name="card" size={18} />{c.payment.requestLink}</a>
         )}

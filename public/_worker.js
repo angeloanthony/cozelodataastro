@@ -48,10 +48,17 @@
  *                                    pinned to our own origin by the Origin
  *                                    check below. Set it to override.
  *   CONTACT_FROM_NAME      plain   — display name on the notification email.
+ *
+ * On-page invoice payments (/api/checkout). Until both are set, the payment
+ * page keeps showing the plain Stripe Payment Link button:
+ *   STRIPE_SECRET_KEY      secret  — restricted key (rk_...) with write access to
+ *                                    Checkout Sessions only, or a secret key
+ *   STRIPE_PUBLISHABLE_KEY plain   — pk_... from the same account and mode
  */
 
 /** The endpoint this Worker owns. Everything else falls through to assets. */
 const ENDPOINT = "/api/contact";
+const CHECKOUT_ENDPOINT = "/api/checkout";
 
 /** Must match `data-action` on the Turnstile widget in the form component. */
 const TURNSTILE_ACTION = "contact-inquiry";
@@ -120,6 +127,7 @@ export default {
     const url = new URL(request.url);
 
     if (url.pathname === ENDPOINT) return handleInquiry(request, env, url);
+    if (url.pathname === CHECKOUT_ENDPOINT) return handleCheckout(request, env, url);
 
     // Any other /api/* path is ours by _routes.json but unimplemented.
     if (url.pathname.startsWith("/api/")) {
@@ -262,6 +270,130 @@ async function handleInquiry(request, env, url) {
 
   noteSubmission(clientIp);
   return jsonResponse(200, { ok: true });
+}
+
+/* ------------------------------------------------------ invoice payments */
+
+/** Pinned so a change of the Stripe account's default version changes nothing here. */
+const STRIPE_VERSION = "2026-12-16.endive";
+
+/** Cents. The ceiling is a typing-mistake guard, not a business rule. */
+const PAY_LIMIT = { min: 100, max: 2_500_000 };
+
+const PAY_PATHS = { en: "/payment/", it: "/it/payment/", es: "/es/payment/" };
+const PAY_LABELS = { en: "Invoice", it: "Fattura", es: "Factura" };
+
+/** Both keys, only when present, well-formed and in the same mode. */
+function stripeKeys(env) {
+  const secret = str(env.STRIPE_SECRET_KEY);
+  const publishable = str(env.STRIPE_PUBLISHABLE_KEY);
+  const s = secret.match(/^(?:sk|rk)_(live|test)_/);
+  const p = publishable.match(/^pk_(live|test)_/);
+  return s && p && s[1] === p[1] ? { secret, publishable } : null;
+}
+
+async function stripeRequest(secret, path, params) {
+  try {
+    const res = await fetch(`https://api.stripe.com/v1/${path}`, {
+      method: params ? "POST" : "GET",
+      headers: {
+        Authorization: `Bearer ${secret}`,
+        "Stripe-Version": STRIPE_VERSION,
+        ...(params ? { "Content-Type": "application/x-www-form-urlencoded" } : {}),
+      },
+      body: params,
+      signal: AbortSignal.timeout(15_000),
+    });
+    const data = await res.json();
+    if (res.ok) return data;
+    // Codes only: Stripe's messages can quote what the visitor typed.
+    console.error("stripe error:", JSON.stringify({ status: res.status, type: data?.error?.type ?? null, code: data?.error?.code ?? null }));
+  } catch (err) {
+    console.error("stripe request threw:", err instanceof Error ? err.name : "unknown");
+  }
+  return null;
+}
+
+/**
+ * GET                  -> { ready }: is on-page payment configured?
+ * GET ?session_id=cs_  -> the result of a finished checkout
+ * POST { invoice, amount (cents), locale } -> a new embedded Checkout Session
+ */
+async function handleCheckout(request, env, url) {
+  const keys = stripeKeys(env);
+  const reply = (status, payload, extra) => jsonResponse(status, payload, { "Cache-Control": "no-store", ...extra });
+
+  if (request.method === "GET") {
+    const id = url.searchParams.get("session_id");
+    if (id === null) return reply(200, { ok: true, ready: !!keys });
+    if (!keys) return reply(503, { ok: false, error: "not_configured" });
+    if (!/^cs_(live|test)_[A-Za-z0-9]{10,200}$/.test(id)) return reply(400, { ok: false, error: "validation" });
+    const session = await stripeRequest(keys.secret, `checkout/sessions/${id}`);
+    // Only invoice payments made here; never the payer's name or email.
+    if (!session || session.metadata?.source !== "website-payment-page") {
+      return reply(404, { ok: false, error: "not_found" });
+    }
+    return reply(200, {
+      ok: true,
+      status: session.status,
+      paymentStatus: session.payment_status,
+      amount: session.amount_total,
+      invoice: session.metadata.invoice,
+    });
+  }
+
+  if (request.method !== "POST") {
+    return reply(405, { ok: false, error: "method_not_allowed" }, { Allow: "GET, POST" });
+  }
+  if (request.headers.get("Origin") !== url.origin) return reply(403, { ok: false, error: "forbidden" });
+  if (!(request.headers.get("Content-Type") || "").toLowerCase().startsWith("application/json")) {
+    return reply(415, { ok: false, error: "unsupported_media_type" });
+  }
+  if (!keys) return reply(503, { ok: false, error: "not_configured" });
+
+  // Separate allowance from the contact form's. Every attempt counts, which
+  // also blunts scripted card testing.
+  const throttleKey = `pay:${request.headers.get("CF-Connecting-IP") || "unknown"}`;
+  if (isRateLimited(throttleKey)) return reply(429, { ok: false, error: "rate_limited" });
+  noteSubmission(throttleKey);
+
+  let body;
+  try {
+    const raw = await request.text();
+    if (byteLength(raw) > 2048) return reply(413, { ok: false, error: "too_large" });
+    body = JSON.parse(raw);
+  } catch {
+    return reply(400, { ok: false, error: "validation" });
+  }
+
+  const invoice = str(body?.invoice);
+  const amount = body?.amount;
+  const invalid = [];
+  if (!/^[A-Za-z0-9#][A-Za-z0-9 #._/-]{0,39}$/.test(invoice)) invalid.push("invoice");
+  if (!Number.isInteger(amount) || amount < PAY_LIMIT.min || amount > PAY_LIMIT.max) invalid.push("amount");
+  if (invalid.length) return reply(400, { ok: false, error: "validation", fields: invalid });
+  const locale = Object.prototype.hasOwnProperty.call(PAY_PATHS, str(body.locale)) ? str(body.locale) : "en";
+
+  const session = await stripeRequest(
+    keys.secret,
+    "checkout/sessions",
+    new URLSearchParams({
+      mode: "payment",
+      ui_mode: "embedded_page",
+      locale,
+      return_url: `${url.origin}${PAY_PATHS[locale]}?session_id={CHECKOUT_SESSION_ID}`,
+      "line_items[0][quantity]": "1",
+      "line_items[0][price_data][currency]": "usd",
+      "line_items[0][price_data][unit_amount]": String(amount),
+      "line_items[0][price_data][product_data][name]": `${PAY_LABELS[locale]} ${invoice}`,
+      "metadata[invoice]": invoice,
+      "metadata[source]": "website-payment-page",
+      "payment_intent_data[description]": `Invoice ${invoice}`,
+      "payment_intent_data[metadata][invoice]": invoice,
+    }),
+  );
+  if (!session?.client_secret) return reply(502, { ok: false, error: "server" });
+  return reply(200, { ok: true, clientSecret: session.client_secret, publishableKey: keys.publishable });
 }
 
 /* ------------------------------------------------------------- turnstile */

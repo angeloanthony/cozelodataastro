@@ -1,0 +1,137 @@
+---
+/**
+ * PaymentForm — pay an invoice without leaving the site. The visitor enters an
+ * invoice number and amount; /api/checkout (public/_worker.js) creates a Stripe
+ * Checkout Session and Stripe's own form is mounted here. Card details go
+ * straight to Stripe and never touch this site.
+ *
+ * Ships hidden. It appears only when the Worker reports that the Stripe keys
+ * are configured; otherwise, and without JavaScript, the page keeps its Payment
+ * Link button. Stripe.js loads only after "Continue".
+ */
+interface Props {
+  copy: Record<string, string>;
+  lang: string;
+  hostedHref: string;
+}
+const { copy, lang, hostedHref } = Astro.props;
+---
+<div class="pay" data-pay data-lang={lang} data-copy={JSON.stringify(copy)}>
+  <div class="pay__result" data-pay-result role="status" tabindex="-1" hidden></div>
+  <form class="pay__form" data-pay-form novalidate hidden>
+    <div class="pay__field">
+      <label for="pay-invoice">{copy.invoice}</label>
+      <input id="pay-invoice" name="invoice" type="text" maxlength="40" autocomplete="off" required aria-describedby="pay-invoice-error" />
+      <p class="pay__error" id="pay-invoice-error" data-pay-error="invoice" hidden>{copy.errorInvoice}</p>
+    </div>
+    <div class="pay__field">
+      <label for="pay-amount">{copy.amount}</label>
+      <input id="pay-amount" name="amount" type="text" inputmode="decimal" maxlength="14" autocomplete="off" required aria-describedby="pay-amount-error" />
+      <p class="pay__error" id="pay-amount-error" data-pay-error="amount" hidden>{copy.errorAmount}</p>
+    </div>
+    <button type="submit" class="pay__submit">{copy.submit}</button>
+    <p class="pay__error" data-pay-error="server" role="alert" hidden>{copy.errorServer}</p>
+    <p class="pay__note">{copy.note}</p>
+    {hostedHref && <a class="pay__link" href={hostedHref} target="_blank" rel="noopener noreferrer">{copy.hosted}</a>}
+  </form>
+  <div data-pay-stage hidden>
+    <button type="button" class="pay__link" data-pay-change>{copy.change}</button>
+    <div class="pay__checkout" data-pay-checkout role="region" aria-label={copy.checkoutLabel} tabindex="-1"></div>
+  </div>
+</div>
+
+<script>
+  import "../scripts/payment.ts";
+</script>
+
+<style is:global>
+  .pay [hidden] {
+    display: none !important;
+  }
+  .pay__form {
+    display: grid;
+    gap: 1rem;
+    max-width: 26rem;
+    margin: 1.75rem auto 0;
+    text-align: left;
+  }
+  .pay__field label {
+    display: block;
+    margin-bottom: 0.35rem;
+    font-size: 0.9rem;
+    font-weight: 600;
+  }
+  .pay__field input {
+    width: 100%;
+    min-height: 3rem;
+    border: 1px solid var(--text-subtle);
+    border-radius: 0.75rem;
+    padding: 0.6rem 0.9rem;
+    font-size: 1rem;
+    color: var(--text);
+    background: var(--surface);
+  }
+  .pay__field input[aria-invalid="true"] {
+    border-color: #d71920;
+  }
+  .pay__error {
+    margin-top: 0.35rem;
+    font-size: 0.875rem;
+    font-weight: 500;
+    color: #b3141a;
+  }
+  .dark .pay__error {
+    color: #ff8a8e;
+  }
+  .pay__submit {
+    min-height: 3rem;
+    border-radius: 999px;
+    padding: 0.75rem 1.75rem;
+    font-weight: 600;
+    color: #fff;
+    background: #b91c1c;
+    cursor: pointer;
+  }
+  .pay__submit:hover {
+    background: #991b1b;
+  }
+  .pay__submit:disabled {
+    cursor: progress;
+    opacity: 0.75;
+  }
+  .pay__note {
+    font-size: 0.8rem;
+    line-height: 1.5;
+    color: var(--text-muted);
+  }
+  .pay__link {
+    display: inline-block;
+    min-height: 1.5rem;
+    justify-self: start;
+    font-size: 0.875rem;
+    font-weight: 600;
+    text-decoration: underline;
+    cursor: pointer;
+  }
+  /* Stripe's form is designed for a light background in either theme. */
+  .pay__checkout {
+    margin-top: 0.75rem;
+    overflow: hidden;
+    border-radius: 1rem;
+    background: #fff;
+  }
+  .pay__result {
+    margin-top: 1.5rem;
+    border: 1px solid var(--border-strong);
+    border-radius: 1rem;
+    padding: 1rem 1.25rem;
+    background: var(--surface);
+  }
+  .pay__result strong {
+    display: block;
+  }
+  .pay :focus-visible {
+    outline: 2px solid var(--text);
+    outline-offset: 3px;
+  }
+</style>
