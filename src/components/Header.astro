@@ -43,6 +43,7 @@ const nav = primaryNav.map((item) => ({
 }));
 const homeHref = localizeHref("/", lang);
 const contactHref = localizeHref("/contact/", lang);
+const paymentHref = localizeHref("/payment/", lang);
 
 const path = Astro.url.pathname;
 const isActive = (href: string) =>
@@ -129,15 +130,68 @@ const isActive = (href: string) =>
         </button>
       </div>
 
-      <!-- "Review us on Google" pill, floating just below the bar's right edge
-           (absolute, so it adds no height); last in the DOM so it tabs after
-           the nav. -->
-      <GoogleReviewBadge />
+      <!-- Pills floating just below the bar (absolute, so they add no height);
+           last in the DOM so they tab after the nav. The payment button lives
+           here because the bar has no room for it in Italian and Spanish; on
+           phones it is in the menu instead. -->
+      <div class="header-pills">
+        <GoogleReviewBadge />
+        <a href={paymentHref} class="header-pay" data-pay-nav>
+          <Icon name="card" size={16} />
+          {t("cta.pay", lang)}
+        </a>
+      </div>
     </div>
   </nav>
 </header>
 
 <style>
+  .header-pills {
+    position: absolute;
+    top: calc(100% + 0.5rem);
+    right: 1rem;
+    z-index: 1;
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+  }
+  /* Below wide desktop the fixed language switcher (BaseLayout, right-4 top-24)
+     occupies the same top-right spot, so hang the pills from the LEFT edge. */
+  @media (max-width: 1535px) {
+    .header-pills {
+      right: auto;
+      left: 1rem;
+    }
+  }
+  .header-pay {
+    display: none;
+    align-items: center;
+    gap: 0.4rem;
+    height: 34px;
+    border-radius: 9999px;
+    padding: 0 1rem 0 0.8rem;
+    font-size: 0.8125rem;
+    font-weight: 700;
+    line-height: 1;
+    white-space: nowrap;
+    color: #fff;
+    background: var(--color-brand);
+    box-shadow: 0 6px 18px rgb(var(--shadow-color) / 0.2);
+    transition: background 0.2s ease;
+  }
+  .header-pay:hover {
+    background: var(--color-brand-700);
+  }
+  .header-pay:focus-visible {
+    outline: 2px solid var(--text);
+    outline-offset: 3px;
+  }
+  @media (min-width: 768px) {
+    .header-pay {
+      display: inline-flex;
+    }
+  }
+
   /*
     Mobile header (≤480px). Desktop is untouched.
 
@@ -175,7 +229,7 @@ const isActive = (href: string) =>
   aria-hidden="true"
 >
   <div class="absolute inset-0 bg-[var(--surface)]"></div>
-  <div class="relative flex h-full flex-col p-6">
+  <div class="relative flex h-full flex-col overflow-y-auto overscroll-contain p-6">
     <div class="flex items-center justify-between">
       <span class="font-display text-lg font-extrabold">{t("nav.menu", lang)}</span>
       <button
@@ -188,12 +242,12 @@ const isActive = (href: string) =>
       </button>
     </div>
 
-    <ul class="mt-10 flex flex-col gap-1">
+    <ul class="mt-6 flex flex-col gap-1">
       {nav.map((item, i) => (
         <li>
           <a
             href={item.href}
-            class="flex items-center justify-between rounded-2xl px-4 py-4 font-display text-2xl font-bold text-[var(--text)] transition-colors hover:bg-[var(--surface-3)] hover:text-[var(--color-brand)]"
+            class="flex items-center justify-between rounded-2xl px-4 py-2.5 font-display text-2xl font-bold text-[var(--text)] transition-colors hover:bg-[var(--surface-3)] hover:text-[var(--color-brand)]"
             style={`transition-delay:${i * 40}ms`}
           >
             {item.label}
@@ -203,7 +257,8 @@ const isActive = (href: string) =>
       ))}
     </ul>
 
-    <div class="mt-auto space-y-4">
+    <div class="mt-auto space-y-3 pt-6">
+      <Button href={paymentHref} variant="secondary" size="lg" class="w-full"><Icon name="card" size={18} />{t("cta.pay", lang)}</Button>
       <Button href={contactHref} size="lg" icon="arrow" class="w-full">{t("cta.quote", lang)}</Button>
       <div class="flex flex-col gap-1 text-sm text-[var(--text-muted)]">
         <a href={site.phoneHref} class="font-semibold text-[var(--text)]">{site.phone}</a>

@@ -2,10 +2,9 @@
 /**
  * GoogleReviewBadge — the floating "★★★★★ Review us on Google" pill.
  *
- * Floats just below the glass header bar, right-aligned under the theme toggle
- * / quote button. It is absolutely positioned off the bar, so it adds no
- * height to the header (--header-h is unchanged) and rides along with the
- * fixed header as the page scrolls. The mobile menu is a full-screen overlay
+ * Sits in the row of pills just below the glass header bar (.header-pills in
+ * Header.astro, which positions it), so it adds no height to the header and
+ * rides along with it as the page scrolls. The mobile menu is a full-screen overlay
  * at a higher z-index, so it never covers menu items.
  *
  * Deliberately shows no rating number or review count: those figures are not
@@ -43,11 +42,6 @@ const lang = getLangFromUrl(Astro.url);
 
 <style>
   .cz-gbadge {
-    /* Floats just under the bar's bottom-right edge. */
-    position: absolute;
-    top: calc(100% + 0.5rem);
-    right: 1rem;
-    z-index: 1;
     display: inline-flex;
     align-items: center;
     gap: 0.5rem;
@@ -101,16 +95,6 @@ const lang = getLangFromUrl(Astro.url);
   .cz-gbadge__star :global(.cz-gbadge__icon) {
     fill: currentColor;
     stroke: none;
-  }
-
-  /* Below wide desktop the fixed language switcher (BaseLayout, right-4 top-24)
-     occupies the same top-right spot, and the badge covered it. Hang the badge
-     from the bar's LEFT edge there so both stay visible and tappable. */
-  @media (max-width: 1535px) {
-    .cz-gbadge {
-      right: auto;
-      left: 1rem;
-    }
   }
 
   /* Very narrow phones: keep the pill compact so it never crowds the edge. */
