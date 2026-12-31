@@ -64,6 +64,7 @@ export const strings = {
     // Chrome, not shared content: this labels the header/menu button that is part
     // of the site frame. The persuasive CTA copy lives in shared.json.
     "cta.quote": "Get a Quote",
+    "cta.quoteBar": "Get a Quote", // menu bar only; kept short where space is tight
     "cta.pay": "Make a Payment",
     "lang.label": "Language",
     "lang.switch": "Change language",
@@ -141,6 +142,7 @@ export const strings = {
     "nav.contact": "Contatti",
     "nav.menu": "Menu",
     "cta.quote": "Richiedi un preventivo",
+    "cta.quoteBar": "Richiedi un preventivo",
     "cta.pay": "Effettua un pagamento",
     "lang.label": "Lingua",
     "lang.switch": "Cambia lingua",
@@ -194,6 +196,7 @@ export const strings = {
     "nav.contact": "Contacto",
     "nav.menu": "Menú",
     "cta.quote": "Solicitar una Cotización",
+    "cta.quoteBar": "Cotización",
     "cta.pay": "Realizar un pago",
     "lang.label": "Idioma",
     "lang.switch": "Cambiar idioma",
