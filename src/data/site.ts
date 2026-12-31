@@ -816,6 +816,34 @@ export const projects: Project[] = [
     liveUrl: "https://naturalpuppycare.com",
   },
   {
+    slug: "living-1908",
+    name: "1908 Living",
+    category: "History & Education",
+    summary: "Interactive history of everyday American life in 1908, with a virtual kitchen, timeline, price calculator and quiz.",
+    tagline: "Interactive History Website",
+    overview:
+      "1908 Living is an interactive history website about how ordinary American households cooked, worked and shopped in 1908. Visitors can explore a kitchen object by object, follow a timeline, compare then and now, and work out what things cost.",
+    stack: ["Astro", "Preact", "Cloudflare Workers"],
+    results: [
+      { metric: "31", label: "Pages" },
+      { metric: "10+", label: "Interactive Tools" },
+      { metric: "38", label: "Illustrations" },
+    ],
+    challenge:
+      "Household history is often a long page of dates and facts, and it is hard to tell what is documented from what has been reconstructed.",
+    strategy:
+      "Turn the subject into things to do, cite sources, and label reconstructed examples and the year of each price.",
+    solution:
+      "A custom-coded Astro site with a virtual kitchen, icebox and range explorers, a timeline, a price calculator, a quiz, a glossary and a sources page, hosted on Cloudflare.",
+    outcome:
+      "31 pages live, with more than ten interactive tools and illustrations clearly marked as AI-generated.",
+    businessImpact:
+      "Visitors learn by exploring, and can check where the facts come from.",
+    accent: "#8A6A2F",
+    image: "portfolio/living-1908.webp",
+    liveUrl: "https://1908living.roccordeluca.workers.dev",
+  },
+  {
     // Cozelos Data's own website. `image` is the owner-supplied illustration;
     // there is no screenshot of this site in src/assets.
     slug: "cozelos-data",
@@ -876,6 +904,7 @@ export const projectGroups: Record<string, PortfolioGroup> = {
   "liz-carving": "creative",
   "psykodog": "local",
   "natural-puppy-care": "creative",
+  "living-1908": "creative",
   "cozelos-data": "professional",
 };
 

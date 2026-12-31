@@ -293,6 +293,16 @@
         {"metric": "8", "label": "Strumenti interattivi"}
       ]
     },
+    "living-1908": {
+      "category": "Storia e Didattica",
+      "tagline": "Sito Storico Interattivo",
+      "summary": "Storia interattiva della vita quotidiana americana nel 1908, con cucina virtuale, cronologia, calcolatore dei prezzi e quiz.",
+      "results": [
+        {"metric": "31", "label": "Pagine"},
+        {"metric": "10+", "label": "Strumenti Interattivi"},
+        {"metric": "38", "label": "Illustrazioni"}
+      ]
+    },
     "cozelos-data": {
       "category": "Sviluppo web",
       "tagline": "Il nostro sito web",

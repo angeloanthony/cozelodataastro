@@ -293,6 +293,16 @@
         {"metric": "8", "label": "Interactive Tools"}
       ]
     },
+    "living-1908": {
+      "category": "History & Education",
+      "tagline": "Interactive History Website",
+      "summary": "Interactive history of everyday American life in 1908, with a virtual kitchen, timeline, price calculator and quiz.",
+      "results": [
+        {"metric": "31", "label": "Pages"},
+        {"metric": "10+", "label": "Interactive Tools"},
+        {"metric": "38", "label": "Illustrations"}
+      ]
+    },
     "cozelos-data": {
       "category": "Web Development",
       "tagline": "Our Own Website",

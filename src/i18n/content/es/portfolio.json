@@ -239,6 +239,14 @@
       "outcome": "57 páginas en línea en el dominio del sitio, con 42 referencias veterinarias citadas en los contenidos.",
       "businessImpact": "Los visitantes pueden encontrar una respuesta por tema o con el buscador, y luego planificar comidas, rutinas y adiestramiento sin crear una cuenta."
     },
+    "living-1908": {
+      "overview": "1908 Living es un sitio interactivo sobre cómo cocinaban, trabajaban y compraban los hogares estadounidenses corrientes en 1908. Los visitantes pueden explorar una cocina objeto por objeto, seguir una cronología, comparar antes y ahora y calcular cuánto costaban las cosas.",
+      "challenge": "La historia doméstica suele ser una larga página de fechas y datos, y cuesta distinguir lo documentado de lo reconstruido.",
+      "strategy": "Convertir el tema en cosas que se pueden hacer, citar las fuentes e indicar los ejemplos reconstruidos y el año de cada precio.",
+      "solution": "Un sitio en Astro programado a medida con una cocina virtual, exploradores de la nevera de hielo y de la estufa, una cronología, una calculadora de precios, un cuestionario, un glosario y una página de fuentes, alojado en Cloudflare.",
+      "outcome": "31 páginas publicadas, con más de diez herramientas interactivas e ilustraciones señaladas claramente como generadas con IA.",
+      "businessImpact": "Los visitantes aprenden explorando y pueden comprobar de dónde vienen los datos."
+    },
     "cozelos-data": {
       "overview": "El sitio web de Cozelos Data está hecho como construimos para los clientes: programado a medida en Astro, publicado en inglés, italiano y español y alojado en Cloudflare. Presenta nuestros servicios, precios, enfoque y este portafolio.",
       "challenge": "A una empresa de desarrollo web se la juzga primero por su propio sitio, y el nuestro debe explicar servicios, precios y una plataforma de SEO independiente sin confundirlos.",
