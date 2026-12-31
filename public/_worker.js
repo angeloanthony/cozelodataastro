@@ -281,7 +281,12 @@ const STRIPE_VERSION = "2026-12-16.endive";
 const PAY_LIMIT = { min: 100, max: 2_500_000 };
 
 const PAY_PATHS = { en: "/payment/", it: "/it/payment/", es: "/es/payment/" };
-const PAY_LABELS = { en: "Invoice", it: "Fattura", es: "Factura" };
+const PAY_LABELS = { en: "Payment", it: "Pagamento", es: "Pago" };
+
+/** Business name or invoice number: any script, no control characters or tags. */
+function isPayReference(v) {
+  return v.length <= 60 && /[\p{L}\p{N}]/u.test(v) && !/[\p{C}<>]/u.test(v);
+}
 
 /** Both keys, only when present, well-formed and in the same mode. */
 function stripeKeys(env) {
@@ -317,7 +322,7 @@ async function stripeRequest(secret, path, params) {
 /**
  * GET                  -> { ready }: is on-page payment configured?
  * GET ?session_id=cs_  -> the result of a finished checkout
- * POST { invoice, amount (cents), locale } -> a new embedded Checkout Session
+ * POST { reference, amount (cents), locale } -> a new embedded Checkout Session
  */
 async function handleCheckout(request, env, url) {
   const keys = stripeKeys(env);
@@ -329,7 +334,7 @@ async function handleCheckout(request, env, url) {
     if (!keys) return reply(503, { ok: false, error: "not_configured" });
     if (!/^cs_(live|test)_[A-Za-z0-9]{10,200}$/.test(id)) return reply(400, { ok: false, error: "validation" });
     const session = await stripeRequest(keys.secret, `checkout/sessions/${id}`);
-    // Only invoice payments made here; never the payer's name or email.
+    // Only payments made on this page; never the payer's name or email.
     if (!session || session.metadata?.source !== "website-payment-page") {
       return reply(404, { ok: false, error: "not_found" });
     }
@@ -338,7 +343,7 @@ async function handleCheckout(request, env, url) {
       status: session.status,
       paymentStatus: session.payment_status,
       amount: session.amount_total,
-      invoice: session.metadata.invoice,
+      reference: session.metadata.reference,
     });
   }
 
@@ -366,10 +371,10 @@ async function handleCheckout(request, env, url) {
     return reply(400, { ok: false, error: "validation" });
   }
 
-  const invoice = str(body?.invoice);
+  const reference = str(body?.reference);
   const amount = body?.amount;
   const invalid = [];
-  if (!/^[A-Za-z0-9#][A-Za-z0-9 #._/-]{0,39}$/.test(invoice)) invalid.push("invoice");
+  if (!isPayReference(reference)) invalid.push("reference");
   if (!Number.isInteger(amount) || amount < PAY_LIMIT.min || amount > PAY_LIMIT.max) invalid.push("amount");
   if (invalid.length) return reply(400, { ok: false, error: "validation", fields: invalid });
   const locale = Object.prototype.hasOwnProperty.call(PAY_PATHS, str(body.locale)) ? str(body.locale) : "en";
@@ -385,11 +390,11 @@ async function handleCheckout(request, env, url) {
       "line_items[0][quantity]": "1",
       "line_items[0][price_data][currency]": "usd",
       "line_items[0][price_data][unit_amount]": String(amount),
-      "line_items[0][price_data][product_data][name]": `${PAY_LABELS[locale]} ${invoice}`,
-      "metadata[invoice]": invoice,
+      "line_items[0][price_data][product_data][name]": `${PAY_LABELS[locale]}: ${reference}`,
+      "metadata[reference]": reference,
       "metadata[source]": "website-payment-page",
-      "payment_intent_data[description]": `Invoice ${invoice}`,
-      "payment_intent_data[metadata][invoice]": invoice,
+      "payment_intent_data[description]": `Payment: ${reference}`,
+      "payment_intent_data[metadata][reference]": reference,
     }),
   );
   if (!session?.client_secret) return reply(502, { ok: false, error: "server" });

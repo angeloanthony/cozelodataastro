@@ -88,7 +88,7 @@ async function setUp() {
       message = paid ? copy.paid : r.status === "complete" ? copy.processing : copy.incomplete;
       if (r.status === "complete") {
         const amount = new Intl.NumberFormat(root.dataset.lang, { style: "currency", currency: "USD" }).format(r.amount / 100);
-        detail = copy.detail.replace("{invoice}", () => r.invoice).replace("{amount}", () => amount);
+        detail = copy.detail.replace("{reference}", () => r.reference).replace("{amount}", () => amount);
         show(root.querySelector("[data-pay-form]"), false); // no accidental second payment
       }
     }
@@ -113,14 +113,15 @@ async function start(form: HTMLFormElement) {
     if (name !== "server") field(name).setAttribute("aria-invalid", String(on));
   };
 
-  const invoice = field("invoice").value.trim();
+  const reference = field("reference").value.trim();
   const amount = toCents(field("amount").value);
-  const badInvoice = !/^[A-Za-z0-9#][A-Za-z0-9 #._/-]{0,39}$/.test(invoice);
-  error("invoice", badInvoice);
+  // Same rule as isPayReference in public/_worker.js.
+  const badReference = !/[\p{L}\p{N}]/u.test(reference) || /[\p{C}<>]/u.test(reference);
+  error("reference", badReference);
   error("amount", amount === null);
   error("server", false);
-  if (badInvoice || amount === null) {
-    field(badInvoice ? "invoice" : "amount").focus();
+  if (badReference || amount === null) {
+    field(badReference ? "reference" : "amount").focus();
     return;
   }
 
@@ -133,7 +134,7 @@ async function start(form: HTMLFormElement) {
       fetch(API, {
         method: "POST",
         headers: { "Content-Type": "application/json" },
-        body: JSON.stringify({ invoice, amount, locale: root.dataset.lang }),
+        body: JSON.stringify({ reference, amount, locale: root.dataset.lang }),
       }),
       loadStripe(),
     ]);
@@ -177,7 +178,7 @@ document.addEventListener("click", (e) => {
   closeCheckout();
   show(root.querySelector("[data-pay-stage]"), false);
   show(root.querySelector("[data-pay-form]"), true);
-  root.querySelector<HTMLInputElement>("[name=invoice]")?.focus();
+  root.querySelector<HTMLInputElement>("[name=reference]")?.focus();
 });
 
 document.addEventListener("astro:before-swap", closeCheckout);

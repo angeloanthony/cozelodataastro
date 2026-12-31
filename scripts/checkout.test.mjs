@@ -26,7 +26,7 @@ const post = (body, { e = env, origin = site, addr = `ip${++ip}` } = {}) =>
     body: JSON.stringify(body),
   }), e);
 const get = (query = "", e = env) => worker.fetch(new Request(`${site}/api/checkout${query}`), e);
-const good = { invoice: "INV-1042", amount: 125050, locale: "it" };
+const good = { reference: "Rocco's Café & Più", amount: 125050, locale: "it" };
 
 // Readiness: both keys, right kinds, same mode.
 assert.equal((await (await get()).json()).ready, true);
@@ -51,15 +51,15 @@ assert.equal(calls[0].init.headers.Authorization, "Bearer rk_test_x");
 assert.equal(sent.get("ui_mode"), "embedded_page");
 assert.equal(sent.get("line_items[0][price_data][unit_amount]"), "125050");
 assert.equal(sent.get("line_items[0][price_data][currency]"), "usd");
-assert.equal(sent.get("line_items[0][price_data][product_data][name]"), "Fattura INV-1042");
-assert.equal(sent.get("metadata[invoice]"), "INV-1042");
+assert.equal(sent.get("line_items[0][price_data][product_data][name]"), "Pagamento: Rocco's Café & Più");
+assert.equal(sent.get("metadata[reference]"), "Rocco's Café & Più");
 assert.equal(sent.get("return_url"), `${site}/it/payment/?session_id={CHECKOUT_SESSION_ID}`);
 
 // Rejected before Stripe is contacted.
 calls = [];
 for (const bad of [
   { ...good, amount: 99 }, { ...good, amount: 2_500_001 }, { ...good, amount: 10.5 }, { ...good, amount: "5000" },
-  { ...good, amount: -500 }, { ...good, invoice: "" }, { ...good, invoice: "<b>" }, { ...good, invoice: "x".repeat(41) }, null,
+  { ...good, amount: -500 }, { ...good, reference: "" }, { ...good, reference: "  " }, { ...good, reference: "--" }, { ...good, reference: "<b>" }, { ...good, reference: "a\nb" }, { ...good, reference: "x".repeat(61) }, null,
 ]) assert.equal((await post(bad)).status, 400, JSON.stringify(bad));
 assert.equal((await post(good, { origin: "https://evil.example" })).status, 403);
 assert.equal((await worker.fetch(new Request(`${site}/api/checkout`, { method: "DELETE" }), env)).status, 405);
@@ -78,9 +78,9 @@ assert.deepEqual(await fail.json(), { ok: false, error: "server" });
 
 // Result lookup: safe fields only, and only sessions made by this page.
 const id = "?session_id=cs_test_abcdefghij123";
-const session = { status: "complete", payment_status: "paid", amount_total: 125050, customer_details: { email: "a@b.co" }, metadata: { source: "website-payment-page", invoice: "INV-1042" } };
+const session = { status: "complete", payment_status: "paid", amount_total: 125050, customer_details: { email: "a@b.co" }, metadata: { source: "website-payment-page", reference: "INV-1042" } };
 answer = { status: 200, body: session };
-assert.deepEqual(await (await get(id)).json(), { ok: true, status: "complete", paymentStatus: "paid", amount: 125050, invoice: "INV-1042" });
+assert.deepEqual(await (await get(id)).json(), { ok: true, status: "complete", paymentStatus: "paid", amount: 125050, reference: "INV-1042" });
 answer = { status: 200, body: { ...session, metadata: {} } };
 assert.equal((await get(id)).status, 404);
 assert.equal((await get("?session_id=../customers")).status, 400);

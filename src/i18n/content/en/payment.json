@@ -11,27 +11,27 @@
   },
   "payment": {
     "title": "Make a payment",
-    "bodyStripe": "Pay securely through our Stripe-protected checkout. Have your invoice number handy so we can match your payment.",
+    "bodyStripe": "Pay securely through our Stripe-protected checkout. Enter your business name or invoice number so we can match your payment.",
     "bodyRequest": "For your security, payment links are generated per invoice. Contact us with your invoice number and we'll send your secure payment link immediately.",
     "payNow": "Pay Invoice Now",
     "requestLink": "Request Payment Link",
     "form": {
-      "invoice": "Invoice number",
+      "reference": "Business name or invoice number",
       "amount": "Amount (USD)",
       "submit": "Continue to payment",
       "loading": "Opening secure checkout…",
       "note": "Continuing loads the payment form from Stripe, which sets the cookies it needs to process payments and prevent fraud.",
-      "change": "Change invoice or amount",
+      "change": "Change name or amount",
       "hosted": "Pay on Stripe's website instead",
       "checkoutLabel": "Secure payment form",
-      "errorInvoice": "Enter the invoice number as it appears on your invoice.",
+      "errorReference": "Enter your business name or invoice number.",
       "errorAmount": "Enter an amount between $1 and $25,000, for example 250.00.",
       "errorServer": "The payment form could not be opened. You have not been charged. Try again, or call us.",
       "paid": "Payment received. Thank you!",
       "processing": "Your payment is being processed. Bank payments can take a few business days.",
       "incomplete": "The payment was not completed. You can try again below.",
       "unknown": "We could not confirm this payment. Before paying again, check your email for a receipt or contact us.",
-      "detail": "Invoice {invoice}: {amount}"
+      "detail": "{reference}: {amount}"
     },
     "badges": {
       "pci": "PCI compliant",

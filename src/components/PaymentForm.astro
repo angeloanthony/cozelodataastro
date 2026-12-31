@@ -1,7 +1,7 @@
 ---
 /**
- * PaymentForm — pay an invoice without leaving the site. The visitor enters an
- * invoice number and amount; /api/checkout (public/_worker.js) creates a Stripe
+ * PaymentForm — pay an invoice without leaving the site. The visitor enters a
+ * business name or invoice number and an amount; /api/checkout (public/_worker.js) creates a Stripe
  * Checkout Session and Stripe's own form is mounted here. Card details go
  * straight to Stripe and never touch this site.
  *
@@ -20,9 +20,9 @@ const { copy, lang, hostedHref } = Astro.props;
   <div class="pay__result" data-pay-result role="status" tabindex="-1" hidden></div>
   <form class="pay__form" data-pay-form novalidate hidden>
     <div class="pay__field">
-      <label for="pay-invoice">{copy.invoice}</label>
-      <input id="pay-invoice" name="invoice" type="text" maxlength="40" autocomplete="off" required aria-describedby="pay-invoice-error" />
-      <p class="pay__error" id="pay-invoice-error" data-pay-error="invoice" hidden>{copy.errorInvoice}</p>
+      <label for="pay-reference">{copy.reference}</label>
+      <input id="pay-reference" name="reference" type="text" maxlength="60" autocomplete="organization" required aria-describedby="pay-reference-error" />
+      <p class="pay__error" id="pay-reference-error" data-pay-error="reference" hidden>{copy.errorReference}</p>
     </div>
     <div class="pay__field">
       <label for="pay-amount">{copy.amount}</label>

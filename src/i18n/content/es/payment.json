@@ -11,27 +11,27 @@
   },
   "payment": {
     "title": "Realizar un pago",
-    "bodyStripe": "Pague de forma segura a través de nuestro checkout protegido por Stripe. Tenga a la mano su número de factura para que podamos identificar su pago.",
+    "bodyStripe": "Pague de forma segura a través de nuestro checkout protegido por Stripe. Escriba el nombre de su negocio o el número de factura para que podamos identificar su pago.",
     "bodyRequest": "Por su seguridad, los enlaces de pago se generan por factura. Contáctenos con su número de factura y le enviaremos su enlace de pago seguro de inmediato.",
     "payNow": "Pagar Factura Ahora",
     "requestLink": "Solicitar Enlace de Pago",
     "form": {
-      "invoice": "Número de factura",
+      "reference": "Nombre del negocio o número de factura",
       "amount": "Monto (USD)",
       "submit": "Continuar al pago",
       "loading": "Abriendo el pago seguro…",
       "note": "Al continuar, el formulario de pago se carga desde Stripe, que instala las cookies necesarias para procesar pagos y prevenir fraudes.",
-      "change": "Cambiar factura o monto",
+      "change": "Cambiar nombre o monto",
       "hosted": "Pagar en el sitio de Stripe",
       "checkoutLabel": "Formulario de pago seguro",
-      "errorInvoice": "Escriba el número tal como aparece en su factura.",
+      "errorReference": "Escriba el nombre de su negocio o el número de factura.",
       "errorAmount": "Escriba un monto entre $1 y $25,000, por ejemplo 250.00.",
       "errorServer": "No se pudo abrir el formulario de pago. No se le ha cobrado nada. Inténtelo de nuevo o llámenos.",
       "paid": "Pago recibido. ¡Gracias!",
       "processing": "Su pago se está procesando. Los pagos bancarios pueden tardar algunos días hábiles.",
       "incomplete": "El pago no se completó. Puede intentarlo de nuevo a continuación.",
       "unknown": "No pudimos confirmar este pago. Antes de pagar de nuevo, revise si recibió el recibo por correo o contáctenos.",
-      "detail": "Factura {invoice}: {amount}"
+      "detail": "{reference}: {amount}"
     },
     "badges": {
       "pci": "Compatible con PCI",

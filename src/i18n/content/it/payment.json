@@ -11,27 +11,27 @@
   },
   "payment": {
     "title": "Effettua un pagamento",
-    "bodyStripe": "Paga in sicurezza tramite il nostro checkout protetto da Stripe. Tieni a portata di mano il numero della tua fattura, così possiamo abbinare il pagamento.",
+    "bodyStripe": "Paga in sicurezza tramite il nostro checkout protetto da Stripe. Inserisci il nome della tua attività o il numero della fattura, così possiamo abbinare il pagamento.",
     "bodyRequest": "Per la tua sicurezza, i link di pagamento vengono generati per ogni singola fattura. Contattaci con il numero della tua fattura e ti invieremo subito il tuo link di pagamento sicuro.",
     "payNow": "Paga ora la fattura",
     "requestLink": "Richiedi link di pagamento",
     "form": {
-      "invoice": "Numero della fattura",
+      "reference": "Nome dell'attività o numero della fattura",
       "amount": "Importo (USD)",
       "submit": "Continua al pagamento",
       "loading": "Apertura del checkout sicuro…",
       "note": "Continuando, il modulo di pagamento viene caricato da Stripe, che imposta i cookie necessari per elaborare i pagamenti e prevenire le frodi.",
-      "change": "Modifica fattura o importo",
+      "change": "Modifica nome o importo",
       "hosted": "Paga invece sul sito di Stripe",
       "checkoutLabel": "Modulo di pagamento sicuro",
-      "errorInvoice": "Inserisci il numero così come appare sulla fattura.",
+      "errorReference": "Inserisci il nome della tua attività o il numero della fattura.",
       "errorAmount": "Inserisci un importo tra 1 $ e 25.000 $, ad esempio 250,00.",
       "errorServer": "Non è stato possibile aprire il modulo di pagamento. Non ti è stato addebitato nulla. Riprova oppure chiamaci.",
       "paid": "Pagamento ricevuto. Grazie!",
       "processing": "Il tuo pagamento è in elaborazione. I pagamenti bancari possono richiedere alcuni giorni lavorativi.",
       "incomplete": "Il pagamento non è stato completato. Puoi riprovare qui sotto.",
       "unknown": "Non siamo riusciti a confermare questo pagamento. Prima di pagare di nuovo, controlla se hai ricevuto la ricevuta via email o contattaci.",
-      "detail": "Fattura {invoice}: {amount}"
+      "detail": "{reference}: {amount}"
     },
     "badges": {
       "pci": "Conforme PCI",
